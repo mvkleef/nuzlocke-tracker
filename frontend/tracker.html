@@ -135,6 +135,9 @@
       border: 1px solid var(--border);
       margin-bottom: 20px;
     }
+    .encounter-list { display: grid; gap: 10px; margin-bottom: 20px; }
+    .encounter-list .add-form { margin-bottom: 0; }
+    .location-name { align-self: center; }
     @media (max-width: 720px) { .add-form { grid-template-columns: 1fr; } }
 
     /* Lists */
@@ -218,18 +221,8 @@
       <div class="stat-card">Failed / Missed<span id="countMissed" style="color:#8b949e">0</span></div>
     </div>
 
-    <form class="add-form" onsubmit="addEncounter(event)">
-      <input type="text" id="route" placeholder="Location / Route" required />
-      <input type="text" id="species" placeholder="Pokémon Species" required />
-      <input type="text" id="nickname" placeholder="Nickname (optional)" />
-      <select id="status">
-        <option value="Team">Team</option>
-        <option value="Boxed">Boxed</option>
-        <option value="Dead">Dead</option>
-        <option value="Missed">Missed / Fled</option>
-      </select>
-      <button type="submit">+ Add</button>
-    </form>
+    <h2>Record Encounters</h2>
+    <div class="encounter-list" id="encounterList"></div>
 
     <div class="columns">
       <div class="panel">
@@ -246,15 +239,48 @@
 
   <script>
     const GAMES = [
-      { id: 'pokemon-firered', name: 'Pokémon FireRed', generation: 'Gen III' },
-      { id: 'pokemon-leafgreen', name: 'Pokémon LeafGreen', generation: 'Gen III' }
-    ];
+      { fileName: 'Pokemon FireRed.csv', csv: 'name,\nname 2,' },
+      { fileName: 'Pokemon LeafGreen.csv', csv: 'name,\nname 2,' }
+    ].map(game => ({
+      ...game,
+      id: game.fileName,
+      name: game.fileName.replace(/\.csv$/i, ''),
+      locations: parseLocations(game.csv)
+    }));
     const SAVES_STORAGE_KEY = 'nuzlocke_saves';
     const spriteRequests = new Map();
     let state = null;
 
     function createId() {
       return `${Date.now()}-${Math.random().toString(36).slice(2)}`;
+    }
+
+    function parseLocations(csv) {
+      const locations = [];
+      let location = '';
+      let quoted = false;
+
+      for (let index = 0; index < csv.length; index++) {
+        const character = csv[index];
+        if (character === '"') {
+          if (quoted && csv[index + 1] === '"') {
+            location += '"';
+            index++;
+          } else {
+            quoted = !quoted;
+          }
+        } else if (!quoted && (character === ',' || character === '\n' || character === '\r')) {
+          const value = location.trim();
+          if (value) locations.push(value);
+          location = '';
+        } else {
+          location += character;
+        }
+      }
+
+      const value = location.trim();
+      if (value) locations.push(value);
+      return locations;
     }
 
     function loadSaves() {
@@ -283,19 +309,11 @@
 
     function initialize() {
       const gameSelect = document.getElementById('newGame');
-      const groups = new Map();
       GAMES.forEach(game => {
-        let group = groups.get(game.generation);
-        if (!group) {
-          group = document.createElement('optgroup');
-          group.label = game.generation;
-          groups.set(game.generation, group);
-          gameSelect.appendChild(group);
-        }
         const option = document.createElement('option');
         option.value = game.id;
         option.textContent = game.name;
-        group.appendChild(option);
+        gameSelect.appendChild(option);
       });
       renderSaveList();
     }
@@ -321,8 +339,8 @@
         name,
         gameId: game.id,
         gameName: game.name,
-        generation: game.generation,
         encounters: [],
+        routeSlots: game.locations.map(route => ({ id: createId(), route })),
         createdAt: new Date().toISOString(),
         updatedAt: new Date().toISOString()
       };
@@ -335,6 +353,7 @@
     function openSave(id) {
       state = saves.find(item => item.id === id);
       if (!state) return;
+      if (!Array.isArray(state.routeSlots)) state.routeSlots = [];
       document.getElementById('activeSaveTitle').textContent = `${state.gameName} — ${state.name}`;
       document.getElementById('saveScreen').hidden = true;
       document.getElementById('trackerScreen').hidden = false;
@@ -394,22 +413,24 @@
       });
     }
 
-    function addEncounter(e) {
+    function addEncounter(e, slotId) {
       e.preventDefault();
-      const route = document.getElementById('route').value.trim();
-      const species = document.getElementById('species').value.trim();
-      const nickname = document.getElementById('nickname').value.trim();
-      const status = document.getElementById('status').value;
+      const form = e.currentTarget;
+      const slot = state.routeSlots.find(item => item.id === slotId);
+      if (!slot) {
+        console.error(`Unable to record encounter for missing location slot ${slotId}.`);
+        return;
+      }
 
       state.encounters.push({
         id: Date.now(),
-        route,
-        species,
-        nickname,
-        status
+        route: slot.route,
+        species: form.querySelector('[name="species"]').value.trim(),
+        nickname: form.querySelector('[name="nickname"]').value.trim(),
+        status: form.querySelector('[name="status"]').value
       });
+      state.routeSlots = state.routeSlots.filter(item => item.id !== slotId);
 
-      e.target.reset();
       save();
     }
 
@@ -422,13 +443,26 @@
     }
 
     function deleteItem(id) {
+      const deletedEncounter = state.encounters.find(x => x.id === id);
       state.encounters = state.encounters.filter(x => x.id !== id);
+      const game = GAMES.find(item => item.id === state.gameId);
+      if (deletedEncounter && game) {
+        const route = game.locations.find(location => location.toLowerCase() === deletedEncounter.route.toLowerCase());
+        const routeIsRecorded = state.encounters.some(item => item.route.toLowerCase() === deletedEncounter.route.toLowerCase());
+        const routeIsAvailable = state.routeSlots.some(slot => slot.route.toLowerCase() === deletedEncounter.route.toLowerCase());
+        if (route && !routeIsRecorded && !routeIsAvailable) {
+          state.routeSlots.push({ id: createId(), route });
+        }
+        state.routeSlots.sort((first, second) => game.locations.indexOf(first.route) - game.locations.indexOf(second.route));
+      }
       save();
     }
 
     function resetRun() {
       if (confirm(`Clear encounters in "${state.name}"?`)) {
         state.encounters = [];
+        const game = GAMES.find(item => item.id === state.gameId);
+        state.routeSlots = game ? game.locations.map(route => ({ id: createId(), route })) : [];
         save();
       }
     }
@@ -471,8 +505,17 @@
     function render() {
       const aliveList = document.getElementById('aliveList');
       const logList = document.getElementById('logList');
+      const encounterList = document.getElementById('encounterList');
+      const drafts = new Map(
+        [...encounterList.querySelectorAll('.add-form')].map(row => [row.dataset.slotId, {
+          species: row.querySelector('[name="species"]').value,
+          nickname: row.querySelector('[name="nickname"]').value,
+          status: row.querySelector('[name="status"]').value
+        }])
+      );
       aliveList.innerHTML = '';
       logList.innerHTML = '';
+      encounterList.replaceChildren();
 
       let counts = { Team: 0, Boxed: 0, Dead: 0, Missed: 0 };
 
@@ -518,6 +561,65 @@
       document.getElementById('countBoxed').textContent = counts.Boxed;
       document.getElementById('countDead').textContent = counts.Dead;
       document.getElementById('countMissed').textContent = counts.Missed;
+
+      state.routeSlots.forEach(slot => {
+        const form = document.createElement('form');
+        form.className = 'add-form';
+        form.dataset.slotId = slot.id;
+        form.addEventListener('submit', event => addEncounter(event, slot.id));
+
+        const name = document.createElement('strong');
+        name.className = 'location-name';
+        name.textContent = slot.route;
+
+        const species = document.createElement('input');
+        species.type = 'text';
+        species.name = 'species';
+        species.placeholder = 'Pokémon Species';
+        species.setAttribute('aria-label', `${slot.route} Pokémon Species`);
+        species.required = true;
+
+        const nickname = document.createElement('input');
+        nickname.type = 'text';
+        nickname.name = 'nickname';
+        nickname.placeholder = 'Nickname (optional)';
+        nickname.setAttribute('aria-label', `${slot.route} Nickname (optional)`);
+
+        const status = document.createElement('select');
+        status.name = 'status';
+        status.setAttribute('aria-label', `${slot.route} Encounter status`);
+        [
+          ['Team', 'Team'],
+          ['Boxed', 'Boxed'],
+          ['Dead', 'Dead'],
+          ['Missed', 'Missed / Fled']
+        ].forEach(([value, label]) => {
+          const option = document.createElement('option');
+          option.value = value;
+          option.textContent = label;
+          status.appendChild(option);
+        });
+
+        const draft = drafts.get(slot.id);
+        if (draft) {
+          species.value = draft.species;
+          nickname.value = draft.nickname;
+          status.value = draft.status;
+        }
+
+        const button = document.createElement('button');
+        button.type = 'submit';
+        button.textContent = 'Record encounter';
+        form.append(name, species, nickname, status, button);
+        encounterList.appendChild(form);
+      });
+
+      if (state.routeSlots.length === 0) {
+        const emptyMessage = document.createElement('p');
+        emptyMessage.className = 'empty-saves';
+        emptyMessage.textContent = 'All locations have been recorded.';
+        encounterList.appendChild(emptyMessage);
+      }
     }
 
     initialize();
