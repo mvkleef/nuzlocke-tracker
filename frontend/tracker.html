@@ -239,8 +239,8 @@
 
   <script>
     const GAMES = [
-      { fileName: 'Pokemon FireRed.csv', csv: 'name,\nname 2,' },
-      { fileName: 'Pokemon LeafGreen.csv', csv: 'name,\nname 2,' }
+      { generation: 'Gen III', fileName: 'Pokemon FireRed.csv', csv: 'name,\nname 2,' },
+      { generation: 'Gen III', fileName: 'Pokemon LeafGreen.csv', csv: 'name,\nname 2,' }
     ].map(game => ({
       ...game,
       id: game.fileName,
@@ -309,11 +309,19 @@
 
     function initialize() {
       const gameSelect = document.getElementById('newGame');
+      const groups = new Map();
       GAMES.forEach(game => {
+        let group = groups.get(game.generation);
+        if (!group) {
+          group = document.createElement('optgroup');
+          group.label = game.generation;
+          groups.set(game.generation, group);
+          gameSelect.appendChild(group);
+        }
         const option = document.createElement('option');
         option.value = game.id;
         option.textContent = game.name;
-        gameSelect.appendChild(option);
+        group.appendChild(option);
       });
       renderSaveList();
     }
