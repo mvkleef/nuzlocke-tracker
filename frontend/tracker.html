@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pokémon Nuzlocke Tracker</title>
+  <style>
+    :root {
+      --bg: #12151c;
+      --card: #1c212c;
+      --border: #2d3545;
+      --text: #e6edf3;
+      --muted: #8b949e;
+      --accent: #ef5350;
+      --team: #2ea043;
+      --boxed: #388bfd;
+      --dead: #da3633;
+      --missed: #6e7681;
+    }
+    * { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      margin: 0;
+      padding: 20px;
+      display: flex;
+      justify-content: center;
+    }
+    .container { width: 100%; max-width: 960px; }
+    .save-screen {
+      max-width: 640px;
+      margin: 8vh auto 0;
+      padding: 24px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+    .save-screen h1 { margin-bottom: 8px; }
+    .save-screen > p { color: var(--muted); margin-top: 0; }
+    .new-save-form { display: grid; gap: 12px; margin: 20px 0 28px; }
+    .new-save-form label { display: grid; gap: 6px; }
+    .save-list { display: grid; gap: 10px; }
+    .save-entry {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px;
+      background: #131720;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+    }
+    .save-entry small { display: block; color: var(--muted); margin-top: 4px; }
+    .save-actions { display: flex; gap: 8px; }
+    .save-actions button { white-space: nowrap; }
+    .empty-saves { color: var(--muted); }
+    [hidden] { display: none !important; }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      background: var(--card);
+      padding: 16px 20px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      margin-bottom: 20px;
+    }
+    .tracker-header {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+      align-items: center;
+    }
+    .tracker-header .back-button { grid-column: 1; grid-row: 1; justify-self: start; }
+    .tracker-header > h1 { grid-column: 2; grid-row: 1; text-align: center; white-space: nowrap; }
+    .tracker-header .save-toolbar {
+      grid-column: 1 / -1;
+      grid-row: 2;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+      align-items: center;
+      width: 100%;
+    }
+    .tracker-header .save-toolbar > strong { grid-column: 2; text-align: center; }
+    .tracker-header .run-meta { grid-column: 3; justify-self: end; align-items: center; }
+    @media (max-width: 720px) {
+      .tracker-header { row-gap: 12px; }
+      .tracker-header > h1 { font-size: 1.15rem; }
+    }
+    h1 { margin: 0; font-size: 1.4rem; color: #fff; }
+    .run-meta { display: flex; gap: 10px; flex-wrap: wrap; }
+    input, select, button {
+      background: #0d1117;
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 8px 12px;
+      border-radius: 6px;
+      font-size: 0.9rem;
+    }
+    button {
+      background: var(--accent);
+      border: none;
+      color: #fff;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    button:hover { opacity: 0.9; }
+    button.secondary { background: #30363d; }
+
+    /* Stats */
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    .stat-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 12px;
+      border-radius: 8px;
+      text-align: center;
+    }
+    .stat-card span { display: block; font-size: 1.5rem; font-weight: bold; margin-top: 4px; }
+
+    /* Form */
+    .add-form {
+      display: grid;
+      grid-template-columns: 1.2fr 1.2fr 1.2fr 1fr auto;
+      gap: 10px;
+      background: var(--card);
+      padding: 16px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      margin-bottom: 20px;
+    }
+    @media (max-width: 720px) { .add-form { grid-template-columns: 1fr; } }
+
+    /* Lists */
+    .columns {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+    @media (max-width: 720px) { .columns { grid-template-columns: 1fr; } }
+    .panel {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px;
+    }
+    .panel h2 { margin-top: 0; font-size: 1.1rem; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+    .mon-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px;
+      background: #131720;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      margin-bottom: 8px;
+    }
+    .mon-sprite { width: 56px; height: 56px; object-fit: contain; flex: 0 0 56px; }
+    .mon-info { flex: 1; min-width: 0; }
+    .mon-info strong { font-size: 1rem; }
+    .mon-info small { display: block; color: var(--muted); }
+    .badge {
+      padding: 3px 8px;
+      border-radius: 12px;
+      font-size: 0.75rem;
+      font-weight: bold;
+      text-transform: uppercase;
+    }
+    .status-Team { background: rgba(46, 160, 67, 0.2); color: #3fb950; }
+    .status-Boxed { background: rgba(56, 139, 253, 0.2); color: #58a6ff; }
+    .status-Dead { background: rgba(218, 54, 51, 0.2); color: #f85149; }
+    .status-Missed { background: rgba(110, 118, 129, 0.2); color: #8b949e; }
+    .actions { display: flex; gap: 6px; align-items: center; }
+    .del-btn { background: transparent; color: var(--muted); padding: 4px 8px; }
+    .del-btn:hover { color: #f85149; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <section class="save-screen" id="saveScreen">
+      <h1>Pokémon Nuzlocke Tracker</h1>
+      <p>Start a new save or continue an existing run.</p>
+      <form class="new-save-form" onsubmit="createSave(event)">
+        <label for="newGame">Game
+          <select id="newGame" required></select>
+        </label>
+        <label for="newSaveName">Save name
+          <input type="text" id="newSaveName" placeholder="e.g. First Nuzlocke" required maxlength="40" />
+        </label>
+        <button type="submit">Start new save</button>
+      </form>
+      <h2>Existing saves</h2>
+      <div class="save-list" id="saveList"></div>
+    </section>
+
+    <main id="trackerScreen" hidden>
+    <header class="tracker-header">
+      <button class="secondary back-button" onclick="returnToSaves()">← Back to saves</button>
+      <h1>🔴⚪ Pokémon Nuzlocke Tracker</h1>
+      <div class="save-toolbar">
+        <strong id="activeSaveTitle"></strong>
+        <div class="run-meta">
+          <button class="secondary" onclick="exportData()">Export JSON</button>
+          <button class="secondary" onclick="resetRun()">Reset</button>
+        </div>
+      </div>
+    </header>
+    <div class="summary-grid">
+      <div class="stat-card">Active Party<span id="countTeam" style="color:#3fb950">0 / 6</span></div>
+      <div class="stat-card">Boxed<span id="countBoxed" style="color:#58a6ff">0</span></div>
+      <div class="stat-card">Graveyard<span id="countDead" style="color:#f85149">0</span></div>
+      <div class="stat-card">Failed / Missed<span id="countMissed" style="color:#8b949e">0</span></div>
+    </div>
+
+    <form class="add-form" onsubmit="addEncounter(event)">
+      <input type="text" id="route" placeholder="Location / Route" required />
+      <input type="text" id="species" placeholder="Pokémon Species" required />
+      <input type="text" id="nickname" placeholder="Nickname (optional)" />
+      <select id="status">
+        <option value="Team">Team</option>
+        <option value="Boxed">Boxed</option>
+        <option value="Dead">Dead</option>
+        <option value="Missed">Missed / Fled</option>
+      </select>
+      <button type="submit">+ Add</button>
+    </form>
+
+    <div class="columns">
+      <div class="panel">
+        <h2>⚔️ Active Team & Box</h2>
+        <div id="aliveList"></div>
+      </div>
+      <div class="panel">
+        <h2>🪦 Graveyard & Route Log</h2>
+        <div id="logList"></div>
+      </div>
+    </div>
+    </main>
+  </div>
+
+  <script>
+    const GAMES = [
+      { id: 'pokemon-firered', name: 'Pokémon FireRed', generation: 'Gen III' },
+      { id: 'pokemon-leafgreen', name: 'Pokémon LeafGreen', generation: 'Gen III' }
+    ];
+    const SAVES_STORAGE_KEY = 'nuzlocke_saves';
+    const spriteRequests = new Map();
+    let state = null;
+
+    function createId() {
+      return `${Date.now()}-${Math.random().toString(36).slice(2)}`;
+    }
+
+    function loadSaves() {
+      const savedSaves = localStorage.getItem(SAVES_STORAGE_KEY);
+      if (savedSaves !== null) return JSON.parse(savedSaves);
+
+      const oldSave = localStorage.getItem('nuzlocke_save');
+      if (!oldSave) return [];
+
+      const oldState = JSON.parse(oldSave);
+      const importedSave = {
+        id: createId(),
+        name: 'Imported save',
+        gameId: 'legacy',
+        gameName: oldState.gameName || 'Previous game',
+        encounters: Array.isArray(oldState.encounters) ? oldState.encounters : [],
+        createdAt: new Date().toISOString(),
+        updatedAt: new Date().toISOString()
+      };
+      const migratedSaves = [importedSave];
+      localStorage.setItem(SAVES_STORAGE_KEY, JSON.stringify(migratedSaves));
+      return migratedSaves;
+    }
+
+    let saves = loadSaves();
+
+    function initialize() {
+      const gameSelect = document.getElementById('newGame');
+      const groups = new Map();
+      GAMES.forEach(game => {
+        let group = groups.get(game.generation);
+        if (!group) {
+          group = document.createElement('optgroup');
+          group.label = game.generation;
+          groups.set(game.generation, group);
+          gameSelect.appendChild(group);
+        }
+        const option = document.createElement('option');
+        option.value = game.id;
+        option.textContent = game.name;
+        group.appendChild(option);
+      });
+      renderSaveList();
+    }
+
+    function persistSaves() {
+      localStorage.setItem(SAVES_STORAGE_KEY, JSON.stringify(saves));
+    }
+
+    function save() {
+      state.updatedAt = new Date().toISOString();
+      persistSaves();
+      render();
+    }
+
+    function createSave(event) {
+      event.preventDefault();
+      const game = GAMES.find(item => item.id === document.getElementById('newGame').value);
+      const name = document.getElementById('newSaveName').value.trim();
+      if (!game || !name) return;
+
+      const newSave = {
+        id: createId(),
+        name,
+        gameId: game.id,
+        gameName: game.name,
+        generation: game.generation,
+        encounters: [],
+        createdAt: new Date().toISOString(),
+        updatedAt: new Date().toISOString()
+      };
+      saves.push(newSave);
+      persistSaves();
+      event.target.reset();
+      openSave(newSave.id);
+    }
+
+    function openSave(id) {
+      state = saves.find(item => item.id === id);
+      if (!state) return;
+      document.getElementById('activeSaveTitle').textContent = `${state.gameName} — ${state.name}`;
+      document.getElementById('saveScreen').hidden = true;
+      document.getElementById('trackerScreen').hidden = false;
+      render();
+    }
+
+    function returnToSaves() {
+      state = null;
+      document.getElementById('trackerScreen').hidden = true;
+      document.getElementById('saveScreen').hidden = false;
+      renderSaveList();
+    }
+
+    function deleteSave(id) {
+      const saveToDelete = saves.find(item => item.id === id);
+      if (!saveToDelete || !confirm(`Delete the "${saveToDelete.name}" save? This cannot be undone.`)) return;
+      saves = saves.filter(item => item.id !== id);
+      persistSaves();
+      renderSaveList();
+    }
+
+    function renderSaveList() {
+      const saveList = document.getElementById('saveList');
+      saveList.replaceChildren();
+      if (saves.length === 0) {
+        const emptyMessage = document.createElement('p');
+        emptyMessage.className = 'empty-saves';
+        emptyMessage.textContent = 'No saves yet.';
+        saveList.appendChild(emptyMessage);
+        return;
+      }
+
+      saves.forEach(savedGame => {
+        const entry = document.createElement('div');
+        entry.className = 'save-entry';
+        const details = document.createElement('div');
+        const name = document.createElement('strong');
+        name.textContent = savedGame.name;
+        const game = document.createElement('small');
+        game.textContent = savedGame.gameName;
+        details.append(name, game);
+
+        const actions = document.createElement('div');
+        actions.className = 'save-actions';
+        const loadButton = document.createElement('button');
+        loadButton.type = 'button';
+        loadButton.textContent = 'Load';
+        loadButton.addEventListener('click', () => openSave(savedGame.id));
+        const deleteButton = document.createElement('button');
+        deleteButton.type = 'button';
+        deleteButton.className = 'secondary';
+        deleteButton.textContent = 'Delete';
+        deleteButton.addEventListener('click', () => deleteSave(savedGame.id));
+        actions.append(loadButton, deleteButton);
+        entry.append(details, actions);
+        saveList.appendChild(entry);
+      });
+    }
+
+    function addEncounter(e) {
+      e.preventDefault();
+      const route = document.getElementById('route').value.trim();
+      const species = document.getElementById('species').value.trim();
+      const nickname = document.getElementById('nickname').value.trim();
+      const status = document.getElementById('status').value;
+
+      state.encounters.push({
+        id: Date.now(),
+        route,
+        species,
+        nickname,
+        status
+      });
+
+      e.target.reset();
+      save();
+    }
+
+    function updateStatus(id, newStatus) {
+      const item = state.encounters.find(x => x.id === id);
+      if (item) {
+        item.status = newStatus;
+        save();
+      }
+    }
+
+    function deleteItem(id) {
+      state.encounters = state.encounters.filter(x => x.id !== id);
+      save();
+    }
+
+    function resetRun() {
+      if (confirm(`Clear encounters in "${state.name}"?`)) {
+        state.encounters = [];
+        save();
+      }
+    }
+
+    function exportData() {
+      const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = `${state.name || 'nuzlocke'}-run.json`;
+      a.click();
+    }
+
+    function getSpriteUrl(species) {
+      const pokemonName = species.trim().toLowerCase()
+        .normalize('NFD')
+        .replace(/[\u0300-\u036f]/g, '')
+        .replace(/♀/g, '-f')
+        .replace(/♂/g, '-m')
+        .replace(/[.'’]/g, '')
+        .replace(/[^a-z0-9-]+/g, '-')
+        .replace(/^-+|-+$/g, '');
+
+      if (!spriteRequests.has(pokemonName)) {
+        spriteRequests.set(pokemonName, fetch(`https://pokeapi.co/api/v2/pokemon/${encodeURIComponent(pokemonName)}`)
+          .then(response => {
+            if (!response.ok) throw new Error(`PokeAPI request failed: ${response.status}`);
+            return response.json();
+          })
+          .then(pokemon => pokemon.sprites.front_default)
+          .catch(error => {
+            spriteRequests.delete(pokemonName);
+            console.error(`Unable to load ${species} sprite from PokeAPI.`, error);
+            return null;
+          }));
+      }
+
+      return spriteRequests.get(pokemonName);
+    }
+
+    function render() {
+      const aliveList = document.getElementById('aliveList');
+      const logList = document.getElementById('logList');
+      aliveList.innerHTML = '';
+      logList.innerHTML = '';
+
+      let counts = { Team: 0, Boxed: 0, Dead: 0, Missed: 0 };
+
+      state.encounters.forEach(mon => {
+        counts[mon.status]++;
+        const card = document.createElement('div');
+        card.className = 'mon-item';
+        const displayName = mon.nickname ? `${mon.nickname} (${mon.species})` : mon.species;
+
+        card.innerHTML = `
+          <img class="mon-sprite" alt="">
+          <div class="mon-info">
+            <strong></strong>
+            <small></small>
+          </div>
+          <div class="actions">
+            <select onchange="updateStatus(${mon.id}, this.value)">
+              <option value="Team" ${mon.status === 'Team' ? 'selected' : ''}>Team</option>
+              <option value="Boxed" ${mon.status === 'Boxed' ? 'selected' : ''}>Boxed</option>
+              <option value="Dead" ${mon.status === 'Dead' ? 'selected' : ''}>Dead</option>
+              <option value="Missed" ${mon.status === 'Missed' ? 'selected' : ''}>Missed</option>
+            </select>
+            <button class="del-btn" onclick="deleteItem(${mon.id})" title="Delete">✕</button>
+          </div>
+        `;
+        const sprite = card.querySelector('.mon-sprite');
+        sprite.alt = `${mon.species} sprite`;
+        card.querySelector('.mon-info strong').textContent = displayName;
+        card.querySelector('.mon-info small').textContent = `📍 ${mon.route}`;
+        getSpriteUrl(mon.species).then(spriteUrl => {
+          if (spriteUrl) sprite.src = spriteUrl;
+          else sprite.hidden = true;
+        });
+
+        if (mon.status === 'Team' || mon.status === 'Boxed') {
+          aliveList.appendChild(card);
+        } else {
+          logList.appendChild(card);
+        }
+      });
+
+      document.getElementById('countTeam').textContent = `${counts.Team} / 6`;
+      document.getElementById('countBoxed').textContent = counts.Boxed;
+      document.getElementById('countDead').textContent = counts.Dead;
+      document.getElementById('countMissed').textContent = counts.Missed;
+    }
+
+    initialize();
+  </script>
+</body>
+</html>
