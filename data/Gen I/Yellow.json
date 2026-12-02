@@ -12,6 +12,7 @@
     {
         "type": "fight",
         "name": "Blue",
+        "location": "Pallet Town",
         "team": [
             {
                 "name": "Eevee",

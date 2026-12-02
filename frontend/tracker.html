@@ -160,6 +160,18 @@
     .encounter-list { display: grid; gap: 10px; margin-bottom: 20px; }
     .encounter-list .add-form { margin-bottom: 0; }
     .location-name { align-self: center; }
+    .fight-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 16px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+    .fight-info { display: grid; gap: 4px; min-width: 0; }
+    .fight-location { color: var(--muted); }
+    .fight-row button { margin-left: auto; }
     @media (max-width: 720px) { .add-form { grid-template-columns: 1fr; } }
 
     /* Lists */
@@ -319,15 +331,18 @@
           const gameData = await gameResponse.json();
           if (!Array.isArray(gameData)) throw new Error(`Game data must be an array: ${gameFile.fileName}`);
           const filePath = `${gameFile.generation}/${gameFile.fileName}`;
+          const definitions = gameData
+            .filter(definition => definition.type === 'location' || definition.type === 'fight')
+            .sort((first, second) => first.order - second.order);
 
           return {
             ...gameFile,
             id: filePath.replace(/\.json$/i, '.csv'),
             legacyIds: LEGACY_GAME_IDS[filePath] || [],
             name: gameFile.fileName.replace(/\.json$/i, ''),
-            locations: gameData
+            definitions,
+            locations: definitions
               .filter(definition => definition.type === 'location')
-              .sort((first, second) => first.order - second.order)
               .map(definition => definition.name)
           };
         }));
@@ -425,6 +440,7 @@
         gameName: game.name,
         encounters: [],
         routeSlots: game.locations.map(route => ({ id: createId(), route })),
+        defeatedFights: [],
         createdAt: new Date().toISOString(),
         updatedAt: new Date().toISOString()
       };
@@ -439,6 +455,7 @@
       state = saves.find(item => item.id === id);
       if (!state) return;
       if (!Array.isArray(state.routeSlots)) state.routeSlots = [];
+      if (!Array.isArray(state.defeatedFights)) state.defeatedFights = [];
       document.getElementById('activeSaveTitle').textContent = `${state.gameName} — ${state.name}`;
       document.getElementById('saveScreen').hidden = true;
       document.getElementById('trackerScreen').hidden = false;
@@ -519,6 +536,13 @@
       save();
     }
 
+    function defeatFight(order) {
+      if (!state.defeatedFights.includes(order)) {
+        state.defeatedFights.push(order);
+        save();
+      }
+    }
+
     function updateStatus(id, newStatus) {
       const item = state.encounters.find(x => x.id === id);
       if (item) {
@@ -548,6 +572,7 @@
         state.encounters = [];
         const game = findGameById(state.gameId);
         state.routeSlots = game ? game.locations.map(route => ({ id: createId(), route })) : [];
+        state.defeatedFights = [];
         save();
       }
     }
@@ -591,6 +616,7 @@
       const aliveList = document.getElementById('aliveList');
       const logList = document.getElementById('logList');
       const encounterList = document.getElementById('encounterList');
+      const game = findGameById(state.gameId);
       const drafts = new Map(
         [...encounterList.querySelectorAll('.add-form')].map(row => [row.dataset.slotId, {
           species: row.querySelector('[name="species"]').value,
@@ -647,7 +673,9 @@
       document.getElementById('countDead').textContent = counts.Dead;
       document.getElementById('countMissed').textContent = counts.Missed;
 
-      state.routeSlots.forEach(slot => {
+      const renderedRouteSlots = new Set();
+      const renderRouteSlot = slot => {
+        renderedRouteSlots.add(slot.id);
         const form = document.createElement('form');
         form.className = 'add-form';
         form.dataset.slotId = slot.id;
@@ -697,9 +725,49 @@
         button.textContent = 'Record encounter';
         form.append(name, species, nickname, status, button);
         encounterList.appendChild(form);
+      };
+
+      const renderFight = fight => {
+        const row = document.createElement('div');
+        row.className = 'fight-row';
+        row.dataset.fightOrder = fight.order;
+
+        const info = document.createElement('div');
+        info.className = 'fight-info';
+        const name = document.createElement('strong');
+        name.textContent = fight.name;
+        const location = document.createElement('span');
+        location.className = 'fight-location';
+        location.textContent = `📍 ${fight.location}`;
+        info.append(name, location);
+
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.textContent = 'defeat';
+        button.setAttribute('aria-label', `Mark ${fight.name} as defeated`);
+        button.addEventListener('click', () => defeatFight(fight.order));
+        row.append(info, button);
+        encounterList.appendChild(row);
+      };
+
+      if (game) {
+        game.definitions.forEach(definition => {
+          if (definition.type === 'location') {
+            const slot = state.routeSlots.find(item => item.route === definition.name && !renderedRouteSlots.has(item.id));
+            if (slot) renderRouteSlot(slot);
+          } else if (definition.type === 'fight' && !state.defeatedFights.includes(definition.order)) {
+            renderFight(definition);
+          }
+        });
+      }
+      state.routeSlots.forEach(slot => {
+        if (!renderedRouteSlots.has(slot.id)) renderRouteSlot(slot);
       });
 
-      if (state.routeSlots.length === 0) {
+      const remainingFights = game && game.definitions.some(definition =>
+        definition.type === 'fight' && !state.defeatedFights.includes(definition.order)
+      );
+      if (state.routeSlots.length === 0 && !remainingFights) {
         const emptyMessage = document.createElement('p');
         emptyMessage.className = 'empty-saves';
         emptyMessage.textContent = 'All locations have been recorded.';
