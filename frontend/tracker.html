@@ -263,16 +263,11 @@
   </div>
 
   <script>
-    const GAMES = [
-      { generation: 'Gen III', fileName: 'Pokemon FireRed.csv', csv: 'name,\nname 2,' },
-      { generation: 'Gen III', fileName: 'Pokemon LeafGreen.csv', csv: 'name,\nname 2,' }
-    ].map(game => ({
-      ...game,
-      id: game.fileName,
-      name: game.fileName.replace(/\.csv$/i, ''),
-      imageFileName: game.fileName.replace(/\.csv$/i, '.svg'),
-      locations: parseLocations(game.csv)
-    }));
+    let GAMES = [];
+    const LEGACY_GAME_IDS = {
+      'Gen III/Fire Red.csv': ['Pokemon FireRed.csv'],
+      'Gen III/Leaf Green.csv': ['Pokemon LeafGreen.csv']
+    };
     const SAVES_STORAGE_KEY = 'nuzlocke_saves';
     const spriteRequests = new Map();
     let state = null;
@@ -333,7 +328,37 @@
 
     let saves = loadSaves();
 
-    function initialize() {
+    async function initialize() {
+      try {
+        const catalogResponse = await fetch('../data/games.json');
+        if (!catalogResponse.ok) throw new Error(`Game catalog request failed: ${catalogResponse.status}`);
+        const catalog = await catalogResponse.json();
+        if (!Array.isArray(catalog)) throw new Error('Game catalog must be an array.');
+
+        GAMES = await Promise.all(catalog.map(async gameFile => {
+          const csvResponse = await fetch(`../data/${encodeURIComponent(gameFile.generation)}/${encodeURIComponent(gameFile.fileName)}`);
+          if (!csvResponse.ok) throw new Error(`Game data request failed for ${gameFile.fileName}: ${csvResponse.status}`);
+          const csv = await csvResponse.text();
+          const filePath = `${gameFile.generation}/${gameFile.fileName}`;
+
+          return {
+            ...gameFile,
+            id: filePath,
+            legacyIds: LEGACY_GAME_IDS[filePath] || [],
+            name: gameFile.fileName.replace(/\.csv$/i, ''),
+            locations: parseLocations(csv)
+          };
+        }));
+      } catch (error) {
+        console.error('Unable to load game options from the data folder.', error);
+        const message = document.createElement('p');
+        message.className = 'empty-saves';
+        message.textContent = 'Unable to load games. Check that the data folder is available and reload.';
+        document.getElementById('gameCategories').replaceChildren(message);
+        renderSaveList();
+        return;
+      }
+
       const groups = new Map();
       GAMES.forEach(game => {
         let group = groups.get(game.generation);
@@ -356,8 +381,19 @@
         card.addEventListener('click', () => selectGame(game));
 
         const image = document.createElement('img');
-        image.src = `../data/${encodeURIComponent(game.generation)}/${encodeURIComponent(game.imageFileName)}`;
+        const imageExtensions = ['svg', 'png', 'jpg'];
+        let imageExtensionIndex = 0;
+        const setNextGameImage = () => {
+          if (imageExtensionIndex >= imageExtensions.length) {
+            image.hidden = true;
+            return;
+          }
+          const imageFileName = game.fileName.replace(/\.csv$/i, `.${imageExtensions[imageExtensionIndex++]}`);
+          image.src = `../data/${encodeURIComponent(game.generation)}/${encodeURIComponent(imageFileName)}`;
+        };
+        image.addEventListener('error', setNextGameImage);
         image.alt = `${game.name} placeholder artwork`;
+        setNextGameImage();
         const name = document.createElement('span');
         name.textContent = game.name;
         card.append(image, name);
@@ -365,6 +401,10 @@
       });
       if (GAMES.length) selectGame(GAMES[0]);
       renderSaveList();
+    }
+
+    function findGameById(id) {
+      return GAMES.find(game => game.id === id || game.legacyIds.includes(id));
     }
 
     function selectGame(game) {
@@ -502,7 +542,7 @@
     function deleteItem(id) {
       const deletedEncounter = state.encounters.find(x => x.id === id);
       state.encounters = state.encounters.filter(x => x.id !== id);
-      const game = GAMES.find(item => item.id === state.gameId);
+      const game = findGameById(state.gameId);
       if (deletedEncounter && game) {
         const route = game.locations.find(location => location.toLowerCase() === deletedEncounter.route.toLowerCase());
         const routeIsRecorded = state.encounters.some(item => item.route.toLowerCase() === deletedEncounter.route.toLowerCase());
@@ -518,7 +558,7 @@
     function resetRun() {
       if (confirm(`Clear encounters in "${state.name}"?`)) {
         state.encounters = [];
-        const game = GAMES.find(item => item.id === state.gameId);
+        const game = findGameById(state.gameId);
         state.routeSlots = game ? game.locations.map(route => ({ id: createId(), route })) : [];
         save();
       }

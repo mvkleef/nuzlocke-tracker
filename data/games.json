@@ -1,0 +1,202 @@
+[
+    {
+        "generation":  "Gen I",
+        "fileName":  "Blue.csv"
+    },
+    {
+        "generation":  "Gen I",
+        "fileName":  "Red.csv"
+    },
+    {
+        "generation":  "Gen I",
+        "fileName":  "Yellow.csv"
+    },
+    {
+        "generation":  "Gen II",
+        "fileName":  "Crystal.csv"
+    },
+    {
+        "generation":  "Gen II",
+        "fileName":  "Gold.csv"
+    },
+    {
+        "generation":  "Gen II",
+        "fileName":  "Silver.csv"
+    },
+    {
+        "generation":  "Gen III",
+        "fileName":  "Emerald.csv"
+    },
+    {
+        "generation":  "Gen III",
+        "fileName":  "Fire Red.csv"
+    },
+    {
+        "generation":  "Gen III",
+        "fileName":  "Leaf Green.csv"
+    },
+    {
+        "generation":  "Gen III",
+        "fileName":  "Ruby.csv"
+    },
+    {
+        "generation":  "Gen III",
+        "fileName":  "Sapphire.csv"
+    },
+    {
+        "generation":  "Gen IV",
+        "fileName":  "Diamond.csv"
+    },
+    {
+        "generation":  "Gen IV",
+        "fileName":  "Heart Gold.csv"
+    },
+    {
+        "generation":  "Gen IV",
+        "fileName":  "Pearl.csv"
+    },
+    {
+        "generation":  "Gen IV",
+        "fileName":  "Platinum.csv"
+    },
+    {
+        "generation":  "Gen IV",
+        "fileName":  "Soul Silver.csv"
+    },
+    {
+        "generation":  "Gen V",
+        "fileName":  "Black 2.csv"
+    },
+    {
+        "generation":  "Gen V",
+        "fileName":  "Black.csv"
+    },
+    {
+        "generation":  "Gen V",
+        "fileName":  "White 2.csv"
+    },
+    {
+        "generation":  "Gen V",
+        "fileName":  "White.csv"
+    },
+    {
+        "generation":  "Gen VI",
+        "fileName":  "Alpha Sapphire.csv"
+    },
+    {
+        "generation":  "Gen VI",
+        "fileName":  "Omega Ruby.csv"
+    },
+    {
+        "generation":  "Gen VI",
+        "fileName":  "X.csv"
+    },
+    {
+        "generation":  "Gen VI",
+        "fileName":  "Y.csv"
+    },
+    {
+        "generation":  "Gen VII",
+        "fileName":  "Moon.csv"
+    },
+    {
+        "generation":  "Gen VII",
+        "fileName":  "Sun.csv"
+    },
+    {
+        "generation":  "Gen VII",
+        "fileName":  "Ultra Moon.csv"
+    },
+    {
+        "generation":  "Gen VII",
+        "fileName":  "Ultra Sun.csv"
+    },
+    {
+        "generation":  "Gen VIII",
+        "fileName":  "Briliant Diamond.csv"
+    },
+    {
+        "generation":  "Gen VIII",
+        "fileName":  "Shield.csv"
+    },
+    {
+        "generation":  "Gen VIII",
+        "fileName":  "Shining Pearl.csv"
+    },
+    {
+        "generation":  "Gen VIII",
+        "fileName":  "Sword.csv"
+    },
+    {
+        "generation":  "Gen IX",
+        "fileName":  "Scarlet.csv"
+    },
+    {
+        "generation":  "Gen IX",
+        "fileName":  "Violet.csv"
+    },
+    {
+        "generation":  "Romhacks",
+        "fileName":  "Blaze Black \u0026 Volt White 2 Redux.csv"
+    },
+    {
+        "generation":  "Romhacks",
+        "fileName":  "Blaze Black.csv"
+    },
+    {
+        "generation":  "Romhacks",
+        "fileName":  "Blazing Emerald.csv"
+    },
+    {
+        "generation":  "Romhacks",
+        "fileName":  "Emerald Kaizo.csv"
+    },
+    {
+        "generation":  "Romhacks",
+        "fileName":  "Emerald Run \u0026 Bun.csv"
+    },
+    {
+        "generation":  "Romhacks",
+        "fileName":  "Glazed.csv"
+    },
+    {
+        "generation":  "Romhacks",
+        "fileName":  "Inclement Emerald.csv"
+    },
+    {
+        "generation":  "Romhacks",
+        "fileName":  "New Generations.csv"
+    },
+    {
+        "generation":  "Romhacks",
+        "fileName":  "Radical Red.csv"
+    },
+    {
+        "generation":  "Romhacks",
+        "fileName":  "Renegade Platinum.csv"
+    },
+    {
+        "generation":  "Romhacks",
+        "fileName":  "Rising Ruby.csv"
+    },
+    {
+        "generation":  "Romhacks",
+        "fileName":  "Sacred Gold.csv"
+    },
+    {
+        "generation":  "Romhacks",
+        "fileName":  "Sinking Sapphire.csv"
+    },
+    {
+        "generation":  "Romhacks",
+        "fileName":  "Storm Silver.csv"
+    },
+    {
+        "generation":  "Romhacks",
+        "fileName":  "Unbound.csv"
+    },
+    {
+        "generation":  "Romhacks",
+        "fileName":  "Volt White.csv"
+    }
+]
