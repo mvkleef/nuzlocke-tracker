@@ -175,7 +175,8 @@
     .fight-location { color: var(--muted); }
     .fight-defeat-button { margin-left: auto; }
     .fight-row.is-defeated .fight-info { color: var(--muted); text-decoration: line-through; }
-    .fight-team { display: grid; gap: 10px; }
+    .fight-team { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .fight-team > .empty-saves { grid-column: 1 / -1; }
     .boss-pokemon-card {
       display: grid;
       grid-template-columns: minmax(0, 1fr) minmax(150px, 0.55fr);
@@ -202,23 +203,27 @@
     .boss-pokemon-name-line { display: flex; align-items: baseline; gap: 9px; }
     .boss-pokemon-level { color: var(--muted); font-size: 0.75rem; }
     .boss-pokemon-name { font-size: 1.15rem; }
-    .boss-pokemon-moves { display: grid; grid-template-columns: repeat(auto-fit, minmax(125px, 1fr)); gap: 10px; }
-    .boss-move { display: grid; align-content: start; gap: 5px; }
+    .boss-pokemon-moves { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .boss-move { display: grid; align-content: start; gap: 5px; min-width: 0; }
     .boss-move-name { font-weight: 600; }
     .boss-move-detail { color: var(--muted); font-size: 0.7rem; }
     .boss-pokemon-side { position: relative; min-width: 0; padding-top: 58px; }
     .boss-pokemon-sprite { position: absolute; top: -10px; right: 0; width: 72px; height: 72px; object-fit: contain; image-rendering: pixelated; }
     .boss-pokemon-stats { display: grid; gap: 5px; }
-    .boss-pokemon-stat { display: grid; grid-template-columns: 30px 24px minmax(30px, 1fr); align-items: center; gap: 5px; font-size: 0.68rem; }
+    .boss-pokemon-stat-header, .boss-pokemon-stat { display: grid; grid-template-columns: 30px 24px 24px; align-items: center; gap: 5px; font-size: 0.68rem; }
+    .boss-pokemon-stat-header { color: var(--muted); font-size: 0.6rem; text-align: right; }
     .boss-pokemon-stat-name { color: var(--muted); text-transform: lowercase; }
     .boss-pokemon-stat-value { color: #ff9a37; font-weight: 700; text-align: right; }
-    .boss-pokemon-stat-track { height: 8px; overflow: hidden; background: #30363d; border-radius: 8px; }
-    .boss-pokemon-stat-fill { height: 100%; background: #f66b16; border-radius: inherit; }
+    .boss-pokemon-ev-value { text-align: right; }
     .boss-pokemon-meta { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 6px 14px; padding-top: 8px; border-top: 1px solid #444; font-size: 0.75rem; }
     .boss-pokemon-meta span { color: var(--muted); }
-    @media (max-width: 520px) {
+    @media (max-width: 720px) {
       .boss-pokemon-card { grid-template-columns: minmax(0, 1fr) minmax(115px, 0.55fr); gap: 8px; padding: 10px; }
-      .boss-pokemon-stat { grid-template-columns: 27px 22px minmax(24px, 1fr); gap: 3px; }
+      .boss-pokemon-stat-header, .boss-pokemon-stat { grid-template-columns: 27px 22px 22px; gap: 3px; }
+    }
+    @media (max-width: 520px) {
+      .boss-pokemon-card { grid-template-columns: minmax(0, 1fr); }
+      .boss-pokemon-side { padding-top: 58px; }
     }
     @media (max-width: 720px) { .add-form { grid-template-columns: 1fr; } }
 
@@ -765,7 +770,15 @@
         Speed: 'spe'
       };
       const pokemonStats = Array.isArray(pokemon.stats) ? pokemon.stats : [];
-      const maxStat = Math.max(1, ...pokemonStats.map(stat => Number(stat.value) || 0));
+      if (pokemonStats.length) {
+        const statHeader = document.createElement('div');
+        statHeader.className = 'boss-pokemon-stat-header';
+        statHeader.append(document.createElement('span'), document.createElement('span'));
+        const evHeader = document.createElement('span');
+        evHeader.textContent = 'EV';
+        statHeader.appendChild(evHeader);
+        stats.appendChild(statHeader);
+      }
       pokemonStats.forEach(stat => {
         const row = document.createElement('div');
         row.className = 'boss-pokemon-stat';
@@ -775,14 +788,10 @@
         const value = document.createElement('span');
         value.className = 'boss-pokemon-stat-value';
         value.textContent = stat.value;
-        const track = document.createElement('span');
-        track.className = 'boss-pokemon-stat-track';
-        const fill = document.createElement('span');
-        fill.className = 'boss-pokemon-stat-fill';
-        fill.style.display = 'block';
-        fill.style.width = `${Math.max(0, Math.min(100, (Number(stat.value) || 0) / maxStat * 100))}%`;
-        track.appendChild(fill);
-        row.append(statName, value, track);
+        const evValue = document.createElement('span');
+        evValue.className = 'boss-pokemon-ev-value';
+        evValue.textContent = stat.EV !== null && stat.EV !== undefined && stat.EV !== '' ? stat.EV : '0';
+        row.append(statName, value, evValue);
         stats.appendChild(row);
       });
       if (!stats.children.length) {
