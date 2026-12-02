@@ -169,10 +169,57 @@
       border: 1px solid var(--border);
       border-radius: 10px;
     }
-    .fight-info { display: grid; gap: 4px; min-width: 0; }
+    .fight-entry { display: grid; gap: 8px; }
+    .fight-expand-button { flex: 0 0 34px; padding: 6px; background: #30363d; }
+    .fight-info { display: grid; gap: 4px; min-width: 0; flex: 1; }
     .fight-location { color: var(--muted); }
-    .fight-row button { margin-left: auto; }
+    .fight-defeat-button { margin-left: auto; }
     .fight-row.is-defeated .fight-info { color: var(--muted); text-decoration: line-through; }
+    .fight-team { display: grid; gap: 10px; }
+    .boss-pokemon-card {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(150px, 0.55fr);
+      gap: 12px;
+      padding: 14px;
+      color: var(--text);
+      background: linear-gradient(115deg, #161616 60%, #34352c);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+    }
+    .boss-pokemon-main { display: grid; align-content: start; gap: 12px; min-width: 0; }
+    .boss-pokemon-types, .boss-move-meta { display: flex; flex-wrap: wrap; gap: 5px; }
+    .pokemon-type {
+      display: inline-flex;
+      padding: 2px 7px;
+      color: #141414;
+      background: #a7a779;
+      border-radius: 4px;
+      font-size: 0.65rem;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+    .boss-pokemon-heading { display: grid; gap: 5px; padding-bottom: 8px; border-bottom: 1px solid #777; }
+    .boss-pokemon-name-line { display: flex; align-items: baseline; gap: 9px; }
+    .boss-pokemon-level { color: var(--muted); font-size: 0.75rem; }
+    .boss-pokemon-name { font-size: 1.15rem; }
+    .boss-pokemon-moves { display: grid; grid-template-columns: repeat(auto-fit, minmax(125px, 1fr)); gap: 10px; }
+    .boss-move { display: grid; align-content: start; gap: 5px; }
+    .boss-move-name { font-weight: 600; }
+    .boss-move-detail { color: var(--muted); font-size: 0.7rem; }
+    .boss-pokemon-side { position: relative; min-width: 0; padding-top: 58px; }
+    .boss-pokemon-sprite { position: absolute; top: -10px; right: 0; width: 72px; height: 72px; object-fit: contain; image-rendering: pixelated; }
+    .boss-pokemon-stats { display: grid; gap: 5px; }
+    .boss-pokemon-stat { display: grid; grid-template-columns: 30px 24px minmax(30px, 1fr); align-items: center; gap: 5px; font-size: 0.68rem; }
+    .boss-pokemon-stat-name { color: var(--muted); text-transform: lowercase; }
+    .boss-pokemon-stat-value { color: #ff9a37; font-weight: 700; text-align: right; }
+    .boss-pokemon-stat-track { height: 8px; overflow: hidden; background: #30363d; border-radius: 8px; }
+    .boss-pokemon-stat-fill { height: 100%; background: #f66b16; border-radius: inherit; }
+    .boss-pokemon-meta { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 6px 14px; padding-top: 8px; border-top: 1px solid #444; font-size: 0.75rem; }
+    .boss-pokemon-meta span { color: var(--muted); }
+    @media (max-width: 520px) {
+      .boss-pokemon-card { grid-template-columns: minmax(0, 1fr) minmax(115px, 0.55fr); gap: 8px; padding: 10px; }
+      .boss-pokemon-stat { grid-template-columns: 27px 22px minmax(24px, 1fr); gap: 3px; }
+    }
     @media (max-width: 720px) { .add-form { grid-template-columns: 1fr; } }
 
     /* Lists */
@@ -442,6 +489,7 @@
         encounters: [],
         routeSlots: game.locations.map(route => ({ id: createId(), route })),
         defeatedFights: [],
+        expandedFights: [],
         createdAt: new Date().toISOString(),
         updatedAt: new Date().toISOString()
       };
@@ -457,6 +505,7 @@
       if (!state) return;
       if (!Array.isArray(state.routeSlots)) state.routeSlots = [];
       if (!Array.isArray(state.defeatedFights)) state.defeatedFights = [];
+      if (!Array.isArray(state.expandedFights)) state.expandedFights = [];
       document.getElementById('activeSaveTitle').textContent = `${state.gameName} — ${state.name}`;
       document.getElementById('saveScreen').hidden = true;
       document.getElementById('trackerScreen').hidden = false;
@@ -547,6 +596,16 @@
       save();
     }
 
+    function toggleFightExpanded(order) {
+      const expandedIndex = state.expandedFights.indexOf(order);
+      if (expandedIndex === -1) {
+        state.expandedFights.push(order);
+      } else {
+        state.expandedFights.splice(expandedIndex, 1);
+      }
+      save();
+    }
+
     function updateStatus(id, newStatus) {
       const item = state.encounters.find(x => x.id === id);
       if (item) {
@@ -577,6 +636,7 @@
         const game = findGameById(state.gameId);
         state.routeSlots = game ? game.locations.map(route => ({ id: createId(), route })) : [];
         state.defeatedFights = [];
+        state.expandedFights = [];
         save();
       }
     }
@@ -614,6 +674,148 @@
       }
 
       return spriteRequests.get(pokemonName);
+    }
+
+    function createBossPokemonCard(pokemon) {
+      const card = document.createElement('article');
+      card.className = 'boss-pokemon-card';
+
+      const main = document.createElement('div');
+      main.className = 'boss-pokemon-main';
+      const heading = document.createElement('div');
+      heading.className = 'boss-pokemon-heading';
+      const typeList = document.createElement('div');
+      typeList.className = 'boss-pokemon-types';
+      (Array.isArray(pokemon.types) ? pokemon.types : []).forEach(type => {
+        const badge = document.createElement('span');
+        badge.className = 'pokemon-type';
+        badge.textContent = typeof type === 'string' ? type : type.name;
+        typeList.appendChild(badge);
+      });
+
+      const nameLine = document.createElement('div');
+      nameLine.className = 'boss-pokemon-name-line';
+      if (pokemon.level !== null && pokemon.level !== undefined) {
+        const level = document.createElement('span');
+        level.className = 'boss-pokemon-level';
+        level.textContent = `Level ${pokemon.level}`;
+        nameLine.appendChild(level);
+      }
+      const name = document.createElement('strong');
+      name.className = 'boss-pokemon-name';
+      name.textContent = pokemon.name;
+      nameLine.appendChild(name);
+      heading.append(typeList, nameLine);
+
+      const moves = document.createElement('div');
+      moves.className = 'boss-pokemon-moves';
+      (Array.isArray(pokemon.moves) ? pokemon.moves : []).forEach(move => {
+        const moveCard = document.createElement('div');
+        moveCard.className = 'boss-move';
+        const moveName = document.createElement('span');
+        moveName.className = 'boss-move-name';
+        moveName.textContent = move.name;
+        const moveMeta = document.createElement('div');
+        moveMeta.className = 'boss-move-meta';
+
+        if (move.type) {
+          const moveType = document.createElement('span');
+          moveType.className = 'pokemon-type';
+          moveType.textContent = typeof move.type === 'string' ? move.type : move.type.name;
+          moveMeta.appendChild(moveType);
+        }
+        const moveDetails = [];
+        if (move.power !== null && move.power !== undefined) moveDetails.push(`Power ${move.power}`);
+        if (move.accuracy !== null && move.accuracy !== undefined) moveDetails.push(`Accuracy ${move.accuracy}%`);
+        if (move.damageType) moveDetails.push(move.damageType);
+        if (moveDetails.length) {
+          const details = document.createElement('span');
+          details.className = 'boss-move-detail';
+          details.textContent = moveDetails.join(' · ');
+          moveMeta.appendChild(details);
+        }
+        moveCard.append(moveName, moveMeta);
+        moves.appendChild(moveCard);
+      });
+      if (!moves.children.length) {
+        const noMoves = document.createElement('span');
+        noMoves.className = 'boss-move-detail';
+        noMoves.textContent = 'No move data available';
+        moves.appendChild(noMoves);
+      }
+      main.append(heading, moves);
+
+      const side = document.createElement('div');
+      side.className = 'boss-pokemon-side';
+      const sprite = document.createElement('img');
+      sprite.className = 'boss-pokemon-sprite';
+      sprite.alt = `${pokemon.name} sprite`;
+      getSpriteUrl(pokemon.name).then(spriteUrl => {
+        if (spriteUrl) sprite.src = spriteUrl;
+        else sprite.hidden = true;
+      });
+      const stats = document.createElement('div');
+      stats.className = 'boss-pokemon-stats';
+      const statLabels = {
+        HP: 'hp',
+        Attack: 'atk',
+        Defense: 'def',
+        'Special Attack': 'spa',
+        'Special Defense': 'spd',
+        Speed: 'spe'
+      };
+      const pokemonStats = Array.isArray(pokemon.stats) ? pokemon.stats : [];
+      const maxStat = Math.max(1, ...pokemonStats.map(stat => Number(stat.value) || 0));
+      pokemonStats.forEach(stat => {
+        const row = document.createElement('div');
+        row.className = 'boss-pokemon-stat';
+        const statName = document.createElement('span');
+        statName.className = 'boss-pokemon-stat-name';
+        statName.textContent = statLabels[stat.name] || stat.name;
+        const value = document.createElement('span');
+        value.className = 'boss-pokemon-stat-value';
+        value.textContent = stat.value;
+        const track = document.createElement('span');
+        track.className = 'boss-pokemon-stat-track';
+        const fill = document.createElement('span');
+        fill.className = 'boss-pokemon-stat-fill';
+        fill.style.display = 'block';
+        fill.style.width = `${Math.max(0, Math.min(100, (Number(stat.value) || 0) / maxStat * 100))}%`;
+        track.appendChild(fill);
+        row.append(statName, value, track);
+        stats.appendChild(row);
+      });
+      if (!stats.children.length) {
+        const noStats = document.createElement('span');
+        noStats.className = 'boss-move-detail';
+        noStats.textContent = 'No stat data available';
+        stats.appendChild(noStats);
+      }
+      side.append(sprite, stats);
+      card.append(main, side);
+
+      const metadata = [
+        ['Item', pokemon.item],
+        ['Ability', pokemon.ability],
+        ['Nature', pokemon.nature],
+        ['Gender', pokemon.gender],
+        ['EVs', pokemon.EVs]
+      ].filter(([, value]) => value !== null && value !== undefined && value !== '' && (!Array.isArray(value) || value.length > 0));
+      if (metadata.length) {
+        const meta = document.createElement('div');
+        meta.className = 'boss-pokemon-meta';
+        metadata.forEach(([label, value]) => {
+          const field = document.createElement('span');
+          const formattedValue = Array.isArray(value)
+            ? value.map(entry => typeof entry === 'object' && entry !== null ? `${entry.name}: ${entry.value}` : entry).join(', ')
+            : typeof value === 'object' ? value.name || JSON.stringify(value) : value;
+          field.textContent = `${label}: ${formattedValue}`;
+          meta.appendChild(field);
+        });
+        card.appendChild(meta);
+      }
+
+      return card;
     }
 
     function render() {
@@ -732,10 +934,24 @@
       };
 
       const renderFight = fight => {
-        const row = document.createElement('div');
+        const expanded = state.expandedFights.includes(fight.order);
         const defeated = state.defeatedFights.includes(fight.order);
+        const teamId = `fight-team-${fight.order}`;
+        const entry = document.createElement('section');
+        entry.className = 'fight-entry';
+
+        const row = document.createElement('div');
         row.className = defeated ? 'fight-row is-defeated' : 'fight-row';
         row.dataset.fightOrder = fight.order;
+
+        const expandButton = document.createElement('button');
+        expandButton.type = 'button';
+        expandButton.className = 'fight-expand-button';
+        expandButton.textContent = expanded ? '−' : '+';
+        expandButton.setAttribute('aria-expanded', String(expanded));
+        expandButton.setAttribute('aria-controls', teamId);
+        expandButton.setAttribute('aria-label', `${expanded ? 'Collapse' : 'Expand'} ${fight.name} team`);
+        expandButton.addEventListener('click', () => toggleFightExpanded(fight.order));
 
         const info = document.createElement('div');
         info.className = 'fight-info';
@@ -746,15 +962,30 @@
         location.textContent = `📍 ${fight.location}`;
         info.append(name, location);
 
-        const button = document.createElement('button');
-        button.type = 'button';
-        button.textContent = 'defeat';
-        button.classList.toggle('secondary', defeated);
-        button.setAttribute('aria-pressed', String(defeated));
-        button.setAttribute('aria-label', `Mark ${fight.name} as ${defeated ? 'undefeated' : 'defeated'}`);
-        button.addEventListener('click', () => toggleFightDefeated(fight.order));
-        row.append(info, button);
-        encounterList.appendChild(row);
+        const defeatButton = document.createElement('button');
+        defeatButton.type = 'button';
+        defeatButton.className = 'fight-defeat-button';
+        defeatButton.textContent = 'defeat';
+        defeatButton.classList.toggle('secondary', defeated);
+        defeatButton.setAttribute('aria-pressed', String(defeated));
+        defeatButton.setAttribute('aria-label', `Mark ${fight.name} as ${defeated ? 'undefeated' : 'defeated'}`);
+        defeatButton.addEventListener('click', () => toggleFightDefeated(fight.order));
+        row.append(expandButton, info, defeatButton);
+
+        const team = document.createElement('div');
+        team.className = 'fight-team';
+        team.id = teamId;
+        team.hidden = !expanded;
+        if (Array.isArray(fight.team) && fight.team.length) {
+          fight.team.forEach(pokemon => team.appendChild(createBossPokemonCard(pokemon)));
+        } else {
+          const noTeam = document.createElement('p');
+          noTeam.className = 'empty-saves';
+          noTeam.textContent = 'No team data available.';
+          team.appendChild(noTeam);
+        }
+        entry.append(row, team);
+        encounterList.appendChild(entry);
       };
 
       if (game) {
