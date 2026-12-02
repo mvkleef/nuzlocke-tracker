@@ -1,0 +1,303 @@
+[
+    {
+        "type": "location",
+        "name": "Starter",
+        "order": 0
+    },
+    {
+        "type": "location",
+        "name": "Pallet Town",
+        "order": 1
+    },
+    {
+        "type": "fight",
+        "name": "Blue",
+        "team": [
+            {
+                "name": "Eevee",
+                "level": 5,
+                "types": [
+                    "Normal"
+                ],
+                "moves": [
+                    {
+                        "name": "Tackle",
+                        "type": "Normal",
+                        "power": 40,
+                        "accuracy": 100,
+                        "damageType": "Physical"
+                    },
+                    {
+                        "name": "Tail Whip",
+                        "type": "Normal",
+                        "power": 0,
+                        "accuracy": 100,
+                        "damageType": "None"
+                    }
+                ],
+                "item": null,
+                "ability": null,
+                "nature": null,
+                "gender": null,
+                "stats": [
+                    {
+                        "name": "HP",
+                        "value": 55
+                    },
+                    {
+                        "name": "Attack",
+                        "value": 55
+                    },
+                    {
+                        "name": "Defense",
+                        "value": 50
+                    },s
+                    {
+                        "name": "Special Attack",
+                        "value": 45
+                    },
+                    {
+                        "name": "Special Defense",
+                        "value": 65
+                    },
+                    {
+                        "name": "Speed",
+                        "value": 55
+                    }
+                ],
+                "EVs": []
+            }
+        ],
+        "order": 2
+    },
+    {
+        "type": "location",
+        "name": "Route 1",
+        "order": 2
+    },
+    {
+        "type": "location",
+        "name": "Viridian City",
+        "order": 3
+    },
+    {
+        "type": "location",
+        "name": "Route 22",
+        "order": 4
+    },
+    {
+        "type": "location",
+        "name": "Route 2",
+        "order": 5
+    },
+    {
+        "type": "location",
+        "name": "Viridian Forest",
+        "order": 6
+    },
+    {
+        "type": "location",
+        "name": "Route 3",
+        "order": 7
+    },
+    {
+        "type": "location",
+        "name": "Mt. Moon",
+        "order": 8
+    },
+    {
+        "type": "location",
+        "name": "Route 4",
+        "order": 9
+    },
+    {
+        "type": "location",
+        "name": "Cerulean City",
+        "order": 10
+    },
+    {
+        "type": "location",
+        "name": "Route 24",
+        "order": 11
+    },
+    {
+        "type": "location",
+        "name": "Route 25",
+        "order": 12
+    },
+    {
+        "type": "location",
+        "name": "Route 5",
+        "order": 13
+    },
+    {
+        "type": "location",
+        "name": "Route 6",
+        "order": 14
+    },
+    {
+        "type": "location",
+        "name": "Vermilion City",
+        "order": 15
+    },
+    {
+        "type": "location",
+        "name": "Route 11",
+        "order": 16
+    },
+    {
+        "type": "location",
+        "name": "Diglett\u0027s Cave",
+        "order": 17
+    },
+    {
+        "type": "location",
+        "name": "Route 9",
+        "order": 18
+    },
+    {
+        "type": "location",
+        "name": "Route 10",
+        "order": 19
+    },
+    {
+        "type": "location",
+        "name": "Rock Tunnel",
+        "order": 20
+    },
+    {
+        "type": "location",
+        "name": "Pokemon Tower",
+        "order": 20
+    },
+    {
+        "type": "location",
+        "name": "Route 8",
+        "order": 21
+    },
+    {
+        "type": "location",
+        "name": "Route 7",
+        "order": 22
+    },
+    {
+        "type": "location",
+        "name": "Celadon City",
+        "order": 23
+    },
+    {
+        "type": "location",
+        "name": "Rocket Hideout",
+        "order": 24
+    },
+    {
+        "type": "location",
+        "name": "Saffron City",
+        "order": 25
+    },
+    {
+        "type": "location",
+        "name": "Fighting Dojo",
+        "order": 26
+    },
+    {
+        "type": "location",
+        "name": "Silph Co.",
+        "order": 27
+    },
+    {
+        "type": "location",
+        "name": "Route 16",
+        "order": 28
+    },
+    {
+        "type": "location",
+        "name": "Route 17",
+        "order": 29
+    },
+    {
+        "type": "location",
+        "name": "Route 18",
+        "order": 30
+    },
+    {
+        "type": "location",
+        "name": "Fuchsia City",
+        "order": 31
+    },
+    {
+        "type": "location",
+        "name": "Safari Zone",
+        "order": 32
+    },
+    {
+        "type": "location",
+        "name": "Route 12",
+        "order": 33
+    },
+    {
+        "type": "location",
+        "name": "Route 13",
+        "order": 34
+    },
+    {
+        "type": "location",
+        "name": "Route 14",
+        "order": 35
+    },
+    {
+        "type": "location",
+        "name": "Route 15",
+        "order": 36
+    },
+    {
+        "type": "location",
+        "name": "Power Plant",
+        "order": 37
+    },
+    {
+        "type": "location",
+        "name": "Route 19",
+        "order": 38
+    },
+    {
+        "type": "location",
+        "name": "Route 20",
+        "order": 39
+    },
+    {
+        "type": "location",
+        "name": "Seafoam Islands",
+        "order": 40
+    },
+    {
+        "type": "location",
+        "name": "Cinnabar Island",
+        "order": 41
+    },
+    {
+        "type": "location",
+        "name": "Pokemon Mansion",
+        "order": 42
+    },
+    {
+        "type": "location",
+        "name": "Route 21",
+        "order": 43
+    },
+    {
+        "type": "location",
+        "name": "Route 23",
+        "order": 44
+    },
+    {
+        "type": "location",
+        "name": "Victory Road",
+        "order": 45
+    },
+    {
+        "type": "location",
+        "name": "Cerulean Cave",
+        "order": 46
+    }
+]
