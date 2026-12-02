@@ -1,202 +1,202 @@
 [
     {
         "generation":  "Gen I",
-        "fileName":  "Blue.csv"
+        "fileName":  "Blue.json"
     },
     {
         "generation":  "Gen I",
-        "fileName":  "Red.csv"
+        "fileName":  "Red.json"
     },
     {
         "generation":  "Gen I",
-        "fileName":  "Yellow.csv"
+        "fileName":  "Yellow.json"
     },
     {
         "generation":  "Gen II",
-        "fileName":  "Crystal.csv"
+        "fileName":  "Crystal.json"
     },
     {
         "generation":  "Gen II",
-        "fileName":  "Gold.csv"
+        "fileName":  "Gold.json"
     },
     {
         "generation":  "Gen II",
-        "fileName":  "Silver.csv"
+        "fileName":  "Silver.json"
     },
     {
         "generation":  "Gen III",
-        "fileName":  "Emerald.csv"
+        "fileName":  "Emerald.json"
     },
     {
         "generation":  "Gen III",
-        "fileName":  "Fire Red.csv"
+        "fileName":  "Fire Red.json"
     },
     {
         "generation":  "Gen III",
-        "fileName":  "Leaf Green.csv"
+        "fileName":  "Leaf Green.json"
     },
     {
         "generation":  "Gen III",
-        "fileName":  "Ruby.csv"
+        "fileName":  "Ruby.json"
     },
     {
         "generation":  "Gen III",
-        "fileName":  "Sapphire.csv"
+        "fileName":  "Sapphire.json"
     },
     {
         "generation":  "Gen IV",
-        "fileName":  "Diamond.csv"
+        "fileName":  "Diamond.json"
     },
     {
         "generation":  "Gen IV",
-        "fileName":  "Heart Gold.csv"
+        "fileName":  "Heart Gold.json"
     },
     {
         "generation":  "Gen IV",
-        "fileName":  "Pearl.csv"
+        "fileName":  "Pearl.json"
     },
     {
         "generation":  "Gen IV",
-        "fileName":  "Platinum.csv"
+        "fileName":  "Platinum.json"
     },
     {
         "generation":  "Gen IV",
-        "fileName":  "Soul Silver.csv"
+        "fileName":  "Soul Silver.json"
     },
     {
         "generation":  "Gen V",
-        "fileName":  "Black 2.csv"
+        "fileName":  "Black 2.json"
     },
     {
         "generation":  "Gen V",
-        "fileName":  "Black.csv"
+        "fileName":  "Black.json"
     },
     {
         "generation":  "Gen V",
-        "fileName":  "White 2.csv"
+        "fileName":  "White 2.json"
     },
     {
         "generation":  "Gen V",
-        "fileName":  "White.csv"
+        "fileName":  "White.json"
     },
     {
         "generation":  "Gen VI",
-        "fileName":  "Alpha Sapphire.csv"
+        "fileName":  "Alpha Sapphire.json"
     },
     {
         "generation":  "Gen VI",
-        "fileName":  "Omega Ruby.csv"
+        "fileName":  "Omega Ruby.json"
     },
     {
         "generation":  "Gen VI",
-        "fileName":  "X.csv"
+        "fileName":  "X.json"
     },
     {
         "generation":  "Gen VI",
-        "fileName":  "Y.csv"
+        "fileName":  "Y.json"
     },
     {
         "generation":  "Gen VII",
-        "fileName":  "Moon.csv"
+        "fileName":  "Moon.json"
     },
     {
         "generation":  "Gen VII",
-        "fileName":  "Sun.csv"
+        "fileName":  "Sun.json"
     },
     {
         "generation":  "Gen VII",
-        "fileName":  "Ultra Moon.csv"
+        "fileName":  "Ultra Moon.json"
     },
     {
         "generation":  "Gen VII",
-        "fileName":  "Ultra Sun.csv"
+        "fileName":  "Ultra Sun.json"
     },
     {
         "generation":  "Gen VIII",
-        "fileName":  "Briliant Diamond.csv"
+        "fileName":  "Briliant Diamond.json"
     },
     {
         "generation":  "Gen VIII",
-        "fileName":  "Shield.csv"
+        "fileName":  "Shield.json"
     },
     {
         "generation":  "Gen VIII",
-        "fileName":  "Shining Pearl.csv"
+        "fileName":  "Shining Pearl.json"
     },
     {
         "generation":  "Gen VIII",
-        "fileName":  "Sword.csv"
+        "fileName":  "Sword.json"
     },
     {
         "generation":  "Gen IX",
-        "fileName":  "Scarlet.csv"
+        "fileName":  "Scarlet.json"
     },
     {
         "generation":  "Gen IX",
-        "fileName":  "Violet.csv"
+        "fileName":  "Violet.json"
     },
     {
         "generation":  "Romhacks",
-        "fileName":  "Blaze Black \u0026 Volt White 2 Redux.csv"
+        "fileName":  "Blaze Black \u0026 Volt White 2 Redux.json"
     },
     {
         "generation":  "Romhacks",
-        "fileName":  "Blaze Black.csv"
+        "fileName":  "Blaze Black.json"
     },
     {
         "generation":  "Romhacks",
-        "fileName":  "Blazing Emerald.csv"
+        "fileName":  "Blazing Emerald.json"
     },
     {
         "generation":  "Romhacks",
-        "fileName":  "Emerald Kaizo.csv"
+        "fileName":  "Emerald Kaizo.json"
     },
     {
         "generation":  "Romhacks",
-        "fileName":  "Emerald Run \u0026 Bun.csv"
+        "fileName":  "Emerald Run \u0026 Bun.json"
     },
     {
         "generation":  "Romhacks",
-        "fileName":  "Glazed.csv"
+        "fileName":  "Glazed.json"
     },
     {
         "generation":  "Romhacks",
-        "fileName":  "Inclement Emerald.csv"
+        "fileName":  "Inclement Emerald.json"
     },
     {
         "generation":  "Romhacks",
-        "fileName":  "New Generations.csv"
+        "fileName":  "New Generations.json"
     },
     {
         "generation":  "Romhacks",
-        "fileName":  "Radical Red.csv"
+        "fileName":  "Radical Red.json"
     },
     {
         "generation":  "Romhacks",
-        "fileName":  "Renegade Platinum.csv"
+        "fileName":  "Renegade Platinum.json"
     },
     {
         "generation":  "Romhacks",
-        "fileName":  "Rising Ruby.csv"
+        "fileName":  "Rising Ruby.json"
     },
     {
         "generation":  "Romhacks",
-        "fileName":  "Sacred Gold.csv"
+        "fileName":  "Sacred Gold.json"
     },
     {
         "generation":  "Romhacks",
-        "fileName":  "Sinking Sapphire.csv"
+        "fileName":  "Sinking Sapphire.json"
     },
     {
         "generation":  "Romhacks",
-        "fileName":  "Storm Silver.csv"
+        "fileName":  "Storm Silver.json"
     },
     {
         "generation":  "Romhacks",
-        "fileName":  "Unbound.csv"
+        "fileName":  "Unbound.json"
     },
     {
         "generation":  "Romhacks",
-        "fileName":  "Volt White.csv"
+        "fileName":  "Volt White.json"
     }
 ]

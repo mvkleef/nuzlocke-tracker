@@ -271,8 +271,8 @@
   <script>
     let GAMES = [];
     const LEGACY_GAME_IDS = {
-      'Gen III/Fire Red.csv': ['Pokemon FireRed.csv'],
-      'Gen III/Leaf Green.csv': ['Pokemon LeafGreen.csv']
+      'Gen III/Fire Red.json': ['Pokemon FireRed.csv'],
+      'Gen III/Leaf Green.json': ['Pokemon LeafGreen.csv']
     };
     const SAVES_STORAGE_KEY = 'nuzlocke_saves';
     const spriteRequests = new Map();
@@ -280,34 +280,6 @@
 
     function createId() {
       return `${Date.now()}-${Math.random().toString(36).slice(2)}`;
-    }
-
-    function parseLocations(csv) {
-      const locations = [];
-      let location = '';
-      let quoted = false;
-
-      for (let index = 0; index < csv.length; index++) {
-        const character = csv[index];
-        if (character === '"') {
-          if (quoted && csv[index + 1] === '"') {
-            location += '"';
-            index++;
-          } else {
-            quoted = !quoted;
-          }
-        } else if (!quoted && (character === ',' || character === '\n' || character === '\r')) {
-          const value = location.trim();
-          if (value) locations.push(value);
-          location = '';
-        } else {
-          location += character;
-        }
-      }
-
-      const value = location.trim();
-      if (value) locations.push(value);
-      return locations;
     }
 
     function loadSaves() {
@@ -342,17 +314,21 @@
         if (!Array.isArray(catalog)) throw new Error('Game catalog must be an array.');
 
         GAMES = await Promise.all(catalog.map(async gameFile => {
-          const csvResponse = await fetch(`../data/${encodeURIComponent(gameFile.generation)}/${encodeURIComponent(gameFile.fileName)}`);
-          if (!csvResponse.ok) throw new Error(`Game data request failed for ${gameFile.fileName}: ${csvResponse.status}`);
-          const csv = await csvResponse.text();
+          const gameResponse = await fetch(`../data/${encodeURIComponent(gameFile.generation)}/${encodeURIComponent(gameFile.fileName)}`);
+          if (!gameResponse.ok) throw new Error(`Game data request failed for ${gameFile.fileName}: ${gameResponse.status}`);
+          const gameData = await gameResponse.json();
+          if (!Array.isArray(gameData)) throw new Error(`Game data must be an array: ${gameFile.fileName}`);
           const filePath = `${gameFile.generation}/${gameFile.fileName}`;
 
           return {
             ...gameFile,
-            id: filePath,
+            id: filePath.replace(/\.json$/i, '.csv'),
             legacyIds: LEGACY_GAME_IDS[filePath] || [],
-            name: gameFile.fileName.replace(/\.csv$/i, ''),
-            locations: parseLocations(csv)
+            name: gameFile.fileName.replace(/\.json$/i, ''),
+            locations: gameData
+              .filter(definition => definition.type === 'location')
+              .sort((first, second) => first.order - second.order)
+              .map(definition => definition.name)
           };
         }));
         document.getElementById('randomGameButton').disabled = GAMES.length === 0;
@@ -395,7 +371,7 @@
             image.hidden = true;
             return;
           }
-          const imageFileName = game.fileName.replace(/\.csv$/i, `.${imageExtensions[imageExtensionIndex++]}`);
+          const imageFileName = game.fileName.replace(/\.json$/i, `.${imageExtensions[imageExtensionIndex++]}`);
           image.src = `../data/${encodeURIComponent(game.generation)}/${encodeURIComponent(imageFileName)}`;
         };
         image.addEventListener('error', setNextGameImage);

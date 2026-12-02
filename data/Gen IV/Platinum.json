@@ -1,0 +1,12 @@
+[
+    {
+        "type":  "location",
+        "name":  "name",
+        "order":  0
+    },
+    {
+        "type":  "location",
+        "name":  "name 2",
+        "order":  1
+    }
+]
