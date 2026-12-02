@@ -35,14 +35,17 @@
       border: 1px solid var(--border);
       border-radius: 10px;
     }
-    .save-screen h1 { margin-bottom: 8px; }
+    .save-screen h1 { margin-bottom: 0; }
     .save-screen > p { color: var(--muted); margin-top: 0; }
+    .save-screen-header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
     .save-setup { display: grid; gap: 20px; margin: 20px 0 28px; }
     .new-save-form { display: grid; gap: 12px; margin: 0; }
     .new-save-form label { display: grid; gap: 6px; }
     .existing-saves h2 { margin-top: 0; }
     .game-picker { display: grid; gap: 8px; }
     .game-picker-label { font-weight: 600; }
+    .random-game-button { min-width: 36px; padding: 5px 8px; font-size: 1rem; line-height: 1; }
+    .random-game-button:disabled { opacity: 0.5; cursor: not-allowed; }
     .game-categories { display: grid; gap: 16px; }
     .game-category h2 { margin: 0 0 8px; font-size: 1rem; }
     .game-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 10px; }
@@ -206,7 +209,10 @@
 <body>
   <div class="container">
     <section class="save-screen" id="saveScreen">
-      <h1>Pokémon Nuzlocke Tracker</h1>
+      <div class="save-screen-header">
+        <h1>Pokémon Nuzlocke Tracker</h1>
+        <button type="button" class="secondary random-game-button" id="randomGameButton" aria-label="Select a random game" title="Select a random game" onclick="selectRandomGame()" disabled>🎲</button>
+      </div>
       <p>Start a new save or continue an existing run.</p>
       <div class="save-setup">
         <section class="existing-saves">
@@ -349,6 +355,7 @@
             locations: parseLocations(csv)
           };
         }));
+        document.getElementById('randomGameButton').disabled = GAMES.length === 0;
       } catch (error) {
         console.error('Unable to load game options from the data folder.', error);
         const message = document.createElement('p');
@@ -412,6 +419,11 @@
       document.querySelectorAll('.game-card').forEach(card => {
         card.setAttribute('aria-pressed', String(card.dataset.gameId === game.id));
       });
+    }
+
+    function selectRandomGame() {
+      if (!GAMES.length) return;
+      selectGame(GAMES[Math.floor(Math.random() * GAMES.length)]);
     }
 
     function persistSaves() {
