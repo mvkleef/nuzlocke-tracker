@@ -162,6 +162,7 @@
     .location-name { align-self: center; }
     .fight-row {
       display: flex;
+      flex-wrap: wrap;
       align-items: center;
       gap: 12px;
       padding: 16px;
@@ -173,7 +174,13 @@
     .fight-expand-button { flex: 0 0 34px; padding: 6px; background: #30363d; }
     .fight-info { display: grid; gap: 4px; min-width: 0; flex: 1; }
     .fight-location { color: var(--muted); }
-    .fight-defeat-button { margin-left: auto; }
+    .fight-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-left: auto; }
+    .fight-team-preview { display: flex; align-items: center; gap: 2px; }
+    .fight-team-preview img { width: 56px; height: 56px; object-fit: contain; image-rendering: pixelated; }
+    .fight-level-cap { display: grid; justify-items: center; gap: 2px; white-space: nowrap; }
+    .fight-level-cap-label { color: var(--muted); font-size: 0.65rem; }
+    .fight-level-cap-value { font-size: 1.8rem; font-weight: 700; }
+    .fight-level-cap + .fight-defeat-button { margin-left: 8px; }
     .fight-row.is-defeated .fight-info { color: var(--muted); text-decoration: line-through; }
     .fight-team { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
     .fight-team > .empty-saves { grid-column: 1 / -1; }
@@ -207,8 +214,8 @@
     .boss-move { display: grid; align-content: start; gap: 5px; min-width: 0; }
     .boss-move-name { font-weight: 600; }
     .boss-move-detail { color: var(--muted); font-size: 0.7rem; }
-    .boss-pokemon-side { position: relative; min-width: 0; padding-top: 58px; }
-    .boss-pokemon-sprite { position: absolute; top: -10px; right: 0; width: 72px; height: 72px; object-fit: contain; image-rendering: pixelated; }
+    .boss-pokemon-side { position: relative; min-width: 0; padding-top: 94px; }
+    .boss-pokemon-sprite { position: absolute; top: -10px; right: 0; width: 108px; height: 108px; object-fit: contain; image-rendering: pixelated; }
     .boss-pokemon-stats { display: grid; gap: 5px; }
     .boss-pokemon-stat-header, .boss-pokemon-stat { display: grid; grid-template-columns: 30px 24px 24px; align-items: center; gap: 5px; font-size: 0.68rem; }
     .boss-pokemon-stat-header { color: var(--muted); font-size: 0.6rem; text-align: right; }
@@ -223,7 +230,11 @@
     }
     @media (max-width: 520px) {
       .boss-pokemon-card { grid-template-columns: minmax(0, 1fr); }
-      .boss-pokemon-side { padding-top: 58px; }
+      .boss-pokemon-side { padding-top: 94px; }
+      .fight-row { gap: 8px; }
+      .fight-info { flex: 1 1 100px; }
+      .fight-team-preview { display: grid; grid-template-columns: repeat(3, 48px); }
+      .fight-team-preview img { width: 48px; height: 48px; }
     }
     @media (max-width: 720px) { .add-form { grid-template-columns: 1fr; } }
 
@@ -971,6 +982,40 @@
         location.textContent = `📍 ${fight.location}`;
         info.append(name, location);
 
+        const actions = document.createElement('div');
+        actions.className = 'fight-actions';
+        const bossTeam = Array.isArray(fight.team) ? fight.team : [];
+        const teamPreview = document.createElement('div');
+        teamPreview.className = 'fight-team-preview';
+        bossTeam.slice(0, 6).forEach(pokemon => {
+          const sprite = document.createElement('img');
+          sprite.alt = `${pokemon.name} sprite`;
+          sprite.title = pokemon.name;
+          getSpriteUrl(pokemon.name).then(spriteUrl => {
+            if (spriteUrl) sprite.src = spriteUrl;
+            else sprite.hidden = true;
+          });
+          teamPreview.appendChild(sprite);
+        });
+        if (teamPreview.children.length) actions.appendChild(teamPreview);
+
+        const teamLevels = bossTeam
+          .map(pokemon => pokemon.level)
+          .filter(level => level !== null && level !== undefined && level !== '' && Number.isFinite(Number(level)))
+          .map(Number);
+        if (teamLevels.length) {
+          const levelCap = document.createElement('div');
+          levelCap.className = 'fight-level-cap';
+          const label = document.createElement('span');
+          label.className = 'fight-level-cap-label';
+          label.textContent = 'Lvl cap';
+          const value = document.createElement('strong');
+          value.className = 'fight-level-cap-value';
+          value.textContent = Math.max(...teamLevels);
+          levelCap.append(label, value);
+          actions.appendChild(levelCap);
+        }
+
         const defeatButton = document.createElement('button');
         defeatButton.type = 'button';
         defeatButton.className = 'fight-defeat-button';
@@ -979,7 +1024,8 @@
         defeatButton.setAttribute('aria-pressed', String(defeated));
         defeatButton.setAttribute('aria-label', `Mark ${fight.name} as ${defeated ? 'undefeated' : 'defeated'}`);
         defeatButton.addEventListener('click', () => toggleFightDefeated(fight.order));
-        row.append(expandButton, info, defeatButton);
+        actions.appendChild(defeatButton);
+        row.append(expandButton, info, actions);
 
         const team = document.createElement('div');
         team.className = 'fight-team';
