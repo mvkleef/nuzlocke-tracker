@@ -172,6 +172,7 @@
     .fight-info { display: grid; gap: 4px; min-width: 0; }
     .fight-location { color: var(--muted); }
     .fight-row button { margin-left: auto; }
+    .fight-row.is-defeated .fight-info { color: var(--muted); text-decoration: line-through; }
     @media (max-width: 720px) { .add-form { grid-template-columns: 1fr; } }
 
     /* Lists */
@@ -536,11 +537,14 @@
       save();
     }
 
-    function defeatFight(order) {
-      if (!state.defeatedFights.includes(order)) {
+    function toggleFightDefeated(order) {
+      const defeatedIndex = state.defeatedFights.indexOf(order);
+      if (defeatedIndex === -1) {
         state.defeatedFights.push(order);
-        save();
+      } else {
+        state.defeatedFights.splice(defeatedIndex, 1);
       }
+      save();
     }
 
     function updateStatus(id, newStatus) {
@@ -729,7 +733,8 @@
 
       const renderFight = fight => {
         const row = document.createElement('div');
-        row.className = 'fight-row';
+        const defeated = state.defeatedFights.includes(fight.order);
+        row.className = defeated ? 'fight-row is-defeated' : 'fight-row';
         row.dataset.fightOrder = fight.order;
 
         const info = document.createElement('div');
@@ -744,8 +749,10 @@
         const button = document.createElement('button');
         button.type = 'button';
         button.textContent = 'defeat';
-        button.setAttribute('aria-label', `Mark ${fight.name} as defeated`);
-        button.addEventListener('click', () => defeatFight(fight.order));
+        button.classList.toggle('secondary', defeated);
+        button.setAttribute('aria-pressed', String(defeated));
+        button.setAttribute('aria-label', `Mark ${fight.name} as ${defeated ? 'undefeated' : 'defeated'}`);
+        button.addEventListener('click', () => toggleFightDefeated(fight.order));
         row.append(info, button);
         encounterList.appendChild(row);
       };
@@ -755,7 +762,7 @@
           if (definition.type === 'location') {
             const slot = state.routeSlots.find(item => item.route === definition.name && !renderedRouteSlots.has(item.id));
             if (slot) renderRouteSlot(slot);
-          } else if (definition.type === 'fight' && !state.defeatedFights.includes(definition.order)) {
+          } else if (definition.type === 'fight') {
             renderFight(definition);
           }
         });
