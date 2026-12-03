@@ -208,22 +208,14 @@
       gap: 12px;
       padding: 14px;
       color: var(--text);
-      background: linear-gradient(115deg, #161616 60%, #34352c);
+      background: linear-gradient(115deg, #161616 60%, var(--pokemon-type-color, #34352c));
       border: 1px solid var(--border);
       border-radius: 9px;
     }
     .boss-pokemon-main { display: grid; align-content: start; gap: 12px; min-width: 0; }
     .boss-pokemon-types, .boss-move-meta { display: flex; flex-wrap: wrap; gap: 5px; }
-    .pokemon-type {
-      display: inline-flex;
-      padding: 2px 7px;
-      color: #141414;
-      background: #a7a779;
-      border-radius: 4px;
-      font-size: 0.65rem;
-      font-weight: 700;
-      text-transform: uppercase;
-    }
+    .boss-pokemon-type-icon { width: 90px; height: 20px; object-fit: contain; }
+    .boss-move-type-icon { width: 72px; height: 16px; object-fit: contain; }
     .boss-pokemon-heading { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: start; gap: 8px 12px; padding-bottom: 8px; border-bottom: 1px solid #777; }
     .boss-pokemon-heading-main { display: grid; gap: 5px; min-width: 0; }
     .boss-pokemon-name-line { display: flex; align-items: baseline; gap: 9px; }
@@ -484,6 +476,27 @@
       'Gen III/Fire Red.json': ['Pokemon FireRed.csv'],
       'Gen III/Leaf Green.json': ['Pokemon LeafGreen.csv'],
       'Gen VIII/Brilliant Diamond.json': ['Gen VIII/Briliant Diamond.csv']
+    };
+    const POKEMON_TYPE_COLORS = {
+      normal: '#9FA19F',
+      fighting: '#FF8000',
+      flying: '#81B9EF',
+      poison: '#9040CC',
+      ground: '#915121',
+      rock: '#AFA981',
+      bug: '#91A119',
+      ghost: '#704170',
+      steel: '#60A1B8',
+      fire: '#E62829',
+      water: '#2980EF',
+      grass: '#3FA129',
+      electric: '#FAC000',
+      psychic: '#EF4179',
+      ice: '#3FD8FF',
+      dragon: '#5061E1',
+      dark: '#50413F',
+      fairy: '#EF71EF',
+      stellar: '#DA96DC'
     };
     const SAVES_STORAGE_KEY = 'nuzlocke_saves';
     const spriteRequests = new Map();
@@ -1071,9 +1084,46 @@
       return container;
     }
 
+    function getTypeName(type) {
+      const typeName = typeof type === 'string' ? type : type && type.name;
+      return typeof typeName === 'string' ? typeName.trim() : '';
+    }
+
+    function getFadedTypeColor(type) {
+      const color = POKEMON_TYPE_COLORS[getTypeName(type).toLowerCase()];
+      if (!color) return null;
+
+      const baseColor = [0x34, 0x35, 0x2c];
+      const fadeAmount = 0.35;
+      const fadedChannels = [1, 3, 5].map((offset, index) => {
+        const typeChannel = parseInt(color.slice(offset, offset + 2), 16);
+        const fadedChannel = Math.round(baseColor[index] + (typeChannel - baseColor[index]) * fadeAmount);
+        return fadedChannel.toString(16).padStart(2, '0');
+      });
+      return `#${fadedChannels.join('')}`;
+    }
+
+    function createTypeIcon(type, className) {
+      const typeName = getTypeName(type);
+      if (!typeName) return null;
+
+      const image = document.createElement('img');
+      image.className = className;
+      image.alt = `${typeName} type`;
+      image.title = `${typeName} type`;
+      image.src = `../resources/sprites/types/${encodeURIComponent(typeName.toLowerCase())}.png`;
+      image.addEventListener('error', () => {
+        image.hidden = true;
+      });
+      return image;
+    }
+
     function createBossPokemonCard(pokemon) {
       const card = document.createElement('article');
       card.className = 'boss-pokemon-card';
+      const firstType = Array.isArray(pokemon.types) ? pokemon.types[0] : null;
+      const fadedTypeColor = getFadedTypeColor(firstType);
+      if (fadedTypeColor) card.style.setProperty('--pokemon-type-color', fadedTypeColor);
 
       const main = document.createElement('div');
       main.className = 'boss-pokemon-main';
@@ -1084,10 +1134,8 @@
       const typeList = document.createElement('div');
       typeList.className = 'boss-pokemon-types';
       (Array.isArray(pokemon.types) ? pokemon.types : []).forEach(type => {
-        const badge = document.createElement('span');
-        badge.className = 'pokemon-type';
-        badge.textContent = typeof type === 'string' ? type : type.name;
-        typeList.appendChild(badge);
+        const typeIcon = createTypeIcon(type, 'boss-pokemon-type-icon');
+        if (typeIcon) typeList.appendChild(typeIcon);
       });
 
       const nameLine = document.createElement('div');
@@ -1157,10 +1205,8 @@
         moveMeta.className = 'boss-move-meta';
 
         if (move.type) {
-          const moveType = document.createElement('span');
-          moveType.className = 'pokemon-type';
-          moveType.textContent = typeof move.type === 'string' ? move.type : move.type.name;
-          moveMeta.appendChild(moveType);
+          const moveTypeIcon = createTypeIcon(move.type, 'boss-move-type-icon');
+          if (moveTypeIcon) moveMeta.appendChild(moveTypeIcon);
         }
         const moveDetails = [];
         if (move.power !== null && move.power !== undefined) moveDetails.push(`Power ${move.power}`);
