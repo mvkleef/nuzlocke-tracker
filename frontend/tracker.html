@@ -215,9 +215,53 @@
     .boss-pokemon-gender-male { color: #58a6ff; }
     .boss-pokemon-gender-female { color: #ff79c6; }
     .boss-pokemon-heading-info { display: grid; justify-items: end; gap: 3px; min-width: 0; text-align: right; }
-    .boss-pokemon-heading-info-field { display: flex; gap: 4px; max-width: 160px; font-size: 0.68rem; overflow-wrap: anywhere; }
+    .boss-pokemon-heading-info-field { display: flex; align-items: baseline; gap: 4px; max-width: 160px; font-size: 0.68rem; overflow-wrap: anywhere; }
     .boss-pokemon-heading-info-field > span { color: var(--muted); }
     .boss-pokemon-heading-info-field > strong { font-weight: 600; }
+    .boss-nature-info { position: relative; display: inline-flex; align-items: center; }
+    .boss-nature-trigger {
+      padding: 0;
+      color: inherit;
+      background: transparent;
+      border: 0;
+      font: inherit;
+      font-weight: 600;
+      line-height: 1.2;
+      text-align: left;
+      text-decoration: underline dotted;
+      text-underline-offset: 2px;
+      white-space: nowrap;
+      cursor: help;
+    }
+    .boss-nature-trigger:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    .boss-nature-tooltip {
+      position: absolute;
+      top: calc(100% + 6px);
+      right: 0;
+      z-index: 35;
+      display: grid;
+      gap: 4px;
+      width: max-content;
+      max-width: min(220px, calc(100vw - 32px));
+      padding: 8px 10px;
+      color: var(--text);
+      background: #0d1117;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.45);
+      font-size: 0.75rem;
+      font-weight: 400;
+      line-height: 1.4;
+      visibility: hidden;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 120ms ease;
+    }
+    .boss-nature-info:hover .boss-nature-tooltip, .boss-nature-info:focus-within .boss-nature-tooltip { visibility: visible; opacity: 1; }
+    .boss-nature-effect { display: flex; align-items: center; gap: 6px; }
+    .boss-nature-effect-arrow { width: 12px; font-size: 0.9rem; font-weight: 700; text-align: center; }
+    .boss-nature-effect-increased { color: #3fb950; }
+    .boss-nature-effect-decreased { color: #f85149; }
     .boss-pokemon-moves { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
     .boss-move { display: grid; align-content: start; gap: 5px; min-width: 0; }
     .boss-move-name-line { display: flex; align-items: center; gap: 6px; min-width: 0; }
@@ -406,6 +450,7 @@
     const SAVES_STORAGE_KEY = 'nuzlocke_saves';
     const spriteRequests = new Map();
     let moveDescriptionsPromise = null;
+    let natureEffectsPromise = null;
     let state = null;
 
     function createId() {
@@ -842,6 +887,83 @@
       return info;
     }
 
+    function loadNatureEffects() {
+      if (!natureEffectsPromise) {
+        natureEffectsPromise = fetch('../resources/natures.json')
+          .then(response => {
+            if (!response.ok) throw new Error(`Nature data request failed: ${response.status}`);
+            return response.json();
+          })
+          .then(natures => {
+            if (!Array.isArray(natures)) throw new Error('Nature data must be an array.');
+            return new Map(natures
+              .filter(nature => nature && typeof nature.name === 'string')
+              .map(nature => [nature.name.toLowerCase(), nature]));
+          })
+          .catch(error => {
+            console.error('Unable to load nature effects from resources/natures.json.', error);
+            throw error;
+          });
+      }
+      return natureEffectsPromise;
+    }
+
+    function createNatureTooltip(natureName) {
+      const container = document.createElement('span');
+      container.className = 'boss-nature-info';
+      const trigger = document.createElement('button');
+      trigger.type = 'button';
+      trigger.className = 'boss-nature-trigger';
+      trigger.textContent = natureName;
+      trigger.setAttribute('aria-label', `Show stat effects for the ${natureName} nature`);
+
+      const tooltip = document.createElement('span');
+      tooltip.className = 'boss-nature-tooltip';
+      tooltip.id = `nature-effects-${createId()}`;
+      tooltip.setAttribute('role', 'tooltip');
+      tooltip.textContent = 'Loading nature effects…';
+      trigger.setAttribute('aria-describedby', tooltip.id);
+      container.append(trigger, tooltip);
+
+      loadNatureEffects().then(natureByName => {
+        const nature = natureByName.get(natureName.toLowerCase());
+        if (!nature) {
+          tooltip.textContent = `Effects for ${natureName} nature are unavailable.`;
+          return;
+        }
+
+        const effects = [
+          ['increased', nature.increased, '↑', 'Increased'],
+          ['decreased', nature.decreased, '↓', 'Decreased']
+        ].filter(([, stat]) => typeof stat === 'string' && stat.length > 0);
+
+        if (!effects.length) {
+          tooltip.textContent = 'No stats increased or decreased.';
+          return;
+        }
+
+        tooltip.replaceChildren(...effects.map(([direction, stat, arrow, label]) => {
+          const effect = document.createElement('span');
+          effect.className = 'boss-nature-effect';
+          const formattedStat = stat.replace(/_/g, ' ').replace(/\b[a-z]/g, letter => letter.toUpperCase());
+          effect.setAttribute('role', 'img');
+          effect.setAttribute('aria-label', `${label}: ${formattedStat}`);
+          const icon = document.createElement('span');
+          icon.className = `boss-nature-effect-arrow boss-nature-effect-${direction}`;
+          icon.setAttribute('aria-hidden', 'true');
+          icon.textContent = arrow;
+          const description = document.createElement('span');
+          description.textContent = formattedStat;
+          effect.append(icon, description);
+          return effect;
+        }));
+      }).catch(() => {
+        tooltip.textContent = 'Nature effects could not be loaded. Check resources/natures.json.';
+      });
+
+      return container;
+    }
+
     function createBossPokemonCard(pokemon) {
       const card = document.createElement('article');
       card.className = 'boss-pokemon-card';
@@ -904,8 +1026,10 @@
         field.className = 'boss-pokemon-heading-info-field';
         const fieldLabel = document.createElement('span');
         fieldLabel.textContent = `${label}:`;
-        const fieldValue = document.createElement('strong');
-        fieldValue.textContent = text;
+        const fieldValue = label === 'Nature'
+          ? createNatureTooltip(text)
+          : document.createElement('strong');
+        if (label !== 'Nature') fieldValue.textContent = text;
         field.append(fieldLabel, fieldValue);
         headingInfo.appendChild(field);
       });
