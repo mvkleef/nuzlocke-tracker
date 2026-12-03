@@ -503,7 +503,7 @@
 
     async function initialize() {
       try {
-        const catalogResponse = await fetch('../data/games.json');
+        const catalogResponse = await fetch('../resources/games.json');
         if (!catalogResponse.ok) throw new Error(`Game catalog request failed: ${catalogResponse.status}`);
         const catalog = await catalogResponse.json();
         if (!Array.isArray(catalog)) throw new Error('Game catalog must be an array.');
