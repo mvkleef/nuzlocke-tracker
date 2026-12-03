@@ -7,7 +7,6 @@
     {
         "type": "fight",
         "name": "Blue",
-        "starter": "Electric",
         "location": "Pallet Town",
         "team": [
             {
@@ -82,7 +81,6 @@
     {
         "type": "fight",
         "name": "Blue",
-        "starter": "Electric",
         "location": "Route 22",
         "team": [
             {
@@ -710,7 +708,6 @@
     {
         "type": "fight",
         "name": "Blue",
-        "starter": "Electric",
         "location": "Nugget Bridge",
         "team": [
             {
@@ -1011,7 +1008,6 @@
     {
         "type": "fight",
         "name": "Blue",
-        "starter": "Electric",
         "location": "S.S. Anne",
         "team": [
             {
@@ -1402,7 +1398,7 @@
     {
         "type": "fight",
         "name": "Blue",
-        "starter": "Electric",
+        "starter": "Grass",
         "location": "Pokemon Tower",
         "team": [
             {
@@ -1755,7 +1751,7 @@
     {
         "type": "fight",
         "name": "Blue",
-        "starter": "Electric",
+        "starter": "Fire",
         "location": "Pokemon Tower",
         "team": [
             {
@@ -2087,7 +2083,7 @@
     {
         "type": "fight",
         "name": "Blue",
-        "starter": "Electric",
+        "starter": "Water",
         "location": "Pokemon Tower",
         "team": [
             {
@@ -3615,7 +3611,7 @@
     {
         "type": "fight",
         "name": "Blue",
-        "starter": "Electric",
+        "starter": "Grass",
         "location": "Silph Co.",
         "team": [
             {
@@ -3975,7 +3971,7 @@
     {
         "type": "fight",
         "name": "Blue",
-        "starter": "Electric",
+        "starter": "Fire",
         "location": "Silph Co.",
         "team": [
             {
@@ -4335,7 +4331,7 @@
     {
         "type": "fight",
         "name": "Blue",
-        "starter": "Electric",
+        "starter": "Water",
         "location": "Silph Co.",
         "team": [
             {
@@ -5792,7 +5788,7 @@
     {
         "type": "fight",
         "name": "Blue",
-        "starter": "Electric",
+        "starter": "Grass",
         "location": "Route 22",
         "team": [
             {
@@ -6223,7 +6219,7 @@
     {
         "type": "fight",
         "name": "Blue",
-        "starter": "Electric",
+        "starter": "Fire",
         "location": "Route 22",
         "team": [
             {
@@ -6654,7 +6650,7 @@
     {
         "type": "fight",
         "name": "Blue",
-        "starter": "Electric",
+        "starter": "Water",
         "location": "Route 22",
         "team": [
             {
@@ -8901,7 +8897,7 @@
     {
         "type": "fight",
         "name": "Blue",
-        "starter": "Electric",
+        "starter": "Grass",
         "location": "Indigo Plateau",
         "team": [
             {
@@ -9333,7 +9329,7 @@
     {
         "type": "fight",
         "name": "Blue",
-        "starter": "Electric",
+        "starter": "Fire",
         "location": "Indigo Plateau",
         "team": [
             {
@@ -9765,7 +9761,7 @@
     {
         "type": "fight",
         "name": "Blue",
-        "starter": "Electric",
+        "starter": "Water",
         "location": "Indigo Plateau",
         "team": [
             {
