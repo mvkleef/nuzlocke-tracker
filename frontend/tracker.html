@@ -271,7 +271,24 @@
     }
     .fight-entry { display: grid; gap: 8px; }
     .fight-expand-button { flex: 0 0 34px; padding: 6px; background: #30363d; }
-    .fight-boss-sprite { width: 96px; height: 96px; flex: 0 0 96px; object-fit: contain; image-rendering: pixelated; }
+    .fight-boss-sprite-slot {
+      position: relative;
+      display: flex;
+      flex: 0 0 56px;
+      align-self: stretch;
+      align-items: center;
+      justify-content: center;
+    }
+    .fight-boss-sprite {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 80%;
+      height: 80%;
+      transform: translate(-50%, -50%);
+      object-fit: contain;
+      image-rendering: pixelated;
+    }
     .fight-info { display: grid; gap: 4px; min-width: 0; flex: 1; }
     .fight-location { color: var(--muted); }
     .fight-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-left: auto; }
@@ -2047,19 +2064,24 @@
         expandButton.setAttribute('aria-label', `${expanded ? 'Collapse' : 'Expand'} ${fight.name} team`);
         expandButton.addEventListener('click', () => toggleFightExpanded(fight.order));
 
+        const bossSpriteSlot = document.createElement('div');
+        bossSpriteSlot.className = 'fight-boss-sprite-slot';
+        bossSpriteSlot.hidden = true;
         const bossSprite = document.createElement('img');
         bossSprite.className = 'fight-boss-sprite';
         bossSprite.alt = `${fight.name} sprite`;
         bossSprite.hidden = true;
+        bossSpriteSlot.appendChild(bossSprite);
         getBossSpriteFile(game, fight).then(spriteFile => {
           if (!spriteFile) return;
 
           bossSprite.addEventListener('error', () => {
-            bossSprite.hidden = true;
+            bossSpriteSlot.hidden = true;
             console.error(`Unable to load ${fight.name} sprite for ${game.name}: ${spriteFile}`);
           }, { once: true });
           bossSprite.src = `../resources/sprites/bosses/${encodeURIComponent(game.name)}/${encodeURIComponent(spriteFile)}`;
           bossSprite.hidden = false;
+          bossSpriteSlot.hidden = false;
         });
 
         const info = document.createElement('div');
@@ -2114,7 +2136,7 @@
         defeatButton.setAttribute('aria-label', `Mark ${fight.name} as ${defeated ? 'undefeated' : 'defeated'}`);
         defeatButton.addEventListener('click', () => toggleFightDefeated(fight.order));
         actions.appendChild(defeatButton);
-        row.append(expandButton, bossSprite, info, actions);
+        row.append(expandButton, bossSpriteSlot, info, actions);
 
         const team = document.createElement('div');
         team.className = 'fight-team';
