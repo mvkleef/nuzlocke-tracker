@@ -137,6 +137,24 @@
     }
     .tracker-header .save-toolbar > strong { grid-column: 2; text-align: center; }
     .tracker-header .run-meta { grid-column: 3; justify-self: end; align-items: center; }
+    .tracker-header .starter-selection {
+      grid-column: 1;
+      grid-row: 3;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      justify-self: start;
+      margin-top: 8px;
+    }
+    .starter-option { display: flex; align-items: center; gap: 4px; cursor: pointer; }
+    .starter-option input[type="checkbox"] {
+      width: 16px;
+      height: 16px;
+      margin: 0;
+      padding: 0;
+      accent-color: #3fb950;
+    }
+    .starter-option img { width: 54px; height: 20px; object-fit: contain; }
     @media (max-width: 720px) {
       .tracker-header { row-gap: 12px; }
       .tracker-header > h1 { font-size: 1.15rem; }
@@ -469,6 +487,20 @@
           <button class="secondary" onclick="resetRun()">Reset</button>
         </div>
       </div>
+      <div class="starter-selection" role="group" aria-label="Starter type">
+        <label class="starter-option">
+          <input type="checkbox" name="starterType" value="Fire" aria-label="Fire starter" checked>
+          <img src="../resources/sprites/types/fire.png" alt="">
+        </label>
+        <label class="starter-option">
+          <input type="checkbox" name="starterType" value="Water" aria-label="Water starter">
+          <img src="../resources/sprites/types/water.png" alt="">
+        </label>
+        <label class="starter-option">
+          <input type="checkbox" name="starterType" value="Grass" aria-label="Grass starter">
+          <img src="../resources/sprites/types/grass.png" alt="">
+        </label>
+      </div>
     </header>
     <div class="summary-grid">
       <div class="stat-card party-stat-card"><strong>Party</strong><div class="team-sprites" id="teamSprites" role="group" aria-label="Active party Pokémon"></div></div>
@@ -528,6 +560,7 @@
       stellar: '#DA96DC'
     };
     const SAVES_STORAGE_KEY = 'nuzlocke_saves';
+    const STARTER_TYPES = ['Fire', 'Water', 'Grass'];
     const spriteRequests = new Map();
     let moveDescriptionsPromise = null;
     let natureEffectsPromise = null;
@@ -684,6 +717,17 @@
       render();
     }
 
+    function setStarterType(input) {
+      if (!state) return;
+      if (!input.checked) {
+        input.checked = true;
+        return;
+      }
+      if (!STARTER_TYPES.includes(input.value)) return;
+      state.starter = input.value;
+      save();
+    }
+
     function savePreservingScroll() {
       const scrollX = window.scrollX;
       const scrollY = window.scrollY;
@@ -714,6 +758,7 @@
         name,
         gameId: game.id,
         gameName: game.name,
+        starter: 'Fire',
         soullink,
         soullinkNames,
         encounters: [],
@@ -737,6 +782,10 @@
       if (!Array.isArray(state.routeSlots)) state.routeSlots = [];
       if (!Array.isArray(state.defeatedFights)) state.defeatedFights = [];
       if (!Array.isArray(state.expandedFights)) state.expandedFights = [];
+      if (!STARTER_TYPES.includes(state.starter)) {
+        state.starter = 'Fire';
+        persistSaves();
+      }
       if (typeof state.soullink !== 'boolean') state.soullink = false;
       if (!Array.isArray(state.soullinkNames)) state.soullinkNames = [];
       document.getElementById('activeSaveTitle').textContent = `${state.gameName} — ${state.name}`;
@@ -1490,12 +1539,19 @@
       return { container, input };
     }
 
+    function fightMatchesStarter(fight) {
+      return !Object.prototype.hasOwnProperty.call(fight, 'starter') || fight.starter === state.starter;
+    }
+
     function render() {
       const aliveList = document.getElementById('aliveList');
       const logList = document.getElementById('logList');
       const encounterList = document.getElementById('encounterList');
       const defeatedFightList = document.getElementById('defeatedFightList');
       const game = findGameById(state.gameId);
+      document.querySelectorAll('.starter-selection input').forEach(input => {
+        input.checked = input.value === state.starter;
+      });
       const drafts = new Map(
         [...encounterList.querySelectorAll('.add-form')].map(row => {
           const status = row.querySelector('[name="status"]');
@@ -1736,7 +1792,7 @@
           if (definition.type === 'location') {
             const slot = state.routeSlots.find(item => item.route === definition.name && !renderedRouteSlots.has(item.id));
             if (slot) renderRouteSlot(slot);
-          } else if (definition.type === 'fight') {
+          } else if (definition.type === 'fight' && fightMatchesStarter(definition)) {
             renderFight(definition);
           }
         });
@@ -1746,7 +1802,9 @@
       });
 
       const remainingFights = game && game.definitions.some(definition =>
-        definition.type === 'fight' && !state.defeatedFights.includes(definition.order)
+        definition.type === 'fight' &&
+        fightMatchesStarter(definition) &&
+        !state.defeatedFights.includes(definition.order)
       );
       if (state.routeSlots.length === 0 && !remainingFights) {
         const emptyMessage = document.createElement('p');
@@ -1762,6 +1820,10 @@
         defeatedFightList.appendChild(emptyMessage);
       }
     }
+
+    document.querySelectorAll('.starter-selection input').forEach(input => {
+      input.addEventListener('change', () => setStarterType(input));
+    });
 
     initialize();
   </script>

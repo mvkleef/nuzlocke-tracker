@@ -12,6 +12,7 @@
     {
         "type": "fight",
         "name": "Blue",
+        "starter": "Water",
         "location": "Pallet Town",
         "team": [
             {
