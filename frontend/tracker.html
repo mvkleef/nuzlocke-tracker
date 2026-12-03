@@ -220,6 +220,42 @@
       border: 1px solid var(--border);
       margin-bottom: 20px;
     }
+    .encounter-form-actions { display: flex; align-items: stretch; gap: 6px; }
+    .encounter-form-actions > button { white-space: nowrap; }
+    .encounter-row-menu { position: relative; display: flex; align-items: center; }
+    .encounter-menu-toggle {
+      display: grid;
+      justify-items: center;
+      gap: 3px;
+      min-width: 36px;
+      padding: 8px;
+      background: var(--card);
+    }
+    .encounter-menu-toggle .encounter-menu-stripe {
+      display: block;
+      width: 16px;
+      height: 2px;
+      background: #fff;
+      border-radius: 1px;
+    }
+    .encounter-menu-panel {
+      display: grid;
+      gap: 8px;
+      position: absolute;
+      top: calc(100% + 4px);
+      right: 0;
+      z-index: 20;
+      width: 220px;
+      padding: 8px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      box-shadow: 0 8px 20px #0008;
+    }
+    .encounter-menu-panel[hidden] { display: none; }
+    .encounter-menu-add-form { display: grid; gap: 8px; }
+    .encounter-menu-add-form input { width: 100%; min-width: 0; }
+    .encounter-menu-add-form-actions { display: flex; gap: 6px; }
     .encounter-list { display: grid; gap: 10px; margin-bottom: 20px; }
     .encounter-list .add-form { margin-bottom: 0; }
     .location-name { align-self: center; }
@@ -900,7 +936,10 @@
       const { status, responsible } = parseEncounterStatusSelection(form.querySelector('[name="status"]').value);
       state.encounters.push({
         id: Date.now(),
+        slotId: slot.id,
+        slotOrder: state.routeSlots.findIndex(item => item.id === slot.id),
         route: slot.route,
+        encounterName: slot.encounterName || '',
         species: form.querySelector('[name="species"]').value.trim(),
         nickname: form.querySelector('[name="nickname"]').value.trim(),
         status,
@@ -908,6 +947,35 @@
       });
       state.routeSlots = state.routeSlots.filter(item => item.id !== slotId);
 
+      save();
+    }
+
+    function addEncounterSlotAfter(slotId, encounterName) {
+      const name = encounterName.trim();
+      const slotIndex = state.routeSlots.findIndex(item => item.id === slotId);
+      if (slotIndex < 0) {
+        console.error(`Unable to add an encounter after missing location slot ${slotId}.`);
+        return;
+      }
+      if (!name) return;
+
+      const slot = state.routeSlots[slotIndex];
+      state.routeSlots.splice(slotIndex + 1, 0, {
+        id: createId(),
+        route: slot.route,
+        encounterName: name
+      });
+      save();
+    }
+
+    function deleteEncounterSlot(slotId) {
+      const slotIndex = state.routeSlots.findIndex(item => item.id === slotId);
+      if (slotIndex < 0) {
+        console.error(`Unable to delete missing location slot ${slotId}.`);
+        return;
+      }
+
+      state.routeSlots.splice(slotIndex, 1);
       save();
     }
 
@@ -981,12 +1049,29 @@
       const game = findGameById(state.gameId);
       if (deletedEncounter && game) {
         const route = game.locations.find(location => location.toLowerCase() === deletedEncounter.route.toLowerCase());
-        const routeIsRecorded = state.encounters.some(item => item.route.toLowerCase() === deletedEncounter.route.toLowerCase());
-        const routeIsAvailable = state.routeSlots.some(slot => slot.route.toLowerCase() === deletedEncounter.route.toLowerCase());
-        if (route && !routeIsRecorded && !routeIsAvailable) {
-          state.routeSlots.push({ id: createId(), route });
+        if (route && deletedEncounter.slotId) {
+          const slotAlreadyExists = state.routeSlots.some(slot => slot.id === deletedEncounter.slotId);
+          if (!slotAlreadyExists) {
+            const restoredSlot = {
+              id: deletedEncounter.slotId,
+              route,
+              encounterName: deletedEncounter.encounterName || ''
+            };
+            const slotOrder = Number.isInteger(deletedEncounter.slotOrder)
+              ? Math.max(0, Math.min(deletedEncounter.slotOrder, state.routeSlots.length))
+              : state.routeSlots.length;
+            state.routeSlots.splice(slotOrder, 0, restoredSlot);
+          }
+        } else if (route) {
+          const routeIsRecorded = state.encounters.some(item => item.route.toLowerCase() === deletedEncounter.route.toLowerCase());
+          const routeIsAvailable = state.routeSlots.some(slot => slot.route.toLowerCase() === deletedEncounter.route.toLowerCase());
+          if (!routeIsRecorded && !routeIsAvailable) {
+            state.routeSlots.push({ id: createId(), route });
+          }
         }
-        state.routeSlots.sort((first, second) => game.locations.indexOf(first.route) - game.locations.indexOf(second.route));
+        state.routeSlots.sort((first, second) => {
+          return game.locations.indexOf(first.route) - game.locations.indexOf(second.route);
+        });
       }
       save();
     }
@@ -1503,7 +1588,7 @@
       input.type = 'text';
       input.name = 'species';
       input.placeholder = 'Pokémon Species';
-      input.setAttribute('aria-label', `${slot.route} Pokémon Species`);
+      input.setAttribute('aria-label', `${slot.encounterName || slot.route} Pokémon Species`);
       input.setAttribute('role', 'combobox');
       input.setAttribute('aria-autocomplete', 'list');
       input.setAttribute('aria-expanded', 'false');
@@ -1685,7 +1770,10 @@
         if (mon.status === 'Dead' || mon.status === 'Missed') sprite.classList.add('is-greyed');
         sprite.alt = `${mon.species} sprite`;
         card.querySelector('.mon-info strong').textContent = displayName;
-        card.querySelector('.mon-info small').textContent = `📍 ${mon.route}`;
+        const encounterLocation = mon.encounterName
+          ? `${mon.route} - ${mon.encounterName}`
+          : mon.route;
+        card.querySelector('.mon-info small').textContent = `📍 ${encounterLocation}`;
         getSpriteUrl(mon.species).then(spriteUrl => {
           if (spriteUrl) sprite.src = spriteUrl;
           else sprite.hidden = true;
@@ -1728,7 +1816,8 @@
 
         const name = document.createElement('strong');
         name.className = 'location-name';
-        name.textContent = slot.route;
+        const slotLabel = slot.encounterName || slot.route;
+        name.textContent = slotLabel;
 
         const speciesSearch = createPokemonSpeciesSearch(slot);
         const species = speciesSearch.input;
@@ -1737,11 +1826,11 @@
         nickname.type = 'text';
         nickname.name = 'nickname';
         nickname.placeholder = 'Nickname (optional)';
-        nickname.setAttribute('aria-label', `${slot.route} Nickname (optional)`);
+        nickname.setAttribute('aria-label', `${slotLabel} Nickname (optional)`);
 
         const status = document.createElement('select');
         status.name = 'status';
-        status.setAttribute('aria-label', `${slot.route} Encounter status`);
+        status.setAttribute('aria-label', `${slotLabel} Encounter status`);
         getEncounterStatusOptions(counts.Team < 6).forEach(([value, label]) => {
           const option = document.createElement('option');
           option.value = value;
@@ -1768,8 +1857,99 @@
 
         const button = document.createElement('button');
         button.type = 'submit';
-        button.textContent = 'Record encounter';
-        form.append(name, speciesSearch.container, nickname, status, button);
+        button.textContent = 'Save';
+
+        const actions = document.createElement('div');
+        actions.className = 'encounter-form-actions';
+        actions.appendChild(button);
+
+        const rowMenu = document.createElement('div');
+        rowMenu.className = 'encounter-row-menu';
+        const menuId = `encounter-menu-${slot.id}`;
+        const menuToggle = document.createElement('button');
+        menuToggle.type = 'button';
+        menuToggle.className = 'encounter-menu-toggle';
+        menuToggle.setAttribute('aria-label', `Options for ${slotLabel}`);
+        menuToggle.setAttribute('aria-controls', menuId);
+        menuToggle.setAttribute('aria-expanded', 'false');
+        for (let stripeIndex = 0; stripeIndex < 3; stripeIndex++) {
+          const stripe = document.createElement('span');
+          stripe.className = 'encounter-menu-stripe';
+          stripe.setAttribute('aria-hidden', 'true');
+          menuToggle.appendChild(stripe);
+        }
+
+        const menuPanel = document.createElement('div');
+        menuPanel.className = 'encounter-menu-panel';
+        menuPanel.id = menuId;
+        menuPanel.hidden = true;
+        const addAnotherButton = document.createElement('button');
+        addAnotherButton.type = 'button';
+        addAnotherButton.textContent = 'Add another encounter';
+        const deleteEncounterButton = document.createElement('button');
+        deleteEncounterButton.type = 'button';
+        deleteEncounterButton.className = 'secondary';
+        deleteEncounterButton.textContent = 'Delete encounter';
+
+        const addAnotherForm = document.createElement('div');
+        addAnotherForm.className = 'encounter-menu-add-form';
+        addAnotherForm.hidden = true;
+        const encounterName = document.createElement('input');
+        encounterName.type = 'text';
+        encounterName.placeholder = 'Encounter name';
+        encounterName.setAttribute('aria-label', 'Encounter name');
+        const addAnotherActions = document.createElement('div');
+        addAnotherActions.className = 'encounter-menu-add-form-actions';
+        const addButton = document.createElement('button');
+        addButton.type = 'button';
+        addButton.textContent = 'Add';
+        const cancelButton = document.createElement('button');
+        cancelButton.type = 'button';
+        cancelButton.className = 'secondary';
+        cancelButton.textContent = 'Cancel';
+        addAnotherActions.append(addButton, cancelButton);
+        addAnotherForm.append(encounterName, addAnotherActions);
+        menuPanel.append(addAnotherButton, deleteEncounterButton, addAnotherForm);
+        rowMenu.append(menuToggle, menuPanel);
+        actions.appendChild(rowMenu);
+
+        menuToggle.addEventListener('click', () => {
+          menuPanel.hidden = !menuPanel.hidden;
+          menuToggle.setAttribute('aria-expanded', String(!menuPanel.hidden));
+        });
+        addAnotherButton.addEventListener('click', () => {
+          addAnotherButton.hidden = true;
+          addAnotherForm.hidden = false;
+          encounterName.focus();
+        });
+        deleteEncounterButton.addEventListener('click', () => deleteEncounterSlot(slot.id));
+        const submitAdditionalEncounter = () => {
+          if (!encounterName.value.trim()) {
+            encounterName.setCustomValidity('Enter a name for this encounter.');
+            encounterName.reportValidity();
+            return;
+          }
+          encounterName.setCustomValidity('');
+          addEncounterSlotAfter(slot.id, encounterName.value);
+        };
+        encounterName.addEventListener('input', () => encounterName.setCustomValidity(''));
+        encounterName.addEventListener('keydown', event => {
+          if (event.key === 'Enter') {
+            event.preventDefault();
+            submitAdditionalEncounter();
+          }
+        });
+        addButton.addEventListener('click', submitAdditionalEncounter);
+        cancelButton.addEventListener('click', () => {
+          encounterName.value = '';
+          encounterName.setCustomValidity('');
+          addAnotherForm.hidden = true;
+          addAnotherButton.hidden = false;
+          menuPanel.hidden = true;
+          menuToggle.setAttribute('aria-expanded', 'false');
+        });
+
+        form.append(name, speciesSearch.container, nickname, status, actions);
         encounterList.appendChild(form);
       };
 
@@ -1866,8 +2046,9 @@
       if (game) {
         game.definitions.forEach(definition => {
           if (definition.type === 'location') {
-            const slot = state.routeSlots.find(item => item.route === definition.name && !renderedRouteSlots.has(item.id));
-            if (slot) renderRouteSlot(slot);
+            state.routeSlots
+              .filter(item => item.route === definition.name && !renderedRouteSlots.has(item.id))
+              .forEach(renderRouteSlot);
           } else if (definition.type === 'fight' && fightMatchesStarter(definition)) {
             renderFight(definition);
           }
