@@ -3187,11 +3187,6 @@
     },
     {
         "type": "location",
-        "name": "Lavender Town",
-        "order": 46
-    },
-    {
-        "type": "location",
         "name": "Pokemon Tower",
         "order": 47
     },
@@ -5588,11 +5583,6 @@
         "order": 57
     },
     {
-        "type": "location",
-        "name": "Saffron City",
-        "order": 58
-    },
-    {
         "type": "fight",
         "name": "Sabrina",
         "location": "Saffron City",
@@ -6536,16 +6526,6 @@
         "type": "location",
         "name": "Route 21",
         "order": 79
-    },
-    {
-        "type": "location",
-        "name": "Route 22",
-        "order": 80
-    },
-    {
-        "type": "location",
-        "name": "Viridian City",
-        "order": 81
     },
     {
         "type": "fight",
