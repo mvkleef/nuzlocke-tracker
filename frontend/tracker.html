@@ -538,6 +538,27 @@
     .mon-item .actions select { max-width: 180px; }
     .del-btn { background: transparent; color: var(--muted); padding: 4px 8px; }
     .del-btn:hover { color: #f85149; }
+    .soullink-reset-dialog {
+      width: min(600px, calc(100vw - 32px));
+      max-height: 80vh;
+      overflow-y: auto;
+      padding: 20px;
+      color: var(--text);
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+    .soullink-reset-dialog::backdrop { background: rgba(0, 0, 0, 0.72); }
+    .soullink-reset-dialog h2 { margin-top: 0; }
+    .soullink-reset-overview { display: grid; gap: 10px; }
+    .soullink-reset-group { padding: 10px; background: #131720; border: 1px solid var(--border); border-radius: 6px; }
+    .soullink-reset-group h3 { margin: 0 0 6px; font-size: 0.95rem; }
+    .soullink-reset-most-cause { margin: 0; font-weight: 600; }
+    .soullink-reset-group ul { display: grid; gap: 4px; margin: 0; padding: 0; list-style: none; }
+    .soullink-reset-group li { display: flex; align-items: center; gap: 8px; min-height: 44px; }
+    .soullink-reset-sprite { width: 44px; height: 44px; object-fit: contain; image-rendering: pixelated; filter: grayscale(1); opacity: 0.65; }
+    .soullink-reset-sprite[hidden] { display: none; }
+    .soullink-reset-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 18px; padding-top: 12px; border-top: 1px solid var(--border); }
   </style>
 </head>
 <body>
@@ -632,6 +653,15 @@
     </section>
     </main>
   </div>
+  <dialog id="soullinkResetDialog" class="soullink-reset-dialog" aria-labelledby="soullinkResetTitle" aria-describedby="soullinkResetDescription">
+    <h2 id="soullinkResetTitle">Reset Soullink Run?</h2>
+    <p id="soullinkResetDescription">Review the Pokémon lost during this run, grouped by who caused each loss.</p>
+    <div class="soullink-reset-overview" id="soullinkResetOverview"></div>
+    <div class="soullink-reset-actions">
+      <button type="button" class="secondary" onclick="closeSoullinkResetDialog()">Cancel</button>
+      <button type="button" onclick="confirmSoullinkReset()">Reset run</button>
+    </div>
+  </dialog>
 
   <script>
     let GAMES = [];
@@ -1139,15 +1169,100 @@
       save();
     }
 
-    function resetRun() {
-      if (confirm(`Clear encounters in "${state.name}"?`)) {
-        state.encounters = [];
-        const game = findGameById(state.gameId);
-        state.routeSlots = game ? game.locations.map(route => ({ id: createId(), route })) : [];
-        state.defeatedFights = [];
-        state.expandedFights = [];
-        save();
+    function clearRun() {
+      state.encounters = [];
+      const game = findGameById(state.gameId);
+      state.routeSlots = game ? game.locations.map(route => ({ id: createId(), route })) : [];
+      state.defeatedFights = [];
+      state.expandedFights = [];
+      save();
+    }
+
+    function renderSoullinkDeathOverview() {
+      const overview = document.getElementById('soullinkResetOverview');
+      overview.replaceChildren();
+
+      const deadPokemonByCause = new Map();
+      state.encounters
+        .filter(encounter => encounter.status === 'Dead')
+        .forEach(encounter => {
+          const cause = typeof encounter.responsible === 'string' ? encounter.responsible.trim() : '';
+          if (!deadPokemonByCause.has(cause)) deadPokemonByCause.set(cause, []);
+          deadPokemonByCause.get(cause).push(encounter);
+        });
+
+      if (!deadPokemonByCause.size) {
+        const emptyMessage = document.createElement('p');
+        emptyMessage.textContent = 'No dead Pokémon recorded.';
+        overview.appendChild(emptyMessage);
+        return;
       }
+
+      const causeGroups = [...deadPokemonByCause.entries()];
+      const mostFrequentCount = Math.max(...causeGroups.map(([, pokemon]) => pokemon.length));
+      const mostFrequentCauses = causeGroups
+        .filter(([, pokemon]) => pokemon.length === mostFrequentCount)
+        .map(([cause]) => cause);
+      const mostFrequentDescription = mostFrequentCauses.length > 1
+        ? `tied between ${mostFrequentCauses
+          .map(cause => cause ? `deaths caused by ${cause}` : 'deaths with no recorded cause')
+          .join(' and ')}`
+        : mostFrequentCauses[0]
+          ? `killed by ${mostFrequentCauses[0]}`
+          : 'lost to an unrecorded cause';
+      const mostFrequentLabel = document.createElement('p');
+      mostFrequentLabel.className = 'soullink-reset-most-cause';
+      mostFrequentLabel.textContent = `The most Pokémon were ${mostFrequentDescription}.`;
+      overview.appendChild(mostFrequentLabel);
+
+      deadPokemonByCause.forEach((pokemon, cause) => {
+        const group = document.createElement('section');
+        group.className = 'soullink-reset-group';
+        const heading = document.createElement('h3');
+        heading.textContent = cause ? `Killed by ${cause}` : 'Cause not recorded';
+        const list = document.createElement('ul');
+        pokemon.forEach(encounter => {
+          const item = document.createElement('li');
+          const displayName = encounter.nickname
+            ? `${encounter.nickname} (${encounter.species})`
+            : encounter.species;
+          const sprite = document.createElement('img');
+          sprite.className = 'soullink-reset-sprite';
+          sprite.alt = '';
+          sprite.setAttribute('aria-hidden', 'true');
+          sprite.title = displayName;
+          getSpriteUrl(encounter.species).then(spriteUrl => {
+            if (spriteUrl) sprite.src = spriteUrl;
+            else sprite.hidden = true;
+          });
+          item.append(sprite, document.createTextNode(displayName));
+          list.appendChild(item);
+        });
+        group.append(heading, list);
+        overview.appendChild(group);
+      });
+    }
+
+    function resetRun() {
+      if (state.soullink) {
+        renderSoullinkDeathOverview();
+        const dialog = document.getElementById('soullinkResetDialog');
+        if (!dialog.open) dialog.showModal();
+        return;
+      }
+      if (confirm(`Clear encounters in "${state.name}"?`)) clearRun();
+    }
+
+    function closeSoullinkResetDialog() {
+      const dialog = document.getElementById('soullinkResetDialog');
+      if (dialog.open) dialog.close();
+    }
+
+    function confirmSoullinkReset() {
+      const dialog = document.getElementById('soullinkResetDialog');
+      if (!dialog.open) return;
+      dialog.close();
+      clearRun();
     }
 
     function exportData() {
