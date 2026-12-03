@@ -354,6 +354,7 @@
       grid-template-columns: 1fr 1fr;
       gap: 20px;
     }
+    .columns + .panel { margin-top: 20px; }
     @media (max-width: 720px) { .columns { grid-template-columns: 1fr; } }
     .panel {
       background: var(--card);
@@ -448,10 +449,14 @@
         <div id="aliveList"></div>
       </div>
       <div class="panel">
-        <h2>🪦 Graveyard & Route Log</h2>
+        <h2>🪦 Graveyard</h2>
         <div id="logList"></div>
       </div>
     </div>
+    <section class="panel">
+      <h2>Defeated Boss Fights</h2>
+      <div id="defeatedFightList"></div>
+    </section>
     </main>
   </div>
 
@@ -732,7 +737,9 @@
       } else {
         state.expandedFights.splice(expandedIndex, 1);
       }
+      const scrollPosition = window.scrollY;
       save();
+      window.scrollTo(window.scrollX, scrollPosition);
     }
 
     function updateStatus(id, newStatus) {
@@ -1167,6 +1174,7 @@
       const aliveList = document.getElementById('aliveList');
       const logList = document.getElementById('logList');
       const encounterList = document.getElementById('encounterList');
+      const defeatedFightList = document.getElementById('defeatedFightList');
       const game = findGameById(state.gameId);
       const drafts = new Map(
         [...encounterList.querySelectorAll('.add-form')].map(row => [row.dataset.slotId, {
@@ -1179,6 +1187,7 @@
       aliveList.innerHTML = '';
       logList.innerHTML = '';
       encounterList.replaceChildren();
+      defeatedFightList.replaceChildren();
 
       let counts = { Team: 0, Boxed: 0, Dead: 0, Missed: 0 };
 
@@ -1393,7 +1402,7 @@
           team.appendChild(noTeam);
         }
         entry.append(row, team);
-        encounterList.appendChild(entry);
+        (defeated ? defeatedFightList : encounterList).appendChild(entry);
       };
 
       if (game) {
@@ -1418,6 +1427,13 @@
         emptyMessage.className = 'empty-saves';
         emptyMessage.textContent = 'All locations have been recorded.';
         encounterList.appendChild(emptyMessage);
+      }
+
+      if (!defeatedFightList.children.length) {
+        const emptyMessage = document.createElement('p');
+        emptyMessage.className = 'empty-saves';
+        emptyMessage.textContent = 'No boss fights defeated yet.';
+        defeatedFightList.appendChild(emptyMessage);
       }
     }
 
