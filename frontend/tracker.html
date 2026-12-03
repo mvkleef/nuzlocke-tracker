@@ -360,6 +360,7 @@
       margin-bottom: 8px;
     }
     .mon-sprite { width: 56px; height: 56px; object-fit: contain; flex: 0 0 56px; }
+    .mon-sprite.is-greyed { filter: grayscale(1); opacity: 0.65; }
     .mon-info { flex: 1; min-width: 0; }
     .mon-info strong { font-size: 1rem; }
     .mon-info small { display: block; color: var(--muted); }
@@ -1158,7 +1159,8 @@
         [...encounterList.querySelectorAll('.add-form')].map(row => [row.dataset.slotId, {
           species: row.querySelector('[name="species"]').value,
           nickname: row.querySelector('[name="nickname"]').value,
-          status: row.querySelector('[name="status"]').value
+          status: row.querySelector('[name="status"]').value,
+          statusSelectedManually: row.querySelector('[name="status"]').dataset.userSelected === 'true'
         }])
       );
       aliveList.innerHTML = '';
@@ -1190,6 +1192,7 @@
           </div>
         `;
         const sprite = card.querySelector('.mon-sprite');
+        if (mon.status === 'Dead' || mon.status === 'Missed') sprite.classList.add('is-greyed');
         sprite.alt = `${mon.species} sprite`;
         card.querySelector('.mon-info strong').textContent = displayName;
         card.querySelector('.mon-info small').textContent = `📍 ${mon.route}`;
@@ -1238,12 +1241,13 @@
         const status = document.createElement('select');
         status.name = 'status';
         status.setAttribute('aria-label', `${slot.route} Encounter status`);
-        [
-          ['Team', 'Team'],
+        const statusOptions = [
+          ...(counts.Team < 6 ? [['Team', 'Team']] : []),
           ['Boxed', 'Boxed'],
           ['Dead', 'Dead'],
           ['Missed', 'Missed / Fled']
-        ].forEach(([value, label]) => {
+        ];
+        statusOptions.forEach(([value, label]) => {
           const option = document.createElement('option');
           option.value = value;
           option.textContent = label;
@@ -1251,11 +1255,21 @@
         });
 
         const draft = drafts.get(slot.id);
+        let statusSelectedManually = Boolean(draft && draft.statusSelectedManually);
         if (draft) {
           species.value = draft.species;
           nickname.value = draft.nickname;
-          status.value = draft.status;
         }
+        let statusValue = statusSelectedManually ? draft.status : (counts.Team >= 6 ? 'Boxed' : 'Team');
+        if (counts.Team >= 6 && statusValue === 'Team') {
+          statusValue = 'Boxed';
+          statusSelectedManually = false;
+        }
+        status.value = statusValue;
+        status.dataset.userSelected = String(statusSelectedManually);
+        status.addEventListener('change', () => {
+          status.dataset.userSelected = 'true';
+        });
 
         const button = document.createElement('button');
         button.type = 'submit';
