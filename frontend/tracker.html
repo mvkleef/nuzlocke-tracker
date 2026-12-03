@@ -538,6 +538,18 @@
     .mon-item .actions select { max-width: 180px; }
     .del-btn { background: transparent; color: var(--muted); padding: 4px 8px; }
     .del-btn:hover { color: #f85149; }
+    .evolve-btn {
+      flex: 0 0 30px;
+      width: 30px;
+      min-width: 30px;
+      padding: 4px;
+      color: #f0c419;
+      background: transparent;
+      border: 1px solid var(--border);
+      font-size: 1rem;
+      line-height: 1;
+    }
+    .evolve-btn[hidden] { display: none; }
     .soullink-reset-dialog {
       width: min(600px, calc(100vw - 32px));
       max-height: 80vh;
@@ -559,6 +571,22 @@
     .soullink-reset-sprite { width: 44px; height: 44px; object-fit: contain; image-rendering: pixelated; filter: grayscale(1); opacity: 0.65; }
     .soullink-reset-sprite[hidden] { display: none; }
     .soullink-reset-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 18px; padding-top: 12px; border-top: 1px solid var(--border); }
+    .evolution-choice-dialog {
+      width: min(420px, calc(100vw - 32px));
+      max-height: 80vh;
+      overflow-y: auto;
+      padding: 18px;
+      color: var(--text);
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+    .evolution-choice-dialog::backdrop { background: rgba(0, 0, 0, 0.72); }
+    .evolution-choice-dialog h2 { margin-top: 0; }
+    .evolution-choice-options { display: grid; grid-template-columns: repeat(auto-fit, minmax(100px, 1fr)); gap: 8px; }
+    .evolution-choice-option { display: grid; justify-items: center; gap: 4px; padding: 8px; background: #30363d; }
+    .evolution-choice-option img { width: 68px; height: 68px; object-fit: contain; image-rendering: pixelated; }
+    .evolution-choice-actions { display: flex; justify-content: flex-end; margin-top: 12px; }
   </style>
 </head>
 <body>
@@ -662,6 +690,14 @@
       <button type="button" onclick="confirmSoullinkReset()">Reset run</button>
     </div>
   </dialog>
+  <dialog id="evolutionChoiceDialog" class="evolution-choice-dialog" aria-labelledby="evolutionChoiceTitle" aria-describedby="evolutionChoiceDescription">
+    <h2 id="evolutionChoiceTitle">Choose an Evolution</h2>
+    <p id="evolutionChoiceDescription"></p>
+    <div class="evolution-choice-options" id="evolutionChoiceOptions"></div>
+    <div class="evolution-choice-actions">
+      <button type="button" class="secondary" onclick="closeEvolutionChoiceDialog()">Cancel</button>
+    </div>
+  </dialog>
 
   <script>
     let GAMES = [];
@@ -716,6 +752,7 @@
     const SAVES_STORAGE_KEY = 'nuzlocke_saves';
     const STARTER_TYPES = ['Fire', 'Water', 'Grass'];
     const pokemonRequests = new Map();
+    const evolutionChainRequests = new Map();
     const bossSpriteManifestPromises = new Map();
     let bossSpriteGameIndexPromise = null;
     let moveDescriptionsPromise = null;
@@ -1136,6 +1173,77 @@
       return status;
     }
 
+    function updateEncounterEvolution(id, currentSpecies, evolvedSpecies) {
+      if (!state) return;
+      const encounter = state.encounters.find(mon => mon.id === id);
+      if (!encounter || normalizePokemonName(encounter.species) !== normalizePokemonName(currentSpecies)) return;
+      encounter.species = formatPokemonName(evolvedSpecies);
+      savePreservingScroll();
+    }
+
+    function openEvolutionChoiceDialog(encounterId, currentSpecies, evolutions) {
+      const dialog = document.getElementById('evolutionChoiceDialog');
+      const description = document.getElementById('evolutionChoiceDescription');
+      const options = document.getElementById('evolutionChoiceOptions');
+      description.textContent = `Choose what ${formatPokemonName(currentSpecies)} should evolve into.`;
+      options.replaceChildren();
+
+      evolutions.forEach(evolution => {
+        const choice = document.createElement('button');
+        choice.type = 'button';
+        choice.className = 'evolution-choice-option';
+        choice.setAttribute('aria-label', `Evolve ${formatPokemonName(currentSpecies)} into ${formatPokemonName(evolution)}`);
+        const sprite = document.createElement('img');
+        sprite.alt = `${formatPokemonName(evolution)} sprite`;
+        getSpriteUrl(evolution).then(spriteUrl => {
+          if (spriteUrl) sprite.src = spriteUrl;
+          else sprite.hidden = true;
+        });
+        const label = document.createElement('span');
+        label.textContent = formatPokemonName(evolution);
+        choice.append(sprite, label);
+        choice.addEventListener('click', () => {
+          dialog.close();
+          updateEncounterEvolution(encounterId, currentSpecies, evolution);
+        });
+        options.appendChild(choice);
+      });
+
+      if (!dialog.open) dialog.showModal();
+    }
+
+    function startEncounterEvolution(id, currentSpecies) {
+      return getPokemonEvolutionOptions(currentSpecies).then(evolutions => {
+        const encounter = state && state.encounters.find(mon => mon.id === id);
+        if (!encounter || normalizePokemonName(encounter.species) !== normalizePokemonName(currentSpecies)) return;
+        if (evolutions.length === 1) {
+          updateEncounterEvolution(id, currentSpecies, evolutions[0]);
+        } else if (evolutions.length > 1) {
+          openEvolutionChoiceDialog(id, currentSpecies, evolutions);
+        }
+      });
+    }
+
+    function createEncounterEvolutionButton(encounter, displayName) {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'evolve-btn';
+      button.textContent = '★';
+      button.title = `Evolve ${displayName}`;
+      button.setAttribute('aria-label', `Evolve ${displayName}`);
+      button.hidden = true;
+      button.addEventListener('click', () => {
+        button.disabled = true;
+        startEncounterEvolution(encounter.id, encounter.species).then(() => {
+          if (button.isConnected) button.disabled = false;
+        });
+      });
+      getPokemonEvolutionOptions(encounter.species).then(evolutions => {
+        if (evolutions.length) button.hidden = false;
+      });
+      return button;
+    }
+
     function deleteItem(id) {
       const deletedEncounter = state.encounters.find(x => x.id === id);
       state.encounters = state.encounters.filter(x => x.id !== id);
@@ -1307,6 +1415,64 @@
       return getPokemonData(species).then(pokemon => {
         return pokemon && pokemon.sprites && pokemon.sprites.front_default;
       });
+    }
+
+    function getPokemonEvolutionOptions(species) {
+      const pokemonName = normalizePokemonName(species);
+      if (!evolutionChainRequests.has(pokemonName)) {
+        const request = getPokemonData(species)
+          .then(pokemon => {
+            if (!pokemon) return [];
+            const speciesUrl = pokemon.species && pokemon.species.url;
+            if (typeof speciesUrl !== 'string') {
+              throw new Error(`Species data is unavailable for ${species}.`);
+            }
+            return fetch(speciesUrl)
+              .then(response => {
+                if (!response.ok) throw new Error(`Pokemon species request failed: ${response.status}`);
+                return response.json();
+              })
+              .then(pokemonSpecies => {
+                const evolutionChainUrl = pokemonSpecies.evolution_chain && pokemonSpecies.evolution_chain.url;
+                if (typeof evolutionChainUrl !== 'string') {
+                  throw new Error(`Evolution chain is unavailable for ${species}.`);
+                }
+                return fetch(evolutionChainUrl)
+                  .then(response => {
+                    if (!response.ok) throw new Error(`Evolution chain request failed: ${response.status}`);
+                    return response.json();
+                  });
+              })
+              .then(evolutionChain => {
+                const currentSpeciesName = normalizePokemonName(pokemon.species.name);
+                const findEvolutionNode = node => {
+                  if (!node || !node.species) return null;
+                  if (normalizePokemonName(node.species.name) === currentSpeciesName) return node;
+                  const evolutions = Array.isArray(node.evolves_to) ? node.evolves_to : [];
+                  for (const evolution of evolutions) {
+                    const match = findEvolutionNode(evolution);
+                    if (match) return match;
+                  }
+                  return null;
+                };
+                const currentNode = findEvolutionNode(evolutionChain.chain);
+                if (!currentNode) {
+                  throw new Error(`Evolution chain does not contain ${pokemon.species.name}.`);
+                }
+                return (Array.isArray(currentNode.evolves_to) ? currentNode.evolves_to : [])
+                  .map(evolution => evolution.species && evolution.species.name)
+                  .filter(name => typeof name === 'string' && name.length > 0);
+              });
+          })
+          .catch(error => {
+            evolutionChainRequests.delete(pokemonName);
+            console.error(`Unable to load evolution options for ${species}.`, error);
+            return [];
+          });
+        evolutionChainRequests.set(pokemonName, request);
+      }
+
+      return evolutionChainRequests.get(pokemonName);
     }
 
     function getBossSpriteGameIndex() {
@@ -2125,6 +2291,8 @@
         `;
         const sprite = card.querySelector('.mon-sprite');
         const statusSelect = card.querySelector('.encounter-status');
+        const evolutionButton = createEncounterEvolutionButton(mon, displayName);
+        card.querySelector('.actions').insertBefore(evolutionButton, statusSelect);
         statusSelect.setAttribute('aria-label', `Status for ${displayName}`);
         getEncounterStatusOptions(true).forEach(([value, label]) => {
           const option = document.createElement('option');
