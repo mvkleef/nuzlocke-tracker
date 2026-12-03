@@ -12,3 +12,7 @@ Both scripts require Node.js 18 or later and an internet connection. The Pokemon
 ## Boss fight sprites
 
 Place a game's boss sprites in `resources/sprites/bosses/<game name>/`, add the game name to `resources/sprites/bosses/index.json`, and map the images in that folder's `bosses.json`, keyed by boss fight name. A filename string is reused for every fight with that name; an array assigns images to repeated fights in order and cycles if there are more fights than images.
+
+## Retrieving game data prompt
+
+Can you give me all rival and boss fights (including the stats of all the pokemon which can be retrieved from pokeAPI) and location data from pokemon blue following the same structure as in the attached json file. Don't include legendary pokemon encounters as boss fights. And for the rival fights fill the starter field with the type of the starter pokemon the player would need to have chosen to get this fight. Make sure that only locations are included where pokemon can be retrieved or caught. Make sure to order everything in the order you would encounter it in the game.
