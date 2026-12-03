@@ -1451,6 +1451,10 @@
           sprite.src = `../resources/sprites/mons/Base/${encodeURIComponent(pokemon.sprite)}`;
           sprite.alt = '';
           sprite.loading = 'lazy';
+          sprite.onerror = () => {
+            sprite.onerror = null;
+            sprite.src = '../resources/sprites/mons/0.png';
+          };
           const label = document.createElement('span');
           label.textContent = formatPokemonName(pokemon.name);
           option.append(sprite, label);
