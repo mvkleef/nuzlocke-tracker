@@ -145,6 +145,19 @@
       text-align: center;
     }
     .stat-card span { display: block; font-size: 1.5rem; font-weight: bold; margin-top: 4px; }
+    .party-stat-card { display: flex; align-items: center; justify-content: space-between; gap: 12px; text-align: left; }
+    .party-stat-card > strong { white-space: nowrap; }
+    .team-sprites { display: grid; grid-template-columns: repeat(6, 60px); grid-template-rows: 60px; align-content: center; gap: 2px; min-width: 0; overflow-x: auto; }
+    .team-sprites img { width: 60px; height: 60px; object-fit: contain; image-rendering: pixelated; }
+    @media (min-width: 801px) {
+      .summary-grid { grid-template-columns: minmax(0, 55fr) repeat(3, minmax(0, 15fr)); }
+    }
+    @media (max-width: 800px) {
+      .summary-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 520px) {
+      .summary-grid { grid-template-columns: minmax(0, 1fr); }
+    }
 
     /* Form */
     .add-form {
@@ -420,7 +433,7 @@
       </div>
     </header>
     <div class="summary-grid">
-      <div class="stat-card">Active Party<span id="countTeam" style="color:#3fb950">0 / 6</span></div>
+      <div class="stat-card party-stat-card"><strong>Party</strong><div class="team-sprites" id="teamSprites" role="group" aria-label="Active party Pokémon"></div></div>
       <div class="stat-card">Boxed<span id="countBoxed" style="color:#58a6ff">0</span></div>
       <div class="stat-card">Graveyard<span id="countDead" style="color:#f85149">0</span></div>
       <div class="stat-card">Failed / Missed<span id="countMissed" style="color:#8b949e">0</span></div>
@@ -1208,7 +1221,22 @@
         }
       });
 
-      document.getElementById('countTeam').textContent = `${counts.Team} / 6`;
+      const teamSprites = document.getElementById('teamSprites');
+      teamSprites.replaceChildren();
+      state.encounters
+        .filter(mon => mon.status === 'Team')
+        .slice(0, 6)
+        .forEach(mon => {
+          const sprite = document.createElement('img');
+          const displayName = mon.nickname ? `${mon.nickname} (${mon.species})` : mon.species;
+          sprite.alt = `${displayName} sprite`;
+          sprite.title = displayName;
+          getSpriteUrl(mon.species).then(spriteUrl => {
+            if (spriteUrl) sprite.src = spriteUrl;
+            else sprite.hidden = true;
+          });
+          teamSprites.appendChild(sprite);
+        });
       document.getElementById('countBoxed').textContent = counts.Boxed;
       document.getElementById('countDead').textContent = counts.Dead;
       document.getElementById('countMissed').textContent = counts.Missed;
