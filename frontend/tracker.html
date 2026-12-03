@@ -52,6 +52,30 @@
     .game-categories { display: grid; gap: 16px; }
     .game-category h2 { margin: 0 0 8px; font-size: 1rem; }
     .game-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 10px; }
+    .pokemon-search { position: relative; min-width: 0; }
+    .pokemon-suggestions {
+      position: absolute;
+      top: calc(100% + 4px);
+      left: 0;
+      right: 0;
+      z-index: 25;
+      max-height: 240px;
+      overflow-y: auto;
+      background: #0d1117;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.45);
+    }
+    .pokemon-suggestion {
+      display: block;
+      width: 100%;
+      padding: 8px 10px;
+      border: 0;
+      border-radius: 0;
+      background: transparent;
+      text-align: left;
+    }
+    .pokemon-suggestion:hover, .pokemon-suggestion.is-active { background: #30363d; }
     .game-card {
       display: grid;
       gap: 8px;
@@ -451,6 +475,7 @@
     </div>
 
     <h2>Record Encounters</h2>
+    <p class="empty-saves" id="pokemonNamesWarning" role="status" hidden></p>
     <div class="encounter-list" id="encounterList"></div>
 
     <div class="columns">
@@ -472,6 +497,7 @@
 
   <script>
     let GAMES = [];
+    let POKEMON_NAMES = [];
     const LEGACY_GAME_IDS = {
       'Gen III/Fire Red.json': ['Pokemon FireRed.csv'],
       'Gen III/Leaf Green.json': ['Pokemon LeafGreen.csv'],
@@ -533,6 +559,21 @@
     let saves = loadSaves();
 
     async function initialize() {
+      try {
+        const pokemonResponse = await fetch('../resources/pokemon/pokemon.json');
+        if (!pokemonResponse.ok) throw new Error(`Pokemon name request failed: ${pokemonResponse.status}`);
+        const pokemonNames = await pokemonResponse.json();
+        if (!Array.isArray(pokemonNames) || pokemonNames.length === 0 || pokemonNames.some(name => typeof name !== 'string' || !name.trim())) {
+          throw new Error('Pokemon name data must be a non-empty array of names.');
+        }
+        POKEMON_NAMES = [...new Set(pokemonNames.map(name => name.trim()))];
+      } catch (error) {
+        console.error('Unable to load Pokemon names from resources/pokemon/pokemon.json.', error);
+        const warning = document.getElementById('pokemonNamesWarning');
+        warning.textContent = 'Pokémon names could not be loaded. You can still enter species names manually.';
+        warning.hidden = false;
+      }
+
       try {
         const catalogResponse = await fetch('../resources/games.json');
         if (!catalogResponse.ok) throw new Error(`Game catalog request failed: ${catalogResponse.status}`);
@@ -1302,6 +1343,124 @@
       return card;
     }
 
+    function formatPokemonName(name) {
+      return name
+        .split('-')
+        .map(part => part ? `${part[0].toUpperCase()}${part.slice(1)}` : '')
+        .join(' ');
+    }
+
+    function createPokemonSpeciesSearch(slot) {
+      const container = document.createElement('div');
+      container.className = 'pokemon-search';
+
+      const input = document.createElement('input');
+      input.type = 'text';
+      input.name = 'species';
+      input.placeholder = 'Pokémon Species';
+      input.setAttribute('aria-label', `${slot.route} Pokémon Species`);
+      input.setAttribute('role', 'combobox');
+      input.setAttribute('aria-autocomplete', 'list');
+      input.setAttribute('aria-expanded', 'false');
+      input.autocomplete = 'off';
+      input.required = true;
+
+      const suggestions = document.createElement('div');
+      suggestions.className = 'pokemon-suggestions';
+      suggestions.id = `pokemon-suggestions-${slot.id}`;
+      suggestions.setAttribute('role', 'listbox');
+      suggestions.hidden = true;
+      input.setAttribute('aria-controls', suggestions.id);
+
+      let activeIndex = -1;
+      const closeSuggestions = () => {
+        suggestions.hidden = true;
+        input.setAttribute('aria-expanded', 'false');
+        input.removeAttribute('aria-activedescendant');
+        activeIndex = -1;
+      };
+
+      const selectPokemon = name => {
+        input.value = formatPokemonName(name);
+        closeSuggestions();
+      };
+
+      const updateActiveOption = direction => {
+        const options = [...suggestions.querySelectorAll('.pokemon-suggestion')];
+        if (!options.length) return;
+        activeIndex = activeIndex === -1
+          ? (direction > 0 ? 0 : options.length - 1)
+          : (activeIndex + direction + options.length) % options.length;
+        options.forEach((option, index) => {
+          const selected = index === activeIndex;
+          option.classList.toggle('is-active', selected);
+          option.setAttribute('aria-selected', String(selected));
+        });
+        input.setAttribute('aria-activedescendant', options[activeIndex].id);
+        options[activeIndex].scrollIntoView({ block: 'nearest' });
+      };
+
+      const updateSuggestions = () => {
+        suggestions.replaceChildren();
+        activeIndex = -1;
+        input.removeAttribute('aria-activedescendant');
+        const query = input.value.trim().toLowerCase();
+        if (!query || !POKEMON_NAMES.length) {
+          closeSuggestions();
+          return;
+        }
+
+        const normalizedQuery = query.replace(/\s+/g, '-');
+        const matches = POKEMON_NAMES.filter(name => {
+          const normalizedName = name.toLowerCase();
+          return normalizedName.includes(query) || normalizedName.includes(normalizedQuery);
+        });
+        if (!matches.length) {
+          closeSuggestions();
+          return;
+        }
+
+        matches.forEach((name, index) => {
+          const option = document.createElement('button');
+          option.type = 'button';
+          option.tabIndex = -1;
+          option.className = 'pokemon-suggestion';
+          option.id = `${suggestions.id}-option-${index}`;
+          option.setAttribute('role', 'option');
+          option.setAttribute('aria-selected', 'false');
+          option.textContent = formatPokemonName(name);
+          option.addEventListener('mousedown', event => event.preventDefault());
+          option.addEventListener('click', () => selectPokemon(name));
+          suggestions.appendChild(option);
+        });
+        suggestions.hidden = false;
+        input.setAttribute('aria-expanded', 'true');
+      };
+
+      input.addEventListener('input', updateSuggestions);
+      input.addEventListener('focus', updateSuggestions);
+      input.addEventListener('blur', () => window.setTimeout(closeSuggestions, 100));
+      input.addEventListener('keydown', event => {
+        if (suggestions.hidden) return;
+        if (event.key === 'ArrowDown') {
+          event.preventDefault();
+          updateActiveOption(1);
+        } else if (event.key === 'ArrowUp') {
+          event.preventDefault();
+          updateActiveOption(-1);
+        } else if (event.key === 'Enter' && activeIndex >= 0) {
+          event.preventDefault();
+          const option = suggestions.querySelectorAll('.pokemon-suggestion')[activeIndex];
+          if (option) option.click();
+        } else if (event.key === 'Escape') {
+          closeSuggestions();
+        }
+      });
+
+      container.append(input, suggestions);
+      return { container, input };
+    }
+
     function render() {
       const aliveList = document.getElementById('aliveList');
       const logList = document.getElementById('logList');
@@ -1410,12 +1569,8 @@
         name.className = 'location-name';
         name.textContent = slot.route;
 
-        const species = document.createElement('input');
-        species.type = 'text';
-        species.name = 'species';
-        species.placeholder = 'Pokémon Species';
-        species.setAttribute('aria-label', `${slot.route} Pokémon Species`);
-        species.required = true;
+        const speciesSearch = createPokemonSpeciesSearch(slot);
+        const species = speciesSearch.input;
 
         const nickname = document.createElement('input');
         nickname.type = 'text';
@@ -1453,7 +1608,7 @@
         const button = document.createElement('button');
         button.type = 'submit';
         button.textContent = 'Record encounter';
-        form.append(name, species, nickname, status, button);
+        form.append(name, speciesSearch.container, nickname, status, button);
         encounterList.appendChild(form);
       };
 
