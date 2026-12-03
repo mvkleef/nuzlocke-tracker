@@ -6543,6 +6543,373 @@
         "order": 80
     },
     {
+        "type": "location",
+        "name": "Viridian City",
+        "order": 81
+    },
+    {
+        "type": "fight",
+        "name": "Giovanni",
+        "location": "Viridian City",
+        "team": [
+            {
+                "name": "Rhyhorn",
+                "level": 45,
+                "types": [
+                    "Ground",
+                    "Rock"
+                ],
+                "moves": [
+                    {
+                        "name": "Stomp",
+                        "type": "Normal",
+                        "power": 65,
+                        "accuracy": 100,
+                        "damageType": "Physical"
+                    },
+                    {
+                        "name": "Tail Whip",
+                        "type": "Normal",
+                        "power": 0,
+                        "accuracy": 100,
+                        "damageType": "None"
+                    },
+                    {
+                        "name": "Fury Attack",
+                        "type": "Normal",
+                        "power": 15,
+                        "accuracy": 85,
+                        "damageType": "Physical"
+                    },
+                    {
+                        "name": "Horn Drill",
+                        "type": "Normal",
+                        "power": 0,
+                        "accuracy": 30,
+                        "damageType": "None"
+                    }
+                ],
+                "stats": [
+                    {
+                        "name": "HP",
+                        "value": 80,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Attack",
+                        "value": 85,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Defense",
+                        "value": 95,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Special Attack",
+                        "value": 30,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Special Defense",
+                        "value": 30,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Speed",
+                        "value": 25,
+                        "EV": 0
+                    }
+                ],
+                "statsSource": "PokeAPI"
+            },
+            {
+                "name": "Dugtrio",
+                "level": 42,
+                "types": [
+                    "Ground"
+                ],
+                "moves": [
+                    {
+                        "name": "Growl",
+                        "type": "Normal",
+                        "power": 0,
+                        "accuracy": 100,
+                        "damageType": "None"
+                    },
+                    {
+                        "name": "Dig",
+                        "type": "Ground",
+                        "power": 100,
+                        "accuracy": 100,
+                        "damageType": "Physical"
+                    },
+                    {
+                        "name": "Sand-Attack",
+                        "type": "Ground",
+                        "power": 0,
+                        "accuracy": 100,
+                        "damageType": "None"
+                    },
+                    {
+                        "name": "Slash",
+                        "type": "Normal",
+                        "power": 70,
+                        "accuracy": 100,
+                        "damageType": "Physical"
+                    }
+                ],
+                "stats": [
+                    {
+                        "name": "HP",
+                        "value": 35,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Attack",
+                        "value": 100,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Defense",
+                        "value": 50,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Special Attack",
+                        "value": 50,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Special Defense",
+                        "value": 70,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Speed",
+                        "value": 120,
+                        "EV": 0
+                    }
+                ],
+                "statsSource": "PokeAPI"
+            },
+            {
+                "name": "Nidoqueen",
+                "level": 44,
+                "types": [
+                    "Poison",
+                    "Ground"
+                ],
+                "moves": [
+                    {
+                        "name": "Scratch",
+                        "type": "Normal",
+                        "power": 40,
+                        "accuracy": 100,
+                        "damageType": "Physical"
+                    },
+                    {
+                        "name": "Tail Whip",
+                        "type": "Normal",
+                        "power": 0,
+                        "accuracy": 100,
+                        "damageType": "None"
+                    },
+                    {
+                        "name": "Body Slam",
+                        "type": "Normal",
+                        "power": 85,
+                        "accuracy": 100,
+                        "damageType": "Physical"
+                    },
+                    {
+                        "name": "Poison Sting",
+                        "type": "Poison",
+                        "power": 15,
+                        "accuracy": 100,
+                        "damageType": "Physical"
+                    }
+                ],
+                "stats": [
+                    {
+                        "name": "HP",
+                        "value": 90,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Attack",
+                        "value": 92,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Defense",
+                        "value": 87,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Special Attack",
+                        "value": 75,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Special Defense",
+                        "value": 85,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Speed",
+                        "value": 76,
+                        "EV": 0
+                    }
+                ],
+                "statsSource": "PokeAPI"
+            },
+            {
+                "name": "Nidoking",
+                "level": 45,
+                "types": [
+                    "Poison",
+                    "Ground"
+                ],
+                "moves": [
+                    {
+                        "name": "Tackle",
+                        "type": "Normal",
+                        "power": 35,
+                        "accuracy": 95,
+                        "damageType": "Physical"
+                    },
+                    {
+                        "name": "Horn Attack",
+                        "type": "Normal",
+                        "power": 65,
+                        "accuracy": 100,
+                        "damageType": "Physical"
+                    },
+                    {
+                        "name": "Poison Sting",
+                        "type": "Poison",
+                        "power": 15,
+                        "accuracy": 100,
+                        "damageType": "Physical"
+                    },
+                    {
+                        "name": "Thrash",
+                        "type": "Normal",
+                        "power": 90,
+                        "accuracy": 100,
+                        "damageType": "Physical"
+                    }
+                ],
+                "stats": [
+                    {
+                        "name": "HP",
+                        "value": 81,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Attack",
+                        "value": 102,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Defense",
+                        "value": 77,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Special Attack",
+                        "value": 85,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Special Defense",
+                        "value": 75,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Speed",
+                        "value": 85,
+                        "EV": 0
+                    }
+                ],
+                "statsSource": "PokeAPI"
+            },
+            {
+                "name": "Rhydon",
+                "level": 50,
+                "types": [
+                    "Ground",
+                    "Rock"
+                ],
+                "moves": [
+                    {
+                        "name": "Stomp",
+                        "type": "Normal",
+                        "power": 65,
+                        "accuracy": 100,
+                        "damageType": "Physical"
+                    },
+                    {
+                        "name": "Tail Whip",
+                        "type": "Normal",
+                        "power": 0,
+                        "accuracy": 100,
+                        "damageType": "None"
+                    },
+                    {
+                        "name": "Fissure",
+                        "type": "Ground",
+                        "power": 0,
+                        "accuracy": 30,
+                        "damageType": "None"
+                    },
+                    {
+                        "name": "Horn Drill",
+                        "type": "Normal",
+                        "power": 0,
+                        "accuracy": 30,
+                        "damageType": "None"
+                    }
+                ],
+                "stats": [
+                    {
+                        "name": "HP",
+                        "value": 105,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Attack",
+                        "value": 130,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Defense",
+                        "value": 120,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Special Attack",
+                        "value": 45,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Special Defense",
+                        "value": 45,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Speed",
+                        "value": 40,
+                        "EV": 0
+                    }
+                ],
+                "statsSource": "PokeAPI"
+            }
+        ],
+        "order": 82
+    },
+    {
         "type": "fight",
         "name": "Blue",
         "starter": "Grass",
@@ -6975,7 +7342,7 @@
             }
         ],
         "lateGame": true,
-        "order": 81
+        "order": 83
     },
     {
         "type": "fight",
@@ -7408,7 +7775,7 @@
             }
         ],
         "lateGame": true,
-        "order": 82
+        "order": 84
     },
     {
         "type": "fight",
@@ -7842,373 +8209,6 @@
             }
         ],
         "lateGame": true,
-        "order": 83
-    },
-    {
-        "type": "location",
-        "name": "Viridian City",
-        "order": 84
-    },
-    {
-        "type": "fight",
-        "name": "Giovanni",
-        "location": "Viridian City",
-        "team": [
-            {
-                "name": "Rhyhorn",
-                "level": 45,
-                "types": [
-                    "Ground",
-                    "Rock"
-                ],
-                "moves": [
-                    {
-                        "name": "Stomp",
-                        "type": "Normal",
-                        "power": 65,
-                        "accuracy": 100,
-                        "damageType": "Physical"
-                    },
-                    {
-                        "name": "Tail Whip",
-                        "type": "Normal",
-                        "power": 0,
-                        "accuracy": 100,
-                        "damageType": "None"
-                    },
-                    {
-                        "name": "Fury Attack",
-                        "type": "Normal",
-                        "power": 15,
-                        "accuracy": 85,
-                        "damageType": "Physical"
-                    },
-                    {
-                        "name": "Horn Drill",
-                        "type": "Normal",
-                        "power": 0,
-                        "accuracy": 30,
-                        "damageType": "None"
-                    }
-                ],
-                "stats": [
-                    {
-                        "name": "HP",
-                        "value": 80,
-                        "EV": 0
-                    },
-                    {
-                        "name": "Attack",
-                        "value": 85,
-                        "EV": 0
-                    },
-                    {
-                        "name": "Defense",
-                        "value": 95,
-                        "EV": 0
-                    },
-                    {
-                        "name": "Special Attack",
-                        "value": 30,
-                        "EV": 0
-                    },
-                    {
-                        "name": "Special Defense",
-                        "value": 30,
-                        "EV": 0
-                    },
-                    {
-                        "name": "Speed",
-                        "value": 25,
-                        "EV": 0
-                    }
-                ],
-                "statsSource": "PokeAPI"
-            },
-            {
-                "name": "Dugtrio",
-                "level": 42,
-                "types": [
-                    "Ground"
-                ],
-                "moves": [
-                    {
-                        "name": "Growl",
-                        "type": "Normal",
-                        "power": 0,
-                        "accuracy": 100,
-                        "damageType": "None"
-                    },
-                    {
-                        "name": "Dig",
-                        "type": "Ground",
-                        "power": 100,
-                        "accuracy": 100,
-                        "damageType": "Physical"
-                    },
-                    {
-                        "name": "Sand-Attack",
-                        "type": "Ground",
-                        "power": 0,
-                        "accuracy": 100,
-                        "damageType": "None"
-                    },
-                    {
-                        "name": "Slash",
-                        "type": "Normal",
-                        "power": 70,
-                        "accuracy": 100,
-                        "damageType": "Physical"
-                    }
-                ],
-                "stats": [
-                    {
-                        "name": "HP",
-                        "value": 35,
-                        "EV": 0
-                    },
-                    {
-                        "name": "Attack",
-                        "value": 100,
-                        "EV": 0
-                    },
-                    {
-                        "name": "Defense",
-                        "value": 50,
-                        "EV": 0
-                    },
-                    {
-                        "name": "Special Attack",
-                        "value": 50,
-                        "EV": 0
-                    },
-                    {
-                        "name": "Special Defense",
-                        "value": 70,
-                        "EV": 0
-                    },
-                    {
-                        "name": "Speed",
-                        "value": 120,
-                        "EV": 0
-                    }
-                ],
-                "statsSource": "PokeAPI"
-            },
-            {
-                "name": "Nidoqueen",
-                "level": 44,
-                "types": [
-                    "Poison",
-                    "Ground"
-                ],
-                "moves": [
-                    {
-                        "name": "Scratch",
-                        "type": "Normal",
-                        "power": 40,
-                        "accuracy": 100,
-                        "damageType": "Physical"
-                    },
-                    {
-                        "name": "Tail Whip",
-                        "type": "Normal",
-                        "power": 0,
-                        "accuracy": 100,
-                        "damageType": "None"
-                    },
-                    {
-                        "name": "Body Slam",
-                        "type": "Normal",
-                        "power": 85,
-                        "accuracy": 100,
-                        "damageType": "Physical"
-                    },
-                    {
-                        "name": "Poison Sting",
-                        "type": "Poison",
-                        "power": 15,
-                        "accuracy": 100,
-                        "damageType": "Physical"
-                    }
-                ],
-                "stats": [
-                    {
-                        "name": "HP",
-                        "value": 90,
-                        "EV": 0
-                    },
-                    {
-                        "name": "Attack",
-                        "value": 92,
-                        "EV": 0
-                    },
-                    {
-                        "name": "Defense",
-                        "value": 87,
-                        "EV": 0
-                    },
-                    {
-                        "name": "Special Attack",
-                        "value": 75,
-                        "EV": 0
-                    },
-                    {
-                        "name": "Special Defense",
-                        "value": 85,
-                        "EV": 0
-                    },
-                    {
-                        "name": "Speed",
-                        "value": 76,
-                        "EV": 0
-                    }
-                ],
-                "statsSource": "PokeAPI"
-            },
-            {
-                "name": "Nidoking",
-                "level": 45,
-                "types": [
-                    "Poison",
-                    "Ground"
-                ],
-                "moves": [
-                    {
-                        "name": "Tackle",
-                        "type": "Normal",
-                        "power": 35,
-                        "accuracy": 95,
-                        "damageType": "Physical"
-                    },
-                    {
-                        "name": "Horn Attack",
-                        "type": "Normal",
-                        "power": 65,
-                        "accuracy": 100,
-                        "damageType": "Physical"
-                    },
-                    {
-                        "name": "Poison Sting",
-                        "type": "Poison",
-                        "power": 15,
-                        "accuracy": 100,
-                        "damageType": "Physical"
-                    },
-                    {
-                        "name": "Thrash",
-                        "type": "Normal",
-                        "power": 90,
-                        "accuracy": 100,
-                        "damageType": "Physical"
-                    }
-                ],
-                "stats": [
-                    {
-                        "name": "HP",
-                        "value": 81,
-                        "EV": 0
-                    },
-                    {
-                        "name": "Attack",
-                        "value": 102,
-                        "EV": 0
-                    },
-                    {
-                        "name": "Defense",
-                        "value": 77,
-                        "EV": 0
-                    },
-                    {
-                        "name": "Special Attack",
-                        "value": 85,
-                        "EV": 0
-                    },
-                    {
-                        "name": "Special Defense",
-                        "value": 75,
-                        "EV": 0
-                    },
-                    {
-                        "name": "Speed",
-                        "value": 85,
-                        "EV": 0
-                    }
-                ],
-                "statsSource": "PokeAPI"
-            },
-            {
-                "name": "Rhydon",
-                "level": 50,
-                "types": [
-                    "Ground",
-                    "Rock"
-                ],
-                "moves": [
-                    {
-                        "name": "Stomp",
-                        "type": "Normal",
-                        "power": 65,
-                        "accuracy": 100,
-                        "damageType": "Physical"
-                    },
-                    {
-                        "name": "Tail Whip",
-                        "type": "Normal",
-                        "power": 0,
-                        "accuracy": 100,
-                        "damageType": "None"
-                    },
-                    {
-                        "name": "Fissure",
-                        "type": "Ground",
-                        "power": 0,
-                        "accuracy": 30,
-                        "damageType": "None"
-                    },
-                    {
-                        "name": "Horn Drill",
-                        "type": "Normal",
-                        "power": 0,
-                        "accuracy": 30,
-                        "damageType": "None"
-                    }
-                ],
-                "stats": [
-                    {
-                        "name": "HP",
-                        "value": 105,
-                        "EV": 0
-                    },
-                    {
-                        "name": "Attack",
-                        "value": 130,
-                        "EV": 0
-                    },
-                    {
-                        "name": "Defense",
-                        "value": 120,
-                        "EV": 0
-                    },
-                    {
-                        "name": "Special Attack",
-                        "value": 45,
-                        "EV": 0
-                    },
-                    {
-                        "name": "Special Defense",
-                        "value": 45,
-                        "EV": 0
-                    },
-                    {
-                        "name": "Speed",
-                        "value": 40,
-                        "EV": 0
-                    }
-                ],
-                "statsSource": "PokeAPI"
-            }
-        ],
         "order": 85
     },
     {
