@@ -375,6 +375,9 @@
     .boss-move { display: grid; align-content: start; gap: 5px; min-width: 0; }
     .boss-move-name-line { display: flex; align-items: center; gap: 6px; min-width: 0; }
     .boss-move-name { font-weight: 600; }
+    .boss-move-priority { flex: 0 0 auto; font-size: 0.95rem; font-weight: 700; line-height: 1; }
+    .boss-move-priority-up { color: #3fb950; }
+    .boss-move-priority-down { color: #f85149; }
     .boss-move-info {
       position: relative;
       display: inline-flex;
@@ -1257,7 +1260,7 @@
           })
           .then(moves => {
             if (!Array.isArray(moves)) throw new Error('Move data must be an array.');
-            const descriptionsByName = new Map();
+            const moveDataByName = new Map();
             moves.forEach(move => {
               const descriptions = new Map();
               (Array.isArray(move.effect_entries) ? move.effect_entries : []).forEach(entry => {
@@ -1266,9 +1269,12 @@
                   descriptions.set(language.toLowerCase(), entry.short_effect);
                 }
               });
-              descriptionsByName.set(normalizeMoveName(move.name), descriptions);
+              moveDataByName.set(normalizeMoveName(move.name), {
+                descriptions,
+                priority: Number.isFinite(move.priority) ? move.priority : null
+              });
             });
-            return descriptionsByName;
+            return moveDataByName;
           })
           .catch(error => {
             console.error('Unable to load move descriptions from resources/moves.json.', error);
@@ -1290,8 +1296,9 @@
       const loadDescription = () => {
         if (requested) return;
         requested = true;
-        loadMoveDescriptions().then(descriptionsByName => {
-          const descriptions = descriptionsByName.get(normalizeMoveName(moveName));
+        loadMoveDescriptions().then(moveDataByName => {
+          const moveData = moveDataByName.get(normalizeMoveName(moveName));
+          const descriptions = moveData && moveData.descriptions;
           const description = descriptions && getPreferredMoveLanguages()
             .map(language => descriptions.get(language))
             .find(Boolean);
@@ -1514,6 +1521,7 @@
 
       const moves = document.createElement('div');
       moves.className = 'boss-pokemon-moves';
+      const moveNameLines = [];
       (Array.isArray(pokemon.moves) ? pokemon.moves : []).forEach(move => {
         const moveCard = document.createElement('div');
         moveCard.className = 'boss-move';
@@ -1523,6 +1531,7 @@
         const moveNameLine = document.createElement('div');
         moveNameLine.className = 'boss-move-name-line';
         moveNameLine.append(moveName, createMoveInfoButton(move.name));
+        moveNameLines.push({ line: moveNameLine, name: move.name });
         const moveMeta = document.createElement('div');
         moveMeta.className = 'boss-move-meta';
 
@@ -1543,6 +1552,27 @@
         moveCard.append(moveNameLine, moveMeta);
         moves.appendChild(moveCard);
       });
+      if (moveNameLines.length) {
+        loadMoveDescriptions().then(moveDataByName => {
+          moveNameLines.forEach(({ line, name }) => {
+            const moveData = moveDataByName.get(normalizeMoveName(name));
+            const priority = moveData && moveData.priority;
+            if (!Number.isFinite(priority) || priority === 0) return;
+
+            const priorityIcon = document.createElement('span');
+            priorityIcon.className = priority > 0
+              ? 'boss-move-priority boss-move-priority-up'
+              : 'boss-move-priority boss-move-priority-down';
+            priorityIcon.textContent = priority > 0 ? '↑' : '↓';
+            priorityIcon.setAttribute('role', 'img');
+            priorityIcon.setAttribute('aria-label', `${priority > 0 ? 'Higher' : 'Lower'} priority`);
+            priorityIcon.title = `Priority ${priority > 0 ? '+' : ''}${priority}`;
+            line.insertBefore(priorityIcon, line.firstChild);
+          });
+        }).catch(() => {
+          // The loader already reports the shared move-data request failure.
+        });
+      }
       if (!moves.children.length) {
         const noMoves = document.createElement('span');
         noMoves.className = 'boss-move-detail';
