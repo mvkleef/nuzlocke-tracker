@@ -67,7 +67,9 @@
       box-shadow: 0 4px 12px rgba(0, 0, 0, 0.45);
     }
     .pokemon-suggestion {
-      display: block;
+      display: flex;
+      align-items: center;
+      gap: 8px;
       width: 100%;
       padding: 8px 10px;
       border: 0;
@@ -75,6 +77,7 @@
       background: transparent;
       text-align: left;
     }
+    .pokemon-suggestion-sprite { width: 32px; height: 32px; object-fit: contain; flex: 0 0 auto; }
     .pokemon-suggestion:hover, .pokemon-suggestion.is-active { background: #30363d; }
     .game-card {
       display: grid;
@@ -1443,7 +1446,14 @@
           option.id = `${suggestions.id}-option-${index}`;
           option.setAttribute('role', 'option');
           option.setAttribute('aria-selected', 'false');
-          option.textContent = formatPokemonName(pokemon.name);
+          const sprite = document.createElement('img');
+          sprite.className = 'pokemon-suggestion-sprite';
+          sprite.src = `../resources/sprites/mons/Base/${encodeURIComponent(pokemon.sprite)}`;
+          sprite.alt = '';
+          sprite.loading = 'lazy';
+          const label = document.createElement('span');
+          label.textContent = formatPokemonName(pokemon.name);
+          option.append(sprite, label);
           option.addEventListener('mousedown', event => event.preventDefault());
           option.addEventListener('click', () => selectPokemon(pokemon.name));
           suggestions.appendChild(option);
