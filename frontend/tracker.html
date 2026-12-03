@@ -206,10 +206,18 @@
       font-weight: 700;
       text-transform: uppercase;
     }
-    .boss-pokemon-heading { display: grid; gap: 5px; padding-bottom: 8px; border-bottom: 1px solid #777; }
+    .boss-pokemon-heading { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: start; gap: 8px 12px; padding-bottom: 8px; border-bottom: 1px solid #777; }
+    .boss-pokemon-heading-main { display: grid; gap: 5px; min-width: 0; }
     .boss-pokemon-name-line { display: flex; align-items: baseline; gap: 9px; }
     .boss-pokemon-level { color: var(--muted); font-size: 0.75rem; }
     .boss-pokemon-name { font-size: 1.15rem; }
+    .boss-pokemon-gender { font-size: 0.95rem; font-weight: 700; line-height: 1; }
+    .boss-pokemon-gender-male { color: #58a6ff; }
+    .boss-pokemon-gender-female { color: #ff79c6; }
+    .boss-pokemon-heading-info { display: grid; justify-items: end; gap: 3px; min-width: 0; text-align: right; }
+    .boss-pokemon-heading-info-field { display: flex; gap: 4px; max-width: 160px; font-size: 0.68rem; overflow-wrap: anywhere; }
+    .boss-pokemon-heading-info-field > span { color: var(--muted); }
+    .boss-pokemon-heading-info-field > strong { font-weight: 600; }
     .boss-pokemon-moves { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
     .boss-move { display: grid; align-content: start; gap: 5px; min-width: 0; }
     .boss-move-name-line { display: flex; align-items: center; gap: 6px; min-width: 0; }
@@ -842,6 +850,8 @@
       main.className = 'boss-pokemon-main';
       const heading = document.createElement('div');
       heading.className = 'boss-pokemon-heading';
+      const headingMain = document.createElement('div');
+      headingMain.className = 'boss-pokemon-heading-main';
       const typeList = document.createElement('div');
       typeList.className = 'boss-pokemon-types';
       (Array.isArray(pokemon.types) ? pokemon.types : []).forEach(type => {
@@ -863,7 +873,43 @@
       name.className = 'boss-pokemon-name';
       name.textContent = pokemon.name;
       nameLine.appendChild(name);
-      heading.append(typeList, nameLine);
+      const genderValue = pokemon.gender && typeof pokemon.gender === 'object' ? pokemon.gender.name : pokemon.gender;
+      const gender = String(genderValue || '').trim().toLowerCase();
+      const genderIcon = gender === 'm' || gender === 'male' || gender === '♂'
+        ? { symbol: '♂', label: 'Male', className: 'boss-pokemon-gender-male' }
+        : gender === 'f' || gender === 'female' || gender === '♀'
+          ? { symbol: '♀', label: 'Female', className: 'boss-pokemon-gender-female' }
+          : null;
+      if (genderIcon) {
+        const icon = document.createElement('span');
+        icon.className = `boss-pokemon-gender ${genderIcon.className}`;
+        icon.textContent = genderIcon.symbol;
+        icon.title = genderIcon.label;
+        icon.setAttribute('role', 'img');
+        icon.setAttribute('aria-label', genderIcon.label);
+        nameLine.appendChild(icon);
+      }
+      headingMain.append(typeList, nameLine);
+      heading.appendChild(headingMain);
+
+      const headingInfo = document.createElement('div');
+      headingInfo.className = 'boss-pokemon-heading-info';
+      [['Item', pokemon.item], ['Ability', pokemon.ability], ['Nature', pokemon.nature]].forEach(([label, value]) => {
+        if (value === null || value === undefined) return;
+        const formattedValue = typeof value === 'object' ? value.name || JSON.stringify(value) : value;
+        const text = String(formattedValue).trim();
+        if (!text) return;
+
+        const field = document.createElement('div');
+        field.className = 'boss-pokemon-heading-info-field';
+        const fieldLabel = document.createElement('span');
+        fieldLabel.textContent = `${label}:`;
+        const fieldValue = document.createElement('strong');
+        fieldValue.textContent = text;
+        field.append(fieldLabel, fieldValue);
+        headingInfo.appendChild(field);
+      });
+      if (headingInfo.children.length) heading.appendChild(headingInfo);
 
       const moves = document.createElement('div');
       moves.className = 'boss-pokemon-moves';
@@ -960,10 +1006,6 @@
       card.append(main, side);
 
       const metadata = [
-        ['Item', pokemon.item],
-        ['Ability', pokemon.ability],
-        ['Nature', pokemon.nature],
-        ['Gender', pokemon.gender],
         ['EVs', pokemon.EVs]
       ].filter(([, value]) => value !== null && value !== undefined && value !== '' && (!Array.isArray(value) || value.length > 0));
       if (metadata.length) {
