@@ -424,6 +424,45 @@
     .boss-move-info:hover::after, .boss-move-info:focus-visible::after { visibility: visible; opacity: 1; }
     .boss-move-detail { color: var(--muted); font-size: 0.7rem; }
     .boss-move-power { color: #fff; }
+    .boss-pokemon-threat {
+      position: relative;
+      align-self: baseline;
+      padding: 0;
+      color: #f85149;
+      background: transparent;
+      border: 0;
+      font-size: 1.25rem;
+      font-weight: 800;
+      line-height: 1;
+      cursor: help;
+    }
+    .boss-pokemon-threat[hidden] { display: none; }
+    .boss-pokemon-threat-tooltip {
+      position: absolute;
+      top: calc(100% + 6px);
+      left: 0;
+      z-index: 36;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      width: max-content;
+      max-width: min(360px, calc(100vw - 32px));
+      padding: 8px;
+      color: var(--text);
+      background: #0d1117;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.45);
+      visibility: hidden;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 120ms ease;
+    }
+    .boss-pokemon-threat:hover, .boss-pokemon-threat:focus-visible { z-index: 37; }
+    .boss-pokemon-threat:hover .boss-pokemon-threat-tooltip,
+    .boss-pokemon-threat:focus-visible .boss-pokemon-threat-tooltip { visibility: visible; opacity: 1; }
+    .boss-pokemon-threat-member { display: grid; justify-items: center; gap: 2px; width: 52px; font-size: 0.6rem; text-align: center; }
+    .boss-pokemon-threat-sprite { width: 48px; height: 48px; object-fit: contain; image-rendering: pixelated; }
     .boss-pokemon-side { position: relative; min-width: 0; padding-top: 94px; }
     .boss-pokemon-sprite { position: absolute; top: -10px; right: 0; width: 108px; height: 108px; object-fit: contain; image-rendering: pixelated; }
     .boss-pokemon-stats { display: grid; gap: 5px; }
@@ -646,7 +685,7 @@
     };
     const SAVES_STORAGE_KEY = 'nuzlocke_saves';
     const STARTER_TYPES = ['Fire', 'Water', 'Grass'];
-    const spriteRequests = new Map();
+    const pokemonRequests = new Map();
     const bossSpriteManifestPromises = new Map();
     let bossSpriteGameIndexPromise = null;
     let moveDescriptionsPromise = null;
@@ -1119,7 +1158,7 @@
       a.click();
     }
 
-    function getSpriteUrl(species) {
+    function normalizePokemonName(species) {
       const pokemonName = species.trim().toLowerCase()
         .normalize('NFD')
         .replace(/[\u0300-\u036f]/g, '')
@@ -1128,22 +1167,31 @@
         .replace(/[.'’]/g, '')
         .replace(/[^a-z0-9-]+/g, '-')
         .replace(/^-+|-+$/g, '');
+      return pokemonName;
+    }
 
-      if (!spriteRequests.has(pokemonName)) {
-        spriteRequests.set(pokemonName, fetch(`https://pokeapi.co/api/v2/pokemon/${encodeURIComponent(pokemonName)}`)
+    function getPokemonData(species) {
+      const pokemonName = normalizePokemonName(species);
+      if (!pokemonRequests.has(pokemonName)) {
+        pokemonRequests.set(pokemonName, fetch(`https://pokeapi.co/api/v2/pokemon/${encodeURIComponent(pokemonName)}`)
           .then(response => {
             if (!response.ok) throw new Error(`PokeAPI request failed: ${response.status}`);
             return response.json();
           })
-          .then(pokemon => pokemon.sprites.front_default)
           .catch(error => {
-            spriteRequests.delete(pokemonName);
-            console.error(`Unable to load ${species} sprite from PokeAPI.`, error);
+            pokemonRequests.delete(pokemonName);
+            console.error(`Unable to load ${species} data from PokeAPI.`, error);
             return null;
           }));
       }
 
-      return spriteRequests.get(pokemonName);
+      return pokemonRequests.get(pokemonName);
+    }
+
+    function getSpriteUrl(species) {
+      return getPokemonData(species).then(pokemon => {
+        return pokemon && pokemon.sprites && pokemon.sprites.front_default;
+      });
     }
 
     function getBossSpriteGameIndex() {
@@ -1448,7 +1496,68 @@
         });
     }
 
-    function createBossPokemonCard(pokemon) {
+    function getThreatenedActiveParty(pokemon, activeParty) {
+      const damagingMoveTypes = new Set((Array.isArray(pokemon.moves) ? pokemon.moves : [])
+        .filter(move => Number.isFinite(Number(move.power)) && Number(move.power) > 0)
+        .map(move => getTypeName(move.type).toLowerCase())
+        .filter(type => Object.prototype.hasOwnProperty.call(TYPE_EFFECTIVENESS, type)));
+      if (!damagingMoveTypes.size) return [];
+
+      return activeParty.filter(activePokemon => {
+        const weaknesses = getPokemonWeaknesses(activePokemon.types);
+        return weaknesses && weaknesses.some(type => damagingMoveTypes.has(type));
+      });
+    }
+
+    function createBossPokemonThreatIndicator(pokemon, getActivePartyTypes) {
+      const indicator = document.createElement('button');
+      indicator.type = 'button';
+      indicator.className = 'boss-pokemon-threat';
+      indicator.textContent = '!';
+      indicator.hidden = true;
+
+      const tooltip = document.createElement('span');
+      tooltip.className = 'boss-pokemon-threat-tooltip';
+      tooltip.id = `boss-threat-${createId()}`;
+      tooltip.setAttribute('role', 'tooltip');
+      indicator.setAttribute('aria-describedby', tooltip.id);
+      indicator.appendChild(tooltip);
+
+      getActivePartyTypes().then(activeParty => {
+        const threatenedParty = getThreatenedActiveParty(pokemon, activeParty);
+        if (!threatenedParty.length) return;
+
+        threatenedParty.forEach(({ encounter }) => {
+          const member = document.createElement('span');
+          member.className = 'boss-pokemon-threat-member';
+          const displayName = encounter.nickname
+            ? `${encounter.nickname} (${encounter.species})`
+            : encounter.species;
+          const sprite = document.createElement('img');
+          sprite.className = 'boss-pokemon-threat-sprite';
+          sprite.alt = `${displayName} sprite`;
+          sprite.title = displayName;
+          getSpriteUrl(encounter.species).then(spriteUrl => {
+            if (spriteUrl) sprite.src = spriteUrl;
+            else sprite.hidden = true;
+          });
+          const label = document.createElement('span');
+          label.textContent = displayName;
+          member.append(sprite, label);
+          tooltip.appendChild(member);
+        });
+
+        indicator.setAttribute('aria-label', `Moves are super effective against: ${threatenedParty
+          .map(({ encounter }) => encounter.nickname
+            ? `${encounter.nickname} (${encounter.species})`
+            : encounter.species)
+          .join(', ')}`);
+        indicator.hidden = false;
+      });
+      return indicator;
+    }
+
+    function createBossPokemonCard(pokemon, getActivePartyTypes) {
       const card = document.createElement('article');
       card.className = 'boss-pokemon-card';
       const firstType = Array.isArray(pokemon.types) ? pokemon.types[0] : null;
@@ -1480,6 +1589,7 @@
       name.className = 'boss-pokemon-name';
       name.textContent = pokemon.name;
       nameLine.appendChild(name);
+      nameLine.appendChild(createBossPokemonThreatIndicator(pokemon, getActivePartyTypes));
       const genderValue = pokemon.gender && typeof pokemon.gender === 'object' ? pokemon.gender.name : pokemon.gender;
       const gender = String(genderValue || '').trim().toLowerCase();
       const genderIcon = gender === 'm' || gender === 'male' || gender === '♂'
@@ -1846,6 +1956,20 @@
       const encounterList = document.getElementById('encounterList');
       const defeatedFightList = document.getElementById('defeatedFightList');
       const game = findGameById(state.gameId);
+      const activeParty = state.encounters.filter(mon => mon.status === 'Team');
+      let activePartyTypesPromise = null;
+      const getActivePartyTypes = () => {
+        if (!activePartyTypesPromise) {
+          activePartyTypesPromise = Promise.all(activeParty.map(async encounter => {
+            const pokemon = await getPokemonData(encounter.species);
+            const types = pokemon && Array.isArray(pokemon.types)
+              ? pokemon.types.map(pokemonType => getTypeName(pokemonType && pokemonType.type)).filter(Boolean)
+              : [];
+            return { encounter, types };
+          }));
+        }
+        return activePartyTypesPromise;
+      };
       document.querySelectorAll('.starter-selection input').forEach(input => {
         input.checked = input.value === state.starter;
       });
@@ -2188,7 +2312,7 @@
         team.id = teamId;
         team.hidden = !expanded;
         if (Array.isArray(fight.team) && fight.team.length) {
-          fight.team.forEach(pokemon => team.appendChild(createBossPokemonCard(pokemon)));
+          fight.team.forEach(pokemon => team.appendChild(createBossPokemonCard(pokemon, getActivePartyTypes)));
         } else {
           const noTeam = document.createElement('p');
           noTeam.className = 'empty-saves';
