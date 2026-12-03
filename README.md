@@ -1,6 +1,10 @@
 # nuzlocke-tracker
 Just another nuzlocke tracker app
 
-## Downloading move data
+## Downloading PokeAPI data
 
-Run `node fetch-moves.js` from the repository root to fetch full move details from PokeAPI and write them to `moves.json` in the current working directory. The script requires Node.js 18 or later and an internet connection. It replaces an existing `moves.json` after all move data has downloaded successfully and only runs when started manually.
+Run `node resources/scripts/fetch-moves.js` from the repository root to fetch full move details from PokeAPI and write them to `moves.json` in the current working directory.
+
+Run `node resources/scripts/fetch-pokemon.js` from the repository root to fetch the names of every Pokemon resource returned by PokeAPI, including alternate forms, and write them to `resources/pokemon.json`.
+
+Both scripts require Node.js 18 or later and an internet connection. They only run when started manually and replace existing output files after all data has downloaded successfully.
