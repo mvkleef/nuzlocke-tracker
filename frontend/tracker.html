@@ -423,6 +423,7 @@
     .boss-move-info:hover, .boss-move-info:focus-visible { z-index: 31; }
     .boss-move-info:hover::after, .boss-move-info:focus-visible::after { visibility: visible; opacity: 1; }
     .boss-move-detail { color: var(--muted); font-size: 0.7rem; }
+    .boss-move-power { color: #fff; }
     .boss-pokemon-side { position: relative; min-width: 0; padding-top: 94px; }
     .boss-pokemon-sprite { position: absolute; top: -10px; right: 0; width: 108px; height: 108px; object-fit: contain; image-rendering: pixelated; }
     .boss-pokemon-stats { display: grid; gap: 5px; }
@@ -1540,13 +1541,27 @@
           if (moveTypeIcon) moveMeta.appendChild(moveTypeIcon);
         }
         const moveDetails = [];
-        if (move.power !== null && move.power !== undefined) moveDetails.push(`Power ${move.power}`);
-        if (move.accuracy !== null && move.accuracy !== undefined) moveDetails.push(`Accuracy ${move.accuracy}%`);
-        if (move.damageType) moveDetails.push(move.damageType);
+        if (move.power !== null && move.power !== undefined) {
+          moveDetails.push({ text: `Power ${move.power}`, highlight: Number(move.power) > 0 });
+        }
+        if (move.accuracy !== null && move.accuracy !== undefined) {
+          moveDetails.push({ text: `Accuracy ${move.accuracy}%`, highlight: false });
+        }
+        if (move.damageType) moveDetails.push({ text: move.damageType, highlight: false });
         if (moveDetails.length) {
           const details = document.createElement('span');
           details.className = 'boss-move-detail';
-          details.textContent = moveDetails.join(' · ');
+          moveDetails.forEach(({ text, highlight }, index) => {
+            if (index > 0) details.appendChild(document.createTextNode(' · '));
+            if (highlight) {
+              const power = document.createElement('span');
+              power.className = 'boss-move-power';
+              power.textContent = text;
+              details.appendChild(power);
+            } else {
+              details.appendChild(document.createTextNode(text));
+            }
+          });
           moveMeta.appendChild(details);
         }
         moveCard.append(moveNameLine, moveMeta);
