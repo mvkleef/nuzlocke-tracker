@@ -212,7 +212,52 @@
     .boss-pokemon-name { font-size: 1.15rem; }
     .boss-pokemon-moves { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
     .boss-move { display: grid; align-content: start; gap: 5px; min-width: 0; }
+    .boss-move-name-line { display: flex; align-items: center; gap: 6px; min-width: 0; }
     .boss-move-name { font-weight: 600; }
+    .boss-move-info {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex: 0 0 16px;
+      width: 16px;
+      height: 16px;
+      min-width: 16px;
+      padding: 0;
+      color: var(--muted);
+      background: transparent;
+      border: 1px solid currentColor;
+      border-radius: 50%;
+      font-size: 0.65rem;
+      line-height: 1;
+      cursor: help;
+    }
+    .boss-move-info::after {
+      content: attr(data-tooltip);
+      position: absolute;
+      top: calc(100% + 6px);
+      left: 0;
+      z-index: 30;
+      width: max-content;
+      max-width: min(280px, calc(100vw - 32px));
+      padding: 8px 10px;
+      color: var(--text);
+      background: #0d1117;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.45);
+      font-size: 0.75rem;
+      font-weight: 400;
+      line-height: 1.4;
+      white-space: normal;
+      overflow-wrap: anywhere;
+      visibility: hidden;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 120ms ease;
+    }
+    .boss-move-info:hover, .boss-move-info:focus-visible { z-index: 31; }
+    .boss-move-info:hover::after, .boss-move-info:focus-visible::after { visibility: visible; opacity: 1; }
     .boss-move-detail { color: var(--muted); font-size: 0.7rem; }
     .boss-pokemon-side { position: relative; min-width: 0; padding-top: 94px; }
     .boss-pokemon-sprite { position: absolute; top: -10px; right: 0; width: 108px; height: 108px; object-fit: contain; image-rendering: pixelated; }
@@ -352,6 +397,7 @@
     };
     const SAVES_STORAGE_KEY = 'nuzlocke_saves';
     const spriteRequests = new Map();
+    let moveDescriptionsPromise = null;
     let state = null;
 
     function createId() {
@@ -692,6 +738,102 @@
       return spriteRequests.get(pokemonName);
     }
 
+    function normalizeMoveName(name) {
+      return String(name || '')
+        .normalize('NFD')
+        .replace(/[\u0300-\u036f]/g, '')
+        .toLowerCase()
+        .replace(/(\d),(?=\d)/g, '$1')
+        .replace(/[^a-z0-9]+/g, '-')
+        .replace(/^-+|-+$/g, '');
+    }
+
+    function getPreferredMoveLanguages() {
+      const browserLanguages = navigator.languages && navigator.languages.length
+        ? navigator.languages
+        : [navigator.language || 'en'];
+      const preferredLanguages = [];
+      const latinAmericanSpanishRegions = ['419', 'ar', 'bo', 'cl', 'co', 'cr', 'cu', 'do', 'ec', 'gt', 'hn', 'mx', 'ni', 'pa', 'pe', 'pr', 'py', 'sv', 'uy', 've'];
+
+      browserLanguages.forEach(locale => {
+        const languageTag = String(locale).replace(/_/g, '-').toLowerCase();
+        const [language, region] = languageTag.split('-');
+        if (language === 'zh') {
+          preferredLanguages.push(/-(hant|tw|hk|mo)(-|$)/.test(languageTag) ? 'zh-hant' : 'zh-hans');
+        } else if (language === 'es') {
+          preferredLanguages.push(latinAmericanSpanishRegions.includes(region) ? 'es-419' : 'es');
+          preferredLanguages.push('es');
+        } else {
+          preferredLanguages.push(languageTag);
+          if (languageTag.includes('-')) preferredLanguages.push(language);
+        }
+      });
+
+      preferredLanguages.push('en');
+      return [...new Set(preferredLanguages)];
+    }
+
+    function loadMoveDescriptions() {
+      if (!moveDescriptionsPromise) {
+        moveDescriptionsPromise = fetch('../resources/moves.json')
+          .then(response => {
+            if (!response.ok) throw new Error(`Move data request failed: ${response.status}`);
+            return response.json();
+          })
+          .then(moves => {
+            if (!Array.isArray(moves)) throw new Error('Move data must be an array.');
+            const descriptionsByName = new Map();
+            moves.forEach(move => {
+              const descriptions = new Map();
+              (Array.isArray(move.effect_entries) ? move.effect_entries : []).forEach(entry => {
+                const language = entry.language && entry.language.name;
+                if (language && typeof entry.short_effect === 'string' && entry.short_effect.trim()) {
+                  descriptions.set(language.toLowerCase(), entry.short_effect);
+                }
+              });
+              descriptionsByName.set(normalizeMoveName(move.name), descriptions);
+            });
+            return descriptionsByName;
+          })
+          .catch(error => {
+            console.error('Unable to load move descriptions from resources/moves.json.', error);
+            throw error;
+          });
+      }
+      return moveDescriptionsPromise;
+    }
+
+    function createMoveInfoButton(moveName) {
+      const info = document.createElement('button');
+      info.type = 'button';
+      info.className = 'boss-move-info';
+      info.textContent = 'i';
+      info.dataset.tooltip = 'Loading move description…';
+      info.setAttribute('aria-label', `Load description for ${moveName}`);
+
+      let requested = false;
+      const loadDescription = () => {
+        if (requested) return;
+        requested = true;
+        loadMoveDescriptions().then(descriptionsByName => {
+          const descriptions = descriptionsByName.get(normalizeMoveName(moveName));
+          const description = descriptions && getPreferredMoveLanguages()
+            .map(language => descriptions.get(language))
+            .find(Boolean);
+          info.dataset.tooltip = description || 'No description is available for this move.';
+          info.setAttribute('aria-label', description
+            ? `Description for ${moveName}: ${description}`
+            : `No description is available for ${moveName}`);
+        }).catch(() => {
+          info.dataset.tooltip = 'Move descriptions could not be loaded. Check resources/moves.json.';
+          info.setAttribute('aria-label', `Move description unavailable for ${moveName}`);
+        });
+      };
+      info.addEventListener('mouseenter', loadDescription);
+      info.addEventListener('focus', loadDescription);
+      return info;
+    }
+
     function createBossPokemonCard(pokemon) {
       const card = document.createElement('article');
       card.className = 'boss-pokemon-card';
@@ -731,6 +873,9 @@
         const moveName = document.createElement('span');
         moveName.className = 'boss-move-name';
         moveName.textContent = move.name;
+        const moveNameLine = document.createElement('div');
+        moveNameLine.className = 'boss-move-name-line';
+        moveNameLine.append(moveName, createMoveInfoButton(move.name));
         const moveMeta = document.createElement('div');
         moveMeta.className = 'boss-move-meta';
 
@@ -750,7 +895,7 @@
           details.textContent = moveDetails.join(' · ');
           moveMeta.appendChild(details);
         }
-        moveCard.append(moveName, moveMeta);
+        moveCard.append(moveNameLine, moveMeta);
         moves.appendChild(moveCard);
       });
       if (!moves.children.length) {
