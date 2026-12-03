@@ -60,7 +60,7 @@
       text-align: left;
     }
     .game-card[aria-pressed="true"] { border: 2px solid var(--accent); padding: 7px; }
-    .game-card img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 4px; }
+    .game-card img { width: 100%; aspect-ratio: 16 / 9; object-fit: contain; border-radius: 4px; }
     .save-list { display: grid; gap: 10px; }
     .save-entry {
       display: flex;
@@ -464,7 +464,8 @@
     let GAMES = [];
     const LEGACY_GAME_IDS = {
       'Gen III/Fire Red.json': ['Pokemon FireRed.csv'],
-      'Gen III/Leaf Green.json': ['Pokemon LeafGreen.csv']
+      'Gen III/Leaf Green.json': ['Pokemon LeafGreen.csv'],
+      'Gen VIII/Brilliant Diamond.json': ['Gen VIII/Briliant Diamond.csv']
     };
     const SAVES_STORAGE_KEY = 'nuzlocke_saves';
     const spriteRequests = new Map();
@@ -561,19 +562,12 @@
         card.addEventListener('click', () => selectGame(game));
 
         const image = document.createElement('img');
-        const imageExtensions = ['svg', 'png', 'jpg'];
-        let imageExtensionIndex = 0;
-        const setNextGameImage = () => {
-          if (imageExtensionIndex >= imageExtensions.length) {
-            image.hidden = true;
-            return;
-          }
-          const imageFileName = game.fileName.replace(/\.json$/i, `.${imageExtensions[imageExtensionIndex++]}`);
-          image.src = `../data/${encodeURIComponent(game.generation)}/${encodeURIComponent(imageFileName)}`;
-        };
-        image.addEventListener('error', setNextGameImage);
-        image.alt = `${game.name} placeholder artwork`;
-        setNextGameImage();
+        image.addEventListener('error', () => {
+          image.hidden = true;
+        });
+        image.alt = `${game.name} logo`;
+        const imageFileName = game.fileName.replace(/\.json$/i, '.webp');
+        image.src = `../data/${encodeURIComponent(game.generation)}/${encodeURIComponent(imageFileName)}`;
         const name = document.createElement('span');
         name.textContent = game.name;
         card.append(image, name);
