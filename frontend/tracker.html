@@ -72,6 +72,7 @@
       border: 1px solid var(--border);
       border-radius: 6px;
     }
+    .save-game-logo { width: 104px; height: 58px; flex: 0 0 104px; object-fit: contain; border-radius: 4px; }
     .save-entry small { display: block; color: var(--muted); margin-top: 4px; }
     .save-actions { display: flex; gap: 8px; }
     .save-actions button { white-space: nowrap; }
@@ -669,6 +670,20 @@
       saves.forEach(savedGame => {
         const entry = document.createElement('div');
         entry.className = 'save-entry';
+        const savedGameData = findGameById(savedGame.gameId)
+          || GAMES.find(item => item.name === savedGame.gameName);
+        if (savedGameData) {
+          const image = document.createElement('img');
+          image.className = 'save-game-logo';
+          image.alt = `${savedGameData.name} logo`;
+          image.addEventListener('error', () => {
+            image.hidden = true;
+          });
+          const imageFileName = savedGameData.fileName.replace(/\.json$/i, '.webp');
+          image.src = `../data/${encodeURIComponent(savedGameData.generation)}/${encodeURIComponent(imageFileName)}`;
+          entry.appendChild(image);
+        }
+
         const details = document.createElement('div');
         const name = document.createElement('strong');
         name.textContent = savedGame.name;
