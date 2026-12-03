@@ -271,6 +271,7 @@
     }
     .fight-entry { display: grid; gap: 8px; }
     .fight-expand-button { flex: 0 0 34px; padding: 6px; background: #30363d; }
+    .fight-boss-sprite { width: 96px; height: 96px; flex: 0 0 96px; object-fit: contain; image-rendering: pixelated; }
     .fight-info { display: grid; gap: 4px; min-width: 0; flex: 1; }
     .fight-location { color: var(--muted); }
     .fight-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-left: auto; }
@@ -625,6 +626,8 @@
     const SAVES_STORAGE_KEY = 'nuzlocke_saves';
     const STARTER_TYPES = ['Fire', 'Water', 'Grass'];
     const spriteRequests = new Map();
+    const bossSpriteManifestPromises = new Map();
+    let bossSpriteGameIndexPromise = null;
     let moveDescriptionsPromise = null;
     let natureEffectsPromise = null;
     let state = null;
@@ -1120,6 +1123,77 @@
       }
 
       return spriteRequests.get(pokemonName);
+    }
+
+    function getBossSpriteGameIndex() {
+      if (!bossSpriteGameIndexPromise) {
+        bossSpriteGameIndexPromise = fetch('../resources/sprites/bosses/index.json')
+          .then(response => {
+            if (!response.ok) throw new Error(`Boss sprite index request failed: ${response.status}`);
+            return response.json();
+          })
+          .then(gameNames => {
+            if (!Array.isArray(gameNames) || !gameNames.every(gameName => typeof gameName === 'string')) {
+              throw new Error('Boss sprite index must be an array of game names.');
+            }
+            return gameNames;
+          })
+          .catch(error => {
+            console.error('Unable to load the boss sprite game index.', error);
+            return [];
+          });
+      }
+
+      return bossSpriteGameIndexPromise;
+    }
+
+    function getBossSpriteManifest(gameName) {
+      if (!bossSpriteManifestPromises.has(gameName)) {
+        const request = getBossSpriteGameIndex()
+          .then(gameNames => {
+            if (!gameNames.includes(gameName)) return null;
+            return fetch(`../resources/sprites/bosses/${encodeURIComponent(gameName)}/bosses.json`)
+              .then(response => {
+                if (!response.ok) throw new Error(`Boss sprite manifest request failed: ${response.status}`);
+                return response.json();
+              });
+          })
+          .then(manifest => {
+            if (manifest === null) return null;
+            if (!manifest || typeof manifest !== 'object' || Array.isArray(manifest)) {
+              throw new Error(`Boss sprite manifest for ${gameName} must be an object.`);
+            }
+            return manifest;
+          })
+          .catch(error => {
+            console.error(`Unable to load boss sprite manifest for ${gameName}.`, error);
+            return null;
+          });
+        bossSpriteManifestPromises.set(gameName, request);
+      }
+
+      return bossSpriteManifestPromises.get(gameName);
+    }
+
+    function getBossSpriteFile(game, fight) {
+      return getBossSpriteManifest(game.name).then(manifest => {
+        if (!manifest) return null;
+
+        const files = manifest[fight.name];
+        if (typeof files === 'string') return files;
+        if (!Array.isArray(files) || !files.length) return null;
+
+        const matchingFights = game.definitions.filter(definition => {
+          return definition.type === 'fight' && definition.name === fight.name;
+        });
+        const fightIndex = matchingFights.findIndex(definition => definition.order === fight.order);
+        const spriteFile = files[Math.max(fightIndex, 0) % files.length];
+        if (typeof spriteFile !== 'string') {
+          console.error(`Invalid sprite filename for ${fight.name} in ${game.name}'s boss sprite manifest.`);
+          return null;
+        }
+        return spriteFile;
+      });
     }
 
     function normalizeMoveName(name) {
@@ -1973,6 +2047,21 @@
         expandButton.setAttribute('aria-label', `${expanded ? 'Collapse' : 'Expand'} ${fight.name} team`);
         expandButton.addEventListener('click', () => toggleFightExpanded(fight.order));
 
+        const bossSprite = document.createElement('img');
+        bossSprite.className = 'fight-boss-sprite';
+        bossSprite.alt = `${fight.name} sprite`;
+        bossSprite.hidden = true;
+        getBossSpriteFile(game, fight).then(spriteFile => {
+          if (!spriteFile) return;
+
+          bossSprite.addEventListener('error', () => {
+            bossSprite.hidden = true;
+            console.error(`Unable to load ${fight.name} sprite for ${game.name}: ${spriteFile}`);
+          }, { once: true });
+          bossSprite.src = `../resources/sprites/bosses/${encodeURIComponent(game.name)}/${encodeURIComponent(spriteFile)}`;
+          bossSprite.hidden = false;
+        });
+
         const info = document.createElement('div');
         info.className = 'fight-info';
         const name = document.createElement('strong');
@@ -2025,7 +2114,7 @@
         defeatButton.setAttribute('aria-label', `Mark ${fight.name} as ${defeated ? 'undefeated' : 'defeated'}`);
         defeatButton.addEventListener('click', () => toggleFightDefeated(fight.order));
         actions.appendChild(defeatButton);
-        row.append(expandButton, info, actions);
+        row.append(expandButton, bossSprite, info, actions);
 
         const team = document.createElement('div');
         team.className = 'fight-team';
