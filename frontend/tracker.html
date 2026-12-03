@@ -41,6 +41,9 @@
     .save-setup { display: grid; gap: 20px; margin: 20px 0 28px; }
     .new-save-form { display: grid; gap: 12px; margin: 0; }
     .new-save-form label { display: grid; gap: 6px; }
+    .soullink-toggle { display: flex; align-items: center; gap: 8px; }
+    .soullink-toggle input { width: auto; }
+    .soullink-name-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
     .existing-saves h2 { margin-top: 0; }
     .game-picker { display: grid; gap: 8px; }
     .game-picker-label { font-weight: 600; }
@@ -158,6 +161,7 @@
     }
     @media (max-width: 520px) {
       .summary-grid { grid-template-columns: minmax(0, 1fr); }
+      .soullink-name-fields { grid-template-columns: 1fr; }
     }
 
     /* Form */
@@ -391,6 +395,7 @@
     .status-Dead { background: rgba(218, 54, 51, 0.2); color: #f85149; }
     .status-Missed { background: rgba(110, 118, 129, 0.2); color: #8b949e; }
     .actions { display: flex; gap: 6px; align-items: center; }
+    .mon-item .actions select { max-width: 180px; }
     .del-btn { background: transparent; color: var(--muted); padding: 4px 8px; }
     .del-btn:hover { color: #f85149; }
   </style>
@@ -413,6 +418,18 @@
           <label for="newSaveName">Save name
             <input type="text" id="newSaveName" placeholder="e.g. First Nuzlocke" required maxlength="40" />
           </label>
+          <div class="soullink-toggle">
+            <input type="checkbox" id="newSaveSoullink" onchange="toggleSoullinkFields()" />
+            <label for="newSaveSoullink">Soullink save</label>
+          </div>
+          <div class="soullink-name-fields" id="soullinkNameFields" hidden>
+            <label>Player 1<input type="text" name="soullinkName" maxlength="40" /></label>
+            <label>Player 2<input type="text" name="soullinkName" maxlength="40" /></label>
+            <label>Player 3<input type="text" name="soullinkName" maxlength="40" /></label>
+            <label>Player 4<input type="text" name="soullinkName" maxlength="40" /></label>
+            <label>Player 5<input type="text" name="soullinkName" maxlength="40" /></label>
+            <label>Player 6<input type="text" name="soullinkName" maxlength="40" /></label>
+          </div>
           <button type="submit">Start new save</button>
         </form>
         <div class="game-picker">
@@ -604,17 +621,38 @@
       render();
     }
 
+    function savePreservingScroll() {
+      const scrollX = window.scrollX;
+      const scrollY = window.scrollY;
+      save();
+      window.scrollTo(scrollX, scrollY);
+    }
+
+    function toggleSoullinkFields() {
+      const enabled = document.getElementById('newSaveSoullink').checked;
+      document.getElementById('soullinkNameFields').hidden = !enabled;
+    }
+
     function createSave(event) {
       event.preventDefault();
+      const form = event.currentTarget;
       const game = GAMES.find(item => item.id === document.getElementById('newGame').value);
       const name = document.getElementById('newSaveName').value.trim();
       if (!game || !name) return;
+      const soullink = document.getElementById('newSaveSoullink').checked;
+      const soullinkNames = soullink
+        ? [...form.querySelectorAll('[name="soullinkName"]')]
+          .map(input => input.value.trim())
+          .filter(Boolean)
+        : [];
 
       const newSave = {
         id: createId(),
         name,
         gameId: game.id,
         gameName: game.name,
+        soullink,
+        soullinkNames,
         encounters: [],
         routeSlots: game.locations.map(route => ({ id: createId(), route })),
         defeatedFights: [],
@@ -624,7 +662,8 @@
       };
       saves.push(newSave);
       persistSaves();
-      event.target.reset();
+      form.reset();
+      toggleSoullinkFields();
       if (GAMES.length) selectGame(GAMES[0]);
       openSave(newSave.id);
     }
@@ -635,6 +674,8 @@
       if (!Array.isArray(state.routeSlots)) state.routeSlots = [];
       if (!Array.isArray(state.defeatedFights)) state.defeatedFights = [];
       if (!Array.isArray(state.expandedFights)) state.expandedFights = [];
+      if (typeof state.soullink !== 'boolean') state.soullink = false;
+      if (!Array.isArray(state.soullinkNames)) state.soullinkNames = [];
       document.getElementById('activeSaveTitle').textContent = `${state.gameName} — ${state.name}`;
       document.getElementById('saveScreen').hidden = true;
       document.getElementById('trackerScreen').hidden = false;
@@ -717,12 +758,14 @@
         return;
       }
 
+      const { status, responsible } = parseEncounterStatusSelection(form.querySelector('[name="status"]').value);
       state.encounters.push({
         id: Date.now(),
         route: slot.route,
         species: form.querySelector('[name="species"]').value.trim(),
         nickname: form.querySelector('[name="nickname"]').value.trim(),
-        status: form.querySelector('[name="status"]').value
+        status,
+        responsible
       });
       state.routeSlots = state.routeSlots.filter(item => item.id !== slotId);
 
@@ -746,17 +789,51 @@
       } else {
         state.expandedFights.splice(expandedIndex, 1);
       }
-      const scrollPosition = window.scrollY;
-      save();
-      window.scrollTo(window.scrollX, scrollPosition);
+      savePreservingScroll();
     }
 
     function updateStatus(id, newStatus) {
       const item = state.encounters.find(x => x.id === id);
       if (item) {
-        item.status = newStatus;
-        save();
+        const selection = parseEncounterStatusSelection(newStatus);
+        item.status = selection.status;
+        item.responsible = selection.responsible;
+        savePreservingScroll();
       }
+    }
+
+    function getEncounterStatusOptions(includeTeam) {
+      const options = [
+        ...(includeTeam ? [['Team', 'Team']] : []),
+        ['Boxed', 'Boxed']
+      ];
+      if (state.soullink) {
+        state.soullinkNames.forEach(person => {
+          options.push([`Dead by ${person}`, `Killed by ${person}`]);
+          options.push([`Missed by ${person}`, `Missed by ${person}`]);
+        });
+      } else {
+        options.push(['Dead', 'Dead'], ['Missed', 'Missed / Fled']);
+      }
+      return options;
+    }
+
+    function parseEncounterStatusSelection(selection) {
+      const namedStatus = /^(Dead|Missed) by (.+)$/.exec(selection);
+      if (namedStatus) {
+        const responsible = state.soullink && state.soullinkNames.includes(namedStatus[2])
+          ? namedStatus[2]
+          : '';
+        return { status: namedStatus[1], responsible };
+      }
+      return { status: selection, responsible: '' };
+    }
+
+    function getEncounterStatusSelection(status, responsible) {
+      if (state.soullink && (status === 'Dead' || status === 'Missed') && state.soullinkNames.includes(responsible)) {
+        return `${status} by ${responsible}`;
+      }
+      return status;
     }
 
     function deleteItem(id) {
@@ -1186,12 +1263,15 @@
       const defeatedFightList = document.getElementById('defeatedFightList');
       const game = findGameById(state.gameId);
       const drafts = new Map(
-        [...encounterList.querySelectorAll('.add-form')].map(row => [row.dataset.slotId, {
-          species: row.querySelector('[name="species"]').value,
-          nickname: row.querySelector('[name="nickname"]').value,
-          status: row.querySelector('[name="status"]').value,
-          statusSelectedManually: row.querySelector('[name="status"]').dataset.userSelected === 'true'
-        }])
+        [...encounterList.querySelectorAll('.add-form')].map(row => {
+          const status = row.querySelector('[name="status"]');
+          return [row.dataset.slotId, {
+            species: row.querySelector('[name="species"]').value,
+            nickname: row.querySelector('[name="nickname"]').value,
+            status: status.value,
+            statusSelectedManually: status.dataset.userSelected === 'true'
+          }];
+        })
       );
       aliveList.innerHTML = '';
       logList.innerHTML = '';
@@ -1213,16 +1293,29 @@
             <small></small>
           </div>
           <div class="actions">
-            <select onchange="updateStatus(${mon.id}, this.value)">
-              <option value="Team" ${mon.status === 'Team' ? 'selected' : ''}>Team</option>
-              <option value="Boxed" ${mon.status === 'Boxed' ? 'selected' : ''}>Boxed</option>
-              <option value="Dead" ${mon.status === 'Dead' ? 'selected' : ''}>Dead</option>
-              <option value="Missed" ${mon.status === 'Missed' ? 'selected' : ''}>Missed</option>
-            </select>
+            <select class="encounter-status"></select>
             <button class="del-btn" onclick="deleteItem(${mon.id})" title="Delete">✕</button>
           </div>
         `;
         const sprite = card.querySelector('.mon-sprite');
+        const statusSelect = card.querySelector('.encounter-status');
+        statusSelect.setAttribute('aria-label', `Status for ${displayName}`);
+        getEncounterStatusOptions(true).forEach(([value, label]) => {
+          const option = document.createElement('option');
+          option.value = value;
+          option.textContent = label;
+          statusSelect.appendChild(option);
+        });
+        const selectedStatus = getEncounterStatusSelection(mon.status, mon.responsible);
+        if (![...statusSelect.options].some(option => option.value === selectedStatus)) {
+          const legacyOption = document.createElement('option');
+          legacyOption.value = selectedStatus;
+          legacyOption.textContent = `${mon.status} (assign a responsible player)`;
+          legacyOption.disabled = true;
+          statusSelect.appendChild(legacyOption);
+        }
+        statusSelect.value = selectedStatus;
+        statusSelect.addEventListener('change', () => updateStatus(mon.id, statusSelect.value));
         if (mon.status === 'Dead' || mon.status === 'Missed') sprite.classList.add('is-greyed');
         sprite.alt = `${mon.species} sprite`;
         card.querySelector('.mon-info strong').textContent = displayName;
@@ -1287,13 +1380,7 @@
         const status = document.createElement('select');
         status.name = 'status';
         status.setAttribute('aria-label', `${slot.route} Encounter status`);
-        const statusOptions = [
-          ...(counts.Team < 6 ? [['Team', 'Team']] : []),
-          ['Boxed', 'Boxed'],
-          ['Dead', 'Dead'],
-          ['Missed', 'Missed / Fled']
-        ];
-        statusOptions.forEach(([value, label]) => {
+        getEncounterStatusOptions(counts.Team < 6).forEach(([value, label]) => {
           const option = document.createElement('option');
           option.value = value;
           option.textContent = label;
