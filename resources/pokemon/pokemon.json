@@ -1,1353 +1,5406 @@
 [
-  "bulbasaur",
-  "ivysaur",
-  "venusaur",
-  "charmander",
-  "charmeleon",
-  "charizard",
-  "squirtle",
-  "wartortle",
-  "blastoise",
-  "caterpie",
-  "metapod",
-  "butterfree",
-  "weedle",
-  "kakuna",
-  "beedrill",
-  "pidgey",
-  "pidgeotto",
-  "pidgeot",
-  "rattata",
-  "raticate",
-  "spearow",
-  "fearow",
-  "ekans",
-  "arbok",
-  "pikachu",
-  "raichu",
-  "sandshrew",
-  "sandslash",
-  "nidoran-f",
-  "nidorina",
-  "nidoqueen",
-  "nidoran-m",
-  "nidorino",
-  "nidoking",
-  "clefairy",
-  "clefable",
-  "vulpix",
-  "ninetales",
-  "jigglypuff",
-  "wigglytuff",
-  "zubat",
-  "golbat",
-  "oddish",
-  "gloom",
-  "vileplume",
-  "paras",
-  "parasect",
-  "venonat",
-  "venomoth",
-  "diglett",
-  "dugtrio",
-  "meowth",
-  "persian",
-  "psyduck",
-  "golduck",
-  "mankey",
-  "primeape",
-  "growlithe",
-  "arcanine",
-  "poliwag",
-  "poliwhirl",
-  "poliwrath",
-  "abra",
-  "kadabra",
-  "alakazam",
-  "machop",
-  "machoke",
-  "machamp",
-  "bellsprout",
-  "weepinbell",
-  "victreebel",
-  "tentacool",
-  "tentacruel",
-  "geodude",
-  "graveler",
-  "golem",
-  "ponyta",
-  "rapidash",
-  "slowpoke",
-  "slowbro",
-  "magnemite",
-  "magneton",
-  "farfetchd",
-  "doduo",
-  "dodrio",
-  "seel",
-  "dewgong",
-  "grimer",
-  "muk",
-  "shellder",
-  "cloyster",
-  "gastly",
-  "haunter",
-  "gengar",
-  "onix",
-  "drowzee",
-  "hypno",
-  "krabby",
-  "kingler",
-  "voltorb",
-  "electrode",
-  "exeggcute",
-  "exeggutor",
-  "cubone",
-  "marowak",
-  "hitmonlee",
-  "hitmonchan",
-  "lickitung",
-  "koffing",
-  "weezing",
-  "rhyhorn",
-  "rhydon",
-  "chansey",
-  "tangela",
-  "kangaskhan",
-  "horsea",
-  "seadra",
-  "goldeen",
-  "seaking",
-  "staryu",
-  "starmie",
-  "mr-mime",
-  "scyther",
-  "jynx",
-  "electabuzz",
-  "magmar",
-  "pinsir",
-  "tauros",
-  "magikarp",
-  "gyarados",
-  "lapras",
-  "ditto",
-  "eevee",
-  "vaporeon",
-  "jolteon",
-  "flareon",
-  "porygon",
-  "omanyte",
-  "omastar",
-  "kabuto",
-  "kabutops",
-  "aerodactyl",
-  "snorlax",
-  "articuno",
-  "zapdos",
-  "moltres",
-  "dratini",
-  "dragonair",
-  "dragonite",
-  "mewtwo",
-  "mew",
-  "chikorita",
-  "bayleef",
-  "meganium",
-  "cyndaquil",
-  "quilava",
-  "typhlosion",
-  "totodile",
-  "croconaw",
-  "feraligatr",
-  "sentret",
-  "furret",
-  "hoothoot",
-  "noctowl",
-  "ledyba",
-  "ledian",
-  "spinarak",
-  "ariados",
-  "crobat",
-  "chinchou",
-  "lanturn",
-  "pichu",
-  "cleffa",
-  "igglybuff",
-  "togepi",
-  "togetic",
-  "natu",
-  "xatu",
-  "mareep",
-  "flaaffy",
-  "ampharos",
-  "bellossom",
-  "marill",
-  "azumarill",
-  "sudowoodo",
-  "politoed",
-  "hoppip",
-  "skiploom",
-  "jumpluff",
-  "aipom",
-  "sunkern",
-  "sunflora",
-  "yanma",
-  "wooper",
-  "quagsire",
-  "espeon",
-  "umbreon",
-  "murkrow",
-  "slowking",
-  "misdreavus",
-  "unown",
-  "wobbuffet",
-  "girafarig",
-  "pineco",
-  "forretress",
-  "dunsparce",
-  "gligar",
-  "steelix",
-  "snubbull",
-  "granbull",
-  "qwilfish",
-  "scizor",
-  "shuckle",
-  "heracross",
-  "sneasel",
-  "teddiursa",
-  "ursaring",
-  "slugma",
-  "magcargo",
-  "swinub",
-  "piloswine",
-  "corsola",
-  "remoraid",
-  "octillery",
-  "delibird",
-  "mantine",
-  "skarmory",
-  "houndour",
-  "houndoom",
-  "kingdra",
-  "phanpy",
-  "donphan",
-  "porygon2",
-  "stantler",
-  "smeargle",
-  "tyrogue",
-  "hitmontop",
-  "smoochum",
-  "elekid",
-  "magby",
-  "miltank",
-  "blissey",
-  "raikou",
-  "entei",
-  "suicune",
-  "larvitar",
-  "pupitar",
-  "tyranitar",
-  "lugia",
-  "ho-oh",
-  "celebi",
-  "treecko",
-  "grovyle",
-  "sceptile",
-  "torchic",
-  "combusken",
-  "blaziken",
-  "mudkip",
-  "marshtomp",
-  "swampert",
-  "poochyena",
-  "mightyena",
-  "zigzagoon",
-  "linoone",
-  "wurmple",
-  "silcoon",
-  "beautifly",
-  "cascoon",
-  "dustox",
-  "lotad",
-  "lombre",
-  "ludicolo",
-  "seedot",
-  "nuzleaf",
-  "shiftry",
-  "taillow",
-  "swellow",
-  "wingull",
-  "pelipper",
-  "ralts",
-  "kirlia",
-  "gardevoir",
-  "surskit",
-  "masquerain",
-  "shroomish",
-  "breloom",
-  "slakoth",
-  "vigoroth",
-  "slaking",
-  "nincada",
-  "ninjask",
-  "shedinja",
-  "whismur",
-  "loudred",
-  "exploud",
-  "makuhita",
-  "hariyama",
-  "azurill",
-  "nosepass",
-  "skitty",
-  "delcatty",
-  "sableye",
-  "mawile",
-  "aron",
-  "lairon",
-  "aggron",
-  "meditite",
-  "medicham",
-  "electrike",
-  "manectric",
-  "plusle",
-  "minun",
-  "volbeat",
-  "illumise",
-  "roselia",
-  "gulpin",
-  "swalot",
-  "carvanha",
-  "sharpedo",
-  "wailmer",
-  "wailord",
-  "numel",
-  "camerupt",
-  "torkoal",
-  "spoink",
-  "grumpig",
-  "spinda",
-  "trapinch",
-  "vibrava",
-  "flygon",
-  "cacnea",
-  "cacturne",
-  "swablu",
-  "altaria",
-  "zangoose",
-  "seviper",
-  "lunatone",
-  "solrock",
-  "barboach",
-  "whiscash",
-  "corphish",
-  "crawdaunt",
-  "baltoy",
-  "claydol",
-  "lileep",
-  "cradily",
-  "anorith",
-  "armaldo",
-  "feebas",
-  "milotic",
-  "castform",
-  "kecleon",
-  "shuppet",
-  "banette",
-  "duskull",
-  "dusclops",
-  "tropius",
-  "chimecho",
-  "absol",
-  "wynaut",
-  "snorunt",
-  "glalie",
-  "spheal",
-  "sealeo",
-  "walrein",
-  "clamperl",
-  "huntail",
-  "gorebyss",
-  "relicanth",
-  "luvdisc",
-  "bagon",
-  "shelgon",
-  "salamence",
-  "beldum",
-  "metang",
-  "metagross",
-  "regirock",
-  "regice",
-  "registeel",
-  "latias",
-  "latios",
-  "kyogre",
-  "groudon",
-  "rayquaza",
-  "jirachi",
-  "deoxys-normal",
-  "turtwig",
-  "grotle",
-  "torterra",
-  "chimchar",
-  "monferno",
-  "infernape",
-  "piplup",
-  "prinplup",
-  "empoleon",
-  "starly",
-  "staravia",
-  "staraptor",
-  "bidoof",
-  "bibarel",
-  "kricketot",
-  "kricketune",
-  "shinx",
-  "luxio",
-  "luxray",
-  "budew",
-  "roserade",
-  "cranidos",
-  "rampardos",
-  "shieldon",
-  "bastiodon",
-  "burmy",
-  "wormadam-plant",
-  "mothim",
-  "combee",
-  "vespiquen",
-  "pachirisu",
-  "buizel",
-  "floatzel",
-  "cherubi",
-  "cherrim",
-  "shellos",
-  "gastrodon",
-  "ambipom",
-  "drifloon",
-  "drifblim",
-  "buneary",
-  "lopunny",
-  "mismagius",
-  "honchkrow",
-  "glameow",
-  "purugly",
-  "chingling",
-  "stunky",
-  "skuntank",
-  "bronzor",
-  "bronzong",
-  "bonsly",
-  "mime-jr",
-  "happiny",
-  "chatot",
-  "spiritomb",
-  "gible",
-  "gabite",
-  "garchomp",
-  "munchlax",
-  "riolu",
-  "lucario",
-  "hippopotas",
-  "hippowdon",
-  "skorupi",
-  "drapion",
-  "croagunk",
-  "toxicroak",
-  "carnivine",
-  "finneon",
-  "lumineon",
-  "mantyke",
-  "snover",
-  "abomasnow",
-  "weavile",
-  "magnezone",
-  "lickilicky",
-  "rhyperior",
-  "tangrowth",
-  "electivire",
-  "magmortar",
-  "togekiss",
-  "yanmega",
-  "leafeon",
-  "glaceon",
-  "gliscor",
-  "mamoswine",
-  "porygon-z",
-  "gallade",
-  "probopass",
-  "dusknoir",
-  "froslass",
-  "rotom",
-  "uxie",
-  "mesprit",
-  "azelf",
-  "dialga",
-  "palkia",
-  "heatran",
-  "regigigas",
-  "giratina-altered",
-  "cresselia",
-  "phione",
-  "manaphy",
-  "darkrai",
-  "shaymin-land",
-  "arceus",
-  "victini",
-  "snivy",
-  "servine",
-  "serperior",
-  "tepig",
-  "pignite",
-  "emboar",
-  "oshawott",
-  "dewott",
-  "samurott",
-  "patrat",
-  "watchog",
-  "lillipup",
-  "herdier",
-  "stoutland",
-  "purrloin",
-  "liepard",
-  "pansage",
-  "simisage",
-  "pansear",
-  "simisear",
-  "panpour",
-  "simipour",
-  "munna",
-  "musharna",
-  "pidove",
-  "tranquill",
-  "unfezant",
-  "blitzle",
-  "zebstrika",
-  "roggenrola",
-  "boldore",
-  "gigalith",
-  "woobat",
-  "swoobat",
-  "drilbur",
-  "excadrill",
-  "audino",
-  "timburr",
-  "gurdurr",
-  "conkeldurr",
-  "tympole",
-  "palpitoad",
-  "seismitoad",
-  "throh",
-  "sawk",
-  "sewaddle",
-  "swadloon",
-  "leavanny",
-  "venipede",
-  "whirlipede",
-  "scolipede",
-  "cottonee",
-  "whimsicott",
-  "petilil",
-  "lilligant",
-  "basculin-red-striped",
-  "sandile",
-  "krokorok",
-  "krookodile",
-  "darumaka",
-  "darmanitan-standard",
-  "maractus",
-  "dwebble",
-  "crustle",
-  "scraggy",
-  "scrafty",
-  "sigilyph",
-  "yamask",
-  "cofagrigus",
-  "tirtouga",
-  "carracosta",
-  "archen",
-  "archeops",
-  "trubbish",
-  "garbodor",
-  "zorua",
-  "zoroark",
-  "minccino",
-  "cinccino",
-  "gothita",
-  "gothorita",
-  "gothitelle",
-  "solosis",
-  "duosion",
-  "reuniclus",
-  "ducklett",
-  "swanna",
-  "vanillite",
-  "vanillish",
-  "vanilluxe",
-  "deerling",
-  "sawsbuck",
-  "emolga",
-  "karrablast",
-  "escavalier",
-  "foongus",
-  "amoonguss",
-  "frillish-male",
-  "jellicent-male",
-  "alomomola",
-  "joltik",
-  "galvantula",
-  "ferroseed",
-  "ferrothorn",
-  "klink",
-  "klang",
-  "klinklang",
-  "tynamo",
-  "eelektrik",
-  "eelektross",
-  "elgyem",
-  "beheeyem",
-  "litwick",
-  "lampent",
-  "chandelure",
-  "axew",
-  "fraxure",
-  "haxorus",
-  "cubchoo",
-  "beartic",
-  "cryogonal",
-  "shelmet",
-  "accelgor",
-  "stunfisk",
-  "mienfoo",
-  "mienshao",
-  "druddigon",
-  "golett",
-  "golurk",
-  "pawniard",
-  "bisharp",
-  "bouffalant",
-  "rufflet",
-  "braviary",
-  "vullaby",
-  "mandibuzz",
-  "heatmor",
-  "durant",
-  "deino",
-  "zweilous",
-  "hydreigon",
-  "larvesta",
-  "volcarona",
-  "cobalion",
-  "terrakion",
-  "virizion",
-  "tornadus-incarnate",
-  "thundurus-incarnate",
-  "reshiram",
-  "zekrom",
-  "landorus-incarnate",
-  "kyurem",
-  "keldeo-ordinary",
-  "meloetta-aria",
-  "genesect",
-  "chespin",
-  "quilladin",
-  "chesnaught",
-  "fennekin",
-  "braixen",
-  "delphox",
-  "froakie",
-  "frogadier",
-  "greninja",
-  "bunnelby",
-  "diggersby",
-  "fletchling",
-  "fletchinder",
-  "talonflame",
-  "scatterbug",
-  "spewpa",
-  "vivillon",
-  "litleo",
-  "pyroar-male",
-  "flabebe",
-  "floette",
-  "florges",
-  "skiddo",
-  "gogoat",
-  "pancham",
-  "pangoro",
-  "furfrou",
-  "espurr",
-  "meowstic-male",
-  "honedge",
-  "doublade",
-  "aegislash-shield",
-  "spritzee",
-  "aromatisse",
-  "swirlix",
-  "slurpuff",
-  "inkay",
-  "malamar",
-  "binacle",
-  "barbaracle",
-  "skrelp",
-  "dragalge",
-  "clauncher",
-  "clawitzer",
-  "helioptile",
-  "heliolisk",
-  "tyrunt",
-  "tyrantrum",
-  "amaura",
-  "aurorus",
-  "sylveon",
-  "hawlucha",
-  "dedenne",
-  "carbink",
-  "goomy",
-  "sliggoo",
-  "goodra",
-  "klefki",
-  "phantump",
-  "trevenant",
-  "pumpkaboo-average",
-  "gourgeist-average",
-  "bergmite",
-  "avalugg",
-  "noibat",
-  "noivern",
-  "xerneas",
-  "yveltal",
-  "zygarde-50",
-  "diancie",
-  "hoopa",
-  "volcanion",
-  "rowlet",
-  "dartrix",
-  "decidueye",
-  "litten",
-  "torracat",
-  "incineroar",
-  "popplio",
-  "brionne",
-  "primarina",
-  "pikipek",
-  "trumbeak",
-  "toucannon",
-  "yungoos",
-  "gumshoos",
-  "grubbin",
-  "charjabug",
-  "vikavolt",
-  "crabrawler",
-  "crabominable",
-  "oricorio-baile",
-  "cutiefly",
-  "ribombee",
-  "rockruff",
-  "lycanroc-midday",
-  "wishiwashi-solo",
-  "mareanie",
-  "toxapex",
-  "mudbray",
-  "mudsdale",
-  "dewpider",
-  "araquanid",
-  "fomantis",
-  "lurantis",
-  "morelull",
-  "shiinotic",
-  "salandit",
-  "salazzle",
-  "stufful",
-  "bewear",
-  "bounsweet",
-  "steenee",
-  "tsareena",
-  "comfey",
-  "oranguru",
-  "passimian",
-  "wimpod",
-  "golisopod",
-  "sandygast",
-  "palossand",
-  "pyukumuku",
-  "type-null",
-  "silvally",
-  "minior-red-meteor",
-  "komala",
-  "turtonator",
-  "togedemaru",
-  "mimikyu-disguised",
-  "bruxish",
-  "drampa",
-  "dhelmise",
-  "jangmo-o",
-  "hakamo-o",
-  "kommo-o",
-  "tapu-koko",
-  "tapu-lele",
-  "tapu-bulu",
-  "tapu-fini",
-  "cosmog",
-  "cosmoem",
-  "solgaleo",
-  "lunala",
-  "nihilego",
-  "buzzwole",
-  "pheromosa",
-  "xurkitree",
-  "celesteela",
-  "kartana",
-  "guzzlord",
-  "necrozma",
-  "magearna",
-  "marshadow",
-  "poipole",
-  "naganadel",
-  "stakataka",
-  "blacephalon",
-  "zeraora",
-  "meltan",
-  "melmetal",
-  "grookey",
-  "thwackey",
-  "rillaboom",
-  "scorbunny",
-  "raboot",
-  "cinderace",
-  "sobble",
-  "drizzile",
-  "inteleon",
-  "skwovet",
-  "greedent",
-  "rookidee",
-  "corvisquire",
-  "corviknight",
-  "blipbug",
-  "dottler",
-  "orbeetle",
-  "nickit",
-  "thievul",
-  "gossifleur",
-  "eldegoss",
-  "wooloo",
-  "dubwool",
-  "chewtle",
-  "drednaw",
-  "yamper",
-  "boltund",
-  "rolycoly",
-  "carkol",
-  "coalossal",
-  "applin",
-  "flapple",
-  "appletun",
-  "silicobra",
-  "sandaconda",
-  "cramorant",
-  "arrokuda",
-  "barraskewda",
-  "toxel",
-  "toxtricity-amped",
-  "sizzlipede",
-  "centiskorch",
-  "clobbopus",
-  "grapploct",
-  "sinistea",
-  "polteageist",
-  "hatenna",
-  "hattrem",
-  "hatterene",
-  "impidimp",
-  "morgrem",
-  "grimmsnarl",
-  "obstagoon",
-  "perrserker",
-  "cursola",
-  "sirfetchd",
-  "mr-rime",
-  "runerigus",
-  "milcery",
-  "alcremie",
-  "falinks",
-  "pincurchin",
-  "snom",
-  "frosmoth",
-  "stonjourner",
-  "eiscue-ice",
-  "indeedee-male",
-  "morpeko-full-belly",
-  "cufant",
-  "copperajah",
-  "dracozolt",
-  "arctozolt",
-  "dracovish",
-  "arctovish",
-  "duraludon",
-  "dreepy",
-  "drakloak",
-  "dragapult",
-  "zacian",
-  "zamazenta",
-  "eternatus",
-  "kubfu",
-  "urshifu-single-strike",
-  "zarude",
-  "regieleki",
-  "regidrago",
-  "glastrier",
-  "spectrier",
-  "calyrex",
-  "wyrdeer",
-  "kleavor",
-  "ursaluna",
-  "basculegion-male",
-  "sneasler",
-  "overqwil",
-  "enamorus-incarnate",
-  "sprigatito",
-  "floragato",
-  "meowscarada",
-  "fuecoco",
-  "crocalor",
-  "skeledirge",
-  "quaxly",
-  "quaxwell",
-  "quaquaval",
-  "lechonk",
-  "oinkologne-male",
-  "tarountula",
-  "spidops",
-  "nymble",
-  "lokix",
-  "pawmi",
-  "pawmo",
-  "pawmot",
-  "tandemaus",
-  "maushold-family-of-four",
-  "fidough",
-  "dachsbun",
-  "smoliv",
-  "dolliv",
-  "arboliva",
-  "squawkabilly-green-plumage",
-  "nacli",
-  "naclstack",
-  "garganacl",
-  "charcadet",
-  "armarouge",
-  "ceruledge",
-  "tadbulb",
-  "bellibolt",
-  "wattrel",
-  "kilowattrel",
-  "maschiff",
-  "mabosstiff",
-  "shroodle",
-  "grafaiai",
-  "bramblin",
-  "brambleghast",
-  "toedscool",
-  "toedscruel",
-  "klawf",
-  "capsakid",
-  "scovillain",
-  "rellor",
-  "rabsca",
-  "flittle",
-  "espathra",
-  "tinkatink",
-  "tinkatuff",
-  "tinkaton",
-  "wiglett",
-  "wugtrio",
-  "bombirdier",
-  "finizen",
-  "palafin-zero",
-  "varoom",
-  "revavroom",
-  "cyclizar",
-  "orthworm",
-  "glimmet",
-  "glimmora",
-  "greavard",
-  "houndstone",
-  "flamigo",
-  "cetoddle",
-  "cetitan",
-  "veluza",
-  "dondozo",
-  "tatsugiri-curly",
-  "annihilape",
-  "clodsire",
-  "farigiraf",
-  "dudunsparce-two-segment",
-  "kingambit",
-  "great-tusk",
-  "scream-tail",
-  "brute-bonnet",
-  "flutter-mane",
-  "slither-wing",
-  "sandy-shocks",
-  "iron-treads",
-  "iron-bundle",
-  "iron-hands",
-  "iron-jugulis",
-  "iron-moth",
-  "iron-thorns",
-  "frigibax",
-  "arctibax",
-  "baxcalibur",
-  "gimmighoul",
-  "gholdengo",
-  "wo-chien",
-  "chien-pao",
-  "ting-lu",
-  "chi-yu",
-  "roaring-moon",
-  "iron-valiant",
-  "koraidon",
-  "miraidon",
-  "walking-wake",
-  "iron-leaves",
-  "dipplin",
-  "poltchageist",
-  "sinistcha",
-  "okidogi",
-  "munkidori",
-  "fezandipiti",
-  "ogerpon",
-  "archaludon",
-  "hydrapple",
-  "gouging-fire",
-  "raging-bolt",
-  "iron-boulder",
-  "iron-crown",
-  "terapagos",
-  "pecharunt",
-  "deoxys-attack",
-  "deoxys-defense",
-  "deoxys-speed",
-  "wormadam-sandy",
-  "wormadam-trash",
-  "shaymin-sky",
-  "giratina-origin",
-  "rotom-heat",
-  "rotom-wash",
-  "rotom-frost",
-  "rotom-fan",
-  "rotom-mow",
-  "castform-sunny",
-  "castform-rainy",
-  "castform-snowy",
-  "basculin-blue-striped",
-  "darmanitan-zen",
-  "meloetta-pirouette",
-  "tornadus-therian",
-  "thundurus-therian",
-  "landorus-therian",
-  "kyurem-black",
-  "kyurem-white",
-  "keldeo-resolute",
-  "meowstic-female",
-  "aegislash-blade",
-  "pumpkaboo-small",
-  "pumpkaboo-large",
-  "pumpkaboo-super",
-  "gourgeist-small",
-  "gourgeist-large",
-  "gourgeist-super",
-  "venusaur-mega",
-  "charizard-mega-x",
-  "charizard-mega-y",
-  "blastoise-mega",
-  "alakazam-mega",
-  "gengar-mega",
-  "kangaskhan-mega",
-  "pinsir-mega",
-  "gyarados-mega",
-  "aerodactyl-mega",
-  "mewtwo-mega-x",
-  "mewtwo-mega-y",
-  "ampharos-mega",
-  "scizor-mega",
-  "heracross-mega",
-  "houndoom-mega",
-  "tyranitar-mega",
-  "blaziken-mega",
-  "gardevoir-mega",
-  "mawile-mega",
-  "aggron-mega",
-  "medicham-mega",
-  "manectric-mega",
-  "banette-mega",
-  "absol-mega",
-  "garchomp-mega",
-  "lucario-mega",
-  "abomasnow-mega",
-  "floette-eternal",
-  "latias-mega",
-  "latios-mega",
-  "swampert-mega",
-  "sceptile-mega",
-  "sableye-mega",
-  "altaria-mega",
-  "gallade-mega",
-  "audino-mega",
-  "sharpedo-mega",
-  "slowbro-mega",
-  "steelix-mega",
-  "pidgeot-mega",
-  "glalie-mega",
-  "diancie-mega",
-  "metagross-mega",
-  "kyogre-primal",
-  "groudon-primal",
-  "rayquaza-mega",
-  "pikachu-rock-star",
-  "pikachu-belle",
-  "pikachu-pop-star",
-  "pikachu-phd",
-  "pikachu-libre",
-  "pikachu-cosplay",
-  "hoopa-unbound",
-  "camerupt-mega",
-  "lopunny-mega",
-  "salamence-mega",
-  "beedrill-mega",
-  "rattata-alola",
-  "raticate-alola",
-  "raticate-totem-alola",
-  "pikachu-original-cap",
-  "pikachu-hoenn-cap",
-  "pikachu-sinnoh-cap",
-  "pikachu-unova-cap",
-  "pikachu-kalos-cap",
-  "pikachu-alola-cap",
-  "raichu-alola",
-  "sandshrew-alola",
-  "sandslash-alola",
-  "vulpix-alola",
-  "ninetales-alola",
-  "diglett-alola",
-  "dugtrio-alola",
-  "meowth-alola",
-  "persian-alola",
-  "geodude-alola",
-  "graveler-alola",
-  "golem-alola",
-  "grimer-alola",
-  "muk-alola",
-  "exeggutor-alola",
-  "marowak-alola",
-  "greninja-battle-bond",
-  "greninja-ash",
-  "zygarde-10-power-construct",
-  "zygarde-50-power-construct",
-  "zygarde-complete",
-  "gumshoos-totem",
-  "vikavolt-totem",
-  "oricorio-pom-pom",
-  "oricorio-pau",
-  "oricorio-sensu",
-  "lycanroc-midnight",
-  "wishiwashi-school",
-  "lurantis-totem",
-  "salazzle-totem",
-  "minior-orange-meteor",
-  "minior-yellow-meteor",
-  "minior-green-meteor",
-  "minior-blue-meteor",
-  "minior-indigo-meteor",
-  "minior-violet-meteor",
-  "minior-red",
-  "minior-orange",
-  "minior-yellow",
-  "minior-green",
-  "minior-blue",
-  "minior-indigo",
-  "minior-violet",
-  "mimikyu-busted",
-  "mimikyu-totem-disguised",
-  "mimikyu-totem-busted",
-  "kommo-o-totem",
-  "magearna-original",
-  "pikachu-partner-cap",
-  "marowak-totem",
-  "ribombee-totem",
-  "rockruff-own-tempo",
-  "lycanroc-dusk",
-  "araquanid-totem",
-  "togedemaru-totem",
-  "necrozma-dusk",
-  "necrozma-dawn",
-  "necrozma-ultra",
-  "pikachu-starter",
-  "eevee-starter",
-  "pikachu-world-cap",
-  "meowth-galar",
-  "ponyta-galar",
-  "rapidash-galar",
-  "slowpoke-galar",
-  "slowbro-galar",
-  "farfetchd-galar",
-  "weezing-galar",
-  "mr-mime-galar",
-  "articuno-galar",
-  "zapdos-galar",
-  "moltres-galar",
-  "slowking-galar",
-  "corsola-galar",
-  "zigzagoon-galar",
-  "linoone-galar",
-  "darumaka-galar",
-  "darmanitan-galar-standard",
-  "darmanitan-galar-zen",
-  "yamask-galar",
-  "stunfisk-galar",
-  "zygarde-10",
-  "cramorant-gulping",
-  "cramorant-gorging",
-  "toxtricity-low-key",
-  "eiscue-noice",
-  "indeedee-female",
-  "morpeko-hangry",
-  "zacian-crowned",
-  "zamazenta-crowned",
-  "eternatus-eternamax",
-  "urshifu-rapid-strike",
-  "zarude-dada",
-  "calyrex-ice",
-  "calyrex-shadow",
-  "venusaur-gmax",
-  "charizard-gmax",
-  "blastoise-gmax",
-  "butterfree-gmax",
-  "pikachu-gmax",
-  "meowth-gmax",
-  "machamp-gmax",
-  "gengar-gmax",
-  "kingler-gmax",
-  "lapras-gmax",
-  "eevee-gmax",
-  "snorlax-gmax",
-  "garbodor-gmax",
-  "melmetal-gmax",
-  "rillaboom-gmax",
-  "cinderace-gmax",
-  "inteleon-gmax",
-  "corviknight-gmax",
-  "orbeetle-gmax",
-  "drednaw-gmax",
-  "coalossal-gmax",
-  "flapple-gmax",
-  "appletun-gmax",
-  "sandaconda-gmax",
-  "toxtricity-amped-gmax",
-  "centiskorch-gmax",
-  "hatterene-gmax",
-  "grimmsnarl-gmax",
-  "alcremie-gmax",
-  "copperajah-gmax",
-  "duraludon-gmax",
-  "urshifu-single-strike-gmax",
-  "urshifu-rapid-strike-gmax",
-  "toxtricity-low-key-gmax",
-  "growlithe-hisui",
-  "arcanine-hisui",
-  "voltorb-hisui",
-  "electrode-hisui",
-  "typhlosion-hisui",
-  "qwilfish-hisui",
-  "sneasel-hisui",
-  "samurott-hisui",
-  "lilligant-hisui",
-  "zorua-hisui",
-  "zoroark-hisui",
-  "braviary-hisui",
-  "sliggoo-hisui",
-  "goodra-hisui",
-  "avalugg-hisui",
-  "decidueye-hisui",
-  "dialga-origin",
-  "palkia-origin",
-  "basculin-white-striped",
-  "basculegion-female",
-  "enamorus-therian",
-  "tauros-paldea-combat-breed",
-  "tauros-paldea-blaze-breed",
-  "tauros-paldea-aqua-breed",
-  "wooper-paldea",
-  "oinkologne-female",
-  "dudunsparce-three-segment",
-  "palafin-hero",
-  "maushold-family-of-three",
-  "tatsugiri-droopy",
-  "tatsugiri-stretchy",
-  "squawkabilly-blue-plumage",
-  "squawkabilly-yellow-plumage",
-  "squawkabilly-white-plumage",
-  "gimmighoul-roaming",
-  "koraidon-limited-build",
-  "koraidon-sprinting-build",
-  "koraidon-swimming-build",
-  "koraidon-gliding-build",
-  "miraidon-low-power-mode",
-  "miraidon-drive-mode",
-  "miraidon-aquatic-mode",
-  "miraidon-glide-mode",
-  "ursaluna-bloodmoon",
-  "ogerpon-wellspring-mask",
-  "ogerpon-hearthflame-mask",
-  "ogerpon-cornerstone-mask",
-  "terapagos-terastal",
-  "terapagos-stellar",
-  "clefable-mega",
-  "victreebel-mega",
-  "starmie-mega",
-  "dragonite-mega",
-  "meganium-mega",
-  "feraligatr-mega",
-  "skarmory-mega",
-  "froslass-mega",
-  "emboar-mega",
-  "excadrill-mega",
-  "scolipede-mega",
-  "scrafty-mega",
-  "eelektross-mega",
-  "chandelure-mega",
-  "chesnaught-mega",
-  "delphox-mega",
-  "greninja-mega",
-  "pyroar-mega",
-  "floette-mega",
-  "malamar-mega",
-  "barbaracle-mega",
-  "dragalge-mega",
-  "hawlucha-mega",
-  "zygarde-mega",
-  "drampa-mega",
-  "falinks-mega",
-  "raichu-mega-x",
-  "raichu-mega-y",
-  "chimecho-mega",
-  "absol-mega-z",
-  "staraptor-mega",
-  "garchomp-mega-z",
-  "lucario-mega-z",
-  "heatran-mega",
-  "darkrai-mega",
-  "golurk-mega",
-  "meowstic-male-mega",
-  "crabominable-mega",
-  "golisopod-mega",
-  "magearna-mega",
-  "magearna-original-mega",
-  "zeraora-mega",
-  "scovillain-mega",
-  "glimmora-mega",
-  "tatsugiri-curly-mega",
-  "tatsugiri-droopy-mega",
-  "tatsugiri-stretchy-mega",
-  "baxcalibur-mega",
-  "meowstic-female-mega"
+    {
+        "name":  "bulbasaur",
+        "sprite":  "1.png"
+    },
+    {
+        "name":  "ivysaur",
+        "sprite":  "2.png"
+    },
+    {
+        "name":  "venusaur",
+        "sprite":  "3.png"
+    },
+    {
+        "name":  "charmander",
+        "sprite":  "4.png"
+    },
+    {
+        "name":  "charmeleon",
+        "sprite":  "5.png"
+    },
+    {
+        "name":  "charizard",
+        "sprite":  "6.png"
+    },
+    {
+        "name":  "squirtle",
+        "sprite":  "7.png"
+    },
+    {
+        "name":  "wartortle",
+        "sprite":  "8.png"
+    },
+    {
+        "name":  "blastoise",
+        "sprite":  "9.png"
+    },
+    {
+        "name":  "caterpie",
+        "sprite":  "10.png"
+    },
+    {
+        "name":  "metapod",
+        "sprite":  "11.png"
+    },
+    {
+        "name":  "butterfree",
+        "sprite":  "12.png"
+    },
+    {
+        "name":  "weedle",
+        "sprite":  "13.png"
+    },
+    {
+        "name":  "kakuna",
+        "sprite":  "14.png"
+    },
+    {
+        "name":  "beedrill",
+        "sprite":  "15.png"
+    },
+    {
+        "name":  "pidgey",
+        "sprite":  "16.png"
+    },
+    {
+        "name":  "pidgeotto",
+        "sprite":  "17.png"
+    },
+    {
+        "name":  "pidgeot",
+        "sprite":  "18.png"
+    },
+    {
+        "name":  "rattata",
+        "sprite":  "19.png"
+    },
+    {
+        "name":  "raticate",
+        "sprite":  "20.png"
+    },
+    {
+        "name":  "spearow",
+        "sprite":  "21.png"
+    },
+    {
+        "name":  "fearow",
+        "sprite":  "22.png"
+    },
+    {
+        "name":  "ekans",
+        "sprite":  "23.png"
+    },
+    {
+        "name":  "arbok",
+        "sprite":  "24.png"
+    },
+    {
+        "name":  "pikachu",
+        "sprite":  "25.png"
+    },
+    {
+        "name":  "raichu",
+        "sprite":  "26.png"
+    },
+    {
+        "name":  "sandshrew",
+        "sprite":  "27.png"
+    },
+    {
+        "name":  "sandslash",
+        "sprite":  "28.png"
+    },
+    {
+        "name":  "nidoran-f",
+        "sprite":  "29.png"
+    },
+    {
+        "name":  "nidorina",
+        "sprite":  "30.png"
+    },
+    {
+        "name":  "nidoqueen",
+        "sprite":  "31.png"
+    },
+    {
+        "name":  "nidoran-m",
+        "sprite":  "32.png"
+    },
+    {
+        "name":  "nidorino",
+        "sprite":  "33.png"
+    },
+    {
+        "name":  "nidoking",
+        "sprite":  "34.png"
+    },
+    {
+        "name":  "clefairy",
+        "sprite":  "35.png"
+    },
+    {
+        "name":  "clefable",
+        "sprite":  "36.png"
+    },
+    {
+        "name":  "vulpix",
+        "sprite":  "37.png"
+    },
+    {
+        "name":  "ninetales",
+        "sprite":  "38.png"
+    },
+    {
+        "name":  "jigglypuff",
+        "sprite":  "39.png"
+    },
+    {
+        "name":  "wigglytuff",
+        "sprite":  "40.png"
+    },
+    {
+        "name":  "zubat",
+        "sprite":  "41.png"
+    },
+    {
+        "name":  "golbat",
+        "sprite":  "42.png"
+    },
+    {
+        "name":  "oddish",
+        "sprite":  "43.png"
+    },
+    {
+        "name":  "gloom",
+        "sprite":  "44.png"
+    },
+    {
+        "name":  "vileplume",
+        "sprite":  "45.png"
+    },
+    {
+        "name":  "paras",
+        "sprite":  "46.png"
+    },
+    {
+        "name":  "parasect",
+        "sprite":  "47.png"
+    },
+    {
+        "name":  "venonat",
+        "sprite":  "48.png"
+    },
+    {
+        "name":  "venomoth",
+        "sprite":  "49.png"
+    },
+    {
+        "name":  "diglett",
+        "sprite":  "50.png"
+    },
+    {
+        "name":  "dugtrio",
+        "sprite":  "51.png"
+    },
+    {
+        "name":  "meowth",
+        "sprite":  "52.png"
+    },
+    {
+        "name":  "persian",
+        "sprite":  "53.png"
+    },
+    {
+        "name":  "psyduck",
+        "sprite":  "54.png"
+    },
+    {
+        "name":  "golduck",
+        "sprite":  "55.png"
+    },
+    {
+        "name":  "mankey",
+        "sprite":  "56.png"
+    },
+    {
+        "name":  "primeape",
+        "sprite":  "57.png"
+    },
+    {
+        "name":  "growlithe",
+        "sprite":  "58.png"
+    },
+    {
+        "name":  "arcanine",
+        "sprite":  "59.png"
+    },
+    {
+        "name":  "poliwag",
+        "sprite":  "60.png"
+    },
+    {
+        "name":  "poliwhirl",
+        "sprite":  "61.png"
+    },
+    {
+        "name":  "poliwrath",
+        "sprite":  "62.png"
+    },
+    {
+        "name":  "abra",
+        "sprite":  "63.png"
+    },
+    {
+        "name":  "kadabra",
+        "sprite":  "64.png"
+    },
+    {
+        "name":  "alakazam",
+        "sprite":  "65.png"
+    },
+    {
+        "name":  "machop",
+        "sprite":  "66.png"
+    },
+    {
+        "name":  "machoke",
+        "sprite":  "67.png"
+    },
+    {
+        "name":  "machamp",
+        "sprite":  "68.png"
+    },
+    {
+        "name":  "bellsprout",
+        "sprite":  "69.png"
+    },
+    {
+        "name":  "weepinbell",
+        "sprite":  "70.png"
+    },
+    {
+        "name":  "victreebel",
+        "sprite":  "71.png"
+    },
+    {
+        "name":  "tentacool",
+        "sprite":  "72.png"
+    },
+    {
+        "name":  "tentacruel",
+        "sprite":  "73.png"
+    },
+    {
+        "name":  "geodude",
+        "sprite":  "74.png"
+    },
+    {
+        "name":  "graveler",
+        "sprite":  "75.png"
+    },
+    {
+        "name":  "golem",
+        "sprite":  "76.png"
+    },
+    {
+        "name":  "ponyta",
+        "sprite":  "77.png"
+    },
+    {
+        "name":  "rapidash",
+        "sprite":  "78.png"
+    },
+    {
+        "name":  "slowpoke",
+        "sprite":  "79.png"
+    },
+    {
+        "name":  "slowbro",
+        "sprite":  "80.png"
+    },
+    {
+        "name":  "magnemite",
+        "sprite":  "81.png"
+    },
+    {
+        "name":  "magneton",
+        "sprite":  "82.png"
+    },
+    {
+        "name":  "farfetchd",
+        "sprite":  "83.png"
+    },
+    {
+        "name":  "doduo",
+        "sprite":  "84.png"
+    },
+    {
+        "name":  "dodrio",
+        "sprite":  "85.png"
+    },
+    {
+        "name":  "seel",
+        "sprite":  "86.png"
+    },
+    {
+        "name":  "dewgong",
+        "sprite":  "87.png"
+    },
+    {
+        "name":  "grimer",
+        "sprite":  "88.png"
+    },
+    {
+        "name":  "muk",
+        "sprite":  "89.png"
+    },
+    {
+        "name":  "shellder",
+        "sprite":  "90.png"
+    },
+    {
+        "name":  "cloyster",
+        "sprite":  "91.png"
+    },
+    {
+        "name":  "gastly",
+        "sprite":  "92.png"
+    },
+    {
+        "name":  "haunter",
+        "sprite":  "93.png"
+    },
+    {
+        "name":  "gengar",
+        "sprite":  "94.png"
+    },
+    {
+        "name":  "onix",
+        "sprite":  "95.png"
+    },
+    {
+        "name":  "drowzee",
+        "sprite":  "96.png"
+    },
+    {
+        "name":  "hypno",
+        "sprite":  "97.png"
+    },
+    {
+        "name":  "krabby",
+        "sprite":  "98.png"
+    },
+    {
+        "name":  "kingler",
+        "sprite":  "99.png"
+    },
+    {
+        "name":  "voltorb",
+        "sprite":  "100.png"
+    },
+    {
+        "name":  "electrode",
+        "sprite":  "101.png"
+    },
+    {
+        "name":  "exeggcute",
+        "sprite":  "102.png"
+    },
+    {
+        "name":  "exeggutor",
+        "sprite":  "103.png"
+    },
+    {
+        "name":  "cubone",
+        "sprite":  "104.png"
+    },
+    {
+        "name":  "marowak",
+        "sprite":  "105.png"
+    },
+    {
+        "name":  "hitmonlee",
+        "sprite":  "106.png"
+    },
+    {
+        "name":  "hitmonchan",
+        "sprite":  "107.png"
+    },
+    {
+        "name":  "lickitung",
+        "sprite":  "108.png"
+    },
+    {
+        "name":  "koffing",
+        "sprite":  "109.png"
+    },
+    {
+        "name":  "weezing",
+        "sprite":  "110.png"
+    },
+    {
+        "name":  "rhyhorn",
+        "sprite":  "111.png"
+    },
+    {
+        "name":  "rhydon",
+        "sprite":  "112.png"
+    },
+    {
+        "name":  "chansey",
+        "sprite":  "113.png"
+    },
+    {
+        "name":  "tangela",
+        "sprite":  "114.png"
+    },
+    {
+        "name":  "kangaskhan",
+        "sprite":  "115.png"
+    },
+    {
+        "name":  "horsea",
+        "sprite":  "116.png"
+    },
+    {
+        "name":  "seadra",
+        "sprite":  "117.png"
+    },
+    {
+        "name":  "goldeen",
+        "sprite":  "118.png"
+    },
+    {
+        "name":  "seaking",
+        "sprite":  "119.png"
+    },
+    {
+        "name":  "staryu",
+        "sprite":  "120.png"
+    },
+    {
+        "name":  "starmie",
+        "sprite":  "121.png"
+    },
+    {
+        "name":  "mr-mime",
+        "sprite":  "122.png"
+    },
+    {
+        "name":  "scyther",
+        "sprite":  "123.png"
+    },
+    {
+        "name":  "jynx",
+        "sprite":  "124.png"
+    },
+    {
+        "name":  "electabuzz",
+        "sprite":  "125.png"
+    },
+    {
+        "name":  "magmar",
+        "sprite":  "126.png"
+    },
+    {
+        "name":  "pinsir",
+        "sprite":  "127.png"
+    },
+    {
+        "name":  "tauros",
+        "sprite":  "128.png"
+    },
+    {
+        "name":  "magikarp",
+        "sprite":  "129.png"
+    },
+    {
+        "name":  "gyarados",
+        "sprite":  "130.png"
+    },
+    {
+        "name":  "lapras",
+        "sprite":  "131.png"
+    },
+    {
+        "name":  "ditto",
+        "sprite":  "132.png"
+    },
+    {
+        "name":  "eevee",
+        "sprite":  "133.png"
+    },
+    {
+        "name":  "vaporeon",
+        "sprite":  "134.png"
+    },
+    {
+        "name":  "jolteon",
+        "sprite":  "135.png"
+    },
+    {
+        "name":  "flareon",
+        "sprite":  "136.png"
+    },
+    {
+        "name":  "porygon",
+        "sprite":  "137.png"
+    },
+    {
+        "name":  "omanyte",
+        "sprite":  "138.png"
+    },
+    {
+        "name":  "omastar",
+        "sprite":  "139.png"
+    },
+    {
+        "name":  "kabuto",
+        "sprite":  "140.png"
+    },
+    {
+        "name":  "kabutops",
+        "sprite":  "141.png"
+    },
+    {
+        "name":  "aerodactyl",
+        "sprite":  "142.png"
+    },
+    {
+        "name":  "snorlax",
+        "sprite":  "143.png"
+    },
+    {
+        "name":  "articuno",
+        "sprite":  "144.png"
+    },
+    {
+        "name":  "zapdos",
+        "sprite":  "145.png"
+    },
+    {
+        "name":  "moltres",
+        "sprite":  "146.png"
+    },
+    {
+        "name":  "dratini",
+        "sprite":  "147.png"
+    },
+    {
+        "name":  "dragonair",
+        "sprite":  "148.png"
+    },
+    {
+        "name":  "dragonite",
+        "sprite":  "149.png"
+    },
+    {
+        "name":  "mewtwo",
+        "sprite":  "150.png"
+    },
+    {
+        "name":  "mew",
+        "sprite":  "151.png"
+    },
+    {
+        "name":  "chikorita",
+        "sprite":  "152.png"
+    },
+    {
+        "name":  "bayleef",
+        "sprite":  "153.png"
+    },
+    {
+        "name":  "meganium",
+        "sprite":  "154.png"
+    },
+    {
+        "name":  "cyndaquil",
+        "sprite":  "155.png"
+    },
+    {
+        "name":  "quilava",
+        "sprite":  "156.png"
+    },
+    {
+        "name":  "typhlosion",
+        "sprite":  "157.png"
+    },
+    {
+        "name":  "totodile",
+        "sprite":  "158.png"
+    },
+    {
+        "name":  "croconaw",
+        "sprite":  "159.png"
+    },
+    {
+        "name":  "feraligatr",
+        "sprite":  "160.png"
+    },
+    {
+        "name":  "sentret",
+        "sprite":  "161.png"
+    },
+    {
+        "name":  "furret",
+        "sprite":  "162.png"
+    },
+    {
+        "name":  "hoothoot",
+        "sprite":  "163.png"
+    },
+    {
+        "name":  "noctowl",
+        "sprite":  "164.png"
+    },
+    {
+        "name":  "ledyba",
+        "sprite":  "165.png"
+    },
+    {
+        "name":  "ledian",
+        "sprite":  "166.png"
+    },
+    {
+        "name":  "spinarak",
+        "sprite":  "167.png"
+    },
+    {
+        "name":  "ariados",
+        "sprite":  "168.png"
+    },
+    {
+        "name":  "crobat",
+        "sprite":  "169.png"
+    },
+    {
+        "name":  "chinchou",
+        "sprite":  "170.png"
+    },
+    {
+        "name":  "lanturn",
+        "sprite":  "171.png"
+    },
+    {
+        "name":  "pichu",
+        "sprite":  "172.png"
+    },
+    {
+        "name":  "cleffa",
+        "sprite":  "173.png"
+    },
+    {
+        "name":  "igglybuff",
+        "sprite":  "174.png"
+    },
+    {
+        "name":  "togepi",
+        "sprite":  "175.png"
+    },
+    {
+        "name":  "togetic",
+        "sprite":  "176.png"
+    },
+    {
+        "name":  "natu",
+        "sprite":  "177.png"
+    },
+    {
+        "name":  "xatu",
+        "sprite":  "178.png"
+    },
+    {
+        "name":  "mareep",
+        "sprite":  "179.png"
+    },
+    {
+        "name":  "flaaffy",
+        "sprite":  "180.png"
+    },
+    {
+        "name":  "ampharos",
+        "sprite":  "181.png"
+    },
+    {
+        "name":  "bellossom",
+        "sprite":  "182.png"
+    },
+    {
+        "name":  "marill",
+        "sprite":  "183.png"
+    },
+    {
+        "name":  "azumarill",
+        "sprite":  "184.png"
+    },
+    {
+        "name":  "sudowoodo",
+        "sprite":  "185.png"
+    },
+    {
+        "name":  "politoed",
+        "sprite":  "186.png"
+    },
+    {
+        "name":  "hoppip",
+        "sprite":  "187.png"
+    },
+    {
+        "name":  "skiploom",
+        "sprite":  "188.png"
+    },
+    {
+        "name":  "jumpluff",
+        "sprite":  "189.png"
+    },
+    {
+        "name":  "aipom",
+        "sprite":  "190.png"
+    },
+    {
+        "name":  "sunkern",
+        "sprite":  "191.png"
+    },
+    {
+        "name":  "sunflora",
+        "sprite":  "192.png"
+    },
+    {
+        "name":  "yanma",
+        "sprite":  "193.png"
+    },
+    {
+        "name":  "wooper",
+        "sprite":  "194.png"
+    },
+    {
+        "name":  "quagsire",
+        "sprite":  "195.png"
+    },
+    {
+        "name":  "espeon",
+        "sprite":  "196.png"
+    },
+    {
+        "name":  "umbreon",
+        "sprite":  "197.png"
+    },
+    {
+        "name":  "murkrow",
+        "sprite":  "198.png"
+    },
+    {
+        "name":  "slowking",
+        "sprite":  "199.png"
+    },
+    {
+        "name":  "misdreavus",
+        "sprite":  "200.png"
+    },
+    {
+        "name":  "unown",
+        "sprite":  "201.png"
+    },
+    {
+        "name":  "wobbuffet",
+        "sprite":  "202.png"
+    },
+    {
+        "name":  "girafarig",
+        "sprite":  "203.png"
+    },
+    {
+        "name":  "pineco",
+        "sprite":  "204.png"
+    },
+    {
+        "name":  "forretress",
+        "sprite":  "205.png"
+    },
+    {
+        "name":  "dunsparce",
+        "sprite":  "206.png"
+    },
+    {
+        "name":  "gligar",
+        "sprite":  "207.png"
+    },
+    {
+        "name":  "steelix",
+        "sprite":  "208.png"
+    },
+    {
+        "name":  "snubbull",
+        "sprite":  "209.png"
+    },
+    {
+        "name":  "granbull",
+        "sprite":  "210.png"
+    },
+    {
+        "name":  "qwilfish",
+        "sprite":  "211.png"
+    },
+    {
+        "name":  "scizor",
+        "sprite":  "212.png"
+    },
+    {
+        "name":  "shuckle",
+        "sprite":  "213.png"
+    },
+    {
+        "name":  "heracross",
+        "sprite":  "214.png"
+    },
+    {
+        "name":  "sneasel",
+        "sprite":  "215.png"
+    },
+    {
+        "name":  "teddiursa",
+        "sprite":  "216.png"
+    },
+    {
+        "name":  "ursaring",
+        "sprite":  "217.png"
+    },
+    {
+        "name":  "slugma",
+        "sprite":  "218.png"
+    },
+    {
+        "name":  "magcargo",
+        "sprite":  "219.png"
+    },
+    {
+        "name":  "swinub",
+        "sprite":  "220.png"
+    },
+    {
+        "name":  "piloswine",
+        "sprite":  "221.png"
+    },
+    {
+        "name":  "corsola",
+        "sprite":  "222.png"
+    },
+    {
+        "name":  "remoraid",
+        "sprite":  "223.png"
+    },
+    {
+        "name":  "octillery",
+        "sprite":  "224.png"
+    },
+    {
+        "name":  "delibird",
+        "sprite":  "225.png"
+    },
+    {
+        "name":  "mantine",
+        "sprite":  "226.png"
+    },
+    {
+        "name":  "skarmory",
+        "sprite":  "227.png"
+    },
+    {
+        "name":  "houndour",
+        "sprite":  "228.png"
+    },
+    {
+        "name":  "houndoom",
+        "sprite":  "229.png"
+    },
+    {
+        "name":  "kingdra",
+        "sprite":  "230.png"
+    },
+    {
+        "name":  "phanpy",
+        "sprite":  "231.png"
+    },
+    {
+        "name":  "donphan",
+        "sprite":  "232.png"
+    },
+    {
+        "name":  "porygon2",
+        "sprite":  "233.png"
+    },
+    {
+        "name":  "stantler",
+        "sprite":  "234.png"
+    },
+    {
+        "name":  "smeargle",
+        "sprite":  "235.png"
+    },
+    {
+        "name":  "tyrogue",
+        "sprite":  "236.png"
+    },
+    {
+        "name":  "hitmontop",
+        "sprite":  "237.png"
+    },
+    {
+        "name":  "smoochum",
+        "sprite":  "238.png"
+    },
+    {
+        "name":  "elekid",
+        "sprite":  "239.png"
+    },
+    {
+        "name":  "magby",
+        "sprite":  "240.png"
+    },
+    {
+        "name":  "miltank",
+        "sprite":  "241.png"
+    },
+    {
+        "name":  "blissey",
+        "sprite":  "242.png"
+    },
+    {
+        "name":  "raikou",
+        "sprite":  "243.png"
+    },
+    {
+        "name":  "entei",
+        "sprite":  "244.png"
+    },
+    {
+        "name":  "suicune",
+        "sprite":  "245.png"
+    },
+    {
+        "name":  "larvitar",
+        "sprite":  "246.png"
+    },
+    {
+        "name":  "pupitar",
+        "sprite":  "247.png"
+    },
+    {
+        "name":  "tyranitar",
+        "sprite":  "248.png"
+    },
+    {
+        "name":  "lugia",
+        "sprite":  "249.png"
+    },
+    {
+        "name":  "ho-oh",
+        "sprite":  "250.png"
+    },
+    {
+        "name":  "celebi",
+        "sprite":  "251.png"
+    },
+    {
+        "name":  "treecko",
+        "sprite":  "252.png"
+    },
+    {
+        "name":  "grovyle",
+        "sprite":  "253.png"
+    },
+    {
+        "name":  "sceptile",
+        "sprite":  "254.png"
+    },
+    {
+        "name":  "torchic",
+        "sprite":  "255.png"
+    },
+    {
+        "name":  "combusken",
+        "sprite":  "256.png"
+    },
+    {
+        "name":  "blaziken",
+        "sprite":  "257.png"
+    },
+    {
+        "name":  "mudkip",
+        "sprite":  "258.png"
+    },
+    {
+        "name":  "marshtomp",
+        "sprite":  "259.png"
+    },
+    {
+        "name":  "swampert",
+        "sprite":  "260.png"
+    },
+    {
+        "name":  "poochyena",
+        "sprite":  "261.png"
+    },
+    {
+        "name":  "mightyena",
+        "sprite":  "262.png"
+    },
+    {
+        "name":  "zigzagoon",
+        "sprite":  "263.png"
+    },
+    {
+        "name":  "linoone",
+        "sprite":  "264.png"
+    },
+    {
+        "name":  "wurmple",
+        "sprite":  "265.png"
+    },
+    {
+        "name":  "silcoon",
+        "sprite":  "266.png"
+    },
+    {
+        "name":  "beautifly",
+        "sprite":  "267.png"
+    },
+    {
+        "name":  "cascoon",
+        "sprite":  "268.png"
+    },
+    {
+        "name":  "dustox",
+        "sprite":  "269.png"
+    },
+    {
+        "name":  "lotad",
+        "sprite":  "270.png"
+    },
+    {
+        "name":  "lombre",
+        "sprite":  "271.png"
+    },
+    {
+        "name":  "ludicolo",
+        "sprite":  "272.png"
+    },
+    {
+        "name":  "seedot",
+        "sprite":  "273.png"
+    },
+    {
+        "name":  "nuzleaf",
+        "sprite":  "274.png"
+    },
+    {
+        "name":  "shiftry",
+        "sprite":  "275.png"
+    },
+    {
+        "name":  "taillow",
+        "sprite":  "276.png"
+    },
+    {
+        "name":  "swellow",
+        "sprite":  "277.png"
+    },
+    {
+        "name":  "wingull",
+        "sprite":  "278.png"
+    },
+    {
+        "name":  "pelipper",
+        "sprite":  "279.png"
+    },
+    {
+        "name":  "ralts",
+        "sprite":  "280.png"
+    },
+    {
+        "name":  "kirlia",
+        "sprite":  "281.png"
+    },
+    {
+        "name":  "gardevoir",
+        "sprite":  "282.png"
+    },
+    {
+        "name":  "surskit",
+        "sprite":  "283.png"
+    },
+    {
+        "name":  "masquerain",
+        "sprite":  "284.png"
+    },
+    {
+        "name":  "shroomish",
+        "sprite":  "285.png"
+    },
+    {
+        "name":  "breloom",
+        "sprite":  "286.png"
+    },
+    {
+        "name":  "slakoth",
+        "sprite":  "287.png"
+    },
+    {
+        "name":  "vigoroth",
+        "sprite":  "288.png"
+    },
+    {
+        "name":  "slaking",
+        "sprite":  "289.png"
+    },
+    {
+        "name":  "nincada",
+        "sprite":  "290.png"
+    },
+    {
+        "name":  "ninjask",
+        "sprite":  "291.png"
+    },
+    {
+        "name":  "shedinja",
+        "sprite":  "292.png"
+    },
+    {
+        "name":  "whismur",
+        "sprite":  "293.png"
+    },
+    {
+        "name":  "loudred",
+        "sprite":  "294.png"
+    },
+    {
+        "name":  "exploud",
+        "sprite":  "295.png"
+    },
+    {
+        "name":  "makuhita",
+        "sprite":  "296.png"
+    },
+    {
+        "name":  "hariyama",
+        "sprite":  "297.png"
+    },
+    {
+        "name":  "azurill",
+        "sprite":  "298.png"
+    },
+    {
+        "name":  "nosepass",
+        "sprite":  "299.png"
+    },
+    {
+        "name":  "skitty",
+        "sprite":  "300.png"
+    },
+    {
+        "name":  "delcatty",
+        "sprite":  "301.png"
+    },
+    {
+        "name":  "sableye",
+        "sprite":  "302.png"
+    },
+    {
+        "name":  "mawile",
+        "sprite":  "303.png"
+    },
+    {
+        "name":  "aron",
+        "sprite":  "304.png"
+    },
+    {
+        "name":  "lairon",
+        "sprite":  "305.png"
+    },
+    {
+        "name":  "aggron",
+        "sprite":  "306.png"
+    },
+    {
+        "name":  "meditite",
+        "sprite":  "307.png"
+    },
+    {
+        "name":  "medicham",
+        "sprite":  "308.png"
+    },
+    {
+        "name":  "electrike",
+        "sprite":  "309.png"
+    },
+    {
+        "name":  "manectric",
+        "sprite":  "310.png"
+    },
+    {
+        "name":  "plusle",
+        "sprite":  "311.png"
+    },
+    {
+        "name":  "minun",
+        "sprite":  "312.png"
+    },
+    {
+        "name":  "volbeat",
+        "sprite":  "313.png"
+    },
+    {
+        "name":  "illumise",
+        "sprite":  "314.png"
+    },
+    {
+        "name":  "roselia",
+        "sprite":  "315.png"
+    },
+    {
+        "name":  "gulpin",
+        "sprite":  "316.png"
+    },
+    {
+        "name":  "swalot",
+        "sprite":  "317.png"
+    },
+    {
+        "name":  "carvanha",
+        "sprite":  "318.png"
+    },
+    {
+        "name":  "sharpedo",
+        "sprite":  "319.png"
+    },
+    {
+        "name":  "wailmer",
+        "sprite":  "320.png"
+    },
+    {
+        "name":  "wailord",
+        "sprite":  "321.png"
+    },
+    {
+        "name":  "numel",
+        "sprite":  "322.png"
+    },
+    {
+        "name":  "camerupt",
+        "sprite":  "323.png"
+    },
+    {
+        "name":  "torkoal",
+        "sprite":  "324.png"
+    },
+    {
+        "name":  "spoink",
+        "sprite":  "325.png"
+    },
+    {
+        "name":  "grumpig",
+        "sprite":  "326.png"
+    },
+    {
+        "name":  "spinda",
+        "sprite":  "327.png"
+    },
+    {
+        "name":  "trapinch",
+        "sprite":  "328.png"
+    },
+    {
+        "name":  "vibrava",
+        "sprite":  "329.png"
+    },
+    {
+        "name":  "flygon",
+        "sprite":  "330.png"
+    },
+    {
+        "name":  "cacnea",
+        "sprite":  "331.png"
+    },
+    {
+        "name":  "cacturne",
+        "sprite":  "332.png"
+    },
+    {
+        "name":  "swablu",
+        "sprite":  "333.png"
+    },
+    {
+        "name":  "altaria",
+        "sprite":  "334.png"
+    },
+    {
+        "name":  "zangoose",
+        "sprite":  "335.png"
+    },
+    {
+        "name":  "seviper",
+        "sprite":  "336.png"
+    },
+    {
+        "name":  "lunatone",
+        "sprite":  "337.png"
+    },
+    {
+        "name":  "solrock",
+        "sprite":  "338.png"
+    },
+    {
+        "name":  "barboach",
+        "sprite":  "339.png"
+    },
+    {
+        "name":  "whiscash",
+        "sprite":  "340.png"
+    },
+    {
+        "name":  "corphish",
+        "sprite":  "341.png"
+    },
+    {
+        "name":  "crawdaunt",
+        "sprite":  "342.png"
+    },
+    {
+        "name":  "baltoy",
+        "sprite":  "343.png"
+    },
+    {
+        "name":  "claydol",
+        "sprite":  "344.png"
+    },
+    {
+        "name":  "lileep",
+        "sprite":  "345.png"
+    },
+    {
+        "name":  "cradily",
+        "sprite":  "346.png"
+    },
+    {
+        "name":  "anorith",
+        "sprite":  "347.png"
+    },
+    {
+        "name":  "armaldo",
+        "sprite":  "348.png"
+    },
+    {
+        "name":  "feebas",
+        "sprite":  "349.png"
+    },
+    {
+        "name":  "milotic",
+        "sprite":  "350.png"
+    },
+    {
+        "name":  "castform",
+        "sprite":  "351.png"
+    },
+    {
+        "name":  "kecleon",
+        "sprite":  "352.png"
+    },
+    {
+        "name":  "shuppet",
+        "sprite":  "353.png"
+    },
+    {
+        "name":  "banette",
+        "sprite":  "354.png"
+    },
+    {
+        "name":  "duskull",
+        "sprite":  "355.png"
+    },
+    {
+        "name":  "dusclops",
+        "sprite":  "356.png"
+    },
+    {
+        "name":  "tropius",
+        "sprite":  "357.png"
+    },
+    {
+        "name":  "chimecho",
+        "sprite":  "358.png"
+    },
+    {
+        "name":  "absol",
+        "sprite":  "359.png"
+    },
+    {
+        "name":  "wynaut",
+        "sprite":  "360.png"
+    },
+    {
+        "name":  "snorunt",
+        "sprite":  "361.png"
+    },
+    {
+        "name":  "glalie",
+        "sprite":  "362.png"
+    },
+    {
+        "name":  "spheal",
+        "sprite":  "363.png"
+    },
+    {
+        "name":  "sealeo",
+        "sprite":  "364.png"
+    },
+    {
+        "name":  "walrein",
+        "sprite":  "365.png"
+    },
+    {
+        "name":  "clamperl",
+        "sprite":  "366.png"
+    },
+    {
+        "name":  "huntail",
+        "sprite":  "367.png"
+    },
+    {
+        "name":  "gorebyss",
+        "sprite":  "368.png"
+    },
+    {
+        "name":  "relicanth",
+        "sprite":  "369.png"
+    },
+    {
+        "name":  "luvdisc",
+        "sprite":  "370.png"
+    },
+    {
+        "name":  "bagon",
+        "sprite":  "371.png"
+    },
+    {
+        "name":  "shelgon",
+        "sprite":  "372.png"
+    },
+    {
+        "name":  "salamence",
+        "sprite":  "373.png"
+    },
+    {
+        "name":  "beldum",
+        "sprite":  "374.png"
+    },
+    {
+        "name":  "metang",
+        "sprite":  "375.png"
+    },
+    {
+        "name":  "metagross",
+        "sprite":  "376.png"
+    },
+    {
+        "name":  "regirock",
+        "sprite":  "377.png"
+    },
+    {
+        "name":  "regice",
+        "sprite":  "378.png"
+    },
+    {
+        "name":  "registeel",
+        "sprite":  "379.png"
+    },
+    {
+        "name":  "latias",
+        "sprite":  "380.png"
+    },
+    {
+        "name":  "latios",
+        "sprite":  "381.png"
+    },
+    {
+        "name":  "kyogre",
+        "sprite":  "382.png"
+    },
+    {
+        "name":  "groudon",
+        "sprite":  "383.png"
+    },
+    {
+        "name":  "rayquaza",
+        "sprite":  "384.png"
+    },
+    {
+        "name":  "jirachi",
+        "sprite":  "385.png"
+    },
+    {
+        "name":  "deoxys-normal",
+        "sprite":  "386.png"
+    },
+    {
+        "name":  "turtwig",
+        "sprite":  "387.png"
+    },
+    {
+        "name":  "grotle",
+        "sprite":  "388.png"
+    },
+    {
+        "name":  "torterra",
+        "sprite":  "389.png"
+    },
+    {
+        "name":  "chimchar",
+        "sprite":  "390.png"
+    },
+    {
+        "name":  "monferno",
+        "sprite":  "391.png"
+    },
+    {
+        "name":  "infernape",
+        "sprite":  "392.png"
+    },
+    {
+        "name":  "piplup",
+        "sprite":  "393.png"
+    },
+    {
+        "name":  "prinplup",
+        "sprite":  "394.png"
+    },
+    {
+        "name":  "empoleon",
+        "sprite":  "395.png"
+    },
+    {
+        "name":  "starly",
+        "sprite":  "396.png"
+    },
+    {
+        "name":  "staravia",
+        "sprite":  "397.png"
+    },
+    {
+        "name":  "staraptor",
+        "sprite":  "398.png"
+    },
+    {
+        "name":  "bidoof",
+        "sprite":  "399.png"
+    },
+    {
+        "name":  "bibarel",
+        "sprite":  "400.png"
+    },
+    {
+        "name":  "kricketot",
+        "sprite":  "401.png"
+    },
+    {
+        "name":  "kricketune",
+        "sprite":  "402.png"
+    },
+    {
+        "name":  "shinx",
+        "sprite":  "403.png"
+    },
+    {
+        "name":  "luxio",
+        "sprite":  "404.png"
+    },
+    {
+        "name":  "luxray",
+        "sprite":  "405.png"
+    },
+    {
+        "name":  "budew",
+        "sprite":  "406.png"
+    },
+    {
+        "name":  "roserade",
+        "sprite":  "407.png"
+    },
+    {
+        "name":  "cranidos",
+        "sprite":  "408.png"
+    },
+    {
+        "name":  "rampardos",
+        "sprite":  "409.png"
+    },
+    {
+        "name":  "shieldon",
+        "sprite":  "410.png"
+    },
+    {
+        "name":  "bastiodon",
+        "sprite":  "411.png"
+    },
+    {
+        "name":  "burmy",
+        "sprite":  "412.png"
+    },
+    {
+        "name":  "wormadam-plant",
+        "sprite":  "413.png"
+    },
+    {
+        "name":  "mothim",
+        "sprite":  "414.png"
+    },
+    {
+        "name":  "combee",
+        "sprite":  "415.png"
+    },
+    {
+        "name":  "vespiquen",
+        "sprite":  "416.png"
+    },
+    {
+        "name":  "pachirisu",
+        "sprite":  "417.png"
+    },
+    {
+        "name":  "buizel",
+        "sprite":  "418.png"
+    },
+    {
+        "name":  "floatzel",
+        "sprite":  "419.png"
+    },
+    {
+        "name":  "cherubi",
+        "sprite":  "420.png"
+    },
+    {
+        "name":  "cherrim",
+        "sprite":  "421.png"
+    },
+    {
+        "name":  "shellos",
+        "sprite":  "422.png"
+    },
+    {
+        "name":  "gastrodon",
+        "sprite":  "423.png"
+    },
+    {
+        "name":  "ambipom",
+        "sprite":  "424.png"
+    },
+    {
+        "name":  "drifloon",
+        "sprite":  "425.png"
+    },
+    {
+        "name":  "drifblim",
+        "sprite":  "426.png"
+    },
+    {
+        "name":  "buneary",
+        "sprite":  "427.png"
+    },
+    {
+        "name":  "lopunny",
+        "sprite":  "428.png"
+    },
+    {
+        "name":  "mismagius",
+        "sprite":  "429.png"
+    },
+    {
+        "name":  "honchkrow",
+        "sprite":  "430.png"
+    },
+    {
+        "name":  "glameow",
+        "sprite":  "431.png"
+    },
+    {
+        "name":  "purugly",
+        "sprite":  "432.png"
+    },
+    {
+        "name":  "chingling",
+        "sprite":  "433.png"
+    },
+    {
+        "name":  "stunky",
+        "sprite":  "434.png"
+    },
+    {
+        "name":  "skuntank",
+        "sprite":  "435.png"
+    },
+    {
+        "name":  "bronzor",
+        "sprite":  "436.png"
+    },
+    {
+        "name":  "bronzong",
+        "sprite":  "437.png"
+    },
+    {
+        "name":  "bonsly",
+        "sprite":  "438.png"
+    },
+    {
+        "name":  "mime-jr",
+        "sprite":  "439.png"
+    },
+    {
+        "name":  "happiny",
+        "sprite":  "440.png"
+    },
+    {
+        "name":  "chatot",
+        "sprite":  "441.png"
+    },
+    {
+        "name":  "spiritomb",
+        "sprite":  "442.png"
+    },
+    {
+        "name":  "gible",
+        "sprite":  "443.png"
+    },
+    {
+        "name":  "gabite",
+        "sprite":  "444.png"
+    },
+    {
+        "name":  "garchomp",
+        "sprite":  "445.png"
+    },
+    {
+        "name":  "munchlax",
+        "sprite":  "446.png"
+    },
+    {
+        "name":  "riolu",
+        "sprite":  "447.png"
+    },
+    {
+        "name":  "lucario",
+        "sprite":  "448.png"
+    },
+    {
+        "name":  "hippopotas",
+        "sprite":  "449.png"
+    },
+    {
+        "name":  "hippowdon",
+        "sprite":  "450.png"
+    },
+    {
+        "name":  "skorupi",
+        "sprite":  "451.png"
+    },
+    {
+        "name":  "drapion",
+        "sprite":  "452.png"
+    },
+    {
+        "name":  "croagunk",
+        "sprite":  "453.png"
+    },
+    {
+        "name":  "toxicroak",
+        "sprite":  "454.png"
+    },
+    {
+        "name":  "carnivine",
+        "sprite":  "455.png"
+    },
+    {
+        "name":  "finneon",
+        "sprite":  "456.png"
+    },
+    {
+        "name":  "lumineon",
+        "sprite":  "457.png"
+    },
+    {
+        "name":  "mantyke",
+        "sprite":  "458.png"
+    },
+    {
+        "name":  "snover",
+        "sprite":  "459.png"
+    },
+    {
+        "name":  "abomasnow",
+        "sprite":  "460.png"
+    },
+    {
+        "name":  "weavile",
+        "sprite":  "461.png"
+    },
+    {
+        "name":  "magnezone",
+        "sprite":  "462.png"
+    },
+    {
+        "name":  "lickilicky",
+        "sprite":  "463.png"
+    },
+    {
+        "name":  "rhyperior",
+        "sprite":  "464.png"
+    },
+    {
+        "name":  "tangrowth",
+        "sprite":  "465.png"
+    },
+    {
+        "name":  "electivire",
+        "sprite":  "466.png"
+    },
+    {
+        "name":  "magmortar",
+        "sprite":  "467.png"
+    },
+    {
+        "name":  "togekiss",
+        "sprite":  "468.png"
+    },
+    {
+        "name":  "yanmega",
+        "sprite":  "469.png"
+    },
+    {
+        "name":  "leafeon",
+        "sprite":  "470.png"
+    },
+    {
+        "name":  "glaceon",
+        "sprite":  "471.png"
+    },
+    {
+        "name":  "gliscor",
+        "sprite":  "472.png"
+    },
+    {
+        "name":  "mamoswine",
+        "sprite":  "473.png"
+    },
+    {
+        "name":  "porygon-z",
+        "sprite":  "474.png"
+    },
+    {
+        "name":  "gallade",
+        "sprite":  "475.png"
+    },
+    {
+        "name":  "probopass",
+        "sprite":  "476.png"
+    },
+    {
+        "name":  "dusknoir",
+        "sprite":  "477.png"
+    },
+    {
+        "name":  "froslass",
+        "sprite":  "478.png"
+    },
+    {
+        "name":  "rotom",
+        "sprite":  "479.png"
+    },
+    {
+        "name":  "uxie",
+        "sprite":  "480.png"
+    },
+    {
+        "name":  "mesprit",
+        "sprite":  "481.png"
+    },
+    {
+        "name":  "azelf",
+        "sprite":  "482.png"
+    },
+    {
+        "name":  "dialga",
+        "sprite":  "483.png"
+    },
+    {
+        "name":  "palkia",
+        "sprite":  "484.png"
+    },
+    {
+        "name":  "heatran",
+        "sprite":  "485.png"
+    },
+    {
+        "name":  "regigigas",
+        "sprite":  "486.png"
+    },
+    {
+        "name":  "giratina-altered",
+        "sprite":  "487.png"
+    },
+    {
+        "name":  "cresselia",
+        "sprite":  "488.png"
+    },
+    {
+        "name":  "phione",
+        "sprite":  "489.png"
+    },
+    {
+        "name":  "manaphy",
+        "sprite":  "490.png"
+    },
+    {
+        "name":  "darkrai",
+        "sprite":  "491.png"
+    },
+    {
+        "name":  "shaymin-land",
+        "sprite":  "492.png"
+    },
+    {
+        "name":  "arceus",
+        "sprite":  "493.png"
+    },
+    {
+        "name":  "victini",
+        "sprite":  "494.png"
+    },
+    {
+        "name":  "snivy",
+        "sprite":  "495.png"
+    },
+    {
+        "name":  "servine",
+        "sprite":  "496.png"
+    },
+    {
+        "name":  "serperior",
+        "sprite":  "497.png"
+    },
+    {
+        "name":  "tepig",
+        "sprite":  "498.png"
+    },
+    {
+        "name":  "pignite",
+        "sprite":  "499.png"
+    },
+    {
+        "name":  "emboar",
+        "sprite":  "500.png"
+    },
+    {
+        "name":  "oshawott",
+        "sprite":  "501.png"
+    },
+    {
+        "name":  "dewott",
+        "sprite":  "502.png"
+    },
+    {
+        "name":  "samurott",
+        "sprite":  "503.png"
+    },
+    {
+        "name":  "patrat",
+        "sprite":  "504.png"
+    },
+    {
+        "name":  "watchog",
+        "sprite":  "505.png"
+    },
+    {
+        "name":  "lillipup",
+        "sprite":  "506.png"
+    },
+    {
+        "name":  "herdier",
+        "sprite":  "507.png"
+    },
+    {
+        "name":  "stoutland",
+        "sprite":  "508.png"
+    },
+    {
+        "name":  "purrloin",
+        "sprite":  "509.png"
+    },
+    {
+        "name":  "liepard",
+        "sprite":  "510.png"
+    },
+    {
+        "name":  "pansage",
+        "sprite":  "511.png"
+    },
+    {
+        "name":  "simisage",
+        "sprite":  "512.png"
+    },
+    {
+        "name":  "pansear",
+        "sprite":  "513.png"
+    },
+    {
+        "name":  "simisear",
+        "sprite":  "514.png"
+    },
+    {
+        "name":  "panpour",
+        "sprite":  "515.png"
+    },
+    {
+        "name":  "simipour",
+        "sprite":  "516.png"
+    },
+    {
+        "name":  "munna",
+        "sprite":  "517.png"
+    },
+    {
+        "name":  "musharna",
+        "sprite":  "518.png"
+    },
+    {
+        "name":  "pidove",
+        "sprite":  "519.png"
+    },
+    {
+        "name":  "tranquill",
+        "sprite":  "520.png"
+    },
+    {
+        "name":  "unfezant",
+        "sprite":  "521.png"
+    },
+    {
+        "name":  "blitzle",
+        "sprite":  "522.png"
+    },
+    {
+        "name":  "zebstrika",
+        "sprite":  "523.png"
+    },
+    {
+        "name":  "roggenrola",
+        "sprite":  "524.png"
+    },
+    {
+        "name":  "boldore",
+        "sprite":  "525.png"
+    },
+    {
+        "name":  "gigalith",
+        "sprite":  "526.png"
+    },
+    {
+        "name":  "woobat",
+        "sprite":  "527.png"
+    },
+    {
+        "name":  "swoobat",
+        "sprite":  "528.png"
+    },
+    {
+        "name":  "drilbur",
+        "sprite":  "529.png"
+    },
+    {
+        "name":  "excadrill",
+        "sprite":  "530.png"
+    },
+    {
+        "name":  "audino",
+        "sprite":  "531.png"
+    },
+    {
+        "name":  "timburr",
+        "sprite":  "532.png"
+    },
+    {
+        "name":  "gurdurr",
+        "sprite":  "533.png"
+    },
+    {
+        "name":  "conkeldurr",
+        "sprite":  "534.png"
+    },
+    {
+        "name":  "tympole",
+        "sprite":  "535.png"
+    },
+    {
+        "name":  "palpitoad",
+        "sprite":  "536.png"
+    },
+    {
+        "name":  "seismitoad",
+        "sprite":  "537.png"
+    },
+    {
+        "name":  "throh",
+        "sprite":  "538.png"
+    },
+    {
+        "name":  "sawk",
+        "sprite":  "539.png"
+    },
+    {
+        "name":  "sewaddle",
+        "sprite":  "540.png"
+    },
+    {
+        "name":  "swadloon",
+        "sprite":  "541.png"
+    },
+    {
+        "name":  "leavanny",
+        "sprite":  "542.png"
+    },
+    {
+        "name":  "venipede",
+        "sprite":  "543.png"
+    },
+    {
+        "name":  "whirlipede",
+        "sprite":  "544.png"
+    },
+    {
+        "name":  "scolipede",
+        "sprite":  "545.png"
+    },
+    {
+        "name":  "cottonee",
+        "sprite":  "546.png"
+    },
+    {
+        "name":  "whimsicott",
+        "sprite":  "547.png"
+    },
+    {
+        "name":  "petilil",
+        "sprite":  "548.png"
+    },
+    {
+        "name":  "lilligant",
+        "sprite":  "549.png"
+    },
+    {
+        "name":  "basculin-red-striped",
+        "sprite":  "550.png"
+    },
+    {
+        "name":  "sandile",
+        "sprite":  "551.png"
+    },
+    {
+        "name":  "krokorok",
+        "sprite":  "552.png"
+    },
+    {
+        "name":  "krookodile",
+        "sprite":  "553.png"
+    },
+    {
+        "name":  "darumaka",
+        "sprite":  "554.png"
+    },
+    {
+        "name":  "darmanitan-standard",
+        "sprite":  "555.png"
+    },
+    {
+        "name":  "maractus",
+        "sprite":  "556.png"
+    },
+    {
+        "name":  "dwebble",
+        "sprite":  "557.png"
+    },
+    {
+        "name":  "crustle",
+        "sprite":  "558.png"
+    },
+    {
+        "name":  "scraggy",
+        "sprite":  "559.png"
+    },
+    {
+        "name":  "scrafty",
+        "sprite":  "560.png"
+    },
+    {
+        "name":  "sigilyph",
+        "sprite":  "561.png"
+    },
+    {
+        "name":  "yamask",
+        "sprite":  "562.png"
+    },
+    {
+        "name":  "cofagrigus",
+        "sprite":  "563.png"
+    },
+    {
+        "name":  "tirtouga",
+        "sprite":  "564.png"
+    },
+    {
+        "name":  "carracosta",
+        "sprite":  "565.png"
+    },
+    {
+        "name":  "archen",
+        "sprite":  "566.png"
+    },
+    {
+        "name":  "archeops",
+        "sprite":  "567.png"
+    },
+    {
+        "name":  "trubbish",
+        "sprite":  "568.png"
+    },
+    {
+        "name":  "garbodor",
+        "sprite":  "569.png"
+    },
+    {
+        "name":  "zorua",
+        "sprite":  "570.png"
+    },
+    {
+        "name":  "zoroark",
+        "sprite":  "571.png"
+    },
+    {
+        "name":  "minccino",
+        "sprite":  "572.png"
+    },
+    {
+        "name":  "cinccino",
+        "sprite":  "573.png"
+    },
+    {
+        "name":  "gothita",
+        "sprite":  "574.png"
+    },
+    {
+        "name":  "gothorita",
+        "sprite":  "575.png"
+    },
+    {
+        "name":  "gothitelle",
+        "sprite":  "576.png"
+    },
+    {
+        "name":  "solosis",
+        "sprite":  "577.png"
+    },
+    {
+        "name":  "duosion",
+        "sprite":  "578.png"
+    },
+    {
+        "name":  "reuniclus",
+        "sprite":  "579.png"
+    },
+    {
+        "name":  "ducklett",
+        "sprite":  "580.png"
+    },
+    {
+        "name":  "swanna",
+        "sprite":  "581.png"
+    },
+    {
+        "name":  "vanillite",
+        "sprite":  "582.png"
+    },
+    {
+        "name":  "vanillish",
+        "sprite":  "583.png"
+    },
+    {
+        "name":  "vanilluxe",
+        "sprite":  "584.png"
+    },
+    {
+        "name":  "deerling",
+        "sprite":  "585.png"
+    },
+    {
+        "name":  "sawsbuck",
+        "sprite":  "586.png"
+    },
+    {
+        "name":  "emolga",
+        "sprite":  "587.png"
+    },
+    {
+        "name":  "karrablast",
+        "sprite":  "588.png"
+    },
+    {
+        "name":  "escavalier",
+        "sprite":  "589.png"
+    },
+    {
+        "name":  "foongus",
+        "sprite":  "590.png"
+    },
+    {
+        "name":  "amoonguss",
+        "sprite":  "591.png"
+    },
+    {
+        "name":  "frillish-male",
+        "sprite":  "592.png"
+    },
+    {
+        "name":  "jellicent-male",
+        "sprite":  "593.png"
+    },
+    {
+        "name":  "alomomola",
+        "sprite":  "594.png"
+    },
+    {
+        "name":  "joltik",
+        "sprite":  "595.png"
+    },
+    {
+        "name":  "galvantula",
+        "sprite":  "596.png"
+    },
+    {
+        "name":  "ferroseed",
+        "sprite":  "597.png"
+    },
+    {
+        "name":  "ferrothorn",
+        "sprite":  "598.png"
+    },
+    {
+        "name":  "klink",
+        "sprite":  "599.png"
+    },
+    {
+        "name":  "klang",
+        "sprite":  "600.png"
+    },
+    {
+        "name":  "klinklang",
+        "sprite":  "601.png"
+    },
+    {
+        "name":  "tynamo",
+        "sprite":  "602.png"
+    },
+    {
+        "name":  "eelektrik",
+        "sprite":  "603.png"
+    },
+    {
+        "name":  "eelektross",
+        "sprite":  "604.png"
+    },
+    {
+        "name":  "elgyem",
+        "sprite":  "605.png"
+    },
+    {
+        "name":  "beheeyem",
+        "sprite":  "606.png"
+    },
+    {
+        "name":  "litwick",
+        "sprite":  "607.png"
+    },
+    {
+        "name":  "lampent",
+        "sprite":  "608.png"
+    },
+    {
+        "name":  "chandelure",
+        "sprite":  "609.png"
+    },
+    {
+        "name":  "axew",
+        "sprite":  "610.png"
+    },
+    {
+        "name":  "fraxure",
+        "sprite":  "611.png"
+    },
+    {
+        "name":  "haxorus",
+        "sprite":  "612.png"
+    },
+    {
+        "name":  "cubchoo",
+        "sprite":  "613.png"
+    },
+    {
+        "name":  "beartic",
+        "sprite":  "614.png"
+    },
+    {
+        "name":  "cryogonal",
+        "sprite":  "615.png"
+    },
+    {
+        "name":  "shelmet",
+        "sprite":  "616.png"
+    },
+    {
+        "name":  "accelgor",
+        "sprite":  "617.png"
+    },
+    {
+        "name":  "stunfisk",
+        "sprite":  "618.png"
+    },
+    {
+        "name":  "mienfoo",
+        "sprite":  "619.png"
+    },
+    {
+        "name":  "mienshao",
+        "sprite":  "620.png"
+    },
+    {
+        "name":  "druddigon",
+        "sprite":  "621.png"
+    },
+    {
+        "name":  "golett",
+        "sprite":  "622.png"
+    },
+    {
+        "name":  "golurk",
+        "sprite":  "623.png"
+    },
+    {
+        "name":  "pawniard",
+        "sprite":  "624.png"
+    },
+    {
+        "name":  "bisharp",
+        "sprite":  "625.png"
+    },
+    {
+        "name":  "bouffalant",
+        "sprite":  "626.png"
+    },
+    {
+        "name":  "rufflet",
+        "sprite":  "627.png"
+    },
+    {
+        "name":  "braviary",
+        "sprite":  "628.png"
+    },
+    {
+        "name":  "vullaby",
+        "sprite":  "629.png"
+    },
+    {
+        "name":  "mandibuzz",
+        "sprite":  "630.png"
+    },
+    {
+        "name":  "heatmor",
+        "sprite":  "631.png"
+    },
+    {
+        "name":  "durant",
+        "sprite":  "632.png"
+    },
+    {
+        "name":  "deino",
+        "sprite":  "633.png"
+    },
+    {
+        "name":  "zweilous",
+        "sprite":  "634.png"
+    },
+    {
+        "name":  "hydreigon",
+        "sprite":  "635.png"
+    },
+    {
+        "name":  "larvesta",
+        "sprite":  "636.png"
+    },
+    {
+        "name":  "volcarona",
+        "sprite":  "637.png"
+    },
+    {
+        "name":  "cobalion",
+        "sprite":  "638.png"
+    },
+    {
+        "name":  "terrakion",
+        "sprite":  "639.png"
+    },
+    {
+        "name":  "virizion",
+        "sprite":  "640.png"
+    },
+    {
+        "name":  "tornadus-incarnate",
+        "sprite":  "641.png"
+    },
+    {
+        "name":  "thundurus-incarnate",
+        "sprite":  "642.png"
+    },
+    {
+        "name":  "reshiram",
+        "sprite":  "643.png"
+    },
+    {
+        "name":  "zekrom",
+        "sprite":  "644.png"
+    },
+    {
+        "name":  "landorus-incarnate",
+        "sprite":  "645.png"
+    },
+    {
+        "name":  "kyurem",
+        "sprite":  "646.png"
+    },
+    {
+        "name":  "keldeo-ordinary",
+        "sprite":  "647.png"
+    },
+    {
+        "name":  "meloetta-aria",
+        "sprite":  "648.png"
+    },
+    {
+        "name":  "genesect",
+        "sprite":  "649.png"
+    },
+    {
+        "name":  "chespin",
+        "sprite":  "650.png"
+    },
+    {
+        "name":  "quilladin",
+        "sprite":  "651.png"
+    },
+    {
+        "name":  "chesnaught",
+        "sprite":  "652.png"
+    },
+    {
+        "name":  "fennekin",
+        "sprite":  "653.png"
+    },
+    {
+        "name":  "braixen",
+        "sprite":  "654.png"
+    },
+    {
+        "name":  "delphox",
+        "sprite":  "655.png"
+    },
+    {
+        "name":  "froakie",
+        "sprite":  "656.png"
+    },
+    {
+        "name":  "frogadier",
+        "sprite":  "657.png"
+    },
+    {
+        "name":  "greninja",
+        "sprite":  "658.png"
+    },
+    {
+        "name":  "bunnelby",
+        "sprite":  "659.png"
+    },
+    {
+        "name":  "diggersby",
+        "sprite":  "660.png"
+    },
+    {
+        "name":  "fletchling",
+        "sprite":  "661.png"
+    },
+    {
+        "name":  "fletchinder",
+        "sprite":  "662.png"
+    },
+    {
+        "name":  "talonflame",
+        "sprite":  "663.png"
+    },
+    {
+        "name":  "scatterbug",
+        "sprite":  "664.png"
+    },
+    {
+        "name":  "spewpa",
+        "sprite":  "665.png"
+    },
+    {
+        "name":  "vivillon",
+        "sprite":  "666.png"
+    },
+    {
+        "name":  "litleo",
+        "sprite":  "667.png"
+    },
+    {
+        "name":  "pyroar-male",
+        "sprite":  "668.png"
+    },
+    {
+        "name":  "flabebe",
+        "sprite":  "669.png"
+    },
+    {
+        "name":  "floette",
+        "sprite":  "670.png"
+    },
+    {
+        "name":  "florges",
+        "sprite":  "671.png"
+    },
+    {
+        "name":  "skiddo",
+        "sprite":  "672.png"
+    },
+    {
+        "name":  "gogoat",
+        "sprite":  "673.png"
+    },
+    {
+        "name":  "pancham",
+        "sprite":  "674.png"
+    },
+    {
+        "name":  "pangoro",
+        "sprite":  "675.png"
+    },
+    {
+        "name":  "furfrou",
+        "sprite":  "676.png"
+    },
+    {
+        "name":  "espurr",
+        "sprite":  "677.png"
+    },
+    {
+        "name":  "meowstic-male",
+        "sprite":  "678.png"
+    },
+    {
+        "name":  "honedge",
+        "sprite":  "679.png"
+    },
+    {
+        "name":  "doublade",
+        "sprite":  "680.png"
+    },
+    {
+        "name":  "aegislash-shield",
+        "sprite":  "681.png"
+    },
+    {
+        "name":  "spritzee",
+        "sprite":  "682.png"
+    },
+    {
+        "name":  "aromatisse",
+        "sprite":  "683.png"
+    },
+    {
+        "name":  "swirlix",
+        "sprite":  "684.png"
+    },
+    {
+        "name":  "slurpuff",
+        "sprite":  "685.png"
+    },
+    {
+        "name":  "inkay",
+        "sprite":  "686.png"
+    },
+    {
+        "name":  "malamar",
+        "sprite":  "687.png"
+    },
+    {
+        "name":  "binacle",
+        "sprite":  "688.png"
+    },
+    {
+        "name":  "barbaracle",
+        "sprite":  "689.png"
+    },
+    {
+        "name":  "skrelp",
+        "sprite":  "690.png"
+    },
+    {
+        "name":  "dragalge",
+        "sprite":  "691.png"
+    },
+    {
+        "name":  "clauncher",
+        "sprite":  "692.png"
+    },
+    {
+        "name":  "clawitzer",
+        "sprite":  "693.png"
+    },
+    {
+        "name":  "helioptile",
+        "sprite":  "694.png"
+    },
+    {
+        "name":  "heliolisk",
+        "sprite":  "695.png"
+    },
+    {
+        "name":  "tyrunt",
+        "sprite":  "696.png"
+    },
+    {
+        "name":  "tyrantrum",
+        "sprite":  "697.png"
+    },
+    {
+        "name":  "amaura",
+        "sprite":  "698.png"
+    },
+    {
+        "name":  "aurorus",
+        "sprite":  "699.png"
+    },
+    {
+        "name":  "sylveon",
+        "sprite":  "700.png"
+    },
+    {
+        "name":  "hawlucha",
+        "sprite":  "701.png"
+    },
+    {
+        "name":  "dedenne",
+        "sprite":  "702.png"
+    },
+    {
+        "name":  "carbink",
+        "sprite":  "703.png"
+    },
+    {
+        "name":  "goomy",
+        "sprite":  "704.png"
+    },
+    {
+        "name":  "sliggoo",
+        "sprite":  "705.png"
+    },
+    {
+        "name":  "goodra",
+        "sprite":  "706.png"
+    },
+    {
+        "name":  "klefki",
+        "sprite":  "707.png"
+    },
+    {
+        "name":  "phantump",
+        "sprite":  "708.png"
+    },
+    {
+        "name":  "trevenant",
+        "sprite":  "709.png"
+    },
+    {
+        "name":  "pumpkaboo-average",
+        "sprite":  "710.png"
+    },
+    {
+        "name":  "gourgeist-average",
+        "sprite":  "711.png"
+    },
+    {
+        "name":  "bergmite",
+        "sprite":  "712.png"
+    },
+    {
+        "name":  "avalugg",
+        "sprite":  "713.png"
+    },
+    {
+        "name":  "noibat",
+        "sprite":  "714.png"
+    },
+    {
+        "name":  "noivern",
+        "sprite":  "715.png"
+    },
+    {
+        "name":  "xerneas",
+        "sprite":  "716.png"
+    },
+    {
+        "name":  "yveltal",
+        "sprite":  "717.png"
+    },
+    {
+        "name":  "zygarde-50",
+        "sprite":  "718.png"
+    },
+    {
+        "name":  "diancie",
+        "sprite":  "719.png"
+    },
+    {
+        "name":  "hoopa",
+        "sprite":  "720.png"
+    },
+    {
+        "name":  "volcanion",
+        "sprite":  "721.png"
+    },
+    {
+        "name":  "rowlet",
+        "sprite":  "722.png"
+    },
+    {
+        "name":  "dartrix",
+        "sprite":  "723.png"
+    },
+    {
+        "name":  "decidueye",
+        "sprite":  "724.png"
+    },
+    {
+        "name":  "litten",
+        "sprite":  "725.png"
+    },
+    {
+        "name":  "torracat",
+        "sprite":  "726.png"
+    },
+    {
+        "name":  "incineroar",
+        "sprite":  "727.png"
+    },
+    {
+        "name":  "popplio",
+        "sprite":  "728.png"
+    },
+    {
+        "name":  "brionne",
+        "sprite":  "729.png"
+    },
+    {
+        "name":  "primarina",
+        "sprite":  "730.png"
+    },
+    {
+        "name":  "pikipek",
+        "sprite":  "731.png"
+    },
+    {
+        "name":  "trumbeak",
+        "sprite":  "732.png"
+    },
+    {
+        "name":  "toucannon",
+        "sprite":  "733.png"
+    },
+    {
+        "name":  "yungoos",
+        "sprite":  "734.png"
+    },
+    {
+        "name":  "gumshoos",
+        "sprite":  "735.png"
+    },
+    {
+        "name":  "grubbin",
+        "sprite":  "736.png"
+    },
+    {
+        "name":  "charjabug",
+        "sprite":  "737.png"
+    },
+    {
+        "name":  "vikavolt",
+        "sprite":  "738.png"
+    },
+    {
+        "name":  "crabrawler",
+        "sprite":  "739.png"
+    },
+    {
+        "name":  "crabominable",
+        "sprite":  "740.png"
+    },
+    {
+        "name":  "oricorio-baile",
+        "sprite":  "741.png"
+    },
+    {
+        "name":  "cutiefly",
+        "sprite":  "742.png"
+    },
+    {
+        "name":  "ribombee",
+        "sprite":  "743.png"
+    },
+    {
+        "name":  "rockruff",
+        "sprite":  "744.png"
+    },
+    {
+        "name":  "lycanroc-midday",
+        "sprite":  "745.png"
+    },
+    {
+        "name":  "wishiwashi-solo",
+        "sprite":  "746.png"
+    },
+    {
+        "name":  "mareanie",
+        "sprite":  "747.png"
+    },
+    {
+        "name":  "toxapex",
+        "sprite":  "748.png"
+    },
+    {
+        "name":  "mudbray",
+        "sprite":  "749.png"
+    },
+    {
+        "name":  "mudsdale",
+        "sprite":  "750.png"
+    },
+    {
+        "name":  "dewpider",
+        "sprite":  "751.png"
+    },
+    {
+        "name":  "araquanid",
+        "sprite":  "752.png"
+    },
+    {
+        "name":  "fomantis",
+        "sprite":  "753.png"
+    },
+    {
+        "name":  "lurantis",
+        "sprite":  "754.png"
+    },
+    {
+        "name":  "morelull",
+        "sprite":  "755.png"
+    },
+    {
+        "name":  "shiinotic",
+        "sprite":  "756.png"
+    },
+    {
+        "name":  "salandit",
+        "sprite":  "757.png"
+    },
+    {
+        "name":  "salazzle",
+        "sprite":  "758.png"
+    },
+    {
+        "name":  "stufful",
+        "sprite":  "759.png"
+    },
+    {
+        "name":  "bewear",
+        "sprite":  "760.png"
+    },
+    {
+        "name":  "bounsweet",
+        "sprite":  "761.png"
+    },
+    {
+        "name":  "steenee",
+        "sprite":  "762.png"
+    },
+    {
+        "name":  "tsareena",
+        "sprite":  "763.png"
+    },
+    {
+        "name":  "comfey",
+        "sprite":  "764.png"
+    },
+    {
+        "name":  "oranguru",
+        "sprite":  "765.png"
+    },
+    {
+        "name":  "passimian",
+        "sprite":  "766.png"
+    },
+    {
+        "name":  "wimpod",
+        "sprite":  "767.png"
+    },
+    {
+        "name":  "golisopod",
+        "sprite":  "768.png"
+    },
+    {
+        "name":  "sandygast",
+        "sprite":  "769.png"
+    },
+    {
+        "name":  "palossand",
+        "sprite":  "770.png"
+    },
+    {
+        "name":  "pyukumuku",
+        "sprite":  "771.png"
+    },
+    {
+        "name":  "type-null",
+        "sprite":  "772.png"
+    },
+    {
+        "name":  "silvally",
+        "sprite":  "773.png"
+    },
+    {
+        "name":  "minior-red-meteor",
+        "sprite":  "774.png"
+    },
+    {
+        "name":  "komala",
+        "sprite":  "775.png"
+    },
+    {
+        "name":  "turtonator",
+        "sprite":  "776.png"
+    },
+    {
+        "name":  "togedemaru",
+        "sprite":  "777.png"
+    },
+    {
+        "name":  "mimikyu-disguised",
+        "sprite":  "778.png"
+    },
+    {
+        "name":  "bruxish",
+        "sprite":  "779.png"
+    },
+    {
+        "name":  "drampa",
+        "sprite":  "780.png"
+    },
+    {
+        "name":  "dhelmise",
+        "sprite":  "781.png"
+    },
+    {
+        "name":  "jangmo-o",
+        "sprite":  "782.png"
+    },
+    {
+        "name":  "hakamo-o",
+        "sprite":  "783.png"
+    },
+    {
+        "name":  "kommo-o",
+        "sprite":  "784.png"
+    },
+    {
+        "name":  "tapu-koko",
+        "sprite":  "785.png"
+    },
+    {
+        "name":  "tapu-lele",
+        "sprite":  "786.png"
+    },
+    {
+        "name":  "tapu-bulu",
+        "sprite":  "787.png"
+    },
+    {
+        "name":  "tapu-fini",
+        "sprite":  "788.png"
+    },
+    {
+        "name":  "cosmog",
+        "sprite":  "789.png"
+    },
+    {
+        "name":  "cosmoem",
+        "sprite":  "790.png"
+    },
+    {
+        "name":  "solgaleo",
+        "sprite":  "791.png"
+    },
+    {
+        "name":  "lunala",
+        "sprite":  "792.png"
+    },
+    {
+        "name":  "nihilego",
+        "sprite":  "793.png"
+    },
+    {
+        "name":  "buzzwole",
+        "sprite":  "794.png"
+    },
+    {
+        "name":  "pheromosa",
+        "sprite":  "795.png"
+    },
+    {
+        "name":  "xurkitree",
+        "sprite":  "796.png"
+    },
+    {
+        "name":  "celesteela",
+        "sprite":  "797.png"
+    },
+    {
+        "name":  "kartana",
+        "sprite":  "798.png"
+    },
+    {
+        "name":  "guzzlord",
+        "sprite":  "799.png"
+    },
+    {
+        "name":  "necrozma",
+        "sprite":  "800.png"
+    },
+    {
+        "name":  "magearna",
+        "sprite":  "801.png"
+    },
+    {
+        "name":  "marshadow",
+        "sprite":  "802.png"
+    },
+    {
+        "name":  "poipole",
+        "sprite":  "803.png"
+    },
+    {
+        "name":  "naganadel",
+        "sprite":  "804.png"
+    },
+    {
+        "name":  "stakataka",
+        "sprite":  "805.png"
+    },
+    {
+        "name":  "blacephalon",
+        "sprite":  "806.png"
+    },
+    {
+        "name":  "zeraora",
+        "sprite":  "807.png"
+    },
+    {
+        "name":  "meltan",
+        "sprite":  "808.png"
+    },
+    {
+        "name":  "melmetal",
+        "sprite":  "809.png"
+    },
+    {
+        "name":  "grookey",
+        "sprite":  "810.png"
+    },
+    {
+        "name":  "thwackey",
+        "sprite":  "811.png"
+    },
+    {
+        "name":  "rillaboom",
+        "sprite":  "812.png"
+    },
+    {
+        "name":  "scorbunny",
+        "sprite":  "813.png"
+    },
+    {
+        "name":  "raboot",
+        "sprite":  "814.png"
+    },
+    {
+        "name":  "cinderace",
+        "sprite":  "815.png"
+    },
+    {
+        "name":  "sobble",
+        "sprite":  "816.png"
+    },
+    {
+        "name":  "drizzile",
+        "sprite":  "817.png"
+    },
+    {
+        "name":  "inteleon",
+        "sprite":  "818.png"
+    },
+    {
+        "name":  "skwovet",
+        "sprite":  "819.png"
+    },
+    {
+        "name":  "greedent",
+        "sprite":  "820.png"
+    },
+    {
+        "name":  "rookidee",
+        "sprite":  "821.png"
+    },
+    {
+        "name":  "corvisquire",
+        "sprite":  "822.png"
+    },
+    {
+        "name":  "corviknight",
+        "sprite":  "823.png"
+    },
+    {
+        "name":  "blipbug",
+        "sprite":  "824.png"
+    },
+    {
+        "name":  "dottler",
+        "sprite":  "825.png"
+    },
+    {
+        "name":  "orbeetle",
+        "sprite":  "826.png"
+    },
+    {
+        "name":  "nickit",
+        "sprite":  "827.png"
+    },
+    {
+        "name":  "thievul",
+        "sprite":  "828.png"
+    },
+    {
+        "name":  "gossifleur",
+        "sprite":  "829.png"
+    },
+    {
+        "name":  "eldegoss",
+        "sprite":  "830.png"
+    },
+    {
+        "name":  "wooloo",
+        "sprite":  "831.png"
+    },
+    {
+        "name":  "dubwool",
+        "sprite":  "832.png"
+    },
+    {
+        "name":  "chewtle",
+        "sprite":  "833.png"
+    },
+    {
+        "name":  "drednaw",
+        "sprite":  "834.png"
+    },
+    {
+        "name":  "yamper",
+        "sprite":  "835.png"
+    },
+    {
+        "name":  "boltund",
+        "sprite":  "836.png"
+    },
+    {
+        "name":  "rolycoly",
+        "sprite":  "837.png"
+    },
+    {
+        "name":  "carkol",
+        "sprite":  "838.png"
+    },
+    {
+        "name":  "coalossal",
+        "sprite":  "839.png"
+    },
+    {
+        "name":  "applin",
+        "sprite":  "840.png"
+    },
+    {
+        "name":  "flapple",
+        "sprite":  "841.png"
+    },
+    {
+        "name":  "appletun",
+        "sprite":  "842.png"
+    },
+    {
+        "name":  "silicobra",
+        "sprite":  "843.png"
+    },
+    {
+        "name":  "sandaconda",
+        "sprite":  "844.png"
+    },
+    {
+        "name":  "cramorant",
+        "sprite":  "845.png"
+    },
+    {
+        "name":  "arrokuda",
+        "sprite":  "846.png"
+    },
+    {
+        "name":  "barraskewda",
+        "sprite":  "847.png"
+    },
+    {
+        "name":  "toxel",
+        "sprite":  "848.png"
+    },
+    {
+        "name":  "toxtricity-amped",
+        "sprite":  "849.png"
+    },
+    {
+        "name":  "sizzlipede",
+        "sprite":  "850.png"
+    },
+    {
+        "name":  "centiskorch",
+        "sprite":  "851.png"
+    },
+    {
+        "name":  "clobbopus",
+        "sprite":  "852.png"
+    },
+    {
+        "name":  "grapploct",
+        "sprite":  "853.png"
+    },
+    {
+        "name":  "sinistea",
+        "sprite":  "854.png"
+    },
+    {
+        "name":  "polteageist",
+        "sprite":  "855.png"
+    },
+    {
+        "name":  "hatenna",
+        "sprite":  "856.png"
+    },
+    {
+        "name":  "hattrem",
+        "sprite":  "857.png"
+    },
+    {
+        "name":  "hatterene",
+        "sprite":  "858.png"
+    },
+    {
+        "name":  "impidimp",
+        "sprite":  "859.png"
+    },
+    {
+        "name":  "morgrem",
+        "sprite":  "860.png"
+    },
+    {
+        "name":  "grimmsnarl",
+        "sprite":  "861.png"
+    },
+    {
+        "name":  "obstagoon",
+        "sprite":  "862.png"
+    },
+    {
+        "name":  "perrserker",
+        "sprite":  "863.png"
+    },
+    {
+        "name":  "cursola",
+        "sprite":  "864.png"
+    },
+    {
+        "name":  "sirfetchd",
+        "sprite":  "865.png"
+    },
+    {
+        "name":  "mr-rime",
+        "sprite":  "866.png"
+    },
+    {
+        "name":  "runerigus",
+        "sprite":  "867.png"
+    },
+    {
+        "name":  "milcery",
+        "sprite":  "868.png"
+    },
+    {
+        "name":  "alcremie",
+        "sprite":  "869.png"
+    },
+    {
+        "name":  "falinks",
+        "sprite":  "870.png"
+    },
+    {
+        "name":  "pincurchin",
+        "sprite":  "871.png"
+    },
+    {
+        "name":  "snom",
+        "sprite":  "872.png"
+    },
+    {
+        "name":  "frosmoth",
+        "sprite":  "873.png"
+    },
+    {
+        "name":  "stonjourner",
+        "sprite":  "874.png"
+    },
+    {
+        "name":  "eiscue-ice",
+        "sprite":  "875.png"
+    },
+    {
+        "name":  "indeedee-male",
+        "sprite":  "876.png"
+    },
+    {
+        "name":  "morpeko-full-belly",
+        "sprite":  "877.png"
+    },
+    {
+        "name":  "cufant",
+        "sprite":  "878.png"
+    },
+    {
+        "name":  "copperajah",
+        "sprite":  "879.png"
+    },
+    {
+        "name":  "dracozolt",
+        "sprite":  "880.png"
+    },
+    {
+        "name":  "arctozolt",
+        "sprite":  "881.png"
+    },
+    {
+        "name":  "dracovish",
+        "sprite":  "882.png"
+    },
+    {
+        "name":  "arctovish",
+        "sprite":  "883.png"
+    },
+    {
+        "name":  "duraludon",
+        "sprite":  "884.png"
+    },
+    {
+        "name":  "dreepy",
+        "sprite":  "885.png"
+    },
+    {
+        "name":  "drakloak",
+        "sprite":  "886.png"
+    },
+    {
+        "name":  "dragapult",
+        "sprite":  "887.png"
+    },
+    {
+        "name":  "zacian",
+        "sprite":  "888.png"
+    },
+    {
+        "name":  "zamazenta",
+        "sprite":  "889.png"
+    },
+    {
+        "name":  "eternatus",
+        "sprite":  "890.png"
+    },
+    {
+        "name":  "kubfu",
+        "sprite":  "891.png"
+    },
+    {
+        "name":  "urshifu-single-strike",
+        "sprite":  "892.png"
+    },
+    {
+        "name":  "zarude",
+        "sprite":  "893.png"
+    },
+    {
+        "name":  "regieleki",
+        "sprite":  "894.png"
+    },
+    {
+        "name":  "regidrago",
+        "sprite":  "895.png"
+    },
+    {
+        "name":  "glastrier",
+        "sprite":  "896.png"
+    },
+    {
+        "name":  "spectrier",
+        "sprite":  "897.png"
+    },
+    {
+        "name":  "calyrex",
+        "sprite":  "898.png"
+    },
+    {
+        "name":  "wyrdeer",
+        "sprite":  "899.png"
+    },
+    {
+        "name":  "kleavor",
+        "sprite":  "900.png"
+    },
+    {
+        "name":  "ursaluna",
+        "sprite":  "901.png"
+    },
+    {
+        "name":  "basculegion-male",
+        "sprite":  "902.png"
+    },
+    {
+        "name":  "sneasler",
+        "sprite":  "903.png"
+    },
+    {
+        "name":  "overqwil",
+        "sprite":  "904.png"
+    },
+    {
+        "name":  "enamorus-incarnate",
+        "sprite":  "905.png"
+    },
+    {
+        "name":  "sprigatito",
+        "sprite":  "906.png"
+    },
+    {
+        "name":  "floragato",
+        "sprite":  "907.png"
+    },
+    {
+        "name":  "meowscarada",
+        "sprite":  "908.png"
+    },
+    {
+        "name":  "fuecoco",
+        "sprite":  "909.png"
+    },
+    {
+        "name":  "crocalor",
+        "sprite":  "910.png"
+    },
+    {
+        "name":  "skeledirge",
+        "sprite":  "911.png"
+    },
+    {
+        "name":  "quaxly",
+        "sprite":  "912.png"
+    },
+    {
+        "name":  "quaxwell",
+        "sprite":  "913.png"
+    },
+    {
+        "name":  "quaquaval",
+        "sprite":  "914.png"
+    },
+    {
+        "name":  "lechonk",
+        "sprite":  "915.png"
+    },
+    {
+        "name":  "oinkologne-male",
+        "sprite":  "916.png"
+    },
+    {
+        "name":  "tarountula",
+        "sprite":  "917.png"
+    },
+    {
+        "name":  "spidops",
+        "sprite":  "918.png"
+    },
+    {
+        "name":  "nymble",
+        "sprite":  "919.png"
+    },
+    {
+        "name":  "lokix",
+        "sprite":  "920.png"
+    },
+    {
+        "name":  "pawmi",
+        "sprite":  "921.png"
+    },
+    {
+        "name":  "pawmo",
+        "sprite":  "922.png"
+    },
+    {
+        "name":  "pawmot",
+        "sprite":  "923.png"
+    },
+    {
+        "name":  "tandemaus",
+        "sprite":  "924.png"
+    },
+    {
+        "name":  "maushold-family-of-four",
+        "sprite":  "925.png"
+    },
+    {
+        "name":  "fidough",
+        "sprite":  "926.png"
+    },
+    {
+        "name":  "dachsbun",
+        "sprite":  "927.png"
+    },
+    {
+        "name":  "smoliv",
+        "sprite":  "928.png"
+    },
+    {
+        "name":  "dolliv",
+        "sprite":  "929.png"
+    },
+    {
+        "name":  "arboliva",
+        "sprite":  "930.png"
+    },
+    {
+        "name":  "squawkabilly-green-plumage",
+        "sprite":  "931.png"
+    },
+    {
+        "name":  "nacli",
+        "sprite":  "932.png"
+    },
+    {
+        "name":  "naclstack",
+        "sprite":  "933.png"
+    },
+    {
+        "name":  "garganacl",
+        "sprite":  "934.png"
+    },
+    {
+        "name":  "charcadet",
+        "sprite":  "935.png"
+    },
+    {
+        "name":  "armarouge",
+        "sprite":  "936.png"
+    },
+    {
+        "name":  "ceruledge",
+        "sprite":  "937.png"
+    },
+    {
+        "name":  "tadbulb",
+        "sprite":  "938.png"
+    },
+    {
+        "name":  "bellibolt",
+        "sprite":  "939.png"
+    },
+    {
+        "name":  "wattrel",
+        "sprite":  "940.png"
+    },
+    {
+        "name":  "kilowattrel",
+        "sprite":  "941.png"
+    },
+    {
+        "name":  "maschiff",
+        "sprite":  "942.png"
+    },
+    {
+        "name":  "mabosstiff",
+        "sprite":  "943.png"
+    },
+    {
+        "name":  "shroodle",
+        "sprite":  "944.png"
+    },
+    {
+        "name":  "grafaiai",
+        "sprite":  "945.png"
+    },
+    {
+        "name":  "bramblin",
+        "sprite":  "946.png"
+    },
+    {
+        "name":  "brambleghast",
+        "sprite":  "947.png"
+    },
+    {
+        "name":  "toedscool",
+        "sprite":  "948.png"
+    },
+    {
+        "name":  "toedscruel",
+        "sprite":  "949.png"
+    },
+    {
+        "name":  "klawf",
+        "sprite":  "950.png"
+    },
+    {
+        "name":  "capsakid",
+        "sprite":  "951.png"
+    },
+    {
+        "name":  "scovillain",
+        "sprite":  "952.png"
+    },
+    {
+        "name":  "rellor",
+        "sprite":  "953.png"
+    },
+    {
+        "name":  "rabsca",
+        "sprite":  "954.png"
+    },
+    {
+        "name":  "flittle",
+        "sprite":  "955.png"
+    },
+    {
+        "name":  "espathra",
+        "sprite":  "956.png"
+    },
+    {
+        "name":  "tinkatink",
+        "sprite":  "957.png"
+    },
+    {
+        "name":  "tinkatuff",
+        "sprite":  "958.png"
+    },
+    {
+        "name":  "tinkaton",
+        "sprite":  "959.png"
+    },
+    {
+        "name":  "wiglett",
+        "sprite":  "960.png"
+    },
+    {
+        "name":  "wugtrio",
+        "sprite":  "961.png"
+    },
+    {
+        "name":  "bombirdier",
+        "sprite":  "962.png"
+    },
+    {
+        "name":  "finizen",
+        "sprite":  "963.png"
+    },
+    {
+        "name":  "palafin-zero",
+        "sprite":  "964.png"
+    },
+    {
+        "name":  "varoom",
+        "sprite":  "965.png"
+    },
+    {
+        "name":  "revavroom",
+        "sprite":  "966.png"
+    },
+    {
+        "name":  "cyclizar",
+        "sprite":  "967.png"
+    },
+    {
+        "name":  "orthworm",
+        "sprite":  "968.png"
+    },
+    {
+        "name":  "glimmet",
+        "sprite":  "969.png"
+    },
+    {
+        "name":  "glimmora",
+        "sprite":  "970.png"
+    },
+    {
+        "name":  "greavard",
+        "sprite":  "971.png"
+    },
+    {
+        "name":  "houndstone",
+        "sprite":  "972.png"
+    },
+    {
+        "name":  "flamigo",
+        "sprite":  "973.png"
+    },
+    {
+        "name":  "cetoddle",
+        "sprite":  "974.png"
+    },
+    {
+        "name":  "cetitan",
+        "sprite":  "975.png"
+    },
+    {
+        "name":  "veluza",
+        "sprite":  "976.png"
+    },
+    {
+        "name":  "dondozo",
+        "sprite":  "977.png"
+    },
+    {
+        "name":  "tatsugiri-curly",
+        "sprite":  "978.png"
+    },
+    {
+        "name":  "annihilape",
+        "sprite":  "979.png"
+    },
+    {
+        "name":  "clodsire",
+        "sprite":  "980.png"
+    },
+    {
+        "name":  "farigiraf",
+        "sprite":  "981.png"
+    },
+    {
+        "name":  "dudunsparce-two-segment",
+        "sprite":  "982.png"
+    },
+    {
+        "name":  "kingambit",
+        "sprite":  "983.png"
+    },
+    {
+        "name":  "great-tusk",
+        "sprite":  "984.png"
+    },
+    {
+        "name":  "scream-tail",
+        "sprite":  "985.png"
+    },
+    {
+        "name":  "brute-bonnet",
+        "sprite":  "986.png"
+    },
+    {
+        "name":  "flutter-mane",
+        "sprite":  "987.png"
+    },
+    {
+        "name":  "slither-wing",
+        "sprite":  "988.png"
+    },
+    {
+        "name":  "sandy-shocks",
+        "sprite":  "989.png"
+    },
+    {
+        "name":  "iron-treads",
+        "sprite":  "990.png"
+    },
+    {
+        "name":  "iron-bundle",
+        "sprite":  "991.png"
+    },
+    {
+        "name":  "iron-hands",
+        "sprite":  "992.png"
+    },
+    {
+        "name":  "iron-jugulis",
+        "sprite":  "993.png"
+    },
+    {
+        "name":  "iron-moth",
+        "sprite":  "994.png"
+    },
+    {
+        "name":  "iron-thorns",
+        "sprite":  "995.png"
+    },
+    {
+        "name":  "frigibax",
+        "sprite":  "996.png"
+    },
+    {
+        "name":  "arctibax",
+        "sprite":  "997.png"
+    },
+    {
+        "name":  "baxcalibur",
+        "sprite":  "998.png"
+    },
+    {
+        "name":  "gimmighoul",
+        "sprite":  "999.png"
+    },
+    {
+        "name":  "gholdengo",
+        "sprite":  "1000.png"
+    },
+    {
+        "name":  "wo-chien",
+        "sprite":  "1001.png"
+    },
+    {
+        "name":  "chien-pao",
+        "sprite":  "1002.png"
+    },
+    {
+        "name":  "ting-lu",
+        "sprite":  "1003.png"
+    },
+    {
+        "name":  "chi-yu",
+        "sprite":  "1004.png"
+    },
+    {
+        "name":  "roaring-moon",
+        "sprite":  "1005.png"
+    },
+    {
+        "name":  "iron-valiant",
+        "sprite":  "1006.png"
+    },
+    {
+        "name":  "koraidon",
+        "sprite":  "1007.png"
+    },
+    {
+        "name":  "miraidon",
+        "sprite":  "1008.png"
+    },
+    {
+        "name":  "walking-wake",
+        "sprite":  "1009.png"
+    },
+    {
+        "name":  "iron-leaves",
+        "sprite":  "1010.png"
+    },
+    {
+        "name":  "dipplin",
+        "sprite":  "1011.png"
+    },
+    {
+        "name":  "poltchageist",
+        "sprite":  "1012.png"
+    },
+    {
+        "name":  "sinistcha",
+        "sprite":  "1013.png"
+    },
+    {
+        "name":  "okidogi",
+        "sprite":  "1014.png"
+    },
+    {
+        "name":  "munkidori",
+        "sprite":  "1015.png"
+    },
+    {
+        "name":  "fezandipiti",
+        "sprite":  "1016.png"
+    },
+    {
+        "name":  "ogerpon",
+        "sprite":  "1017.png"
+    },
+    {
+        "name":  "archaludon",
+        "sprite":  "1018.png"
+    },
+    {
+        "name":  "hydrapple",
+        "sprite":  "1019.png"
+    },
+    {
+        "name":  "gouging-fire",
+        "sprite":  "1020.png"
+    },
+    {
+        "name":  "raging-bolt",
+        "sprite":  "1021.png"
+    },
+    {
+        "name":  "iron-boulder",
+        "sprite":  "1022.png"
+    },
+    {
+        "name":  "iron-crown",
+        "sprite":  "1023.png"
+    },
+    {
+        "name":  "terapagos",
+        "sprite":  "1024.png"
+    },
+    {
+        "name":  "pecharunt",
+        "sprite":  "1025.png"
+    },
+    {
+        "name":  "deoxys-attack",
+        "sprite":  "386.png"
+    },
+    {
+        "name":  "deoxys-defense",
+        "sprite":  "386.png"
+    },
+    {
+        "name":  "deoxys-speed",
+        "sprite":  "386.png"
+    },
+    {
+        "name":  "wormadam-sandy",
+        "sprite":  "413.png"
+    },
+    {
+        "name":  "wormadam-trash",
+        "sprite":  "413.png"
+    },
+    {
+        "name":  "shaymin-sky",
+        "sprite":  "492.png"
+    },
+    {
+        "name":  "giratina-origin",
+        "sprite":  "487.png"
+    },
+    {
+        "name":  "rotom-heat",
+        "sprite":  "479.png"
+    },
+    {
+        "name":  "rotom-wash",
+        "sprite":  "479.png"
+    },
+    {
+        "name":  "rotom-frost",
+        "sprite":  "479.png"
+    },
+    {
+        "name":  "rotom-fan",
+        "sprite":  "479.png"
+    },
+    {
+        "name":  "rotom-mow",
+        "sprite":  "479.png"
+    },
+    {
+        "name":  "castform-sunny",
+        "sprite":  "351.png"
+    },
+    {
+        "name":  "castform-rainy",
+        "sprite":  "351.png"
+    },
+    {
+        "name":  "castform-snowy",
+        "sprite":  "351.png"
+    },
+    {
+        "name":  "basculin-blue-striped",
+        "sprite":  "550.png"
+    },
+    {
+        "name":  "darmanitan-zen",
+        "sprite":  "555.png"
+    },
+    {
+        "name":  "meloetta-pirouette",
+        "sprite":  "648.png"
+    },
+    {
+        "name":  "tornadus-therian",
+        "sprite":  "641.png"
+    },
+    {
+        "name":  "thundurus-therian",
+        "sprite":  "642.png"
+    },
+    {
+        "name":  "landorus-therian",
+        "sprite":  "645.png"
+    },
+    {
+        "name":  "kyurem-black",
+        "sprite":  "646.png"
+    },
+    {
+        "name":  "kyurem-white",
+        "sprite":  "646.png"
+    },
+    {
+        "name":  "keldeo-resolute",
+        "sprite":  "647.png"
+    },
+    {
+        "name":  "meowstic-female",
+        "sprite":  "678.png"
+    },
+    {
+        "name":  "aegislash-blade",
+        "sprite":  "681.png"
+    },
+    {
+        "name":  "pumpkaboo-small",
+        "sprite":  "710.png"
+    },
+    {
+        "name":  "pumpkaboo-large",
+        "sprite":  "710.png"
+    },
+    {
+        "name":  "pumpkaboo-super",
+        "sprite":  "710.png"
+    },
+    {
+        "name":  "gourgeist-small",
+        "sprite":  "711.png"
+    },
+    {
+        "name":  "gourgeist-large",
+        "sprite":  "711.png"
+    },
+    {
+        "name":  "gourgeist-super",
+        "sprite":  "711.png"
+    },
+    {
+        "name":  "venusaur-mega",
+        "sprite":  "3.png"
+    },
+    {
+        "name":  "charizard-mega-x",
+        "sprite":  "6.png"
+    },
+    {
+        "name":  "charizard-mega-y",
+        "sprite":  "6.png"
+    },
+    {
+        "name":  "blastoise-mega",
+        "sprite":  "9.png"
+    },
+    {
+        "name":  "alakazam-mega",
+        "sprite":  "65.png"
+    },
+    {
+        "name":  "gengar-mega",
+        "sprite":  "94.png"
+    },
+    {
+        "name":  "kangaskhan-mega",
+        "sprite":  "115.png"
+    },
+    {
+        "name":  "pinsir-mega",
+        "sprite":  "127.png"
+    },
+    {
+        "name":  "gyarados-mega",
+        "sprite":  "130.png"
+    },
+    {
+        "name":  "aerodactyl-mega",
+        "sprite":  "142.png"
+    },
+    {
+        "name":  "mewtwo-mega-x",
+        "sprite":  "150.png"
+    },
+    {
+        "name":  "mewtwo-mega-y",
+        "sprite":  "150.png"
+    },
+    {
+        "name":  "ampharos-mega",
+        "sprite":  "181.png"
+    },
+    {
+        "name":  "scizor-mega",
+        "sprite":  "212.png"
+    },
+    {
+        "name":  "heracross-mega",
+        "sprite":  "214.png"
+    },
+    {
+        "name":  "houndoom-mega",
+        "sprite":  "229.png"
+    },
+    {
+        "name":  "tyranitar-mega",
+        "sprite":  "248.png"
+    },
+    {
+        "name":  "blaziken-mega",
+        "sprite":  "257.png"
+    },
+    {
+        "name":  "gardevoir-mega",
+        "sprite":  "282.png"
+    },
+    {
+        "name":  "mawile-mega",
+        "sprite":  "303.png"
+    },
+    {
+        "name":  "aggron-mega",
+        "sprite":  "306.png"
+    },
+    {
+        "name":  "medicham-mega",
+        "sprite":  "308.png"
+    },
+    {
+        "name":  "manectric-mega",
+        "sprite":  "310.png"
+    },
+    {
+        "name":  "banette-mega",
+        "sprite":  "354.png"
+    },
+    {
+        "name":  "absol-mega",
+        "sprite":  "359.png"
+    },
+    {
+        "name":  "garchomp-mega",
+        "sprite":  "445.png"
+    },
+    {
+        "name":  "lucario-mega",
+        "sprite":  "448.png"
+    },
+    {
+        "name":  "abomasnow-mega",
+        "sprite":  "460.png"
+    },
+    {
+        "name":  "floette-eternal",
+        "sprite":  "670.png"
+    },
+    {
+        "name":  "latias-mega",
+        "sprite":  "380.png"
+    },
+    {
+        "name":  "latios-mega",
+        "sprite":  "381.png"
+    },
+    {
+        "name":  "swampert-mega",
+        "sprite":  "260.png"
+    },
+    {
+        "name":  "sceptile-mega",
+        "sprite":  "254.png"
+    },
+    {
+        "name":  "sableye-mega",
+        "sprite":  "302.png"
+    },
+    {
+        "name":  "altaria-mega",
+        "sprite":  "334.png"
+    },
+    {
+        "name":  "gallade-mega",
+        "sprite":  "475.png"
+    },
+    {
+        "name":  "audino-mega",
+        "sprite":  "531.png"
+    },
+    {
+        "name":  "sharpedo-mega",
+        "sprite":  "319.png"
+    },
+    {
+        "name":  "slowbro-mega",
+        "sprite":  "80.png"
+    },
+    {
+        "name":  "steelix-mega",
+        "sprite":  "208.png"
+    },
+    {
+        "name":  "pidgeot-mega",
+        "sprite":  "18.png"
+    },
+    {
+        "name":  "glalie-mega",
+        "sprite":  "362.png"
+    },
+    {
+        "name":  "diancie-mega",
+        "sprite":  "719.png"
+    },
+    {
+        "name":  "metagross-mega",
+        "sprite":  "376.png"
+    },
+    {
+        "name":  "kyogre-primal",
+        "sprite":  "382.png"
+    },
+    {
+        "name":  "groudon-primal",
+        "sprite":  "383.png"
+    },
+    {
+        "name":  "rayquaza-mega",
+        "sprite":  "384.png"
+    },
+    {
+        "name":  "pikachu-rock-star",
+        "sprite":  "25.png"
+    },
+    {
+        "name":  "pikachu-belle",
+        "sprite":  "25.png"
+    },
+    {
+        "name":  "pikachu-pop-star",
+        "sprite":  "25.png"
+    },
+    {
+        "name":  "pikachu-phd",
+        "sprite":  "25.png"
+    },
+    {
+        "name":  "pikachu-libre",
+        "sprite":  "25.png"
+    },
+    {
+        "name":  "pikachu-cosplay",
+        "sprite":  "25.png"
+    },
+    {
+        "name":  "hoopa-unbound",
+        "sprite":  "720.png"
+    },
+    {
+        "name":  "camerupt-mega",
+        "sprite":  "323.png"
+    },
+    {
+        "name":  "lopunny-mega",
+        "sprite":  "428.png"
+    },
+    {
+        "name":  "salamence-mega",
+        "sprite":  "373.png"
+    },
+    {
+        "name":  "beedrill-mega",
+        "sprite":  "15.png"
+    },
+    {
+        "name":  "rattata-alola",
+        "sprite":  "19.png"
+    },
+    {
+        "name":  "raticate-alola",
+        "sprite":  "20.png"
+    },
+    {
+        "name":  "raticate-totem-alola",
+        "sprite":  "20.png"
+    },
+    {
+        "name":  "pikachu-original-cap",
+        "sprite":  "25.png"
+    },
+    {
+        "name":  "pikachu-hoenn-cap",
+        "sprite":  "25.png"
+    },
+    {
+        "name":  "pikachu-sinnoh-cap",
+        "sprite":  "25.png"
+    },
+    {
+        "name":  "pikachu-unova-cap",
+        "sprite":  "25.png"
+    },
+    {
+        "name":  "pikachu-kalos-cap",
+        "sprite":  "25.png"
+    },
+    {
+        "name":  "pikachu-alola-cap",
+        "sprite":  "25.png"
+    },
+    {
+        "name":  "raichu-alola",
+        "sprite":  "26.png"
+    },
+    {
+        "name":  "sandshrew-alola",
+        "sprite":  "27.png"
+    },
+    {
+        "name":  "sandslash-alola",
+        "sprite":  "28.png"
+    },
+    {
+        "name":  "vulpix-alola",
+        "sprite":  "37.png"
+    },
+    {
+        "name":  "ninetales-alola",
+        "sprite":  "38.png"
+    },
+    {
+        "name":  "diglett-alola",
+        "sprite":  "50.png"
+    },
+    {
+        "name":  "dugtrio-alola",
+        "sprite":  "51.png"
+    },
+    {
+        "name":  "meowth-alola",
+        "sprite":  "52.png"
+    },
+    {
+        "name":  "persian-alola",
+        "sprite":  "53.png"
+    },
+    {
+        "name":  "geodude-alola",
+        "sprite":  "74.png"
+    },
+    {
+        "name":  "graveler-alola",
+        "sprite":  "75.png"
+    },
+    {
+        "name":  "golem-alola",
+        "sprite":  "76.png"
+    },
+    {
+        "name":  "grimer-alola",
+        "sprite":  "88.png"
+    },
+    {
+        "name":  "muk-alola",
+        "sprite":  "89.png"
+    },
+    {
+        "name":  "exeggutor-alola",
+        "sprite":  "103.png"
+    },
+    {
+        "name":  "marowak-alola",
+        "sprite":  "105.png"
+    },
+    {
+        "name":  "greninja-battle-bond",
+        "sprite":  "658.png"
+    },
+    {
+        "name":  "greninja-ash",
+        "sprite":  "658.png"
+    },
+    {
+        "name":  "zygarde-10-power-construct",
+        "sprite":  "718.png"
+    },
+    {
+        "name":  "zygarde-50-power-construct",
+        "sprite":  "718.png"
+    },
+    {
+        "name":  "zygarde-complete",
+        "sprite":  "718.png"
+    },
+    {
+        "name":  "gumshoos-totem",
+        "sprite":  "735.png"
+    },
+    {
+        "name":  "vikavolt-totem",
+        "sprite":  "738.png"
+    },
+    {
+        "name":  "oricorio-pom-pom",
+        "sprite":  "741.png"
+    },
+    {
+        "name":  "oricorio-pau",
+        "sprite":  "741.png"
+    },
+    {
+        "name":  "oricorio-sensu",
+        "sprite":  "741.png"
+    },
+    {
+        "name":  "lycanroc-midnight",
+        "sprite":  "745.png"
+    },
+    {
+        "name":  "wishiwashi-school",
+        "sprite":  "746.png"
+    },
+    {
+        "name":  "lurantis-totem",
+        "sprite":  "754.png"
+    },
+    {
+        "name":  "salazzle-totem",
+        "sprite":  "758.png"
+    },
+    {
+        "name":  "minior-orange-meteor",
+        "sprite":  "774.png"
+    },
+    {
+        "name":  "minior-yellow-meteor",
+        "sprite":  "774.png"
+    },
+    {
+        "name":  "minior-green-meteor",
+        "sprite":  "774.png"
+    },
+    {
+        "name":  "minior-blue-meteor",
+        "sprite":  "774.png"
+    },
+    {
+        "name":  "minior-indigo-meteor",
+        "sprite":  "774.png"
+    },
+    {
+        "name":  "minior-violet-meteor",
+        "sprite":  "774.png"
+    },
+    {
+        "name":  "minior-red",
+        "sprite":  "774.png"
+    },
+    {
+        "name":  "minior-orange",
+        "sprite":  "774.png"
+    },
+    {
+        "name":  "minior-yellow",
+        "sprite":  "774.png"
+    },
+    {
+        "name":  "minior-green",
+        "sprite":  "774.png"
+    },
+    {
+        "name":  "minior-blue",
+        "sprite":  "774.png"
+    },
+    {
+        "name":  "minior-indigo",
+        "sprite":  "774.png"
+    },
+    {
+        "name":  "minior-violet",
+        "sprite":  "774.png"
+    },
+    {
+        "name":  "mimikyu-busted",
+        "sprite":  "778.png"
+    },
+    {
+        "name":  "mimikyu-totem-disguised",
+        "sprite":  "778.png"
+    },
+    {
+        "name":  "mimikyu-totem-busted",
+        "sprite":  "778.png"
+    },
+    {
+        "name":  "kommo-o-totem",
+        "sprite":  "784.png"
+    },
+    {
+        "name":  "magearna-original",
+        "sprite":  "801.png"
+    },
+    {
+        "name":  "pikachu-partner-cap",
+        "sprite":  "25.png"
+    },
+    {
+        "name":  "marowak-totem",
+        "sprite":  "105.png"
+    },
+    {
+        "name":  "ribombee-totem",
+        "sprite":  "743.png"
+    },
+    {
+        "name":  "rockruff-own-tempo",
+        "sprite":  "744.png"
+    },
+    {
+        "name":  "lycanroc-dusk",
+        "sprite":  "745.png"
+    },
+    {
+        "name":  "araquanid-totem",
+        "sprite":  "752.png"
+    },
+    {
+        "name":  "togedemaru-totem",
+        "sprite":  "777.png"
+    },
+    {
+        "name":  "necrozma-dusk",
+        "sprite":  "800.png"
+    },
+    {
+        "name":  "necrozma-dawn",
+        "sprite":  "800.png"
+    },
+    {
+        "name":  "necrozma-ultra",
+        "sprite":  "800.png"
+    },
+    {
+        "name":  "pikachu-starter",
+        "sprite":  "25.png"
+    },
+    {
+        "name":  "eevee-starter",
+        "sprite":  "133.png"
+    },
+    {
+        "name":  "pikachu-world-cap",
+        "sprite":  "25.png"
+    },
+    {
+        "name":  "meowth-galar",
+        "sprite":  "52.png"
+    },
+    {
+        "name":  "ponyta-galar",
+        "sprite":  "77.png"
+    },
+    {
+        "name":  "rapidash-galar",
+        "sprite":  "78.png"
+    },
+    {
+        "name":  "slowpoke-galar",
+        "sprite":  "79.png"
+    },
+    {
+        "name":  "slowbro-galar",
+        "sprite":  "80.png"
+    },
+    {
+        "name":  "farfetchd-galar",
+        "sprite":  "83.png"
+    },
+    {
+        "name":  "weezing-galar",
+        "sprite":  "110.png"
+    },
+    {
+        "name":  "mr-mime-galar",
+        "sprite":  "122.png"
+    },
+    {
+        "name":  "articuno-galar",
+        "sprite":  "144.png"
+    },
+    {
+        "name":  "zapdos-galar",
+        "sprite":  "145.png"
+    },
+    {
+        "name":  "moltres-galar",
+        "sprite":  "146.png"
+    },
+    {
+        "name":  "slowking-galar",
+        "sprite":  "199.png"
+    },
+    {
+        "name":  "corsola-galar",
+        "sprite":  "222.png"
+    },
+    {
+        "name":  "zigzagoon-galar",
+        "sprite":  "263.png"
+    },
+    {
+        "name":  "linoone-galar",
+        "sprite":  "264.png"
+    },
+    {
+        "name":  "darumaka-galar",
+        "sprite":  "554.png"
+    },
+    {
+        "name":  "darmanitan-galar-standard",
+        "sprite":  "555.png"
+    },
+    {
+        "name":  "darmanitan-galar-zen",
+        "sprite":  "555.png"
+    },
+    {
+        "name":  "yamask-galar",
+        "sprite":  "562.png"
+    },
+    {
+        "name":  "stunfisk-galar",
+        "sprite":  "618.png"
+    },
+    {
+        "name":  "zygarde-10",
+        "sprite":  "718.png"
+    },
+    {
+        "name":  "cramorant-gulping",
+        "sprite":  "845.png"
+    },
+    {
+        "name":  "cramorant-gorging",
+        "sprite":  "845.png"
+    },
+    {
+        "name":  "toxtricity-low-key",
+        "sprite":  "849.png"
+    },
+    {
+        "name":  "eiscue-noice",
+        "sprite":  "875.png"
+    },
+    {
+        "name":  "indeedee-female",
+        "sprite":  "876.png"
+    },
+    {
+        "name":  "morpeko-hangry",
+        "sprite":  "877.png"
+    },
+    {
+        "name":  "zacian-crowned",
+        "sprite":  "888.png"
+    },
+    {
+        "name":  "zamazenta-crowned",
+        "sprite":  "889.png"
+    },
+    {
+        "name":  "eternatus-eternamax",
+        "sprite":  "890.png"
+    },
+    {
+        "name":  "urshifu-rapid-strike",
+        "sprite":  "892.png"
+    },
+    {
+        "name":  "zarude-dada",
+        "sprite":  "893.png"
+    },
+    {
+        "name":  "calyrex-ice",
+        "sprite":  "898.png"
+    },
+    {
+        "name":  "calyrex-shadow",
+        "sprite":  "898.png"
+    },
+    {
+        "name":  "venusaur-gmax",
+        "sprite":  "3.png"
+    },
+    {
+        "name":  "charizard-gmax",
+        "sprite":  "6.png"
+    },
+    {
+        "name":  "blastoise-gmax",
+        "sprite":  "9.png"
+    },
+    {
+        "name":  "butterfree-gmax",
+        "sprite":  "12.png"
+    },
+    {
+        "name":  "pikachu-gmax",
+        "sprite":  "25.png"
+    },
+    {
+        "name":  "meowth-gmax",
+        "sprite":  "52.png"
+    },
+    {
+        "name":  "machamp-gmax",
+        "sprite":  "68.png"
+    },
+    {
+        "name":  "gengar-gmax",
+        "sprite":  "94.png"
+    },
+    {
+        "name":  "kingler-gmax",
+        "sprite":  "99.png"
+    },
+    {
+        "name":  "lapras-gmax",
+        "sprite":  "131.png"
+    },
+    {
+        "name":  "eevee-gmax",
+        "sprite":  "133.png"
+    },
+    {
+        "name":  "snorlax-gmax",
+        "sprite":  "143.png"
+    },
+    {
+        "name":  "garbodor-gmax",
+        "sprite":  "569.png"
+    },
+    {
+        "name":  "melmetal-gmax",
+        "sprite":  "809.png"
+    },
+    {
+        "name":  "rillaboom-gmax",
+        "sprite":  "812.png"
+    },
+    {
+        "name":  "cinderace-gmax",
+        "sprite":  "815.png"
+    },
+    {
+        "name":  "inteleon-gmax",
+        "sprite":  "818.png"
+    },
+    {
+        "name":  "corviknight-gmax",
+        "sprite":  "823.png"
+    },
+    {
+        "name":  "orbeetle-gmax",
+        "sprite":  "826.png"
+    },
+    {
+        "name":  "drednaw-gmax",
+        "sprite":  "834.png"
+    },
+    {
+        "name":  "coalossal-gmax",
+        "sprite":  "839.png"
+    },
+    {
+        "name":  "flapple-gmax",
+        "sprite":  "841.png"
+    },
+    {
+        "name":  "appletun-gmax",
+        "sprite":  "842.png"
+    },
+    {
+        "name":  "sandaconda-gmax",
+        "sprite":  "844.png"
+    },
+    {
+        "name":  "toxtricity-amped-gmax",
+        "sprite":  "849.png"
+    },
+    {
+        "name":  "centiskorch-gmax",
+        "sprite":  "851.png"
+    },
+    {
+        "name":  "hatterene-gmax",
+        "sprite":  "858.png"
+    },
+    {
+        "name":  "grimmsnarl-gmax",
+        "sprite":  "861.png"
+    },
+    {
+        "name":  "alcremie-gmax",
+        "sprite":  "869.png"
+    },
+    {
+        "name":  "copperajah-gmax",
+        "sprite":  "879.png"
+    },
+    {
+        "name":  "duraludon-gmax",
+        "sprite":  "884.png"
+    },
+    {
+        "name":  "urshifu-single-strike-gmax",
+        "sprite":  "892.png"
+    },
+    {
+        "name":  "urshifu-rapid-strike-gmax",
+        "sprite":  "892.png"
+    },
+    {
+        "name":  "toxtricity-low-key-gmax",
+        "sprite":  "849.png"
+    },
+    {
+        "name":  "growlithe-hisui",
+        "sprite":  "58.png"
+    },
+    {
+        "name":  "arcanine-hisui",
+        "sprite":  "59.png"
+    },
+    {
+        "name":  "voltorb-hisui",
+        "sprite":  "100.png"
+    },
+    {
+        "name":  "electrode-hisui",
+        "sprite":  "101.png"
+    },
+    {
+        "name":  "typhlosion-hisui",
+        "sprite":  "157.png"
+    },
+    {
+        "name":  "qwilfish-hisui",
+        "sprite":  "211.png"
+    },
+    {
+        "name":  "sneasel-hisui",
+        "sprite":  "215.png"
+    },
+    {
+        "name":  "samurott-hisui",
+        "sprite":  "503.png"
+    },
+    {
+        "name":  "lilligant-hisui",
+        "sprite":  "549.png"
+    },
+    {
+        "name":  "zorua-hisui",
+        "sprite":  "570.png"
+    },
+    {
+        "name":  "zoroark-hisui",
+        "sprite":  "571.png"
+    },
+    {
+        "name":  "braviary-hisui",
+        "sprite":  "628.png"
+    },
+    {
+        "name":  "sliggoo-hisui",
+        "sprite":  "705.png"
+    },
+    {
+        "name":  "goodra-hisui",
+        "sprite":  "706.png"
+    },
+    {
+        "name":  "avalugg-hisui",
+        "sprite":  "713.png"
+    },
+    {
+        "name":  "decidueye-hisui",
+        "sprite":  "724.png"
+    },
+    {
+        "name":  "dialga-origin",
+        "sprite":  "483.png"
+    },
+    {
+        "name":  "palkia-origin",
+        "sprite":  "484.png"
+    },
+    {
+        "name":  "basculin-white-striped",
+        "sprite":  "550.png"
+    },
+    {
+        "name":  "basculegion-female",
+        "sprite":  "902.png"
+    },
+    {
+        "name":  "enamorus-therian",
+        "sprite":  "905.png"
+    },
+    {
+        "name":  "tauros-paldea-combat-breed",
+        "sprite":  "128.png"
+    },
+    {
+        "name":  "tauros-paldea-blaze-breed",
+        "sprite":  "128.png"
+    },
+    {
+        "name":  "tauros-paldea-aqua-breed",
+        "sprite":  "128.png"
+    },
+    {
+        "name":  "wooper-paldea",
+        "sprite":  "194.png"
+    },
+    {
+        "name":  "oinkologne-female",
+        "sprite":  "916.png"
+    },
+    {
+        "name":  "dudunsparce-three-segment",
+        "sprite":  "982.png"
+    },
+    {
+        "name":  "palafin-hero",
+        "sprite":  "964.png"
+    },
+    {
+        "name":  "maushold-family-of-three",
+        "sprite":  "925.png"
+    },
+    {
+        "name":  "tatsugiri-droopy",
+        "sprite":  "978.png"
+    },
+    {
+        "name":  "tatsugiri-stretchy",
+        "sprite":  "978.png"
+    },
+    {
+        "name":  "squawkabilly-blue-plumage",
+        "sprite":  "931.png"
+    },
+    {
+        "name":  "squawkabilly-yellow-plumage",
+        "sprite":  "931.png"
+    },
+    {
+        "name":  "squawkabilly-white-plumage",
+        "sprite":  "931.png"
+    },
+    {
+        "name":  "gimmighoul-roaming",
+        "sprite":  "999.png"
+    },
+    {
+        "name":  "koraidon-limited-build",
+        "sprite":  "1007.png"
+    },
+    {
+        "name":  "koraidon-sprinting-build",
+        "sprite":  "1007.png"
+    },
+    {
+        "name":  "koraidon-swimming-build",
+        "sprite":  "1007.png"
+    },
+    {
+        "name":  "koraidon-gliding-build",
+        "sprite":  "1007.png"
+    },
+    {
+        "name":  "miraidon-low-power-mode",
+        "sprite":  "1008.png"
+    },
+    {
+        "name":  "miraidon-drive-mode",
+        "sprite":  "1008.png"
+    },
+    {
+        "name":  "miraidon-aquatic-mode",
+        "sprite":  "1008.png"
+    },
+    {
+        "name":  "miraidon-glide-mode",
+        "sprite":  "1008.png"
+    },
+    {
+        "name":  "ursaluna-bloodmoon",
+        "sprite":  "901.png"
+    },
+    {
+        "name":  "ogerpon-wellspring-mask",
+        "sprite":  "1017.png"
+    },
+    {
+        "name":  "ogerpon-hearthflame-mask",
+        "sprite":  "1017.png"
+    },
+    {
+        "name":  "ogerpon-cornerstone-mask",
+        "sprite":  "1017.png"
+    },
+    {
+        "name":  "terapagos-terastal",
+        "sprite":  "1024.png"
+    },
+    {
+        "name":  "terapagos-stellar",
+        "sprite":  "1024.png"
+    },
+    {
+        "name":  "clefable-mega",
+        "sprite":  "36.png"
+    },
+    {
+        "name":  "victreebel-mega",
+        "sprite":  "71.png"
+    },
+    {
+        "name":  "starmie-mega",
+        "sprite":  "121.png"
+    },
+    {
+        "name":  "dragonite-mega",
+        "sprite":  "149.png"
+    },
+    {
+        "name":  "meganium-mega",
+        "sprite":  "154.png"
+    },
+    {
+        "name":  "feraligatr-mega",
+        "sprite":  "160.png"
+    },
+    {
+        "name":  "skarmory-mega",
+        "sprite":  "227.png"
+    },
+    {
+        "name":  "froslass-mega",
+        "sprite":  "478.png"
+    },
+    {
+        "name":  "emboar-mega",
+        "sprite":  "500.png"
+    },
+    {
+        "name":  "excadrill-mega",
+        "sprite":  "530.png"
+    },
+    {
+        "name":  "scolipede-mega",
+        "sprite":  "545.png"
+    },
+    {
+        "name":  "scrafty-mega",
+        "sprite":  "560.png"
+    },
+    {
+        "name":  "eelektross-mega",
+        "sprite":  "604.png"
+    },
+    {
+        "name":  "chandelure-mega",
+        "sprite":  "609.png"
+    },
+    {
+        "name":  "chesnaught-mega",
+        "sprite":  "652.png"
+    },
+    {
+        "name":  "delphox-mega",
+        "sprite":  "655.png"
+    },
+    {
+        "name":  "greninja-mega",
+        "sprite":  "658.png"
+    },
+    {
+        "name":  "pyroar-mega",
+        "sprite":  "668.png"
+    },
+    {
+        "name":  "floette-mega",
+        "sprite":  "670.png"
+    },
+    {
+        "name":  "malamar-mega",
+        "sprite":  "687.png"
+    },
+    {
+        "name":  "barbaracle-mega",
+        "sprite":  "689.png"
+    },
+    {
+        "name":  "dragalge-mega",
+        "sprite":  "691.png"
+    },
+    {
+        "name":  "hawlucha-mega",
+        "sprite":  "701.png"
+    },
+    {
+        "name":  "zygarde-mega",
+        "sprite":  "718.png"
+    },
+    {
+        "name":  "drampa-mega",
+        "sprite":  "780.png"
+    },
+    {
+        "name":  "falinks-mega",
+        "sprite":  "870.png"
+    },
+    {
+        "name":  "raichu-mega-x",
+        "sprite":  "26.png"
+    },
+    {
+        "name":  "raichu-mega-y",
+        "sprite":  "26.png"
+    },
+    {
+        "name":  "chimecho-mega",
+        "sprite":  "358.png"
+    },
+    {
+        "name":  "absol-mega-z",
+        "sprite":  "359.png"
+    },
+    {
+        "name":  "staraptor-mega",
+        "sprite":  "398.png"
+    },
+    {
+        "name":  "garchomp-mega-z",
+        "sprite":  "445.png"
+    },
+    {
+        "name":  "lucario-mega-z",
+        "sprite":  "448.png"
+    },
+    {
+        "name":  "heatran-mega",
+        "sprite":  "485.png"
+    },
+    {
+        "name":  "darkrai-mega",
+        "sprite":  "491.png"
+    },
+    {
+        "name":  "golurk-mega",
+        "sprite":  "623.png"
+    },
+    {
+        "name":  "meowstic-male-mega",
+        "sprite":  "678.png"
+    },
+    {
+        "name":  "crabominable-mega",
+        "sprite":  "740.png"
+    },
+    {
+        "name":  "golisopod-mega",
+        "sprite":  "768.png"
+    },
+    {
+        "name":  "magearna-mega",
+        "sprite":  "801.png"
+    },
+    {
+        "name":  "magearna-original-mega",
+        "sprite":  "801.png"
+    },
+    {
+        "name":  "zeraora-mega",
+        "sprite":  "807.png"
+    },
+    {
+        "name":  "scovillain-mega",
+        "sprite":  "952.png"
+    },
+    {
+        "name":  "glimmora-mega",
+        "sprite":  "970.png"
+    },
+    {
+        "name":  "tatsugiri-curly-mega",
+        "sprite":  "978.png"
+    },
+    {
+        "name":  "tatsugiri-droopy-mega",
+        "sprite":  "978.png"
+    },
+    {
+        "name":  "tatsugiri-stretchy-mega",
+        "sprite":  "978.png"
+    },
+    {
+        "name":  "baxcalibur-mega",
+        "sprite":  "998.png"
+    },
+    {
+        "name":  "meowstic-female-mega",
+        "sprite":  "678.png"
+    }
 ]

@@ -2,6 +2,7 @@ const fs = require('node:fs/promises');
 const path = require('node:path');
 
 const POKEMON_LIST_URL = 'https://pokeapi.co/api/v2/pokemon/?limit=100000';
+const SPRITE_DIRECTORY = path.join(__dirname, '..', 'sprites', 'mons', 'Base');
 
 async function fetchJson(url) {
   const response = await fetch(url);
@@ -11,8 +12,8 @@ async function fetchJson(url) {
   return response.json();
 }
 
-async function getPokemonNames() {
-  const names = [];
+async function getPokemonEntries() {
+  const entries = [];
   let nextUrl = POKEMON_LIST_URL;
 
   while (nextUrl) {
@@ -21,38 +22,87 @@ async function getPokemonNames() {
       throw new Error(`PokeAPI returned an invalid Pokemon list from ${nextUrl}`);
     }
     page.results.forEach(entry => {
-      if (typeof entry.name !== 'string' || !entry.name.trim()) {
-        throw new Error(`PokeAPI returned an invalid Pokemon name from ${nextUrl}`);
+      if (typeof entry.name !== 'string' || !entry.name.trim() || typeof entry.url !== 'string') {
+        throw new Error(`PokeAPI returned an invalid Pokemon entry from ${nextUrl}`);
       }
-      names.push(entry.name);
+      entries.push({ name: entry.name, url: entry.url });
     });
     nextUrl = page.next;
   }
 
-  if (names.length === 0) {
+  if (entries.length === 0) {
     throw new Error('PokeAPI returned no Pokemon.');
   }
-  return names;
+  return entries;
 }
 
-async function writePokemonNames(names) {
-  const outputPath = path.join(__dirname, '..', 'pokemon.json');
+function getPokemonId(url) {
+  const match = url.match(/\/pokemon\/(\d+)\/?$/);
+  if (!match) throw new Error(`Unable to parse Pokemon ID from ${url}`);
+  return Number(match[1]);
+}
+
+function createPokemonData(entries, spriteFiles) {
+  const pokemon = entries.map(entry => ({
+    name: entry.name,
+    id: getPokemonId(entry.url)
+  }));
+  const basePokemon = pokemon.filter(entry => spriteFiles.has(`${entry.id}.png`));
+
+  return pokemon.map(entry => {
+    const directSprite = `${entry.id}.png`;
+    if (spriteFiles.has(directSprite)) {
+      return { name: entry.name, sprite: directSprite };
+    }
+
+    const parts = entry.name.split('-');
+    let base = null;
+    let matchedPrefix = '';
+    for (let length = parts.length; length > 0 && !base; length--) {
+      const prefix = parts.slice(0, length).join('-');
+      const candidates = basePokemon.filter(candidate =>
+        candidate.name === prefix || candidate.name.startsWith(`${prefix}-`)
+      );
+      if (candidates.length) {
+        base = candidates.find(candidate => candidate.name === prefix) || candidates[0];
+        matchedPrefix = prefix;
+      }
+    }
+    if (!base) throw new Error(`Unable to find a base sprite for Pokemon ${entry.name}.`);
+
+    const formSuffix = entry.name.length > matchedPrefix.length
+      ? entry.name.slice(matchedPrefix.length + 1)
+      : '';
+    const formSprite = formSuffix ? `${base.id}-${formSuffix}.png` : '';
+    const sprite = formSprite && spriteFiles.has(formSprite) ? formSprite : `${base.id}.png`;
+    if (!spriteFiles.has(sprite)) {
+      throw new Error(`Sprite file ${sprite} is missing for Pokemon ${entry.name}.`);
+    }
+    return { name: entry.name, sprite };
+  });
+}
+
+async function writePokemonData(pokemonData) {
+  const outputPath = path.join(__dirname, '..', 'pokemon', 'pokemon.json');
   const temporaryPath = `${outputPath}.tmp`;
 
   try {
-    await fs.writeFile(temporaryPath, JSON.stringify(names, null, 2), 'utf8');
+    await fs.mkdir(path.dirname(outputPath), { recursive: true });
+    await fs.writeFile(temporaryPath, JSON.stringify(pokemonData, null, 2), 'utf8');
     await fs.rename(temporaryPath, outputPath);
   } catch (error) {
     await fs.rm(temporaryPath, { force: true });
     throw error;
   }
 
-  console.log(`Saved ${names.length} Pokemon names to ${outputPath}`);
+  console.log(`Saved ${pokemonData.length} Pokemon entries to ${outputPath}`);
 }
 
 async function main() {
-  const names = await getPokemonNames();
-  await writePokemonNames(names);
+  const entries = await getPokemonEntries();
+  const spriteFiles = new Set(await fs.readdir(SPRITE_DIRECTORY));
+  const pokemonData = createPokemonData(entries, spriteFiles);
+  await writePokemonData(pokemonData);
 }
 
 main().catch(error => {

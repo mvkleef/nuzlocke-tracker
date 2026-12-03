@@ -497,7 +497,7 @@
 
   <script>
     let GAMES = [];
-    let POKEMON_NAMES = [];
+    let POKEMON_DATA = [];
     const LEGACY_GAME_IDS = {
       'Gen III/Fire Red.json': ['Pokemon FireRed.csv'],
       'Gen III/Leaf Green.json': ['Pokemon LeafGreen.csv'],
@@ -562,11 +562,17 @@
       try {
         const pokemonResponse = await fetch('../resources/pokemon/pokemon.json');
         if (!pokemonResponse.ok) throw new Error(`Pokemon name request failed: ${pokemonResponse.status}`);
-        const pokemonNames = await pokemonResponse.json();
-        if (!Array.isArray(pokemonNames) || pokemonNames.length === 0 || pokemonNames.some(name => typeof name !== 'string' || !name.trim())) {
-          throw new Error('Pokemon name data must be a non-empty array of names.');
+        const pokemonData = await pokemonResponse.json();
+        if (!Array.isArray(pokemonData) || pokemonData.length === 0 || pokemonData.some(pokemon =>
+          !pokemon || typeof pokemon.name !== 'string' || !pokemon.name.trim() ||
+          typeof pokemon.sprite !== 'string' || !pokemon.sprite.trim()
+        )) {
+          throw new Error('Pokemon data must be a non-empty array of objects with name and sprite fields.');
         }
-        POKEMON_NAMES = [...new Set(pokemonNames.map(name => name.trim()))];
+        POKEMON_DATA = [...new Map(pokemonData.map(pokemon => [
+          pokemon.name.trim(),
+          { name: pokemon.name.trim(), sprite: pokemon.sprite.trim() }
+        ])).values()];
       } catch (error) {
         console.error('Unable to load Pokemon names from resources/pokemon/pokemon.json.', error);
         const warning = document.getElementById('pokemonNamesWarning');
@@ -1350,6 +1356,17 @@
         .join(' ');
     }
 
+    function normalizePokemonSearch(value) {
+      return value.trim().toLowerCase()
+        .normalize('NFD')
+        .replace(/[\u0300-\u036f]/g, '')
+        .replace(/♀/g, '-f')
+        .replace(/♂/g, '-m')
+        .replace(/[.'’]/g, '')
+        .replace(/[^a-z0-9]+/g, '-')
+        .replace(/^-+|-+$/g, '');
+    }
+
     function createPokemonSpeciesSearch(slot) {
       const container = document.createElement('div');
       container.className = 'pokemon-search';
@@ -1404,23 +1421,21 @@
         suggestions.replaceChildren();
         activeIndex = -1;
         input.removeAttribute('aria-activedescendant');
-        const query = input.value.trim().toLowerCase();
-        if (!query || !POKEMON_NAMES.length) {
+        const query = normalizePokemonSearch(input.value);
+        if (!query || !POKEMON_DATA.length) {
           closeSuggestions();
           return;
         }
 
-        const normalizedQuery = query.replace(/\s+/g, '-');
-        const matches = POKEMON_NAMES.filter(name => {
-          const normalizedName = name.toLowerCase();
-          return normalizedName.includes(query) || normalizedName.includes(normalizedQuery);
+        const matches = POKEMON_DATA.filter(pokemon => {
+          return normalizePokemonSearch(pokemon.name).includes(query);
         });
         if (!matches.length) {
           closeSuggestions();
           return;
         }
 
-        matches.forEach((name, index) => {
+        matches.forEach((pokemon, index) => {
           const option = document.createElement('button');
           option.type = 'button';
           option.tabIndex = -1;
@@ -1428,9 +1443,9 @@
           option.id = `${suggestions.id}-option-${index}`;
           option.setAttribute('role', 'option');
           option.setAttribute('aria-selected', 'false');
-          option.textContent = formatPokemonName(name);
+          option.textContent = formatPokemonName(pokemon.name);
           option.addEventListener('mousedown', event => event.preventDefault());
-          option.addEventListener('click', () => selectPokemon(name));
+          option.addEventListener('click', () => selectPokemon(pokemon.name));
           suggestions.appendChild(option);
         });
         suggestions.hidden = false;
