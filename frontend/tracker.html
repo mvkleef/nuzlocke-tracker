@@ -325,10 +325,11 @@
     .boss-pokemon-gender-female { color: #ff79c6; }
     .boss-pokemon-heading-info { display: grid; justify-items: end; gap: 3px; min-width: 0; text-align: right; }
     .boss-pokemon-heading-info-field { display: flex; align-items: baseline; gap: 4px; max-width: 160px; font-size: 0.68rem; overflow-wrap: anywhere; }
-    .boss-pokemon-heading-info-field > span { color: var(--muted); }
+    .boss-pokemon-heading-info-field > span:first-child { color: var(--muted); }
     .boss-pokemon-heading-info-field > strong { font-weight: 600; }
-    .boss-nature-info { position: relative; display: inline-flex; align-items: center; }
-    .boss-nature-trigger {
+    .boss-nature-info, .boss-effect-info { position: relative; display: inline-flex; align-items: center; }
+    .boss-nature-info { color: var(--muted); }
+    .boss-nature-trigger, .boss-effect-trigger {
       padding: 0;
       color: inherit;
       background: transparent;
@@ -342,8 +343,8 @@
       white-space: nowrap;
       cursor: help;
     }
-    .boss-nature-trigger:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-    .boss-nature-tooltip {
+    .boss-nature-trigger:focus-visible, .boss-effect-trigger:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    .boss-nature-tooltip, .boss-effect-tooltip {
       position: absolute;
       top: calc(100% + 6px);
       right: 0;
@@ -366,7 +367,9 @@
       pointer-events: none;
       transition: opacity 120ms ease;
     }
-    .boss-nature-info:hover .boss-nature-tooltip, .boss-nature-info:focus-within .boss-nature-tooltip { visibility: visible; opacity: 1; }
+    .boss-effect-tooltip { white-space: pre-line; overflow-wrap: anywhere; }
+    .boss-nature-info:hover .boss-nature-tooltip, .boss-nature-info:focus-within .boss-nature-tooltip,
+    .boss-effect-info:hover .boss-effect-tooltip, .boss-effect-info:focus-within .boss-effect-tooltip { visibility: visible; opacity: 1; }
     .boss-nature-effect { display: flex; align-items: center; gap: 6px; }
     .boss-nature-effect-arrow { width: 12px; font-size: 0.9rem; font-weight: 700; text-align: center; }
     .boss-nature-effect-increased { color: #3fb950; }
@@ -755,6 +758,7 @@
     const pokemonRequests = new Map();
     const evolutionChainRequests = new Map();
     const bossSpriteManifestPromises = new Map();
+    const pokemonEffectDataPromises = new Map();
     let bossSpriteGameIndexPromise = null;
     let moveDescriptionsPromise = null;
     let natureEffectsPromise = null;
@@ -1547,7 +1551,7 @@
       });
     }
 
-    function normalizeMoveName(name) {
+    function normalizeLookupName(name) {
       return String(name || '')
         .normalize('NFD')
         .replace(/[\u0300-\u036f]/g, '')
@@ -1557,7 +1561,7 @@
         .replace(/^-+|-+$/g, '');
     }
 
-    function getPreferredMoveLanguages() {
+    function getPreferredLanguages() {
       const browserLanguages = navigator.languages && navigator.languages.length
         ? navigator.languages
         : [navigator.language || 'en'];
@@ -1600,7 +1604,7 @@
                   descriptions.set(language.toLowerCase(), entry.short_effect);
                 }
               });
-              moveDataByName.set(normalizeMoveName(move.name), {
+              moveDataByName.set(normalizeLookupName(move.name), {
                 descriptions,
                 priority: Number.isFinite(move.priority) ? move.priority : null
               });
@@ -1613,6 +1617,86 @@
           });
       }
       return moveDescriptionsPromise;
+    }
+
+    function loadPokemonEffectData(resource) {
+      const fileNames = { item: 'items', ability: 'abilities' };
+      const fileName = fileNames[resource];
+      if (!fileName) throw new Error(`Unsupported Pokemon effect resource: ${resource}`);
+
+      if (!pokemonEffectDataPromises.has(resource)) {
+        const request = fetch(`../resources/${fileName}.json`)
+          .then(response => {
+            if (!response.ok) throw new Error(`${fileName} data request failed: ${response.status}`);
+            return response.json();
+          })
+          .then(entries => {
+            if (!Array.isArray(entries)) throw new Error(`${fileName} data must be an array.`);
+            if (entries.some(entry => !entry || typeof entry.name !== 'string')) {
+              throw new Error(`${fileName} data contains an invalid entry.`);
+            }
+
+            return new Map(entries.map(entry => {
+              const descriptions = new Map();
+              (Array.isArray(entry.effect_entries) ? entry.effect_entries : []).forEach(effectEntry => {
+                const language = effectEntry.language && effectEntry.language.name;
+                const description = typeof effectEntry.short_effect === 'string' && effectEntry.short_effect.trim()
+                  ? effectEntry.short_effect
+                  : effectEntry.effect;
+                if (language && typeof description === 'string' && description.trim()) {
+                  descriptions.set(language.toLowerCase(), description);
+                }
+              });
+              return [normalizeLookupName(entry.name), descriptions];
+            }));
+          })
+          .catch(error => {
+            console.error(`Unable to load ${fileName} effects from resources/${fileName}.json.`, error);
+            throw error;
+          });
+        pokemonEffectDataPromises.set(resource, request);
+      }
+      return pokemonEffectDataPromises.get(resource);
+    }
+
+    function createPokemonEffectTooltip(label, value) {
+      const resource = label === 'Item' ? 'item' : 'ability';
+      const fileName = resource === 'item' ? 'items' : 'abilities';
+      const subject = resource === 'item' ? 'held item' : 'ability';
+      const container = document.createElement('span');
+      container.className = 'boss-effect-info';
+      const trigger = document.createElement('button');
+      trigger.type = 'button';
+      trigger.className = 'boss-effect-trigger';
+      trigger.textContent = value;
+      trigger.setAttribute('aria-label', `Show effect of ${subject} ${value}`);
+
+      const tooltip = document.createElement('span');
+      tooltip.className = 'boss-effect-tooltip';
+      tooltip.id = `pokemon-effect-${createId()}`;
+      tooltip.setAttribute('role', 'tooltip');
+      tooltip.textContent = `Loading ${subject} effect…`;
+      trigger.setAttribute('aria-describedby', tooltip.id);
+      container.append(trigger, tooltip);
+
+      let requested = false;
+      const loadEffect = () => {
+        if (requested) return;
+        requested = true;
+        loadPokemonEffectData(resource).then(dataByName => {
+          const descriptions = dataByName.get(normalizeLookupName(value));
+          const description = descriptions && (
+            getPreferredLanguages().map(language => descriptions.get(language)).find(Boolean) ||
+            Array.from(descriptions.values()).find(Boolean)
+          );
+          tooltip.textContent = description || `No effect information is available for ${subject} ${value}.`;
+        }).catch(() => {
+          tooltip.textContent = `Unable to load ${subject} effects. Check resources/${fileName}.json.`;
+        });
+      };
+      trigger.addEventListener('mouseenter', loadEffect);
+      trigger.addEventListener('focus', loadEffect);
+      return container;
     }
 
     function createMoveInfoButton(moveName) {
@@ -1628,9 +1712,9 @@
         if (requested) return;
         requested = true;
         loadMoveDescriptions().then(moveDataByName => {
-          const moveData = moveDataByName.get(normalizeMoveName(moveName));
+          const moveData = moveDataByName.get(normalizeLookupName(moveName));
           const descriptions = moveData && moveData.descriptions;
-          const description = descriptions && getPreferredMoveLanguages()
+          const description = descriptions && getPreferredLanguages()
             .map(language => descriptions.get(language))
             .find(Boolean);
           info.dataset.tooltip = description || 'No description is available for this move.';
@@ -1903,10 +1987,13 @@
         field.className = 'boss-pokemon-heading-info-field';
         const fieldLabel = document.createElement('span');
         fieldLabel.textContent = `${label}:`;
+        const hasEffectTooltip = label === 'Item' || label === 'Ability';
         const fieldValue = label === 'Nature'
           ? createNatureTooltip(text)
-          : document.createElement('strong');
-        if (label !== 'Nature') fieldValue.textContent = text;
+          : hasEffectTooltip
+            ? createPokemonEffectTooltip(label, text)
+            : document.createElement('strong');
+        if (label !== 'Nature' && !hasEffectTooltip) fieldValue.textContent = text;
         field.append(fieldLabel, fieldValue);
         headingInfo.appendChild(field);
       });
@@ -1973,7 +2060,7 @@
       if (moveNameLines.length) {
         loadMoveDescriptions().then(moveDataByName => {
           moveNameLines.forEach(({ line, name }) => {
-            const moveData = moveDataByName.get(normalizeMoveName(name));
+            const moveData = moveDataByName.get(normalizeLookupName(name));
             const priority = moveData && moveData.priority;
             if (!Number.isFinite(priority) || priority === 0) return;
 
