@@ -424,6 +424,7 @@
     .boss-move-info:hover::after, .boss-move-info:focus-visible::after { visibility: visible; opacity: 1; }
     .boss-move-detail { color: var(--muted); font-size: 0.7rem; }
     .boss-move-power { color: #fff; }
+    .boss-move-power-stab { color: #3fb950; }
     .boss-pokemon-threat {
       position: relative;
       align-self: baseline;
@@ -1933,7 +1934,18 @@
         }
         const moveDetails = [];
         if (move.power !== null && move.power !== undefined) {
-          moveDetails.push({ text: `Power ${move.power}`, highlight: Number(move.power) > 0 });
+          const basePower = Number(move.power);
+          const moveType = getTypeName(move.type).toLowerCase();
+          const hasSameTypeBonus = moveType && (Array.isArray(pokemon.types) ? pokemon.types : [])
+            .some(type => getTypeName(type).toLowerCase() === moveType);
+          const displayedPower = Number.isFinite(basePower) && hasSameTypeBonus
+            ? Math.round(basePower * 1.5)
+            : move.power;
+          moveDetails.push({
+            text: `Power ${displayedPower}`,
+            highlight: Number(displayedPower) > 0,
+            stab: Number.isFinite(basePower) && hasSameTypeBonus && basePower > 0
+          });
         }
         if (move.accuracy !== null && move.accuracy !== undefined) {
           moveDetails.push({ text: `Accuracy ${move.accuracy}%`, highlight: false });
@@ -1942,11 +1954,11 @@
         if (moveDetails.length) {
           const details = document.createElement('span');
           details.className = 'boss-move-detail';
-          moveDetails.forEach(({ text, highlight }, index) => {
+          moveDetails.forEach(({ text, highlight, stab }, index) => {
             if (index > 0) details.appendChild(document.createTextNode(' · '));
             if (highlight) {
               const power = document.createElement('span');
-              power.className = 'boss-move-power';
+              power.className = stab ? 'boss-move-power boss-move-power-stab' : 'boss-move-power';
               power.textContent = text;
               details.appendChild(power);
             } else {
