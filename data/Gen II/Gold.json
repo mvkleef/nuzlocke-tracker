@@ -2611,7 +2611,219 @@
         "type": "fight",
         "name": "Eusine",
         "location": "Cianwood City",
-        "team": [],
+        "team": [
+            {
+                "name": "Drowzee",
+                "level": 25,
+                "types": [
+                    "Psychic"
+                ],
+                "moves": [
+                    {
+                        "name": "Hypnosis",
+                        "type": "Psychic",
+                        "power": 0,
+                        "accuracy": 60,
+                        "damageType": "Special"
+                    },
+                    {
+                        "name": "Disable",
+                        "type": "Normal",
+                        "power": 0,
+                        "accuracy": 55,
+                        "damageType": "Physical"
+                    },
+                    {
+                        "name": "Confusion",
+                        "type": "Psychic",
+                        "power": 50,
+                        "accuracy": 100,
+                        "damageType": "Special"
+                    },
+                    {
+                        "name": "Dream Eater",
+                        "type": "Psychic",
+                        "power": 100,
+                        "accuracy": 100,
+                        "damageType": "Special"
+                    }
+                ],
+                "stats": [
+                    {
+                        "name": "HP",
+                        "value": 60,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Attack",
+                        "value": 48,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Defense",
+                        "value": 45,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Special Attack",
+                        "value": 43,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Special Defense",
+                        "value": 90,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Speed",
+                        "value": 42,
+                        "EV": 0
+                    }
+                ],
+                "statsSource": "PokeAPI"
+            },
+            {
+                "name": "Haunter",
+                "level": 25,
+                "types": [
+                    "Ghost",
+                    "Poison"
+                ],
+                "moves": [
+                    {
+                        "name": "Hypnosis",
+                        "type": "Psychic",
+                        "power": 0,
+                        "accuracy": 60,
+                        "damageType": "Special"
+                    },
+                    {
+                        "name": "Lick",
+                        "type": "Ghost",
+                        "power": 20,
+                        "accuracy": 100,
+                        "damageType": "Physical"
+                    },
+                    {
+                        "name": "Mean Look",
+                        "type": "Normal",
+                        "power": 0,
+                        "accuracy": 100,
+                        "damageType": "Physical"
+                    },
+                    {
+                        "name": "Curse",
+                        "type": "Ghost",
+                        "power": 0,
+                        "accuracy": 100,
+                        "damageType": "Physical"
+                    }
+                ],
+                "stats": [
+                    {
+                        "name": "HP",
+                        "value": 45,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Attack",
+                        "value": 50,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Defense",
+                        "value": 45,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Special Attack",
+                        "value": 115,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Special Defense",
+                        "value": 55,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Speed",
+                        "value": 95,
+                        "EV": 0
+                    }
+                ],
+                "statsSource": "PokeAPI"
+            },
+            {
+                "name": "Electrode",
+                "level": 27,
+                "types": [
+                    "Electric"
+                ],
+                "moves": [
+                    {
+                        "name": "Sonic Boom",
+                        "type": "Normal",
+                        "power": 0,
+                        "accuracy": 90,
+                        "damageType": "Physical"
+                    },
+                    {
+                        "name": "Rollout",
+                        "type": "Rock",
+                        "power": 30,
+                        "accuracy": 90,
+                        "damageType": "Physical"
+                    },
+                    {
+                        "name": "Screech",
+                        "type": "Normal",
+                        "power": 0,
+                        "accuracy": 85,
+                        "damageType": "Physical"
+                    },
+                    {
+                        "name": "Thunder",
+                        "type": "Electric",
+                        "power": 120,
+                        "accuracy": 70,
+                        "damageType": "Special"
+                    }
+                ],
+                "stats": [
+                    {
+                        "name": "HP",
+                        "value": 60,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Attack",
+                        "value": 50,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Defense",
+                        "value": 70,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Special Attack",
+                        "value": 80,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Special Defense",
+                        "value": 80,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Speed",
+                        "value": 150,
+                        "EV": 0
+                    }
+                ],
+                "statsSource": "PokeAPI"
+            }
+        ],
         "order": 45
     },
     {
@@ -14141,440 +14353,6 @@
         ],
         "optional": true,
         "order": 136
-    },
-    {
-        "type": "fight",
-        "name": "Silver",
-        "starter": "Water",
-        "location": "Indigo Plateau",
-        "team": [
-            {
-                "name": "Sneasel",
-                "level": 48,
-                "types": [
-                    "Dark",
-                    "Ice"
-                ],
-                "moves": [
-                    {
-                        "name": "Quick Attack",
-                        "type": "Normal",
-                        "power": 40,
-                        "accuracy": 100,
-                        "damageType": "Physical"
-                    },
-                    {
-                        "name": "Screech",
-                        "type": "Normal",
-                        "power": 0,
-                        "accuracy": 85,
-                        "damageType": "Physical"
-                    },
-                    {
-                        "name": "Faint Attack",
-                        "type": "Dark",
-                        "power": 60,
-                        "accuracy": 100,
-                        "damageType": "Special"
-                    },
-                    {
-                        "name": "Fury Cutter",
-                        "type": "Bug",
-                        "power": 10,
-                        "accuracy": 95,
-                        "damageType": "Physical"
-                    }
-                ],
-                "stats": [
-                    {
-                        "name": "HP",
-                        "value": 55,
-                        "EV": 0
-                    },
-                    {
-                        "name": "Attack",
-                        "value": 95,
-                        "EV": 0
-                    },
-                    {
-                        "name": "Defense",
-                        "value": 55,
-                        "EV": 0
-                    },
-                    {
-                        "name": "Special Attack",
-                        "value": 35,
-                        "EV": 0
-                    },
-                    {
-                        "name": "Special Defense",
-                        "value": 75,
-                        "EV": 0
-                    },
-                    {
-                        "name": "Speed",
-                        "value": 115,
-                        "EV": 0
-                    }
-                ],
-                "statsSource": "PokeAPI"
-            },
-            {
-                "name": "Crobat",
-                "level": 45,
-                "types": [
-                    "Poison",
-                    "Flying"
-                ],
-                "moves": [
-                    {
-                        "name": "Toxic",
-                        "type": "Poison",
-                        "power": 0,
-                        "accuracy": 85,
-                        "damageType": "Physical"
-                    },
-                    {
-                        "name": "Bite",
-                        "type": "Dark",
-                        "power": 60,
-                        "accuracy": 100,
-                        "damageType": "Special"
-                    },
-                    {
-                        "name": "Confuse Ray",
-                        "type": "Ghost",
-                        "power": 0,
-                        "accuracy": 100,
-                        "damageType": "Physical"
-                    },
-                    {
-                        "name": "Wing Attack",
-                        "type": "Flying",
-                        "power": 35,
-                        "accuracy": 100,
-                        "damageType": "Physical"
-                    }
-                ],
-                "stats": [
-                    {
-                        "name": "HP",
-                        "value": 85,
-                        "EV": 0
-                    },
-                    {
-                        "name": "Attack",
-                        "value": 90,
-                        "EV": 0
-                    },
-                    {
-                        "name": "Defense",
-                        "value": 80,
-                        "EV": 0
-                    },
-                    {
-                        "name": "Special Attack",
-                        "value": 70,
-                        "EV": 0
-                    },
-                    {
-                        "name": "Special Defense",
-                        "value": 80,
-                        "EV": 0
-                    },
-                    {
-                        "name": "Speed",
-                        "value": 130,
-                        "EV": 0
-                    }
-                ],
-                "statsSource": "PokeAPI"
-            },
-            {
-                "name": "Magneton",
-                "level": 48,
-                "types": [
-                    "Electric",
-                    "Steel"
-                ],
-                "moves": [
-                    {
-                        "name": "Thunder",
-                        "type": "Electric",
-                        "power": 120,
-                        "accuracy": 70,
-                        "damageType": "Special"
-                    },
-                    {
-                        "name": "Sonic Boom",
-                        "type": "Normal",
-                        "power": 0,
-                        "accuracy": 90,
-                        "damageType": "Physical"
-                    },
-                    {
-                        "name": "Thunder Wave",
-                        "type": "Electric",
-                        "power": 0,
-                        "accuracy": 100,
-                        "damageType": "Special"
-                    },
-                    {
-                        "name": "Swift",
-                        "type": "Normal",
-                        "power": 60,
-                        "accuracy": 100,
-                        "damageType": "Physical"
-                    }
-                ],
-                "stats": [
-                    {
-                        "name": "HP",
-                        "value": 50,
-                        "EV": 0
-                    },
-                    {
-                        "name": "Attack",
-                        "value": 60,
-                        "EV": 0
-                    },
-                    {
-                        "name": "Defense",
-                        "value": 95,
-                        "EV": 0
-                    },
-                    {
-                        "name": "Special Attack",
-                        "value": 120,
-                        "EV": 0
-                    },
-                    {
-                        "name": "Special Defense",
-                        "value": 70,
-                        "EV": 0
-                    },
-                    {
-                        "name": "Speed",
-                        "value": 70,
-                        "EV": 0
-                    }
-                ],
-                "statsSource": "PokeAPI"
-            },
-            {
-                "name": "Gengar",
-                "level": 46,
-                "types": [
-                    "Ghost",
-                    "Poison"
-                ],
-                "moves": [
-                    {
-                        "name": "Mean Look",
-                        "type": "Normal",
-                        "power": 0,
-                        "accuracy": 100,
-                        "damageType": "Physical"
-                    },
-                    {
-                        "name": "Curse",
-                        "type": "Ghost",
-                        "power": 0,
-                        "accuracy": 100,
-                        "damageType": "Physical"
-                    },
-                    {
-                        "name": "Shadow Ball",
-                        "type": "Ghost",
-                        "power": 80,
-                        "accuracy": 100,
-                        "damageType": "Physical"
-                    },
-                    {
-                        "name": "Confuse Ray",
-                        "type": "Ghost",
-                        "power": 0,
-                        "accuracy": 100,
-                        "damageType": "Physical"
-                    }
-                ],
-                "stats": [
-                    {
-                        "name": "HP",
-                        "value": 60,
-                        "EV": 0
-                    },
-                    {
-                        "name": "Attack",
-                        "value": 65,
-                        "EV": 0
-                    },
-                    {
-                        "name": "Defense",
-                        "value": 60,
-                        "EV": 0
-                    },
-                    {
-                        "name": "Special Attack",
-                        "value": 130,
-                        "EV": 0
-                    },
-                    {
-                        "name": "Special Defense",
-                        "value": 75,
-                        "EV": 0
-                    },
-                    {
-                        "name": "Speed",
-                        "value": 110,
-                        "EV": 0
-                    }
-                ],
-                "statsSource": "PokeAPI"
-            },
-            {
-                "name": "Alakazam",
-                "level": 46,
-                "types": [
-                    "Psychic"
-                ],
-                "moves": [
-                    {
-                        "name": "Recover",
-                        "type": "Normal",
-                        "power": 0,
-                        "accuracy": 100,
-                        "damageType": "Physical"
-                    },
-                    {
-                        "name": "Future Sight",
-                        "type": "Psychic",
-                        "power": 80,
-                        "accuracy": 90,
-                        "damageType": "Special"
-                    },
-                    {
-                        "name": "Psychic",
-                        "type": "Psychic",
-                        "power": 90,
-                        "accuracy": 100,
-                        "damageType": "Special"
-                    },
-                    {
-                        "name": "Reflect",
-                        "type": "Psychic",
-                        "power": 0,
-                        "accuracy": 100,
-                        "damageType": "Special"
-                    }
-                ],
-                "stats": [
-                    {
-                        "name": "HP",
-                        "value": 55,
-                        "EV": 0
-                    },
-                    {
-                        "name": "Attack",
-                        "value": 50,
-                        "EV": 0
-                    },
-                    {
-                        "name": "Defense",
-                        "value": 45,
-                        "EV": 0
-                    },
-                    {
-                        "name": "Special Attack",
-                        "value": 135,
-                        "EV": 0
-                    },
-                    {
-                        "name": "Special Defense",
-                        "value": 95,
-                        "EV": 0
-                    },
-                    {
-                        "name": "Speed",
-                        "value": 120,
-                        "EV": 0
-                    }
-                ],
-                "statsSource": "PokeAPI"
-            },
-            {
-                "name": "Meganium",
-                "level": 50,
-                "types": [
-                    "Grass"
-                ],
-                "moves": [
-                    {
-                        "name": "Giga Drain",
-                        "type": "Grass",
-                        "power": 60,
-                        "accuracy": 100,
-                        "damageType": "Special"
-                    },
-                    {
-                        "name": "Body Slam",
-                        "type": "Normal",
-                        "power": 85,
-                        "accuracy": 100,
-                        "damageType": "Physical"
-                    },
-                    {
-                        "name": "Light Screen",
-                        "type": "Psychic",
-                        "power": 0,
-                        "accuracy": 100,
-                        "damageType": "Special"
-                    },
-                    {
-                        "name": "Safeguard",
-                        "type": "Normal",
-                        "power": 0,
-                        "accuracy": 100,
-                        "damageType": "Physical"
-                    }
-                ],
-                "stats": [
-                    {
-                        "name": "HP",
-                        "value": 80,
-                        "EV": 0
-                    },
-                    {
-                        "name": "Attack",
-                        "value": 82,
-                        "EV": 0
-                    },
-                    {
-                        "name": "Defense",
-                        "value": 100,
-                        "EV": 0
-                    },
-                    {
-                        "name": "Special Attack",
-                        "value": 83,
-                        "EV": 0
-                    },
-                    {
-                        "name": "Special Defense",
-                        "value": 100,
-                        "EV": 0
-                    },
-                    {
-                        "name": "Speed",
-                        "value": 80,
-                        "EV": 0
-                    }
-                ],
-                "statsSource": "PokeAPI"
-            }
-        ],
-        "optional": true,
-        "order": 137
     },
     {
         "type": "fight",
