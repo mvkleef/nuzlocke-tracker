@@ -9545,7 +9545,7 @@
                 "statsSource": "PokeAPI"
             },
             {
-                "name": "Rhydon",
+                "name": "Rhyhorn",
                 "level": 41,
                 "types": [
                     "Ground",
@@ -9584,32 +9584,32 @@
                 "stats": [
                     {
                         "name": "HP",
-                        "value": 105,
+                        "value": 80,
                         "EV": 0
                     },
                     {
                         "name": "Attack",
-                        "value": 130,
+                        "value": 85,
                         "EV": 0
                     },
                     {
                         "name": "Defense",
-                        "value": 120,
+                        "value": 95,
                         "EV": 0
                     },
                     {
                         "name": "Special Attack",
-                        "value": 45,
+                        "value": 30,
                         "EV": 0
                     },
                     {
                         "name": "Special Defense",
-                        "value": 45,
+                        "value": 30,
                         "EV": 0
                     },
                     {
                         "name": "Speed",
-                        "value": 40,
+                        "value": 25,
                         "EV": 0
                     }
                 ],
