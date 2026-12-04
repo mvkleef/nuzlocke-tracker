@@ -1218,11 +1218,6 @@
     },
     {
         "type": "location",
-        "name": "National Park",
-        "order": 24
-    },
-    {
-        "type": "location",
         "name": "Route 34",
         "order": 25
     },
@@ -1406,7 +1401,12 @@
     },
     {
         "type": "location",
-        "name": "Roaming Johto",
+        "name": "National Park",
+        "order": 33
+    },
+    {
+        "type": "location",
+        "name": "Tin Tower",
         "order": 33
     },
     {
@@ -2604,17 +2604,14 @@
     },
     {
         "type": "location",
-        "name": "Sea Route 40",
-        "order": 43
-    },
-    {
-        "type": "location",
-        "name": "Sea Route 41",
-        "order": 44
-    },
-    {
-        "type": "location",
         "name": "Cianwood City",
+        "order": 45
+    },
+    {
+        "type": "fight",
+        "name": "Eusine",
+        "location": "Cianwood City",
+        "team": [],
         "order": 45
     },
     {
@@ -9232,32 +9229,32 @@
     {
         "type": "location",
         "name": "Pallet Town",
-        "order": 83
+        "order": 122
     },
     {
         "type": "location",
         "name": "Route 1",
-        "order": 84
+        "order": 121
     },
     {
         "type": "location",
         "name": "Viridian City",
-        "order": 85
+        "order": 120
     },
     {
         "type": "location",
         "name": "Route 2",
-        "order": 86
+        "order": 111
     },
     {
         "type": "location",
         "name": "Viridian Forest",
-        "order": 87
+        "order": 112
     },
     {
         "type": "location",
         "name": "Pewter City",
-        "order": 88
+        "order": 113
     },
     {
         "type": "fight",
@@ -9621,12 +9618,12 @@
             }
         ],
         "optional": true,
-        "order": 89
+        "order": 114
     },
     {
         "type": "location",
         "name": "Mt. Moon",
-        "order": 90
+        "order": 116
     },
     {
         "type": "fight",
@@ -10060,7 +10057,7 @@
             }
         ],
         "optional": true,
-        "order": 91
+        "order": 117
     },
     {
         "type": "fight",
@@ -10494,7 +10491,7 @@
             }
         ],
         "optional": true,
-        "order": 92
+        "order": 118
     },
     {
         "type": "fight",
@@ -10928,22 +10925,22 @@
             }
         ],
         "optional": true,
-        "order": 93
+        "order": 119
     },
     {
         "type": "location",
         "name": "Route 3",
-        "order": 94
+        "order": 115
     },
     {
         "type": "location",
         "name": "Route 4",
-        "order": 95
+        "order": 99
     },
     {
         "type": "location",
         "name": "Cerulean City",
-        "order": 96
+        "order": 95
     },
     {
         "type": "location",
@@ -11245,32 +11242,32 @@
             }
         ],
         "optional": true,
-        "order": 99
+        "order": 96
     },
     {
         "type": "location",
         "name": "Route 5",
-        "order": 100
+        "order": 87
     },
     {
         "type": "location",
         "name": "Route 6",
-        "order": 101
+        "order": 85
     },
     {
         "type": "location",
         "name": "Vermilion City",
-        "order": 102
+        "order": 83
     },
     {
         "type": "location",
         "name": "Route 11",
-        "order": 103
+        "order": 109
     },
     {
         "type": "location",
         "name": "Diglett’s Cave",
-        "order": 104
+        "order": 110
     },
     {
         "type": "fight",
@@ -11630,37 +11627,37 @@
             }
         ],
         "optional": true,
-        "order": 105
+        "order": 84
     },
     {
         "type": "location",
         "name": "Route 9",
-        "order": 106
+        "order": 94
     },
     {
         "type": "location",
         "name": "Route 10",
-        "order": 107
+        "order": 92
     },
     {
         "type": "location",
         "name": "Rock Tunnel",
-        "order": 108
+        "order": 93
     },
     {
         "type": "location",
         "name": "Route 8",
-        "order": 109
+        "order": 91
     },
     {
         "type": "location",
         "name": "Route 7",
-        "order": 110
+        "order": 88
     },
     {
         "type": "location",
         "name": "Celadon City",
-        "order": 111
+        "order": 89
     },
     {
         "type": "fight",
@@ -11951,27 +11948,27 @@
             }
         ],
         "optional": true,
-        "order": 112
+        "order": 90
     },
     {
         "type": "location",
         "name": "Route 16",
-        "order": 113
+        "order": 100
     },
     {
         "type": "location",
         "name": "Route 17",
-        "order": 114
+        "order": 101
     },
     {
         "type": "location",
         "name": "Route 18",
-        "order": 115
+        "order": 102
     },
     {
         "type": "location",
         "name": "Fuchsia City",
-        "order": 116
+        "order": 103
     },
     {
         "type": "fight",
@@ -12333,52 +12330,52 @@
             }
         ],
         "optional": true,
-        "order": 117
+        "order": 104
     },
     {
         "type": "location",
         "name": "Route 12",
-        "order": 118
+        "order": 108
     },
     {
         "type": "location",
         "name": "Route 13",
-        "order": 119
+        "order": 107
     },
     {
         "type": "location",
         "name": "Route 14",
-        "order": 120
+        "order": 106
     },
     {
         "type": "location",
         "name": "Route 15",
-        "order": 121
+        "order": 105
     },
     {
         "type": "location",
         "name": "Sea Route 19",
-        "order": 122
+        "order": 129
     },
     {
         "type": "location",
         "name": "Sea Route 20",
-        "order": 123
+        "order": 128
     },
     {
         "type": "location",
         "name": "Sea Route 21",
-        "order": 124
+        "order": 123
     },
     {
         "type": "location",
         "name": "Cinnabar Island",
-        "order": 125
+        "order": 124
     },
     {
         "type": "location",
         "name": "Seafoam Islands",
-        "order": 126
+        "order": 125
     },
     {
         "type": "fight",
@@ -12598,17 +12595,17 @@
             }
         ],
         "optional": true,
-        "order": 127
+        "order": 126
     },
     {
         "type": "location",
         "name": "Route 22",
-        "order": 128
+        "order": 130
     },
     {
         "type": "location",
         "name": "Route 23",
-        "order": 129
+        "order": 131
     },
     {
         "type": "fight",
@@ -12827,7 +12824,7 @@
             }
         ],
         "optional": true,
-        "order": 130
+        "order": 86
     },
     {
         "type": "fight",
@@ -13260,7 +13257,7 @@
             }
         ],
         "optional": true,
-        "order": 131
+        "order": 127
     },
     {
         "type": "location",
@@ -14578,5 +14575,436 @@
         ],
         "optional": true,
         "order": 137
+    },
+    {
+        "type": "fight",
+        "name": "Red",
+        "location": "Mt. Silver",
+        "team": [
+            {
+                "name": "Pikachu",
+                "level": 81,
+                "types": [
+                    "Electric"
+                ],
+                "moves": [
+                    {
+                        "name": "Charm",
+                        "type": "Normal",
+                        "power": 0,
+                        "accuracy": 100,
+                        "damageType": "Physical"
+                    },
+                    {
+                        "name": "Quick Attack",
+                        "type": "Normal",
+                        "power": 40,
+                        "accuracy": 100,
+                        "damageType": "Physical"
+                    },
+                    {
+                        "name": "Thunderbolt",
+                        "type": "Electric",
+                        "power": 95,
+                        "accuracy": 100,
+                        "damageType": "Special"
+                    },
+                    {
+                        "name": "Thunder",
+                        "type": "Electric",
+                        "power": 120,
+                        "accuracy": 70,
+                        "damageType": "Special"
+                    }
+                ],
+                "stats": [
+                    {
+                        "name": "HP",
+                        "value": 35,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Attack",
+                        "value": 55,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Defense",
+                        "value": 40,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Special Attack",
+                        "value": 50,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Special Defense",
+                        "value": 50,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Speed",
+                        "value": 90,
+                        "EV": 0
+                    }
+                ],
+                "statsSource": "PokeAPI"
+            },
+            {
+                "name": "Espeon",
+                "level": 73,
+                "types": [
+                    "Psychic"
+                ],
+                "moves": [
+                    {
+                        "name": "Mud-Slap",
+                        "type": "Ground",
+                        "power": 20,
+                        "accuracy": 100,
+                        "damageType": "Physical"
+                    },
+                    {
+                        "name": "Swift",
+                        "type": "Normal",
+                        "power": 60,
+                        "accuracy": 100,
+                        "damageType": "Physical"
+                    },
+                    {
+                        "name": "Reflect",
+                        "type": "Psychic",
+                        "power": 0,
+                        "accuracy": 100,
+                        "damageType": "Special"
+                    },
+                    {
+                        "name": "Psychic",
+                        "type": "Psychic",
+                        "power": 90,
+                        "accuracy": 100,
+                        "damageType": "Special"
+                    }
+                ],
+                "stats": [
+                    {
+                        "name": "HP",
+                        "value": 65,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Attack",
+                        "value": 65,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Defense",
+                        "value": 60,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Special Attack",
+                        "value": 130,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Special Defense",
+                        "value": 95,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Speed",
+                        "value": 110,
+                        "EV": 0
+                    }
+                ],
+                "statsSource": "PokeAPI"
+            },
+            {
+                "name": "Snorlax",
+                "level": 75,
+                "types": [
+                    "Normal"
+                ],
+                "moves": [
+                    {
+                        "name": "Amnesia",
+                        "type": "Psychic",
+                        "power": 0,
+                        "accuracy": 100,
+                        "damageType": "Special"
+                    },
+                    {
+                        "name": "Snore",
+                        "type": "Normal",
+                        "power": 40,
+                        "accuracy": 100,
+                        "damageType": "Physical"
+                    },
+                    {
+                        "name": "Rest",
+                        "type": "Psychic",
+                        "power": 0,
+                        "accuracy": 100,
+                        "damageType": "Special"
+                    },
+                    {
+                        "name": "Body Slam",
+                        "type": "Normal",
+                        "power": 85,
+                        "accuracy": 100,
+                        "damageType": "Physical"
+                    }
+                ],
+                "stats": [
+                    {
+                        "name": "HP",
+                        "value": 160,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Attack",
+                        "value": 110,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Defense",
+                        "value": 65,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Special Attack",
+                        "value": 65,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Special Defense",
+                        "value": 110,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Speed",
+                        "value": 30,
+                        "EV": 0
+                    }
+                ],
+                "statsSource": "PokeAPI"
+            },
+            {
+                "name": "Venusaur",
+                "level": 77,
+                "types": [
+                    "Grass",
+                    "Poison"
+                ],
+                "moves": [
+                    {
+                        "name": "Sunny Day",
+                        "type": "Fire",
+                        "power": 0,
+                        "accuracy": 100,
+                        "damageType": "Special"
+                    },
+                    {
+                        "name": "Giga Drain",
+                        "type": "Grass",
+                        "power": 60,
+                        "accuracy": 100,
+                        "damageType": "Special"
+                    },
+                    {
+                        "name": "Synthesis",
+                        "type": "Grass",
+                        "power": 0,
+                        "accuracy": 100,
+                        "damageType": "Special"
+                    },
+                    {
+                        "name": "Solar Beam",
+                        "type": "Grass",
+                        "power": 120,
+                        "accuracy": 100,
+                        "damageType": "Special"
+                    }
+                ],
+                "stats": [
+                    {
+                        "name": "HP",
+                        "value": 80,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Attack",
+                        "value": 82,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Defense",
+                        "value": 83,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Special Attack",
+                        "value": 100,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Special Defense",
+                        "value": 100,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Speed",
+                        "value": 80,
+                        "EV": 0
+                    }
+                ],
+                "statsSource": "PokeAPI"
+            },
+            {
+                "name": "Charizard",
+                "level": 77,
+                "types": [
+                    "Fire",
+                    "Flying"
+                ],
+                "moves": [
+                    {
+                        "name": "Flamethrower",
+                        "type": "Fire",
+                        "power": 95,
+                        "accuracy": 100,
+                        "damageType": "Special"
+                    },
+                    {
+                        "name": "Wing Attack",
+                        "type": "Flying",
+                        "power": 35,
+                        "accuracy": 100,
+                        "damageType": "Physical"
+                    },
+                    {
+                        "name": "Slash",
+                        "type": "Normal",
+                        "power": 70,
+                        "accuracy": 100,
+                        "damageType": "Physical"
+                    },
+                    {
+                        "name": "Fire Spin",
+                        "type": "Fire",
+                        "power": 15,
+                        "accuracy": 70,
+                        "damageType": "Special"
+                    }
+                ],
+                "stats": [
+                    {
+                        "name": "HP",
+                        "value": 78,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Attack",
+                        "value": 84,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Defense",
+                        "value": 78,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Special Attack",
+                        "value": 109,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Special Defense",
+                        "value": 85,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Speed",
+                        "value": 100,
+                        "EV": 0
+                    }
+                ],
+                "statsSource": "PokeAPI"
+            },
+            {
+                "name": "Blastoise",
+                "level": 77,
+                "types": [
+                    "Water"
+                ],
+                "moves": [
+                    {
+                        "name": "Rain Dance",
+                        "type": "Water",
+                        "power": 0,
+                        "accuracy": 100,
+                        "damageType": "Special"
+                    },
+                    {
+                        "name": "Blizzard",
+                        "type": "Ice",
+                        "power": 120,
+                        "accuracy": 90,
+                        "damageType": "Special"
+                    },
+                    {
+                        "name": "Surf",
+                        "type": "Water",
+                        "power": 95,
+                        "accuracy": 100,
+                        "damageType": "Special"
+                    },
+                    {
+                        "name": "Whirlpool",
+                        "type": "Water",
+                        "power": 15,
+                        "accuracy": 70,
+                        "damageType": "Special"
+                    }
+                ],
+                "stats": [
+                    {
+                        "name": "HP",
+                        "value": 79,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Attack",
+                        "value": 83,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Defense",
+                        "value": 100,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Special Attack",
+                        "value": 85,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Special Defense",
+                        "value": 105,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Speed",
+                        "value": 78,
+                        "EV": 0
+                    }
+                ],
+                "statsSource": "PokeAPI"
+            }
+        ],
+        "optional": true,
+        "order": 138
     }
 ]
