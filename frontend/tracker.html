@@ -486,6 +486,8 @@
     .boss-pokemon-stat-header { color: var(--muted); font-size: 0.6rem; text-align: right; }
     .boss-pokemon-stat-name { color: var(--muted); text-transform: lowercase; }
     .boss-pokemon-stat-value { color: #ff9a37; font-weight: 700; text-align: right; }
+    .boss-pokemon-stat-value-increased { color: #3fb950; }
+    .boss-pokemon-stat-value-reduced { color: #f85149; }
     .boss-pokemon-ev-value { text-align: right; }
     .boss-pokemon-stats-weaknesses { display: grid; grid-template-columns: max-content minmax(0, 1fr); align-items: start; gap: 8px; }
     .boss-pokemon-weaknesses { display: grid; align-content: start; gap: 5px; min-width: 0; }
@@ -2423,6 +2425,96 @@
       return indicator;
     }
 
+    function getDisplayedPokemonStat(pokemon, stat, generation) {
+      const statAliases = { atk: 'attack', def: 'defense', spa: 'special-attack', spd: 'special-defense', spe: 'speed' };
+      const statName = statAliases[normalizeLookupName(stat.name)] || normalizeLookupName(stat.name);
+      const abilityName = normalizeLookupName(pokemon.ability);
+      const itemName = getMoveItemName(pokemon.item);
+      const pokemonName = normalizeLookupName(pokemon.name);
+      const generationNumber = getGameGenerationNumber(generation);
+      const modifiers = [];
+      let multiplier = 1;
+      const addModifier = (source, value) => {
+        multiplier *= value;
+        modifiers.push(`${source} x${value}`);
+      };
+      const isSpecies = name => pokemonName === name || pokemonName.startsWith(`${name}-`);
+
+      if (statName === 'attack') {
+        if (abilityName === 'huge-power' || abilityName === 'pure-power') {
+          addModifier(abilityName === 'huge-power' ? 'Huge Power' : 'Pure Power', 2);
+        } else if (abilityName === 'gorilla-tactics') {
+          addModifier('Gorilla Tactics', 1.5);
+        } else if (abilityName === 'intrepid-sword' && generationNumber >= 8) {
+          addModifier('Intrepid Sword', 1.5);
+        } else if (abilityName === 'orichalcum-pulse' && generationNumber >= 9) {
+          addModifier('Orichalcum Pulse', 1.3);
+        } else if (abilityName === 'slow-start' && generationNumber >= 4) {
+          addModifier('Slow Start (first five turns)', 0.5);
+        }
+      } else if (statName === 'defense') {
+        if (abilityName === 'dauntless-shield' && generationNumber >= 8) {
+          addModifier('Dauntless Shield', 1.5);
+        }
+      } else if (statName === 'special-attack') {
+        if (abilityName === 'hadron-engine' && generationNumber >= 9) {
+          addModifier('Hadron Engine', 1.3);
+        }
+      } else if (statName === 'speed' && abilityName === 'slow-start' && generationNumber >= 4) {
+        addModifier('Slow Start (first five turns)', 0.5);
+      }
+
+      if (statName === 'attack' && itemName === 'choice-band') addModifier('Choice Band', 1.5);
+      if (statName === 'special-attack' && itemName === 'choice-specs') addModifier('Choice Specs', 1.5);
+      if (statName === 'speed' && itemName === 'choice-scarf') addModifier('Choice Scarf', 1.5);
+      if (statName === 'attack' && itemName === 'thick-club' && (isSpecies('cubone') || isSpecies('marowak'))) {
+        addModifier('Thick Club', 2);
+      }
+      if ((statName === 'attack' || statName === 'special-attack') &&
+          itemName === 'light-ball' && isSpecies('pikachu')) {
+        addModifier('Light Ball', 2);
+      }
+      if (statName === 'special-attack' && itemName === 'deep-sea-tooth' && isSpecies('clamperl')) {
+        addModifier('Deep Sea Tooth', 2);
+      }
+      if (statName === 'special-defense' && itemName === 'deep-sea-scale' && isSpecies('clamperl')) {
+        addModifier('Deep Sea Scale', 2);
+      }
+      if ((statName === 'special-attack' || statName === 'special-defense') &&
+          itemName === 'soul-dew' && generationNumber <= 6 &&
+          (isSpecies('latias') || isSpecies('latios'))) {
+        addModifier('Soul Dew', 1.5);
+      }
+      if ((statName === 'defense' || statName === 'special-defense') &&
+          itemName === 'metal-powder' && isSpecies('ditto')) {
+        addModifier('Metal Powder', 1.5);
+      }
+      if (statName === 'speed' && itemName === 'quick-powder' && isSpecies('ditto')) {
+        addModifier('Quick Powder', 2);
+      }
+      if ((statName === 'defense' || statName === 'special-defense') && itemName === 'eviolite' &&
+          (pokemon.isUnevolved === true || pokemon.isFullyEvolved === false)) {
+        addModifier('Eviolite (unevolved Pokémon)', 1.5);
+      }
+      if (statName === 'special-defense' && itemName === 'assault-vest') {
+        addModifier('Assault Vest', 1.5);
+      }
+      if (statName === 'speed' && [
+        'iron-ball', 'macho-brace', 'power-anklet', 'power-band', 'power-belt',
+        'power-bracer', 'power-lens', 'power-weight'
+      ].includes(itemName)) {
+        addModifier(itemName.split('-').map(word => `${word[0].toUpperCase()}${word.slice(1)}`).join(' '), 0.5);
+      }
+
+      const baseValue = Number(stat.value);
+      if (!Number.isFinite(baseValue)) return { value: stat.value, multiplier: 1, modifiers: [] };
+      return {
+        value: Math.round(baseValue * multiplier),
+        multiplier,
+        modifiers
+      };
+    }
+
     function createBossPokemonCard(pokemon, getActivePartyTypes, generation) {
       const card = document.createElement('article');
       card.className = 'boss-pokemon-card';
@@ -2652,7 +2744,18 @@
         statName.textContent = statLabels[stat.name] || stat.name;
         const value = document.createElement('span');
         value.className = 'boss-pokemon-stat-value';
-        value.textContent = stat.value;
+        const displayedStat = getDisplayedPokemonStat(pokemon, stat, generation);
+        value.textContent = displayedStat.value;
+        value.classList.toggle('boss-pokemon-stat-value-increased', displayedStat.multiplier > 1);
+        value.classList.toggle('boss-pokemon-stat-value-reduced', displayedStat.multiplier < 1);
+        if (displayedStat.modifiers.length) {
+          const modifierDescription = displayedStat.modifiers.join(', ');
+          value.title = `Base ${stat.name}: ${stat.value}; ${modifierDescription}; displayed ${displayedStat.value}.`;
+          value.setAttribute(
+            'aria-label',
+            `${stat.name} ${displayedStat.value}, modified by ${modifierDescription}; base value ${stat.value}`
+          );
+        }
         const evValue = document.createElement('span');
         evValue.className = 'boss-pokemon-ev-value';
         evValue.textContent = stat.EV !== null && stat.EV !== undefined && stat.EV !== '' ? stat.EV : '0';
