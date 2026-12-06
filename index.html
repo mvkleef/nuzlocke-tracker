@@ -660,15 +660,15 @@
       <div class="starter-selection" role="group" aria-label="Starter type">
         <label class="starter-option">
           <input type="checkbox" name="starterType" value="Fire" aria-label="Fire starter" checked>
-          <img src="../resources/sprites/types/fire.png" alt="">
+          <img src="resources/sprites/types/fire.png" alt="">
         </label>
         <label class="starter-option">
           <input type="checkbox" name="starterType" value="Water" aria-label="Water starter">
-          <img src="../resources/sprites/types/water.png" alt="">
+          <img src="resources/sprites/types/water.png" alt="">
         </label>
         <label class="starter-option">
           <input type="checkbox" name="starterType" value="Grass" aria-label="Grass starter">
-          <img src="../resources/sprites/types/grass.png" alt="">
+          <img src="resources/sprites/types/grass.png" alt="">
         </label>
       </div>
     </header>
@@ -811,7 +811,7 @@
 
     async function initialize() {
       try {
-        const pokemonResponse = await fetch('../resources/pokemon/pokemon.json');
+        const pokemonResponse = await fetch('resources/pokemon/pokemon.json');
         if (!pokemonResponse.ok) throw new Error(`Pokemon name request failed: ${pokemonResponse.status}`);
         const pokemonData = await pokemonResponse.json();
         if (!Array.isArray(pokemonData) || pokemonData.length === 0 || pokemonData.some(pokemon =>
@@ -832,13 +832,13 @@
       }
 
       try {
-        const catalogResponse = await fetch('../resources/games.json');
+        const catalogResponse = await fetch('resources/games.json');
         if (!catalogResponse.ok) throw new Error(`Game catalog request failed: ${catalogResponse.status}`);
         const catalog = await catalogResponse.json();
         if (!Array.isArray(catalog)) throw new Error('Game catalog must be an array.');
 
         GAMES = await Promise.all(catalog.map(async gameFile => {
-          const gameResponse = await fetch(`../data/${encodeURIComponent(gameFile.generation)}/${encodeURIComponent(gameFile.fileName)}`);
+          const gameResponse = await fetch(`data/${encodeURIComponent(gameFile.generation)}/${encodeURIComponent(gameFile.fileName)}`);
           if (!gameResponse.ok) throw new Error(`Game data request failed for ${gameFile.fileName}: ${gameResponse.status}`);
           const gameData = await gameResponse.json();
           if (!Array.isArray(gameData)) throw new Error(`Game data must be an array: ${gameFile.fileName}`);
@@ -896,7 +896,7 @@
         });
         image.alt = `${game.name} logo`;
         const imageFileName = game.fileName.replace(/\.json$/i, '.webp');
-        image.src = `../data/${encodeURIComponent(game.generation)}/${encodeURIComponent(imageFileName)}`;
+        image.src = `data/${encodeURIComponent(game.generation)}/${encodeURIComponent(imageFileName)}`;
         const name = document.createElement('span');
         name.textContent = game.name;
         card.append(image, name);
@@ -1048,7 +1048,7 @@
             image.hidden = true;
           });
           const imageFileName = savedGameData.fileName.replace(/\.json$/i, '.webp');
-          image.src = `../data/${encodeURIComponent(savedGameData.generation)}/${encodeURIComponent(imageFileName)}`;
+          image.src = `data/${encodeURIComponent(savedGameData.generation)}/${encodeURIComponent(imageFileName)}`;
           entry.appendChild(image);
         }
 
@@ -1499,7 +1499,7 @@
 
     function getBossSpriteGameIndex() {
       if (!bossSpriteGameIndexPromise) {
-        bossSpriteGameIndexPromise = fetch('../resources/sprites/bosses/index.json')
+        bossSpriteGameIndexPromise = fetch('resources/sprites/bosses/index.json')
           .then(response => {
             if (!response.ok) throw new Error(`Boss sprite index request failed: ${response.status}`);
             return response.json();
@@ -1524,7 +1524,7 @@
         const request = getBossSpriteGameIndex()
           .then(gameNames => {
             if (!gameNames.includes(gameName)) return null;
-            return fetch(`../resources/sprites/bosses/${encodeURIComponent(gameName)}/bosses.json`)
+            return fetch(`resources/sprites/bosses/${encodeURIComponent(gameName)}/bosses.json`)
               .then(response => {
                 if (!response.ok) throw new Error(`Boss sprite manifest request failed: ${response.status}`);
                 return response.json();
@@ -1605,7 +1605,7 @@
 
     function loadMoveDescriptions() {
       if (!moveDescriptionsPromise) {
-        moveDescriptionsPromise = fetch('../resources/moves.json')
+        moveDescriptionsPromise = fetch('resources/moves.json')
           .then(response => {
             if (!response.ok) throw new Error(`Move data request failed: ${response.status}`);
             return response.json();
@@ -2123,7 +2123,7 @@
       if (!fileName) throw new Error(`Unsupported Pokemon effect resource: ${resource}`);
 
       if (!pokemonEffectDataPromises.has(resource)) {
-        const request = fetch(`../resources/${fileName}.json`)
+        const request = fetch(`resources/${fileName}.json`)
           .then(response => {
             if (!response.ok) throw new Error(`${fileName} data request failed: ${response.status}`);
             return response.json();
@@ -2235,7 +2235,7 @@
 
     function loadNatureEffects() {
       if (!natureEffectsPromise) {
-        natureEffectsPromise = fetch('../resources/natures.json')
+        natureEffectsPromise = fetch('resources/natures.json')
           .then(response => {
             if (!response.ok) throw new Error(`Nature data request failed: ${response.status}`);
             return response.json();
@@ -2337,7 +2337,7 @@
       image.className = className;
       image.alt = `${typeName} type`;
       image.title = `${typeName} type`;
-      image.src = `../resources/sprites/types/${encodeURIComponent(typeName.toLowerCase())}.png`;
+      image.src = `resources/sprites/types/${encodeURIComponent(typeName.toLowerCase())}.png`;
       image.addEventListener('error', () => {
         image.hidden = true;
       });
@@ -2915,12 +2915,12 @@
           option.setAttribute('aria-selected', 'false');
           const sprite = document.createElement('img');
           sprite.className = 'pokemon-suggestion-sprite';
-          sprite.src = `../resources/sprites/mons/Base/${encodeURIComponent(pokemon.sprite)}`;
+          sprite.src = `resources/sprites/mons/Base/${encodeURIComponent(pokemon.sprite)}`;
           sprite.alt = '';
           sprite.loading = 'lazy';
           sprite.onerror = () => {
             sprite.onerror = null;
-            sprite.src = '../resources/sprites/mons/0.png';
+            sprite.src = 'resources/sprites/mons/0.png';
           };
           const label = document.createElement('span');
           label.textContent = formatPokemonName(pokemon.name);
@@ -3261,7 +3261,7 @@
             bossSpriteSlot.hidden = true;
             console.error(`Unable to load ${fight.name} sprite for ${game.name}: ${spriteFile}`);
           }, { once: true });
-          bossSprite.src = `../resources/sprites/bosses/${encodeURIComponent(game.name)}/${encodeURIComponent(spriteFile)}`;
+          bossSprite.src = `resources/sprites/bosses/${encodeURIComponent(game.name)}/${encodeURIComponent(spriteFile)}`;
           bossSprite.hidden = false;
           bossSpriteSlot.hidden = false;
         });
