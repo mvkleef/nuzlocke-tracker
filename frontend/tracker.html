@@ -425,7 +425,7 @@
       font-size: 0.75rem;
       font-weight: 400;
       line-height: 1.4;
-      white-space: normal;
+      white-space: pre-line;
       overflow-wrap: anywhere;
       visibility: hidden;
       opacity: 0;
@@ -1618,7 +1618,10 @@
               });
               moveDataByName.set(normalizeLookupName(move.name), {
                 descriptions,
-                priority: Number.isFinite(move.priority) ? move.priority : null
+                priority: Number.isFinite(move.priority) ? move.priority : null,
+                meta: move.meta || null,
+                damageClass: move.damage_class && move.damage_class.name,
+                type: move.type && move.type.name
               });
             });
             return moveDataByName;
@@ -1629,6 +1632,109 @@
           });
       }
       return moveDescriptionsPromise;
+    }
+
+    const SOUND_MOVE_NAMES = new Set([
+      'boomburst', 'bug-buzz', 'chatter', 'clangorous-soul', 'clangorous-soulblaze', 'disarming-voice', 'echoed-voice',
+      'heal-bell', 'hyper-voice', 'metal-sound', 'parting-shot', 'perish-song', 'psychic-noise',
+      'relic-song', 'roar', 'round', 'screech', 'sing', 'snarl', 'snore', 'sparkling-aria',
+      'supersonic', 'torch-song', 'uproar'
+    ].map(normalizeLookupName));
+    const PUNCH_MOVE_NAMES = new Set([
+      'bullet-punch', 'comet-punch', 'drain-punch', 'dynamic-punch', 'fire-punch', 'focus-punch',
+      'hammer-arm', 'ice-hammer', 'ice-punch', 'mach-punch', 'mega-punch', 'meteor-mash',
+      'power-up-punch', 'thunder-punch', 'sky-uppercut'
+    ].map(normalizeLookupName));
+    const BITE_MOVE_NAMES = new Set([
+      'bite', 'crunch', 'fire-fang', 'hyper-fang', 'ice-fang', 'jaw-lock', 'poison-fang',
+      'psychic-fangs', 'thunder-fang'
+    ].map(normalizeLookupName));
+
+    function getMoveAbilityEffect(ability, move, moveData) {
+      const abilityName = normalizeLookupName(ability);
+      const moveName = normalizeLookupName(move.name);
+      const originalType = getTypeName(move.type || (moveData && moveData.type)).toLowerCase();
+      let type = originalType;
+      let powerMultiplier = 1;
+      let accuracyMultiplier = 1;
+      let priorityBoost = 0;
+      let conditionalPriority = '';
+      let removesAdditionalEffects = false;
+      const power = Number(move.power);
+      const hasPower = Number.isFinite(power) && power > 0;
+      const damageClass = moveData && moveData.damageClass;
+      const meta = moveData && moveData.meta;
+      const isSoundMove = SOUND_MOVE_NAMES.has(moveName);
+
+      const convertedTypes = {
+        aerilate: 'flying',
+        galvanize: 'electric',
+        pixilate: 'fairy',
+        refrigerate: 'ice'
+      };
+      if (abilityName === 'normalize') {
+        type = 'normal';
+      } else if (originalType === 'normal' && convertedTypes[abilityName]) {
+        type = convertedTypes[abilityName];
+        powerMultiplier = 1.2;
+      } else if (abilityName === 'liquid-voice' && isSoundMove) {
+        type = 'water';
+      }
+
+      if (hasPower) {
+        if (abilityName === 'technician' && power <= 60) powerMultiplier = 1.5;
+        if (abilityName === 'hustle' && String(move.damageType || damageClass).toLowerCase() === 'physical') {
+          powerMultiplier = 1.5;
+        }
+        if (abilityName === 'sheer-force' && meta && meta.category &&
+            meta.category.name.startsWith('damage') &&
+            [meta.ailment_chance, meta.flinch_chance, meta.stat_chance].some(chance => Number(chance) > 0)) {
+          powerMultiplier = 1.3;
+          removesAdditionalEffects = true;
+        }
+        if (abilityName === 'iron-fist' && PUNCH_MOVE_NAMES.has(moveName)) powerMultiplier = 1.2;
+        if (abilityName === 'strong-jaw' && BITE_MOVE_NAMES.has(moveName)) powerMultiplier = 1.5;
+        if (abilityName === 'reckless' && Number(meta && meta.drain) < 0) powerMultiplier = 1.2;
+        if (abilityName === 'mega-launcher' && (moveName === 'aura-sphere' || /(?:^|-)(?:pulse|wave)$/.test(moveName))) {
+          powerMultiplier = 1.5;
+        }
+        if (abilityName === 'punk-rock' && isSoundMove) powerMultiplier = 1.3;
+        if (abilityName === 'water-bubble' && type === 'water') powerMultiplier = 2;
+        if (abilityName === 'dragons-maw' && type === 'dragon') powerMultiplier = 1.5;
+        if (abilityName === 'steelworker' && type === 'steel') powerMultiplier = 1.5;
+        if (abilityName === 'steely-spirit' && type === 'steel') powerMultiplier = 1.5;
+      }
+
+      if (abilityName === 'compound-eyes') accuracyMultiplier = 1.3;
+      if (abilityName === 'victory-star') accuracyMultiplier = 1.1;
+      if (abilityName === 'hustle' && String(move.damageType || damageClass).toLowerCase() === 'physical') {
+        accuracyMultiplier = 0.8;
+      }
+      if (abilityName === 'prankster' && damageClass === 'status') priorityBoost = 1;
+      if (abilityName === 'gale-wings' && type === 'flying') {
+        priorityBoost = 1;
+        conditionalPriority = ' at full HP';
+      }
+      if (abilityName === 'triage' && (Number(meta && meta.healing) > 0 || Number(meta && meta.drain) > 0)) {
+        priorityBoost = 3;
+      }
+
+      return { type, powerMultiplier, accuracyMultiplier, priorityBoost, conditionalPriority, removesAdditionalEffects };
+    }
+
+    function getDisplayedMovePower(pokemon, move, moveData) {
+      const basePower = Number(move.power);
+      if (!Number.isFinite(basePower)) return { power: move.power, stab: false };
+      const abilityEffect = getMoveAbilityEffect(pokemon.ability, move, moveData);
+      const stab = abilityEffect.type && (Array.isArray(pokemon.types) ? pokemon.types : [])
+        .some(type => getTypeName(type).toLowerCase() === abilityEffect.type);
+      const stabMultiplier = stab
+        ? normalizeLookupName(pokemon.ability) === 'adaptability' ? 2 : 1.5
+        : 1;
+      return {
+        power: Math.round(basePower * abilityEffect.powerMultiplier * stabMultiplier),
+        stab: stab && basePower > 0
+      };
     }
 
     function loadPokemonEffectData(resource) {
@@ -1711,7 +1817,8 @@
       return container;
     }
 
-    function createMoveInfoButton(moveName) {
+    function createMoveInfoButton(move, ability) {
+      const moveName = move.name;
       const info = document.createElement('button');
       info.type = 'button';
       info.className = 'boss-move-info';
@@ -1729,10 +1836,30 @@
           const description = descriptions && getPreferredLanguages()
             .map(language => descriptions.get(language))
             .find(Boolean);
-          info.dataset.tooltip = description || 'No description is available for this move.';
-          info.setAttribute('aria-label', description
-            ? `Description for ${moveName}: ${description}`
-            : `No description is available for ${moveName}`);
+          const abilityEffect = getMoveAbilityEffect(ability, move, moveData);
+          const abilityNotes = [];
+          if (abilityEffect.powerMultiplier !== 1) {
+            abilityNotes.push(`Ability power modifier: x${abilityEffect.powerMultiplier}.`);
+          }
+          if (abilityEffect.accuracyMultiplier !== 1) {
+            abilityNotes.push(`Ability accuracy modifier: x${abilityEffect.accuracyMultiplier}.`);
+          }
+          const originalType = getTypeName(move.type || (moveData && moveData.type)).toLowerCase();
+          if (abilityEffect.type !== originalType) {
+            abilityNotes.push(`Ability changes this move's type to ${abilityEffect.type}.`);
+          }
+          if (abilityEffect.priorityBoost) {
+            abilityNotes.push(`Ability priority modifier: +${abilityEffect.priorityBoost}${abilityEffect.conditionalPriority}.`);
+          }
+          if (abilityEffect.removesAdditionalEffects) {
+            abilityNotes.push("Sheer Force removes this move's additional effects.");
+          }
+          const tooltip = [
+            description || 'No description is available for this move.',
+            ...abilityNotes
+          ].join('\n\n');
+          info.dataset.tooltip = tooltip;
+          info.setAttribute('aria-label', `Description for ${moveName}: ${tooltip}`);
         }).catch(() => {
           info.dataset.tooltip = 'Move descriptions could not be loaded. Check resources/moves.json.';
           info.setAttribute('aria-label', `Move description unavailable for ${moveName}`);
@@ -2013,7 +2140,7 @@
 
       const moves = document.createElement('div');
       moves.className = 'boss-pokemon-moves';
-      const moveNameLines = [];
+      const moveRows = [];
       (Array.isArray(pokemon.moves) ? pokemon.moves : []).forEach(move => {
         const moveCard = document.createElement('div');
         moveCard.className = 'boss-move';
@@ -2022,37 +2149,37 @@
         moveName.textContent = move.name;
         const moveNameLine = document.createElement('div');
         moveNameLine.className = 'boss-move-name-line';
-        moveNameLine.append(moveName, createMoveInfoButton(move.name));
-        moveNameLines.push({ line: moveNameLine, name: move.name });
+        moveNameLine.append(moveName, createMoveInfoButton(move, pokemon.ability));
         const moveMeta = document.createElement('div');
         moveMeta.className = 'boss-move-meta';
 
-        if (move.type) {
-          const moveTypeIcon = createTypeIcon(move.type, 'boss-move-type-icon');
-          if (moveTypeIcon) moveMeta.appendChild(moveTypeIcon);
-        }
-        const moveDetails = [];
-        if (move.power !== null && move.power !== undefined) {
-          const basePower = Number(move.power);
-          const moveType = getTypeName(move.type).toLowerCase();
-          const hasSameTypeBonus = moveType && (Array.isArray(pokemon.types) ? pokemon.types : [])
-            .some(type => getTypeName(type).toLowerCase() === moveType);
-          const displayedPower = Number.isFinite(basePower) && hasSameTypeBonus
-            ? Math.round(basePower * 1.5)
-            : move.power;
-          moveDetails.push({
-            text: `Power ${displayedPower}`,
-            highlight: Number(displayedPower) > 0,
-            stab: Number.isFinite(basePower) && hasSameTypeBonus && basePower > 0
-          });
-        }
-        if (move.accuracy !== null && move.accuracy !== undefined) {
-          moveDetails.push({ text: `Accuracy ${move.accuracy}%`, highlight: false });
-        }
-        if (move.damageType) moveDetails.push({ text: move.damageType, highlight: false });
-        if (moveDetails.length) {
-          const details = document.createElement('span');
-          details.className = 'boss-move-detail';
+        let moveTypeIcon = null;
+        const details = document.createElement('span');
+        details.className = 'boss-move-detail';
+        const renderMove = moveData => {
+          const abilityEffect = getMoveAbilityEffect(pokemon.ability, move, moveData);
+          if (moveTypeIcon) moveTypeIcon.remove();
+          moveTypeIcon = createTypeIcon(abilityEffect.type, 'boss-move-type-icon');
+          if (moveTypeIcon) moveMeta.insertBefore(moveTypeIcon, moveMeta.firstChild);
+
+          while (details.firstChild) details.removeChild(details.firstChild);
+          const moveDetails = [];
+          if (move.power !== null && move.power !== undefined) {
+            const displayedPower = getDisplayedMovePower(pokemon, move, moveData);
+            moveDetails.push({
+              text: `Power ${displayedPower.power}`,
+              highlight: Number(displayedPower.power) > 0,
+              stab: displayedPower.stab
+            });
+          }
+          if (move.accuracy !== null && move.accuracy !== undefined) {
+            const baseAccuracy = Number(move.accuracy);
+            const displayedAccuracy = Number.isFinite(baseAccuracy)
+              ? Math.min(100, Math.round(baseAccuracy * abilityEffect.accuracyMultiplier))
+              : move.accuracy;
+            moveDetails.push({ text: `Accuracy ${displayedAccuracy}%`, highlight: false });
+          }
+          if (move.damageType) moveDetails.push({ text: move.damageType, highlight: false });
           moveDetails.forEach(({ text, highlight, stab }, index) => {
             if (index > 0) details.appendChild(document.createTextNode(' · '));
             if (highlight) {
@@ -2064,18 +2191,26 @@
               details.appendChild(document.createTextNode(text));
             }
           });
-          moveMeta.appendChild(details);
-        }
+          if (details.childNodes.length && !details.parentNode) moveMeta.appendChild(details);
+        };
+        renderMove(null);
         moveCard.append(moveNameLine, moveMeta);
         moves.appendChild(moveCard);
+        moveRows.push({ line: moveNameLine, move, renderMove });
       });
-      if (moveNameLines.length) {
+      if (moveRows.length) {
         loadMoveDescriptions().then(moveDataByName => {
-          moveNameLines.forEach(({ line, name }) => {
-            const moveData = moveDataByName.get(normalizeLookupName(name));
-            const priority = moveData && moveData.priority;
-            if (!Number.isFinite(priority) || priority === 0) return;
+          moveRows.forEach(({ line, move, renderMove }) => {
+            const moveData = moveDataByName.get(normalizeLookupName(move.name));
+            renderMove(moveData);
 
+            const existingPriority = line.querySelector('.boss-move-priority');
+            if (existingPriority) existingPriority.remove();
+            const priority = (Number.isFinite(moveData && moveData.priority) ? moveData.priority : 0) +
+              getMoveAbilityEffect(pokemon.ability, move, moveData).priorityBoost;
+            if (!priority) return;
+
+            const abilityEffect = getMoveAbilityEffect(pokemon.ability, move, moveData);
             const priorityIcon = document.createElement('span');
             priorityIcon.className = priority > 0
               ? 'boss-move-priority boss-move-priority-up'
@@ -2083,7 +2218,7 @@
             priorityIcon.textContent = priority > 0 ? '↑' : '↓';
             priorityIcon.setAttribute('role', 'img');
             priorityIcon.setAttribute('aria-label', `${priority > 0 ? 'Higher' : 'Lower'} priority`);
-            priorityIcon.title = `Priority ${priority > 0 ? '+' : ''}${priority}`;
+            priorityIcon.title = `Priority ${priority > 0 ? '+' : ''}${priority}${abilityEffect.conditionalPriority}`;
             line.insertBefore(priorityIcon, line.firstChild);
           });
         }).catch(() => {
