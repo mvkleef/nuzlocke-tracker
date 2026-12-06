@@ -1,6 +1,3 @@
-# nuzlocke-tracker
-Just another nuzlocke tracker app
-
 ## Downloading PokeAPI data
 
 Run `node resources/scripts/fetch-moves.js` from the repository root to fetch full move details from PokeAPI and write them to `moves.json` in the current working directory.
