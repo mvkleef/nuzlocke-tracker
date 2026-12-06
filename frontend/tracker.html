@@ -434,9 +434,12 @@
     }
     .boss-move-info:hover, .boss-move-info:focus-visible { z-index: 31; }
     .boss-move-info:hover::after, .boss-move-info:focus-visible::after { visibility: visible; opacity: 1; }
+    .boss-move-info-ability { color: #3fb950; }
     .boss-move-detail { color: var(--muted); font-size: 0.7rem; }
     .boss-move-power { color: #fff; }
     .boss-move-power-stab { color: #3fb950; }
+    .boss-move-power-ability { color: #3fb950; }
+    .boss-move-power-ability-down { color: #f85149; }
     .boss-pokemon-threat {
       position: relative;
       align-self: baseline;
@@ -1722,6 +1725,31 @@
       return { type, powerMultiplier, accuracyMultiplier, priorityBoost, conditionalPriority, removesAdditionalEffects };
     }
 
+    function getMoveAbilityNotes(ability, move, moveData) {
+      const abilityEffect = getMoveAbilityEffect(ability, move, moveData);
+      const abilityNotes = [];
+      const baseAccuracy = Number(move.accuracy);
+      const accuracyAlreadyCapped = Number.isFinite(baseAccuracy) && baseAccuracy >= 100;
+      if (abilityEffect.powerMultiplier !== 1) {
+        abilityNotes.push(`Ability power modifier: x${abilityEffect.powerMultiplier}.`);
+      }
+      if (abilityEffect.accuracyMultiplier < 1 ||
+          (abilityEffect.accuracyMultiplier > 1 && !accuracyAlreadyCapped)) {
+        abilityNotes.push(`Ability accuracy modifier: x${abilityEffect.accuracyMultiplier}.`);
+      }
+      const originalType = getTypeName(move.type || (moveData && moveData.type)).toLowerCase();
+      if (abilityEffect.type !== originalType) {
+        abilityNotes.push(`Ability changes this move's type to ${abilityEffect.type}.`);
+      }
+      if (abilityEffect.priorityBoost) {
+        abilityNotes.push(`Ability priority modifier: +${abilityEffect.priorityBoost}${abilityEffect.conditionalPriority}.`);
+      }
+      if (abilityEffect.removesAdditionalEffects) {
+        abilityNotes.push("Sheer Force removes this move's additional effects.");
+      }
+      return abilityNotes;
+    }
+
     function getDisplayedMovePower(pokemon, move, moveData) {
       const basePower = Number(move.power);
       if (!Number.isFinite(basePower)) return { power: move.power, stab: false };
@@ -1836,24 +1864,7 @@
           const description = descriptions && getPreferredLanguages()
             .map(language => descriptions.get(language))
             .find(Boolean);
-          const abilityEffect = getMoveAbilityEffect(ability, move, moveData);
-          const abilityNotes = [];
-          if (abilityEffect.powerMultiplier !== 1) {
-            abilityNotes.push(`Ability power modifier: x${abilityEffect.powerMultiplier}.`);
-          }
-          if (abilityEffect.accuracyMultiplier !== 1) {
-            abilityNotes.push(`Ability accuracy modifier: x${abilityEffect.accuracyMultiplier}.`);
-          }
-          const originalType = getTypeName(move.type || (moveData && moveData.type)).toLowerCase();
-          if (abilityEffect.type !== originalType) {
-            abilityNotes.push(`Ability changes this move's type to ${abilityEffect.type}.`);
-          }
-          if (abilityEffect.priorityBoost) {
-            abilityNotes.push(`Ability priority modifier: +${abilityEffect.priorityBoost}${abilityEffect.conditionalPriority}.`);
-          }
-          if (abilityEffect.removesAdditionalEffects) {
-            abilityNotes.push("Sheer Force removes this move's additional effects.");
-          }
+          const abilityNotes = getMoveAbilityNotes(ability, move, moveData);
           const tooltip = [
             description || 'No description is available for this move.',
             ...abilityNotes
@@ -2149,7 +2160,8 @@
         moveName.textContent = move.name;
         const moveNameLine = document.createElement('div');
         moveNameLine.className = 'boss-move-name-line';
-        moveNameLine.append(moveName, createMoveInfoButton(move, pokemon.ability));
+        const moveInfo = createMoveInfoButton(move, pokemon.ability);
+        moveNameLine.append(moveName, moveInfo);
         const moveMeta = document.createElement('div');
         moveMeta.className = 'boss-move-meta';
 
@@ -2158,6 +2170,10 @@
         details.className = 'boss-move-detail';
         const renderMove = moveData => {
           const abilityEffect = getMoveAbilityEffect(pokemon.ability, move, moveData);
+          moveInfo.classList.toggle(
+            'boss-move-info-ability',
+            getMoveAbilityNotes(pokemon.ability, move, moveData).length > 0
+          );
           if (moveTypeIcon) moveTypeIcon.remove();
           moveTypeIcon = createTypeIcon(abilityEffect.type, 'boss-move-type-icon');
           if (moveTypeIcon) moveMeta.insertBefore(moveTypeIcon, moveMeta.firstChild);
@@ -2177,14 +2193,25 @@
             const displayedAccuracy = Number.isFinite(baseAccuracy)
               ? Math.min(100, Math.round(baseAccuracy * abilityEffect.accuracyMultiplier))
               : move.accuracy;
-            moveDetails.push({ text: `Accuracy ${displayedAccuracy}%`, highlight: false });
+            const accuracyIncreased = abilityEffect.accuracyMultiplier > 1 &&
+              !(Number.isFinite(baseAccuracy) && baseAccuracy >= 100);
+            moveDetails.push({
+              text: `Accuracy ${displayedAccuracy}%`,
+              highlight: abilityEffect.accuracyMultiplier < 1 || accuracyIncreased,
+              abilityAdjusted: accuracyIncreased,
+              abilityReduced: abilityEffect.accuracyMultiplier < 1
+            });
           }
           if (move.damageType) moveDetails.push({ text: move.damageType, highlight: false });
-          moveDetails.forEach(({ text, highlight, stab }, index) => {
+          moveDetails.forEach(({ text, highlight, stab, abilityAdjusted, abilityReduced }, index) => {
             if (index > 0) details.appendChild(document.createTextNode(' · '));
             if (highlight) {
               const power = document.createElement('span');
-              power.className = stab ? 'boss-move-power boss-move-power-stab' : 'boss-move-power';
+              power.className = abilityAdjusted
+                ? 'boss-move-power boss-move-power-ability'
+                : abilityReduced
+                  ? 'boss-move-power boss-move-power-ability-down'
+                  : stab ? 'boss-move-power boss-move-power-stab' : 'boss-move-power';
               power.textContent = text;
               details.appendChild(power);
             } else {
