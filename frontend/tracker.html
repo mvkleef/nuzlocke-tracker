@@ -2492,9 +2492,8 @@
       if (statName === 'speed' && itemName === 'quick-powder' && isSpecies('ditto')) {
         addModifier('Quick Powder', 2);
       }
-      if ((statName === 'defense' || statName === 'special-defense') && itemName === 'eviolite' &&
-          (pokemon.isUnevolved === true || pokemon.isFullyEvolved === false)) {
-        addModifier('Eviolite (unevolved Pokémon)', 1.5);
+      if ((statName === 'defense' || statName === 'special-defense') && itemName === 'eviolite') {
+        addModifier('Eviolite', 1.5);
       }
       if (statName === 'special-defense' && itemName === 'assault-vest') {
         addModifier('Assault Vest', 1.5);
