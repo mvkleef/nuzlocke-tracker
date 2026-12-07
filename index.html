@@ -205,8 +205,10 @@
     .stat-card span { display: block; font-size: 1.5rem; font-weight: bold; margin-top: 4px; }
     .party-stat-card { display: flex; align-items: center; justify-content: space-between; gap: 12px; text-align: left; }
     .party-stat-card > strong { white-space: nowrap; }
-    .team-sprites { display: grid; grid-template-columns: repeat(6, 60px); grid-template-rows: 60px; align-content: center; gap: 2px; min-width: 0; overflow-x: auto; }
-    .team-sprites img { width: 60px; height: 60px; object-fit: contain; image-rendering: pixelated; }
+    .team-sprites { display: flex; flex: 1; flex-wrap: wrap; justify-content: flex-end; align-content: center; gap: 2px; min-width: 0; }
+    .team-sprites button { width: 60px; height: 60px; padding: 0; border: 0; background: transparent; cursor: pointer; }
+    .team-sprites button:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+    .team-sprites img { width: 100%; height: 100%; object-fit: contain; image-rendering: pixelated; }
     @media (min-width: 801px) {
       .summary-grid { grid-template-columns: minmax(0, 55fr) repeat(3, minmax(0, 15fr)); }
     }
@@ -512,13 +514,7 @@
     @media (max-width: 720px) { .add-form { grid-template-columns: 1fr; } }
 
     /* Lists */
-    .columns {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 20px;
-    }
-    .columns + .panel { margin-top: 20px; }
-    @media (max-width: 720px) { .columns { grid-template-columns: 1fr; } }
+    .roster-panel + .panel { margin-top: 20px; }
     .panel {
       background: var(--card);
       border: 1px solid var(--border);
@@ -526,6 +522,10 @@
       padding: 16px;
     }
     .panel h2 { margin-top: 0; font-size: 1.1rem; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+    .roster-tabs { display: flex; gap: 8px; border-bottom: 1px solid var(--border); margin-bottom: 16px; }
+    .roster-tab { background: transparent; color: var(--muted); border: 0; border-bottom: 2px solid transparent; border-radius: 0; padding: 8px 12px; }
+    .roster-tab[aria-selected="true"] { color: var(--text); border-bottom-color: var(--accent); }
+    .roster-tab:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
     .mon-item {
       display: flex;
       justify-content: space-between;
@@ -541,6 +541,9 @@
     .mon-info { flex: 1; min-width: 0; }
     .mon-info strong { font-size: 1rem; }
     .mon-info small { display: block; color: var(--muted); }
+    .nickname-input { display: block; width: 100%; min-width: 0; padding: 2px 4px; background: transparent; border-color: transparent; font-size: 1rem; font-weight: 600; }
+    .nickname-input::placeholder { color: var(--muted); font-weight: 400; }
+    .nickname-input:focus { background: #0d1117; border-color: var(--border); }
     .badge {
       padding: 3px 8px;
       border-radius: 12px;
@@ -683,16 +686,18 @@
     <p class="empty-saves" id="pokemonNamesWarning" role="status" hidden></p>
     <div class="encounter-list" id="encounterList"></div>
 
-    <div class="columns">
-      <div class="panel">
-        <h2>⚔️ Active Team & Box</h2>
+    <section class="panel roster-panel">
+      <div class="roster-tabs" role="tablist" aria-label="Pokémon groups">
+        <button type="button" class="roster-tab" id="aliveTab" role="tab" aria-selected="true" aria-controls="alivePanel" tabindex="0" data-roster-tab="alive">⚔️ Active Team & Box</button>
+        <button type="button" class="roster-tab" id="graveyardTab" role="tab" aria-selected="false" aria-controls="graveyardPanel" tabindex="-1" data-roster-tab="graveyard">🪦 Graveyard</button>
+      </div>
+      <div id="alivePanel" role="tabpanel" aria-labelledby="aliveTab" tabindex="0">
         <div id="aliveList"></div>
       </div>
-      <div class="panel">
-        <h2>🪦 Graveyard</h2>
+      <div id="graveyardPanel" role="tabpanel" aria-labelledby="graveyardTab" tabindex="0" hidden>
         <div id="logList"></div>
       </div>
-    </div>
+    </section>
     <section class="panel">
       <h2>Defeated Boss Fights</h2>
       <div id="defeatedFightList"></div>
@@ -1159,6 +1164,27 @@
         item.responsible = selection.responsible;
         savePreservingScroll();
       }
+    }
+
+    function updateNickname(id, nickname) {
+      const item = state.encounters.find(x => x.id === id);
+      const updatedNickname = nickname.trim();
+      if (item && item.nickname !== updatedNickname) {
+        item.nickname = updatedNickname;
+        savePreservingScroll();
+      }
+    }
+
+    function selectRosterTab(tabName) {
+      const showGraveyard = tabName === 'graveyard';
+      const aliveTab = document.getElementById('aliveTab');
+      const graveyardTab = document.getElementById('graveyardTab');
+      aliveTab.setAttribute('aria-selected', String(!showGraveyard));
+      aliveTab.tabIndex = showGraveyard ? -1 : 0;
+      graveyardTab.setAttribute('aria-selected', String(showGraveyard));
+      graveyardTab.tabIndex = showGraveyard ? 0 : -1;
+      document.getElementById('alivePanel').hidden = showGraveyard;
+      document.getElementById('graveyardPanel').hidden = !showGraveyard;
     }
 
     function getEncounterStatusOptions(includeTeam) {
@@ -3011,7 +3037,7 @@
         card.innerHTML = `
           <img class="mon-sprite" alt="">
           <div class="mon-info">
-            <strong></strong>
+            <input class="nickname-input" type="text" placeholder="Nickname (optional)">
             <small></small>
           </div>
           <div class="actions">
@@ -3020,9 +3046,13 @@
           </div>
         `;
         const sprite = card.querySelector('.mon-sprite');
+        const nicknameInput = card.querySelector('.nickname-input');
         const statusSelect = card.querySelector('.encounter-status');
         const evolutionButton = createEncounterEvolutionButton(mon, displayName);
         card.querySelector('.actions').insertBefore(evolutionButton, statusSelect);
+        nicknameInput.value = typeof mon.nickname === 'string' ? mon.nickname : '';
+        nicknameInput.setAttribute('aria-label', `Nickname for ${mon.species}`);
+        nicknameInput.addEventListener('change', () => updateNickname(mon.id, nicknameInput.value));
         statusSelect.setAttribute('aria-label', `Status for ${displayName}`);
         getEncounterStatusOptions(true).forEach(([value, label]) => {
           const option = document.createElement('option');
@@ -3042,11 +3072,10 @@
         statusSelect.addEventListener('change', () => updateStatus(mon.id, statusSelect.value));
         if (mon.status === 'Dead' || mon.status === 'Missed') sprite.classList.add('is-greyed');
         sprite.alt = `${mon.species} sprite`;
-        card.querySelector('.mon-info strong').textContent = displayName;
         const encounterLocation = mon.encounterName
           ? `${mon.route} - ${mon.encounterName}`
           : mon.route;
-        card.querySelector('.mon-info small').textContent = `📍 ${encounterLocation}`;
+        card.querySelector('.mon-info small').textContent = `${mon.species} · 📍 ${encounterLocation}`;
         getSpriteUrl(mon.species).then(spriteUrl => {
           if (spriteUrl) sprite.src = spriteUrl;
           else sprite.hidden = true;
@@ -3065,15 +3094,20 @@
         .filter(mon => mon.status === 'Team')
         .slice(0, 6)
         .forEach(mon => {
+          const button = document.createElement('button');
+          button.type = 'button';
           const sprite = document.createElement('img');
           const displayName = mon.nickname ? `${mon.nickname} (${mon.species})` : mon.species;
-          sprite.alt = `${displayName} sprite`;
-          sprite.title = displayName;
+          button.setAttribute('aria-label', `Move ${displayName} from team to box`);
+          button.title = `Move ${displayName} to box`;
+          sprite.alt = '';
           getSpriteUrl(mon.species).then(spriteUrl => {
             if (spriteUrl) sprite.src = spriteUrl;
             else sprite.hidden = true;
           });
-          teamSprites.appendChild(sprite);
+          button.appendChild(sprite);
+          button.addEventListener('click', () => updateStatus(mon.id, 'Boxed'));
+          teamSprites.appendChild(button);
         });
       document.getElementById('countBoxed').textContent = counts.Boxed;
       document.getElementById('countDead').textContent = counts.Dead;
@@ -3372,6 +3406,23 @@
         defeatedFightList.appendChild(emptyMessage);
       }
     }
+
+    const rosterTabs = [...document.querySelectorAll('.roster-tab')];
+    rosterTabs.forEach((tab, index) => {
+      tab.addEventListener('click', () => selectRosterTab(tab.dataset.rosterTab));
+      tab.addEventListener('keydown', event => {
+        let nextIndex;
+        if (event.key === 'ArrowRight') nextIndex = (index + 1) % rosterTabs.length;
+        else if (event.key === 'ArrowLeft') nextIndex = (index - 1 + rosterTabs.length) % rosterTabs.length;
+        else if (event.key === 'Home') nextIndex = 0;
+        else if (event.key === 'End') nextIndex = rosterTabs.length - 1;
+        else return;
+        event.preventDefault();
+        const nextTab = rosterTabs[nextIndex];
+        nextTab.focus();
+        selectRosterTab(nextTab.dataset.rosterTab);
+      });
+    });
 
     document.querySelectorAll('.starter-selection input').forEach(input => {
       input.addEventListener('change', () => setStarterType(input));
