@@ -3028,7 +3028,11 @@
 
       let counts = { Team: 0, Boxed: 0, Dead: 0, Missed: 0 };
 
-      state.encounters.forEach(mon => {
+      const encountersInDisplayOrder = [
+        ...state.encounters.filter(mon => mon.status === 'Team'),
+        ...state.encounters.filter(mon => mon.status !== 'Team')
+      ];
+      encountersInDisplayOrder.forEach(mon => {
         counts[mon.status]++;
         const card = document.createElement('div');
         card.className = 'mon-item';
