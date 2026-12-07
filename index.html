@@ -205,8 +205,10 @@
     .stat-card span { display: block; font-size: 1.5rem; font-weight: bold; margin-top: 4px; }
     .party-stat-card { display: flex; align-items: center; justify-content: space-between; gap: 12px; text-align: left; }
     .party-stat-card > strong { white-space: nowrap; }
-    .team-sprites { display: grid; grid-template-columns: repeat(6, 60px); grid-template-rows: 60px; align-content: center; gap: 2px; min-width: 0; overflow-x: auto; }
-    .team-sprites img { width: 60px; height: 60px; object-fit: contain; image-rendering: pixelated; }
+    .team-sprites { display: flex; flex: 1; flex-wrap: wrap; justify-content: flex-end; align-content: center; gap: 2px; min-width: 0; }
+    .team-sprites button { width: 60px; height: 60px; padding: 0; border: 0; background: transparent; cursor: pointer; }
+    .team-sprites button:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+    .team-sprites img { width: 100%; height: 100%; object-fit: contain; image-rendering: pixelated; }
     @media (min-width: 801px) {
       .summary-grid { grid-template-columns: minmax(0, 55fr) repeat(3, minmax(0, 15fr)); }
     }
@@ -3065,15 +3067,20 @@
         .filter(mon => mon.status === 'Team')
         .slice(0, 6)
         .forEach(mon => {
+          const button = document.createElement('button');
+          button.type = 'button';
           const sprite = document.createElement('img');
           const displayName = mon.nickname ? `${mon.nickname} (${mon.species})` : mon.species;
-          sprite.alt = `${displayName} sprite`;
-          sprite.title = displayName;
+          button.setAttribute('aria-label', `Move ${displayName} from team to box`);
+          button.title = `Move ${displayName} to box`;
+          sprite.alt = '';
           getSpriteUrl(mon.species).then(spriteUrl => {
             if (spriteUrl) sprite.src = spriteUrl;
             else sprite.hidden = true;
           });
-          teamSprites.appendChild(sprite);
+          button.appendChild(sprite);
+          button.addEventListener('click', () => updateStatus(mon.id, 'Boxed'));
+          teamSprites.appendChild(button);
         });
       document.getElementById('countBoxed').textContent = counts.Boxed;
       document.getElementById('countDead').textContent = counts.Dead;
