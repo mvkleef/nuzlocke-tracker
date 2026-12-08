@@ -243,14 +243,9 @@
     "order": 11
   },
   {
-    "type": "location",
-    "name": "Rustboro Gym",
-    "order": 12
-  },
-  {
     "type": "fight",
     "name": "Roxanne",
-    "location": "Rustboro Gym",
+    "location": "Rustboro",
     "team": [
       {
         "name": "Geodude",
@@ -419,14 +414,9 @@
     "order": 17
   },
   {
-    "type": "location",
-    "name": "Dewford Gym",
-    "order": 18
-  },
-  {
     "type": "fight",
     "name": "Brawly",
-    "location": "Dewford Gym",
+    "location": "Dewford",
     "team": [
       {
         "name": "Machop",
@@ -1354,14 +1344,9 @@
     "order": 32
   },
   {
-    "type": "location",
-    "name": "Mauville City Gym",
-    "order": 33
-  },
-  {
     "type": "fight",
     "name": "Wattson",
-    "location": "Mauville City Gym",
+    "location": "Mauville City",
     "team": [
       {
         "name": "Magnemite",
@@ -2078,14 +2063,9 @@
     "order": 46
   },
   {
-    "type": "location",
-    "name": "Lavaridge Gym",
-    "order": 47
-  },
-  {
     "type": "fight",
     "name": "Flannery",
-    "location": "Lavaridge Gym",
+    "location": "Lavaridge",
     "team": [
       {
         "name": "Slugma",
@@ -2319,14 +2299,9 @@
     "order": 51
   },
   {
-    "type": "location",
-    "name": "Petalburg Gym",
-    "order": 52
-  },
-  {
     "type": "fight",
     "name": "Norman",
-    "location": "Petalburg Gym",
+    "location": "Petalburg",
     "team": [
       {
         "name": "Slaking",
@@ -3386,14 +3361,9 @@
     "order": 61
   },
   {
-    "type": "location",
-    "name": "Fortree City Gym",
-    "order": 62
-  },
-  {
     "type": "fight",
     "name": "Winona",
-    "location": "Fortree City Gym",
+    "location": "Fortree City",
     "team": [
       {
         "name": "Swellow",
@@ -4846,14 +4816,9 @@
     "order": 77
   },
   {
-    "type": "location",
-    "name": "Mossdeep City Gym",
-    "order": 78
-  },
-  {
     "type": "fight",
     "name": "Tate & Liza",
-    "location": "Mossdeep City Gym",
+    "location": "Mossdeep City",
     "team": [
       {
         "name": "Lunatone",
@@ -5417,14 +5382,9 @@
     "order": 89
   },
   {
-    "type": "location",
-    "name": "Sootopolis Gym",
-    "order": 90
-  },
-  {
     "type": "fight",
     "name": "Wallace",
-    "location": "Sootopolis Gym",
+    "location": "Sootopolis",
     "team": [
       {
         "name": "Luvdisc",
