@@ -17,7 +17,9 @@
       {
         "name": "Oshawott",
         "level": 5,
-        "types": [],
+        "types": [
+          "Water"
+        ],
         "moves": [
           {
             "name": "Tackle",
@@ -34,7 +36,39 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 55,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 55,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 45,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 63,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 45,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 45,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Torrent"
       }
     ],
@@ -49,7 +83,9 @@
       {
         "name": "Tepig",
         "level": 5,
-        "types": [],
+        "types": [
+          "Fire"
+        ],
         "moves": [
           {
             "name": "Tackle",
@@ -66,7 +102,39 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 63,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 45,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 45,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 45,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 45,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Blaze"
       }
     ],
@@ -81,7 +149,9 @@
       {
         "name": "Snivy",
         "level": 5,
-        "types": [],
+        "types": [
+          "Grass"
+        ],
         "moves": [
           {
             "name": "Tackle",
@@ -98,7 +168,39 @@
             "damageType": "Physical"
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 45,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 45,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 55,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 45,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 55,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 63,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Overgrow"
       }
     ],
@@ -133,7 +235,9 @@
       {
         "name": "Oshawott",
         "level": 8,
-        "types": [],
+        "types": [
+          "Water"
+        ],
         "moves": [
           {
             "name": "Tackle",
@@ -150,7 +254,39 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 55,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 55,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 45,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 63,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 45,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 45,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Torrent"
       }
     ],
@@ -165,7 +301,9 @@
       {
         "name": "Tepig",
         "level": 8,
-        "types": [],
+        "types": [
+          "Fire"
+        ],
         "moves": [
           {
             "name": "Tackle",
@@ -182,7 +320,39 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 63,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 45,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 45,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 45,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 45,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Blaze"
       }
     ],
@@ -197,7 +367,9 @@
       {
         "name": "Snivy",
         "level": 8,
-        "types": [],
+        "types": [
+          "Grass"
+        ],
         "moves": [
           {
             "name": "Tackle",
@@ -214,7 +386,39 @@
             "damageType": "Physical"
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 45,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 45,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 55,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 45,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 55,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 63,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Overgrow"
       }
     ],
@@ -229,7 +433,9 @@
       {
         "name": "Patrat",
         "level": 11,
-        "types": [],
+        "types": [
+          "Normal"
+        ],
         "moves": [
           {
             "name": "Tackle",
@@ -253,13 +459,47 @@
             "damageType": "Special"
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 45,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 55,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 39,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 35,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 39,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 42,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Keen Eye"
       },
       {
         "name": "Lillipup",
         "level": 13,
-        "types": [],
+        "types": [
+          "Normal"
+        ],
         "moves": [
           {
             "name": "Tackle",
@@ -283,7 +523,39 @@
             "damageType": "Special"
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 45,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 45,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 25,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 45,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 55,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Vital Spirit"
       }
     ],
@@ -302,7 +574,9 @@
       {
         "name": "Koffing",
         "level": 16,
-        "types": [],
+        "types": [
+          "Poison"
+        ],
         "moves": [
           {
             "name": "Assurance",
@@ -326,13 +600,48 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 40,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 95,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 45,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 35,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Levitate"
       },
       {
         "name": "Whirlipede",
         "level": 18,
-        "types": [],
+        "types": [
+          "Bug",
+          "Poison"
+        ],
         "moves": [
           {
             "name": "Venoshock",
@@ -363,7 +672,39 @@
             "damageType": "Special"
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 40,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 55,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 99,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 40,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 79,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 47,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Poison Point"
       }
     ],
@@ -392,7 +733,10 @@
       {
         "name": "Dwebble",
         "level": 22,
-        "types": [],
+        "types": [
+          "Bug",
+          "Rock"
+        ],
         "moves": [
           {
             "name": "Rock Polish",
@@ -423,13 +767,48 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 50,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 85,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 35,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 35,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 55,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Sturdy"
       },
       {
         "name": "Swadloon",
         "level": 22,
-        "types": [],
+        "types": [
+          "Bug",
+          "Grass"
+        ],
         "moves": [
           {
             "name": "String Shot",
@@ -460,13 +839,48 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 55,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 63,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 90,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 50,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 42,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Leaf Guard"
       },
       {
         "name": "Leavanny",
         "level": 24,
-        "types": [],
+        "types": [
+          "Bug",
+          "Grass"
+        ],
         "moves": [
           {
             "name": "Cut",
@@ -497,7 +911,39 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 75,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 103,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 92,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Swarm",
         "item": "Sitrus Berry"
       }
@@ -522,7 +968,10 @@
       {
         "name": "Magnemite",
         "level": 21,
-        "types": [],
+        "types": [
+          "Electric",
+          "Steel"
+        ],
         "moves": [
           {
             "name": "Thunder Wave",
@@ -546,13 +995,47 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 25,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 35,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 95,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 55,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 45,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Sturdy"
       },
       {
         "name": "Klink",
         "level": 23,
-        "types": [],
+        "types": [
+          "Steel"
+        ],
         "moves": [
           {
             "name": "Charge",
@@ -576,7 +1059,39 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 40,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 55,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 45,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 30,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Plus"
       }
     ],
@@ -600,7 +1115,9 @@
       {
         "name": "Gurdurr",
         "level": 26,
-        "types": [],
+        "types": [
+          "Fighting"
+        ],
         "moves": [
           {
             "name": "Wake Up Slap",
@@ -631,13 +1148,47 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 85,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 105,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 85,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 40,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 50,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 40,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Sheer Force"
       },
       {
         "name": "Boldore",
         "level": 26,
-        "types": [],
+        "types": [
+          "Rock"
+        ],
         "moves": [
           {
             "name": "Iron Defense",
@@ -668,7 +1219,39 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 105,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 105,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 50,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 40,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 20,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Sturdy"
       }
     ],
@@ -682,7 +1265,10 @@
       {
         "name": "Emolga",
         "level": 28,
-        "types": [],
+        "types": [
+          "Electric",
+          "Flying"
+        ],
         "moves": [
           {
             "name": "Quick Attack",
@@ -706,13 +1292,47 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 55,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 75,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 75,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 103,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Static"
       },
       {
         "name": "Flaaffy",
         "level": 28,
-        "types": [],
+        "types": [
+          "Electric"
+        ],
         "moves": [
           {
             "name": "Thunder Wave",
@@ -736,13 +1356,47 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 55,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 55,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 45,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Static"
       },
       {
         "name": "Zebstrika",
         "level": 30,
-        "types": [],
+        "types": [
+          "Electric"
+        ],
         "moves": [
           {
             "name": "Volt Switch",
@@ -773,7 +1427,39 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 75,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 100,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 63,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 63,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 116,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Motor Drive",
         "item": "Sitrus Berry"
       }
@@ -813,7 +1499,10 @@
       {
         "name": "Krokorok",
         "level": 31,
-        "types": [],
+        "types": [
+          "Ground",
+          "Dark"
+        ],
         "moves": [
           {
             "name": "Crunch",
@@ -844,13 +1533,47 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 82,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 45,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 45,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 45,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 74,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Intimidate"
       },
       {
         "name": "Sandslash",
         "level": 31,
-        "types": [],
+        "types": [
+          "Ground"
+        ],
         "moves": [
           {
             "name": "Bulldoze",
@@ -881,13 +1604,48 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 75,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 100,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 110,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 45,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 55,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 65,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Sand Veil"
       },
       {
         "name": "Excadrill",
         "level": 33,
-        "types": [],
+        "types": [
+          "Ground",
+          "Steel"
+        ],
         "moves": [
           {
             "name": "Slash",
@@ -918,7 +1676,39 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 110,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 135,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 50,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 88,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Sand Force",
         "item": "Sitrus Berry"
       }
@@ -933,7 +1723,9 @@
       {
         "name": "Dewott",
         "level": 25,
-        "types": [],
+        "types": [
+          "Water"
+        ],
         "moves": [
           {
             "name": "Aqua Jet",
@@ -964,13 +1756,47 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 75,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 75,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 83,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 60,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Torrent"
       },
       {
         "name": "Simisage",
         "level": 25,
-        "types": [],
+        "types": [
+          "Grass"
+        ],
         "moves": [
           {
             "name": "Seed Bomb",
@@ -1001,13 +1827,48 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 75,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 98,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 63,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 98,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 63,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 101,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Gluttony"
       },
       {
         "name": "Tranquill",
         "level": 25,
-        "types": [],
+        "types": [
+          "Normal",
+          "Flying"
+        ],
         "moves": [
           {
             "name": "Air Cutter",
@@ -1038,7 +1899,39 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 62,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 77,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 62,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 50,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 42,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 65,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Super Luck"
       }
     ],
@@ -1053,7 +1946,10 @@
       {
         "name": "Pignite",
         "level": 25,
-        "types": [],
+        "types": [
+          "Fire",
+          "Fighting"
+        ],
         "moves": [
           {
             "name": "Take Down",
@@ -1084,13 +1980,47 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 90,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 93,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 55,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 55,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 55,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Blaze"
       },
       {
         "name": "Simipour",
         "level": 25,
-        "types": [],
+        "types": [
+          "Water"
+        ],
         "moves": [
           {
             "name": "Scald",
@@ -1121,13 +2051,48 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 75,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 98,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 63,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 98,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 63,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 101,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Gluttony"
       },
       {
         "name": "Tranquill",
         "level": 25,
-        "types": [],
+        "types": [
+          "Normal",
+          "Flying"
+        ],
         "moves": [
           {
             "name": "Air Cutter",
@@ -1158,7 +2123,39 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 62,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 77,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 62,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 50,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 42,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 65,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Super Luck"
       }
     ],
@@ -1173,7 +2170,9 @@
       {
         "name": "Servine",
         "level": 25,
-        "types": [],
+        "types": [
+          "Grass"
+        ],
         "moves": [
           {
             "name": "Leech Seed",
@@ -1204,13 +2203,47 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 75,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 75,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 83,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Overgrow"
       },
       {
         "name": "Simisear",
         "level": 25,
-        "types": [],
+        "types": [
+          "Fire"
+        ],
         "moves": [
           {
             "name": "Flame Burst",
@@ -1241,13 +2274,48 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 75,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 98,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 63,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 98,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 63,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 101,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Gluttony"
       },
       {
         "name": "Tranquill",
         "level": 25,
-        "types": [],
+        "types": [
+          "Normal",
+          "Flying"
+        ],
         "moves": [
           {
             "name": "Air Cutter",
@@ -1278,7 +2346,39 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 62,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 77,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 62,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 50,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 42,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 65,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Super Luck"
       }
     ],
@@ -1293,7 +2393,9 @@
       {
         "name": "Stoutland",
         "level": 25,
-        "types": [],
+        "types": [
+          "Normal"
+        ],
         "moves": [
           {
             "name": "Tackle",
@@ -1324,13 +2426,47 @@
             "damageType": "Special"
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 85,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 110,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 90,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 45,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 90,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 80,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Intimidate"
       },
       {
         "name": "Cinccino",
         "level": 25,
-        "types": [],
+        "types": [
+          "Normal"
+        ],
         "moves": [
           {
             "name": "Sing",
@@ -1361,13 +2497,47 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 75,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 95,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 115,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Cute Charm"
       },
       {
         "name": "Watchog",
         "level": 25,
-        "types": [],
+        "types": [
+          "Normal"
+        ],
         "moves": [
           {
             "name": "Confuse Ray",
@@ -1398,7 +2568,39 @@
             "damageType": "Special"
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 85,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 69,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 69,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 77,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Illuminate"
       }
     ],
@@ -1484,7 +2686,9 @@
       {
         "name": "Elgyem",
         "level": 25,
-        "types": [],
+        "types": [
+          "Psychic"
+        ],
         "moves": [
           {
             "name": "Growl",
@@ -1515,13 +2719,47 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 55,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 55,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 55,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 85,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 55,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 30,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Telepathy"
       },
       {
         "name": "Klink",
         "level": 25,
-        "types": [],
+        "types": [
+          "Steel"
+        ],
         "moves": [
           {
             "name": "Charge",
@@ -1552,7 +2790,39 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 40,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 55,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 45,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 30,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Plus"
       }
     ],
@@ -1576,7 +2846,10 @@
       {
         "name": "Swoobat",
         "level": 37,
-        "types": [],
+        "types": [
+          "Psychic",
+          "Flying"
+        ],
         "moves": [
           {
             "name": "Heart Stamp",
@@ -1607,13 +2880,48 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 67,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 57,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 55,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 77,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 55,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 114,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Unaware"
       },
       {
         "name": "Skarmory",
         "level": 37,
-        "types": [],
+        "types": [
+          "Steel",
+          "Flying"
+        ],
         "moves": [
           {
             "name": "Aerial Ace",
@@ -1644,14 +2952,49 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 140,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 40,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 70,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Sturdy",
         "item": "Sitrus Berry"
       },
       {
         "name": "Swanna",
         "level": 39,
-        "types": [],
+        "types": [
+          "Water",
+          "Flying"
+        ],
         "moves": [
           {
             "name": "Roost",
@@ -1682,7 +3025,39 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 75,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 87,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 63,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 87,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 63,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 98,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Big Pecks",
         "item": "Sitrus Berry"
       }
@@ -1727,7 +3102,10 @@
       {
         "name": "Unfezant",
         "level": 39,
-        "types": [],
+        "types": [
+          "Normal",
+          "Flying"
+        ],
         "moves": [
           {
             "name": "Taunt",
@@ -1758,14 +3136,48 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 115,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 55,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 93,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Super Luck",
         "item": "Scope Lens"
       },
       {
         "name": "Simisage",
         "level": 39,
-        "types": [],
+        "types": [
+          "Grass"
+        ],
         "moves": [
           {
             "name": "Seed Bomb",
@@ -1796,14 +3208,48 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 75,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 98,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 63,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 98,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 63,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 101,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Gluttony",
         "item": "Miracle Seed"
       },
       {
         "name": "Samurott",
         "level": 41,
-        "types": [],
+        "types": [
+          "Water"
+        ],
         "moves": [
           {
             "name": "Aqua Jet",
@@ -1834,7 +3280,39 @@
             "damageType": "Physical"
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 95,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 100,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 85,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 108,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 70,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Torrent",
         "item": "Mystic Water"
       }
@@ -1850,7 +3328,10 @@
       {
         "name": "Unfezant",
         "level": 39,
-        "types": [],
+        "types": [
+          "Normal",
+          "Flying"
+        ],
         "moves": [
           {
             "name": "Taunt",
@@ -1881,14 +3362,48 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 115,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 55,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 93,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Super Luck",
         "item": "Scope Lens"
       },
       {
         "name": "Simipour",
         "level": 39,
-        "types": [],
+        "types": [
+          "Water"
+        ],
         "moves": [
           {
             "name": "Scald",
@@ -1919,14 +3434,49 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 75,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 98,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 63,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 98,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 63,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 101,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Gluttony",
         "item": "Mystic Water"
       },
       {
         "name": "Emboar",
         "level": 41,
-        "types": [],
+        "types": [
+          "Fire",
+          "Fighting"
+        ],
         "moves": [
           {
             "name": "Take Down",
@@ -1957,7 +3507,39 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 110,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 123,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 100,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 65,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Blaze",
         "item": "Charcoal"
       }
@@ -1973,7 +3555,10 @@
       {
         "name": "Unfezant",
         "level": 39,
-        "types": [],
+        "types": [
+          "Normal",
+          "Flying"
+        ],
         "moves": [
           {
             "name": "Taunt",
@@ -2004,14 +3589,48 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 115,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 55,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 93,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Super Luck",
         "item": "Scope Lens"
       },
       {
         "name": "Simisear",
         "level": 39,
-        "types": [],
+        "types": [
+          "Fire"
+        ],
         "moves": [
           {
             "name": "Flame Burst",
@@ -2042,14 +3661,48 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 75,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 98,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 63,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 98,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 63,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 101,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Gluttony",
         "item": "Charcoal"
       },
       {
         "name": "Serperior",
         "level": 41,
-        "types": [],
+        "types": [
+          "Grass"
+        ],
         "moves": [
           {
             "name": "Coil",
@@ -2080,7 +3733,39 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 75,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 75,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 95,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 75,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 95,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 113,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Overgrow",
         "item": "Miracle Seed"
       }
@@ -2106,7 +3791,9 @@
       {
         "name": "Cryogonal",
         "level": 42,
-        "types": [],
+        "types": [
+          "Ice"
+        ],
         "moves": [
           {
             "name": "Light Screen",
@@ -2137,7 +3824,39 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 50,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 50,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 95,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 135,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 105,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Levitate"
       },
       {
@@ -2287,7 +4006,9 @@
       {
         "name": "Garbodor",
         "level": 39,
-        "types": [],
+        "types": [
+          "Poison"
+        ],
         "moves": [
           {
             "name": "Sludge Bomb",
@@ -2318,7 +4039,39 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 95,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 82,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 82,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 75,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Weak Armor"
       }
     ],
@@ -2352,7 +4105,9 @@
       {
         "name": "Druddigon",
         "level": 46,
-        "types": [],
+        "types": [
+          "Dragon"
+        ],
         "moves": [
           {
             "name": "Revenge",
@@ -2383,13 +4138,48 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 77,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 120,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 90,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 90,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 48,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Sheer Force"
       },
       {
         "name": "Flygon",
         "level": 46,
-        "types": [],
+        "types": [
+          "Ground",
+          "Dragon"
+        ],
         "moves": [
           {
             "name": "Rock Slide",
@@ -2420,13 +4210,47 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 100,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 100,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Levitate"
       },
       {
         "name": "Haxorus",
         "level": 48,
-        "types": [],
+        "types": [
+          "Dragon"
+        ],
         "moves": [
           {
             "name": "Dragon Dance",
@@ -2457,7 +4281,39 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 76,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 147,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 90,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 97,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Mold Breaker",
         "item": "Sitrus Berry"
       }
@@ -2472,7 +4328,9 @@
       {
         "name": "Cryogonal",
         "level": 46,
-        "types": [],
+        "types": [
+          "Ice"
+        ],
         "moves": [
           {
             "name": "Slash",
@@ -2503,13 +4361,47 @@
             "damageType": "Physical"
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 50,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 50,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 95,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 135,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 105,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Levitate"
       },
       {
         "name": "Cryogonal",
         "level": 46,
-        "types": [],
+        "types": [
+          "Ice"
+        ],
         "moves": [
           {
             "name": "Slash",
@@ -2540,7 +4432,39 @@
             "damageType": "Physical"
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 50,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 50,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 95,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 135,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 105,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Levitate"
       },
       {
@@ -2626,7 +4550,10 @@
       {
         "name": "Pawniard",
         "level": 46,
-        "types": [],
+        "types": [
+          "Dark",
+          "Steel"
+        ],
         "moves": [
           {
             "name": "Metal Claw",
@@ -2657,13 +4584,48 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 45,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 85,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 40,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 40,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 60,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Defiant"
       },
       {
         "name": "Pawniard",
         "level": 46,
-        "types": [],
+        "types": [
+          "Dark",
+          "Steel"
+        ],
         "moves": [
           {
             "name": "Metal Claw",
@@ -2694,13 +4656,47 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 45,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 85,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 40,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 40,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 60,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Inner Focus"
       },
       {
         "name": "Absol",
         "level": 48,
-        "types": [],
+        "types": [
+          "Dark"
+        ],
         "moves": [
           {
             "name": "Swords Dance",
@@ -2731,7 +4727,39 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 130,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 75,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 75,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Super Luck"
       }
     ],
@@ -2760,7 +4788,10 @@
       {
         "name": "Carracosta",
         "level": 49,
-        "types": [],
+        "types": [
+          "Water",
+          "Rock"
+        ],
         "moves": [
           {
             "name": "Smack Down",
@@ -2791,13 +4822,47 @@
             "damageType": "Special"
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 74,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 108,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 133,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 83,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 32,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Sturdy"
       },
       {
         "name": "Wailord",
         "level": 49,
-        "types": [],
+        "types": [
+          "Water"
+        ],
         "moves": [
           {
             "name": "Scald",
@@ -2828,13 +4893,48 @@
             "damageType": "Physical"
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 170,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 90,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 45,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 90,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 45,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 60,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Water Veil"
       },
       {
         "name": "Jellicent",
         "level": 51,
-        "types": [],
+        "types": [
+          "Water",
+          "Ghost"
+        ],
         "moves": [
           {
             "name": "Brine",
@@ -2865,7 +4965,39 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 100,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 85,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 105,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 60,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Cursed Body",
         "item": "Sitrus Berry"
       }
@@ -2885,7 +5017,9 @@
       {
         "name": "Cryogonal",
         "level": 48,
-        "types": [],
+        "types": [
+          "Ice"
+        ],
         "moves": [
           {
             "name": "Slash",
@@ -2916,13 +5050,47 @@
             "damageType": "Physical"
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 50,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 50,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 95,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 135,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 105,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Levitate"
       },
       {
         "name": "Cryogonal",
         "level": 48,
-        "types": [],
+        "types": [
+          "Ice"
+        ],
         "moves": [
           {
             "name": "Slash",
@@ -2953,7 +5121,39 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 50,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 50,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 95,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 135,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 105,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Levitate"
       },
       {
@@ -3031,7 +5231,9 @@
       {
         "name": "Liepard",
         "level": 45,
-        "types": [],
+        "types": [
+          "Dark"
+        ],
         "moves": [
           {
             "name": "Taunt",
@@ -3062,13 +5264,47 @@
             "damageType": "Physical"
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 64,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 88,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 50,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 88,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 50,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 106,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Limber"
       },
       {
         "name": "Watchog",
         "level": 45,
-        "types": [],
+        "types": [
+          "Normal"
+        ],
         "moves": [
           {
             "name": "Slam",
@@ -3099,13 +5335,48 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 85,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 69,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 69,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 77,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Illuminate"
       },
       {
         "name": "Scolipede",
         "level": 45,
-        "types": [],
+        "types": [
+          "Bug",
+          "Poison"
+        ],
         "moves": [
           {
             "name": "Steamroller",
@@ -3136,7 +5407,39 @@
             "damageType": "Physical"
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 100,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 89,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 55,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 69,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 112,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Poison Point"
       }
     ],
@@ -3150,7 +5453,9 @@
       {
         "name": "Cryogonal",
         "level": 49,
-        "types": [],
+        "types": [
+          "Ice"
+        ],
         "moves": [
           {
             "name": "Slash",
@@ -3181,13 +5486,47 @@
             "damageType": "Physical"
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 50,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 50,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 95,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 135,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 105,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Levitate"
       },
       {
         "name": "Cryogonal",
         "level": 49,
-        "types": [],
+        "types": [
+          "Ice"
+        ],
         "moves": [
           {
             "name": "Slash",
@@ -3218,7 +5557,39 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 50,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 50,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 95,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 135,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 105,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Levitate"
       },
       {
@@ -3377,7 +5748,9 @@
       {
         "name": "Beheeyem",
         "level": 50,
-        "types": [],
+        "types": [
+          "Psychic"
+        ],
         "moves": [
           {
             "name": "Psychic",
@@ -3408,13 +5781,48 @@
             "damageType": "Physical"
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 75,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 75,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 75,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 125,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 95,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 40,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Synchronize"
       },
       {
         "name": "Metang",
         "level": 50,
-        "types": [],
+        "types": [
+          "Steel",
+          "Psychic"
+        ],
         "moves": [
           {
             "name": "Meteor Mash",
@@ -3445,13 +5853,48 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 75,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 100,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 55,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 50,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Clear Body"
       },
       {
         "name": "Magnezone",
         "level": 50,
-        "types": [],
+        "types": [
+          "Electric",
+          "Steel"
+        ],
         "moves": [
           {
             "name": "Discharge",
@@ -3482,13 +5925,47 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 115,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 130,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 90,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 60,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Sturdy"
       },
       {
         "name": "Klinklang",
         "level": 52,
-        "types": [],
+        "types": [
+          "Steel"
+        ],
         "moves": [
           {
             "name": "Shift Gear",
@@ -3519,7 +5996,39 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 100,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 115,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 85,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 90,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Plus",
         "item": "Air Balloon"
       }
@@ -3539,7 +6048,9 @@
       {
         "name": "Cofagrigus",
         "level": 50,
-        "types": [],
+        "types": [
+          "Ghost"
+        ],
         "moves": [
           {
             "name": "Shadow Ball",
@@ -3570,14 +6081,49 @@
             "damageType": "Physical"
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 58,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 50,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 145,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 95,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 105,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 30,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Mummy",
         "item": "Leftovers"
       },
       {
         "name": "Seismitoad",
         "level": 50,
-        "types": [],
+        "types": [
+          "Water",
+          "Ground"
+        ],
         "moves": [
           {
             "name": "Muddy Water",
@@ -3608,13 +6154,47 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 105,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 95,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 75,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 85,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 75,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 74,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Poison Touch"
       },
       {
         "name": "Eelektross",
         "level": 50,
-        "types": [],
+        "types": [
+          "Electric"
+        ],
         "moves": [
           {
             "name": "Flamethrower",
@@ -3645,7 +6225,39 @@
             "damageType": "Special"
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 85,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 115,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 105,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 50,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Levitate"
       },
       {
@@ -3795,7 +6407,10 @@
       {
         "name": "Hydreigon",
         "level": 52,
-        "types": [],
+        "types": [
+          "Dark",
+          "Dragon"
+        ],
         "moves": [
           {
             "name": "Dragon Rush",
@@ -3826,7 +6441,39 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 92,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 105,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 90,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 125,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 90,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 98,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Levitate",
         "item": "Life Orb"
       }
@@ -3851,7 +6498,10 @@
       {
         "name": "Unfezant",
         "level": 55,
-        "types": [],
+        "types": [
+          "Normal",
+          "Flying"
+        ],
         "moves": [
           {
             "name": "Facade",
@@ -3882,14 +6532,48 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 115,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 55,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 93,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Super Luck",
         "item": "Scope Lens"
       },
       {
         "name": "Simisage",
         "level": 55,
-        "types": [],
+        "types": [
+          "Grass"
+        ],
         "moves": [
           {
             "name": "Energy Ball",
@@ -3920,14 +6604,48 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 75,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 98,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 63,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 98,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 63,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 101,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Gluttony",
         "item": "Miracle Seed"
       },
       {
         "name": "Bouffalant",
         "level": 55,
-        "types": [],
+        "types": [
+          "Normal"
+        ],
         "moves": [
           {
             "name": "Head Charge",
@@ -3958,13 +6676,47 @@
             "damageType": "Physical"
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 95,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 110,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 95,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 40,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 95,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 55,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Sap Sipper"
       },
       {
         "name": "Samurott",
         "level": 57,
-        "types": [],
+        "types": [
+          "Water"
+        ],
         "moves": [
           {
             "name": "Surf",
@@ -3995,7 +6747,39 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 95,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 100,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 85,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 108,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 70,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Torrent",
         "item": "Mystic Water"
       }
@@ -4011,7 +6795,10 @@
       {
         "name": "Unfezant",
         "level": 55,
-        "types": [],
+        "types": [
+          "Normal",
+          "Flying"
+        ],
         "moves": [
           {
             "name": "Facade",
@@ -4042,14 +6829,48 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 115,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 55,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 93,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Super Luck",
         "item": "Scope Lens"
       },
       {
         "name": "Simipour",
         "level": 55,
-        "types": [],
+        "types": [
+          "Water"
+        ],
         "moves": [
           {
             "name": "Surf",
@@ -4080,14 +6901,48 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 75,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 98,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 63,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 98,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 63,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 101,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Gluttony",
         "item": "Mystic Water"
       },
       {
         "name": "Bouffalant",
         "level": 55,
-        "types": [],
+        "types": [
+          "Normal"
+        ],
         "moves": [
           {
             "name": "Head Charge",
@@ -4118,13 +6973,48 @@
             "damageType": "Physical"
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 95,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 110,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 95,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 40,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 95,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 55,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Sap Sipper"
       },
       {
         "name": "Emboar",
         "level": 57,
-        "types": [],
+        "types": [
+          "Fire",
+          "Fighting"
+        ],
         "moves": [
           {
             "name": "Flamethrower",
@@ -4155,7 +7045,39 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 110,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 123,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 100,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 65,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Blaze",
         "item": "Charcoal"
       }
@@ -4171,7 +7093,10 @@
       {
         "name": "Unfezant",
         "level": 55,
-        "types": [],
+        "types": [
+          "Normal",
+          "Flying"
+        ],
         "moves": [
           {
             "name": "Facade",
@@ -4202,14 +7127,48 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 115,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 55,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 93,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Super Luck",
         "item": "Scope Lens"
       },
       {
         "name": "Simisear",
         "level": 55,
-        "types": [],
+        "types": [
+          "Fire"
+        ],
         "moves": [
           {
             "name": "Rock Slide",
@@ -4240,14 +7199,48 @@
             "damageType": "Special"
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 75,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 98,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 63,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 98,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 63,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 101,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Gluttony",
         "item": "Charcoal"
       },
       {
         "name": "Bouffalant",
         "level": 55,
-        "types": [],
+        "types": [
+          "Normal"
+        ],
         "moves": [
           {
             "name": "Head Charge",
@@ -4278,13 +7271,47 @@
             "damageType": "Physical"
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 95,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 110,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 95,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 40,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 95,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 55,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Sap Sipper"
       },
       {
         "name": "Serperior",
         "level": 57,
-        "types": [],
+        "types": [
+          "Grass"
+        ],
         "moves": [
           {
             "name": "Giga Drain",
@@ -4315,7 +7342,39 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 75,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 75,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 95,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 75,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 95,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 113,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Overgrow",
         "item": "Miracle Seed"
       }
@@ -4331,7 +7390,9 @@
       {
         "name": "Cofagrigus",
         "level": 56,
-        "types": [],
+        "types": [
+          "Ghost"
+        ],
         "moves": [
           {
             "name": "Grass Knot",
@@ -4362,13 +7423,48 @@
             "damageType": "Special"
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 58,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 50,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 145,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 95,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 105,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 30,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Mummy"
       },
       {
         "name": "Drifblim",
         "level": 56,
-        "types": [],
+        "types": [
+          "Ghost",
+          "Flying"
+        ],
         "moves": [
           {
             "name": "Acrobatics",
@@ -4399,13 +7495,48 @@
             "damageType": "Special"
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 150,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 44,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 90,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 54,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 80,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Aftermath"
       },
       {
         "name": "Golurk",
         "level": 56,
-        "types": [],
+        "types": [
+          "Ground",
+          "Ghost"
+        ],
         "moves": [
           {
             "name": "Heavy Slam",
@@ -4436,13 +7567,48 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 89,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 124,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 55,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 55,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Iron Fist"
       },
       {
         "name": "Chandelure",
         "level": 58,
-        "types": [],
+        "types": [
+          "Ghost",
+          "Fire"
+        ],
         "moves": [
           {
             "name": "Fire Blast",
@@ -4473,7 +7639,39 @@
             "damageType": "Special"
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 55,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 90,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 145,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 90,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 80,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Flame Body",
         "item": "Sitrus Berry"
       }
@@ -4488,7 +7686,9 @@
       {
         "name": "Liepard",
         "level": 56,
-        "types": [],
+        "types": [
+          "Dark"
+        ],
         "moves": [
           {
             "name": "Fake Out",
@@ -4519,13 +7719,48 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 64,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 88,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 50,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 88,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 50,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 106,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Limber"
       },
       {
         "name": "Scrafty",
         "level": 56,
-        "types": [],
+        "types": [
+          "Dark",
+          "Fighting"
+        ],
         "moves": [
           {
             "name": "Rock Tomb",
@@ -4556,13 +7791,48 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 90,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 115,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 45,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 115,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 58,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Moxie"
       },
       {
         "name": "Krookodile",
         "level": 56,
-        "types": [],
+        "types": [
+          "Ground",
+          "Dark"
+        ],
         "moves": [
           {
             "name": "Crunch",
@@ -4593,13 +7863,48 @@
             "damageType": "Physical"
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 95,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 117,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 92,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Intimidate"
       },
       {
         "name": "Bisharp",
         "level": 58,
-        "types": [],
+        "types": [
+          "Dark",
+          "Steel"
+        ],
         "moves": [
           {
             "name": "Night Slash",
@@ -4630,7 +7935,39 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 125,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 100,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 70,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Defiant",
         "item": "Sitrus Berry"
       }
@@ -4645,7 +7982,9 @@
       {
         "name": "Musharna",
         "level": 56,
-        "types": [],
+        "types": [
+          "Psychic"
+        ],
         "moves": [
           {
             "name": "Reflect",
@@ -4676,13 +8015,48 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 116,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 55,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 85,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 107,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 95,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 29,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Synchronize"
       },
       {
         "name": "Sigilyph",
         "level": 56,
-        "types": [],
+        "types": [
+          "Psychic",
+          "Flying"
+        ],
         "moves": [
           {
             "name": "Psychic",
@@ -4713,13 +8087,47 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 72,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 58,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 103,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 97,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Wonder Skin"
       },
       {
         "name": "Reuniclus",
         "level": 56,
-        "types": [],
+        "types": [
+          "Psychic"
+        ],
         "moves": [
           {
             "name": "Psychic",
@@ -4750,13 +8158,47 @@
             "damageType": "Physical"
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 110,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 75,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 125,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 85,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 30,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Magic Guard"
       },
       {
         "name": "Gothitelle",
         "level": 58,
-        "types": [],
+        "types": [
+          "Psychic"
+        ],
         "moves": [
           {
             "name": "Calm Mind",
@@ -4787,7 +8229,39 @@
             "damageType": "Special"
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 55,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 95,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 95,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 110,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 65,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Frisk",
         "item": "Sitrus Berry"
       }
@@ -4802,7 +8276,9 @@
       {
         "name": "Throh",
         "level": 56,
-        "types": [],
+        "types": [
+          "Fighting"
+        ],
         "moves": [
           {
             "name": "Storm Throw",
@@ -4833,13 +8309,47 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 120,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 100,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 85,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 30,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 85,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 45,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Guts"
       },
       {
         "name": "Sawk",
         "level": 56,
-        "types": [],
+        "types": [
+          "Fighting"
+        ],
         "moves": [
           {
             "name": "Brick Break",
@@ -4870,13 +8380,47 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 75,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 125,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 75,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 30,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 75,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 85,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Sturdy"
       },
       {
         "name": "Mienshao",
         "level": 56,
-        "types": [],
+        "types": [
+          "Fighting"
+        ],
         "moves": [
           {
             "name": "High Jump Kick",
@@ -4907,13 +8451,47 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 125,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 95,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 105,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Regenerator"
       },
       {
         "name": "Conkeldurr",
         "level": 58,
-        "types": [],
+        "types": [
+          "Fighting"
+        ],
         "moves": [
           {
             "name": "Hammer Arm",
@@ -4944,7 +8522,39 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 105,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 140,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 95,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 55,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 45,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Sheer Force",
         "item": "Sitrus Berry"
       }
@@ -4959,7 +8569,10 @@
       {
         "name": "Hydreigon",
         "level": 57,
-        "types": [],
+        "types": [
+          "Dark",
+          "Dragon"
+        ],
         "moves": [
           {
             "name": "Dragon Pulse",
@@ -4990,13 +8603,47 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 92,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 105,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 90,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 125,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 90,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 98,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Levitate"
       },
       {
         "name": "Druddigon",
         "level": 57,
-        "types": [],
+        "types": [
+          "Dragon"
+        ],
         "moves": [
           {
             "name": "Dragon Tail",
@@ -5027,14 +8674,49 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 77,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 120,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 90,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 90,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 48,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Sheer Force",
         "item": "Life Orb"
       },
       {
         "name": "Aggron",
         "level": 57,
-        "types": [],
+        "types": [
+          "Steel",
+          "Rock"
+        ],
         "moves": [
           {
             "name": "Rock Slide",
@@ -5065,13 +8747,48 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 110,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 180,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 50,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Rock Head"
       },
       {
         "name": "Archeops",
         "level": 57,
-        "types": [],
+        "types": [
+          "Rock",
+          "Flying"
+        ],
         "moves": [
           {
             "name": "Acrobatics",
@@ -5102,13 +8819,48 @@
             "damageType": "Physical"
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 75,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 140,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 112,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 110,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Defeatist"
       },
       {
         "name": "Lapras",
         "level": 57,
-        "types": [],
+        "types": [
+          "Water",
+          "Ice"
+        ],
         "moves": [
           {
             "name": "Surf",
@@ -5139,13 +8891,47 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 130,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 85,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 85,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 95,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 60,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Water Absorb"
       },
       {
         "name": "Haxorus",
         "level": 59,
-        "types": [],
+        "types": [
+          "Dragon"
+        ],
         "moves": [
           {
             "name": "Dual Chop",
@@ -5176,7 +8962,39 @@
             "damageType": null
           }
         ],
-        "stats": [],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 76,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 147,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 90,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 97,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
         "ability": "Mold Breaker",
         "item": "Focus Sash"
       }
