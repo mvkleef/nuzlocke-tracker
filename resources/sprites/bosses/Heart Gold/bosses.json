@@ -1,0 +1,32 @@
+{
+  "Blaine": "gs-blaine2.png",
+  "Blue": "gs-blue.png",
+  "Brock": "gs-brock2.png",
+  "Bruno": "gs-bruno.png",
+  "Bugsy": "gs-bugsy.png",
+  "Chuck": "gs-chuck.png",
+  "Clair": "gs-clair.png",
+  "Erika": "gs-erika2.png",
+  "Eusine": "gs-eusine.png",
+  "Falkner": "gs-falkner.png",
+  "Janine": "gs-janine.png",
+  "Jasmine": "gs-jasmine.png",
+  "Karen": "gs-karen.png",
+  "Koga": "gs-koga.png",
+  "Lance": "gs-lance.png",
+  "Lt. Surge": "gs-surge2.png",
+  "Misty": "gs-misty2.png",
+  "Morty": "gs-morty.png",
+  "Pryce": "gs-pryce.png",
+  "Red": "gs-red.png",
+  "Rocket Executive": [
+    "gs-proton.png",
+    "gs-petrel.png",
+    "gs-archer.png",
+    "gs-ariana.png"
+  ],
+  "Sabrina": "gs-sabrina2.png",
+  "Silver": "gs-silver.png",
+  "Whitney": "gs-whitney.png",
+  "Will": "gs-will.png"
+}
