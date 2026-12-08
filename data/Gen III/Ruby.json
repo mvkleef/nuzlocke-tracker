@@ -1,12 +1,8142 @@
 [
-    {
-        "type":  "location",
-        "name":  "name",
-        "order":  0
-    },
-    {
-        "type":  "location",
-        "name":  "name 2",
-        "order":  1
-    }
+  {
+    "type": "location",
+    "name": "Starter",
+    "order": 0
+  },
+  {
+    "type": "location",
+    "name": "Littleroot Town",
+    "order": 1
+  },
+  {
+    "type": "location",
+    "name": "Route 101",
+    "order": 2
+  },
+  {
+    "type": "location",
+    "name": "Route 103",
+    "order": 3
+  },
+  {
+    "type": "fight",
+    "name": "May",
+    "location": "Route 103",
+    "team": [
+      {
+        "name": "Mudkip",
+        "level": 5,
+        "moves": [
+          {
+            "name": "Tackle",
+            "type": "Normal",
+            "power": 35,
+            "accuracy": 95,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Growl",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          }
+        ],
+        "ability": "Torrent",
+        "types": [
+          "Water"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 50,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 50,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 50,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 50,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 40,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      }
+    ],
+    "starter": "Fire",
+    "order": 4
+  },
+  {
+    "type": "fight",
+    "name": "May",
+    "location": "Route 103",
+    "team": [
+      {
+        "name": "Torchic",
+        "level": 5,
+        "moves": [
+          {
+            "name": "Scratch",
+            "type": "Normal",
+            "power": 40,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Growl",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          }
+        ],
+        "ability": "Blaze",
+        "types": [
+          "Fire"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 45,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 40,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 50,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 45,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      }
+    ],
+    "starter": "Grass",
+    "order": 5
+  },
+  {
+    "type": "fight",
+    "name": "May",
+    "location": "Route 103",
+    "team": [
+      {
+        "name": "Treecko",
+        "level": 5,
+        "moves": [
+          {
+            "name": "Pound",
+            "type": "Normal",
+            "power": 40,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Leer",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          }
+        ],
+        "ability": "Overgrow",
+        "types": [
+          "Grass"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 40,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 45,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 35,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 55,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 70,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      }
+    ],
+    "starter": "Water",
+    "order": 6
+  },
+  {
+    "type": "location",
+    "name": "Route 102",
+    "order": 7
+  },
+  {
+    "type": "location",
+    "name": "Petalburg City",
+    "order": 8
+  },
+  {
+    "type": "location",
+    "name": "Route 104",
+    "order": 9
+  },
+  {
+    "type": "location",
+    "name": "Petalburg Woods",
+    "order": 10
+  },
+  {
+    "type": "location",
+    "name": "Rustboro City",
+    "order": 11
+  },
+  {
+    "type": "location",
+    "name": "Rustboro Gym",
+    "order": 12
+  },
+  {
+    "type": "fight",
+    "name": "Roxanne",
+    "location": "Rustboro Gym",
+    "team": [
+      {
+        "name": "Geodude",
+        "level": 14,
+        "types": [
+          "Rock",
+          "Ground"
+        ],
+        "moves": [
+          {
+            "name": "Tackle",
+            "type": "Normal",
+            "power": 35,
+            "accuracy": 95,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Defense Curl",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Rock Throw",
+            "type": "Rock",
+            "power": 50,
+            "accuracy": 90,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Rock Tomb",
+            "type": "Rock",
+            "power": 50,
+            "accuracy": 80,
+            "damageType": "Physical"
+          }
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 40,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 100,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 30,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 30,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 20,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)",
+        "ability": "Rock Head"
+      },
+      {
+        "name": "Nosepass",
+        "level": 15,
+        "moves": [
+          {
+            "name": "Tackle",
+            "type": "Normal",
+            "power": 35,
+            "accuracy": 95,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Harden",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Rock Throw",
+            "type": "Rock",
+            "power": 50,
+            "accuracy": 90,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Rock Tomb",
+            "type": "Rock",
+            "power": 50,
+            "accuracy": 80,
+            "damageType": "Physical"
+          }
+        ],
+        "ability": "Sturdy",
+        "types": [
+          "Rock"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 30,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 45,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 135,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 45,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 90,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 30,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      }
+    ],
+    "order": 13
+  },
+  {
+    "type": "location",
+    "name": "Route 116",
+    "order": 14
+  },
+  {
+    "type": "location",
+    "name": "Rusturf Tunnel",
+    "order": 15
+  },
+  {
+    "type": "location",
+    "name": "Route 105",
+    "order": 16
+  },
+  {
+    "type": "location",
+    "name": "Dewford Town",
+    "order": 17
+  },
+  {
+    "type": "location",
+    "name": "Dewford Gym",
+    "order": 18
+  },
+  {
+    "type": "fight",
+    "name": "Brawly",
+    "location": "Dewford Gym",
+    "team": [
+      {
+        "name": "Machop",
+        "level": 17,
+        "moves": [
+          {
+            "name": "Bulk Up",
+            "type": "Fighting",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Leer",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Karate Chop",
+            "type": "Fighting",
+            "power": 50,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Seismic Toss",
+            "type": "Fighting",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          }
+        ],
+        "ability": "Guts",
+        "types": [
+          "Fighting"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 50,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 35,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 35,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 35,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      },
+      {
+        "name": "Makuhita",
+        "level": 18,
+        "moves": [
+          {
+            "name": "Bulk Up",
+            "type": "Fighting",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Knock Off",
+            "type": "Dark",
+            "power": 20,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Arm Thrust",
+            "type": "Fighting",
+            "power": 15,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Sand Attack",
+            "type": "Ground",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          }
+        ],
+        "ability": "Guts",
+        "types": [
+          "Fighting"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 72,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 30,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 20,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 30,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 25,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      }
+    ],
+    "order": 19
+  },
+  {
+    "type": "location",
+    "name": "Route 106",
+    "order": 20
+  },
+  {
+    "type": "location",
+    "name": "Granite Cave",
+    "order": 21
+  },
+  {
+    "type": "location",
+    "name": "Route 107",
+    "order": 22
+  },
+  {
+    "type": "location",
+    "name": "Route 109",
+    "order": 23
+  },
+  {
+    "type": "location",
+    "name": "Slateport City",
+    "order": 24
+  },
+  {
+    "type": "location",
+    "name": "Route 110",
+    "order": 25
+  },
+  {
+    "type": "fight",
+    "name": "May",
+    "location": "Route 110",
+    "team": [
+      {
+        "name": "Shroomish",
+        "level": 18,
+        "moves": [
+          {
+            "name": "Stun Spore",
+            "type": "Grass",
+            "power": 0,
+            "accuracy": 75,
+            "damageType": "Special"
+          },
+          {
+            "name": "Leech Seed",
+            "type": "Grass",
+            "power": 0,
+            "accuracy": 90,
+            "damageType": "Special"
+          },
+          {
+            "name": "Mega Drain",
+            "type": "Grass",
+            "power": 40,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Tackle",
+            "type": "Normal",
+            "power": 35,
+            "accuracy": 95,
+            "damageType": "Physical"
+          }
+        ],
+        "ability": "Effect Spore",
+        "types": [
+          "Grass"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 40,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 40,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 35,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      },
+      {
+        "name": "Numel",
+        "level": 18,
+        "moves": [
+          {
+            "name": "Ember",
+            "type": "Fire",
+            "power": 40,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Growl",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Tackle",
+            "type": "Normal",
+            "power": 35,
+            "accuracy": 95,
+            "damageType": "Physical"
+          }
+        ],
+        "ability": "Oblivious",
+        "types": [
+          "Fire",
+          "Ground"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 40,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 45,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 35,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      },
+      {
+        "name": "Marshtomp",
+        "level": 20,
+        "moves": [
+          {
+            "name": "Mud Shot",
+            "type": "Ground",
+            "power": 55,
+            "accuracy": 95,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Water Gun",
+            "type": "Water",
+            "power": 40,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Foresight",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Bide",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          }
+        ],
+        "ability": "Torrent",
+        "types": [
+          "Water",
+          "Ground"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 85,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 50,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      }
+    ],
+    "starter": "Fire",
+    "order": 26
+  },
+  {
+    "type": "fight",
+    "name": "May",
+    "location": "Route 110",
+    "team": [
+      {
+        "name": "Wailmer",
+        "level": 18,
+        "moves": [
+          {
+            "name": "Splash",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Growl",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Water Gun",
+            "type": "Water",
+            "power": 40,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Rollout",
+            "type": "Rock",
+            "power": 30,
+            "accuracy": 90,
+            "damageType": "Physical"
+          }
+        ],
+        "ability": "Water Veil",
+        "types": [
+          "Water"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 130,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 35,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 35,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 60,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      },
+      {
+        "name": "Shroomish",
+        "level": 18,
+        "moves": [
+          {
+            "name": "Stun Spore",
+            "type": "Grass",
+            "power": 0,
+            "accuracy": 75,
+            "damageType": "Special"
+          },
+          {
+            "name": "Leech Seed",
+            "type": "Grass",
+            "power": 0,
+            "accuracy": 90,
+            "damageType": "Special"
+          },
+          {
+            "name": "Mega Drain",
+            "type": "Grass",
+            "power": 40,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Tackle",
+            "type": "Normal",
+            "power": 35,
+            "accuracy": 95,
+            "damageType": "Physical"
+          }
+        ],
+        "ability": "Effect Spore",
+        "types": [
+          "Grass"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 40,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 40,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 35,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      },
+      {
+        "name": "Combusken",
+        "level": 20,
+        "moves": [
+          {
+            "name": "Focus Energy",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Peck",
+            "type": "Flying",
+            "power": 35,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Double Kick",
+            "type": "Fighting",
+            "power": 30,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Ember",
+            "type": "Fire",
+            "power": 40,
+            "accuracy": 100,
+            "damageType": "Special"
+          }
+        ],
+        "ability": "Blaze",
+        "types": [
+          "Fire",
+          "Fighting"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 85,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 85,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 55,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      }
+    ],
+    "starter": "Grass",
+    "order": 27
+  },
+  {
+    "type": "fight",
+    "name": "May",
+    "location": "Route 110",
+    "team": [
+      {
+        "name": "Wailmer",
+        "level": 18,
+        "moves": [
+          {
+            "name": "Splash",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Growl",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Water Gun",
+            "type": "Water",
+            "power": 40,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Rollout",
+            "type": "Rock",
+            "power": 30,
+            "accuracy": 90,
+            "damageType": "Physical"
+          }
+        ],
+        "ability": "Water Veil",
+        "types": [
+          "Water"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 130,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 35,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 35,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 60,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      },
+      {
+        "name": "Numel",
+        "level": 18,
+        "moves": [
+          {
+            "name": "Ember",
+            "type": "Fire",
+            "power": 40,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Growl",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Tackle",
+            "type": "Normal",
+            "power": 35,
+            "accuracy": 95,
+            "damageType": "Physical"
+          }
+        ],
+        "ability": "Oblivious",
+        "types": [
+          "Fire",
+          "Ground"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 40,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 45,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 35,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      },
+      {
+        "name": "Grovyle",
+        "level": 20,
+        "moves": [
+          {
+            "name": "Quick Attack",
+            "type": "Normal",
+            "power": 40,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Fury Cutter",
+            "type": "Bug",
+            "power": 10,
+            "accuracy": 95,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Absorb",
+            "type": "Grass",
+            "power": 20,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Pursuit",
+            "type": "Dark",
+            "power": 40,
+            "accuracy": 100,
+            "damageType": "Special"
+          }
+        ],
+        "ability": "Overgrow",
+        "types": [
+          "Grass"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 50,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 45,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 85,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 95,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      }
+    ],
+    "starter": "Water",
+    "order": 28
+  },
+  {
+    "type": "location",
+    "name": "Altering Cave",
+    "order": 29
+  },
+  {
+    "type": "location",
+    "name": "New Mauville",
+    "order": 30
+  },
+  {
+    "type": "location",
+    "name": "Mauville City",
+    "order": 31
+  },
+  {
+    "type": "fight",
+    "name": "Wally",
+    "location": "Mauville City",
+    "team": [
+      {
+        "name": "Ralts",
+        "level": 17,
+        "moves": [
+          {
+            "name": "Growl",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Double Team",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Teleport",
+            "type": "Psychic",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Confusion",
+            "type": "Psychic",
+            "power": 50,
+            "accuracy": 100,
+            "damageType": "Special"
+          }
+        ],
+        "ability": "Synchronize",
+        "types": [
+          "Psychic"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 28,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 25,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 25,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 45,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 35,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 40,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      }
+    ],
+    "order": 32
+  },
+  {
+    "type": "location",
+    "name": "Mauville City Gym",
+    "order": 33
+  },
+  {
+    "type": "fight",
+    "name": "Wattson",
+    "location": "Mauville City Gym",
+    "team": [
+      {
+        "name": "Magnemite",
+        "level": 22,
+        "moves": [
+          {
+            "name": "Thunder Shock",
+            "type": "Electric",
+            "power": 40,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Supersonic",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 55,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Sonic Boom",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 90,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Thunder Wave",
+            "type": "Electric",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Special"
+          }
+        ],
+        "ability": "Magnet Pull",
+        "types": [
+          "Electric",
+          "Steel"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 25,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 35,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 95,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 55,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 45,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      },
+      {
+        "name": "Voltorb",
+        "level": 20,
+        "moves": [
+          {
+            "name": "Rollout",
+            "type": "Rock",
+            "power": 30,
+            "accuracy": 90,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Spark",
+            "type": "Electric",
+            "power": 65,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Sonic Boom",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 90,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Self Destruct",
+            "type": "Normal",
+            "power": 200,
+            "accuracy": 100,
+            "damageType": "Physical"
+          }
+        ],
+        "ability": "Soundproof",
+        "types": [
+          "Electric"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 40,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 30,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 50,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 55,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 55,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 100,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      },
+      {
+        "name": "Magneton",
+        "level": 23,
+        "types": [
+          "Electric",
+          "Steel"
+        ],
+        "moves": [
+          {
+            "name": "Shock Wave",
+            "type": "Electric",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Supersonic",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 55,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Sonic Boom",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 90,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Thunder Wave",
+            "type": "Electric",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Special"
+          }
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 50,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 95,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 120,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 70,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)",
+        "ability": "Magnet Pull"
+      }
+    ],
+    "order": 34
+  },
+  {
+    "type": "location",
+    "name": "Route 117",
+    "order": 35
+  },
+  {
+    "type": "location",
+    "name": "Route 112",
+    "order": 36
+  },
+  {
+    "type": "location",
+    "name": "Route 113",
+    "order": 37
+  },
+  {
+    "type": "location",
+    "name": "Route 114",
+    "order": 38
+  },
+  {
+    "type": "location",
+    "name": "Desert Underpass",
+    "order": 39
+  },
+  {
+    "type": "location",
+    "name": "Meteor Falls",
+    "order": 40
+  },
+  {
+    "type": "location",
+    "name": "Route 115",
+    "order": 41
+  },
+  {
+    "type": "location",
+    "name": "Jagged Pass",
+    "order": 42
+  },
+  {
+    "type": "location",
+    "name": "Mt. Chimney",
+    "order": 43
+  },
+  {
+    "type": "fight",
+    "name": "Tabitha",
+    "location": "Mt. Chimney",
+    "team": [
+      {
+        "name": "Numel",
+        "level": 20,
+        "moves": [
+          {
+            "name": "Tackle",
+            "type": "Normal",
+            "power": 35,
+            "accuracy": 95,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Growl",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Ember",
+            "type": "Fire",
+            "power": 40,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Magnitude",
+            "type": "Ground",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          }
+        ],
+        "ability": "Oblivious",
+        "types": [
+          "Fire",
+          "Ground"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 40,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 45,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 35,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      },
+      {
+        "name": "Poochyena",
+        "level": 20,
+        "moves": [
+          {
+            "name": "Tackle",
+            "type": "Normal",
+            "power": 35,
+            "accuracy": 95,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Howl",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Odor Sleuth",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Bite",
+            "type": "Dark",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Special"
+          }
+        ],
+        "ability": "Run Away",
+        "types": [
+          "Dark"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 35,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 55,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 35,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 30,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 30,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 35,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      },
+      {
+        "name": "Numel",
+        "level": 20,
+        "moves": [
+          {
+            "name": "Tackle",
+            "type": "Normal",
+            "power": 35,
+            "accuracy": 95,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Growl",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Ember",
+            "type": "Fire",
+            "power": 40,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Magnitude",
+            "type": "Ground",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          }
+        ],
+        "ability": "Oblivious",
+        "types": [
+          "Fire",
+          "Ground"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 40,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 45,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 35,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      }
+    ],
+    "order": 44
+  },
+  {
+    "type": "fight",
+    "name": "Maxie",
+    "location": "Mt. Chimney",
+    "team": [
+      {
+        "name": "Mightyena",
+        "level": 24,
+        "moves": [
+          {
+            "name": "Sand Attack",
+            "type": "Ground",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Bite",
+            "type": "Dark",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Odor Sleuth",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Roar",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          }
+        ],
+        "ability": "Intimidate",
+        "types": [
+          "Dark"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 90,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 70,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      },
+      {
+        "name": "Golbat",
+        "level": 24,
+        "types": [
+          "Poison",
+          "Flying"
+        ],
+        "moves": [
+          {
+            "name": "Supersonic",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 55,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Astonish",
+            "type": "Ghost",
+            "power": 30,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Bite",
+            "type": "Dark",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Wing Attack",
+            "type": "Flying",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Physical"
+          }
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 75,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 75,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 90,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)",
+        "ability": "Inner Focus"
+      },
+      {
+        "name": "Camerupt",
+        "level": 25,
+        "moves": [
+          {
+            "name": "Tackle",
+            "type": "Normal",
+            "power": 35,
+            "accuracy": 95,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Focus Energy",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Ember",
+            "type": "Fire",
+            "power": 40,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Magnitude",
+            "type": "Ground",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          }
+        ],
+        "ability": "Magma Armor",
+        "types": [
+          "Fire",
+          "Ground"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 100,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 105,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 75,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 40,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      }
+    ],
+    "order": 45
+  },
+  {
+    "type": "location",
+    "name": "Lavaridge Town",
+    "order": 46
+  },
+  {
+    "type": "location",
+    "name": "Lavaridge Gym",
+    "order": 47
+  },
+  {
+    "type": "fight",
+    "name": "Flannery",
+    "location": "Lavaridge Gym",
+    "team": [
+      {
+        "name": "Slugma",
+        "level": 26,
+        "moves": [
+          {
+            "name": "Overheat",
+            "type": "Fire",
+            "power": 140,
+            "accuracy": 90,
+            "damageType": "Special"
+          },
+          {
+            "name": "Smog",
+            "type": "Poison",
+            "power": 20,
+            "accuracy": 70,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Light Screen",
+            "type": "Psychic",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Sunny Day",
+            "type": "Fire",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Special"
+          }
+        ],
+        "ability": "Magma Armor",
+        "types": [
+          "Fire"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 40,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 40,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 40,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 40,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 20,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      },
+      {
+        "name": "Slugma",
+        "level": 26,
+        "moves": [
+          {
+            "name": "Flamethrower",
+            "type": "Fire",
+            "power": 95,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Rock Slide",
+            "type": "Rock",
+            "power": 75,
+            "accuracy": 90,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Light Screen",
+            "type": "Psychic",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Sunny Day",
+            "type": "Fire",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Special"
+          }
+        ],
+        "ability": "Magma Armor",
+        "types": [
+          "Fire"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 40,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 40,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 40,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 40,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 20,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      },
+      {
+        "name": "Torkoal",
+        "level": 28,
+        "moves": [
+          {
+            "name": "Overheat",
+            "type": "Fire",
+            "power": 140,
+            "accuracy": 90,
+            "damageType": "Special"
+          },
+          {
+            "name": "Body Slam",
+            "type": "Normal",
+            "power": 85,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Flail",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Attract",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          }
+        ],
+        "ability": "White Smoke",
+        "types": [
+          "Fire"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 85,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 140,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 85,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 20,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      }
+    ],
+    "order": 48
+  },
+  {
+    "type": "location",
+    "name": "Fiery Path",
+    "order": 49
+  },
+  {
+    "type": "location",
+    "name": "Route 111",
+    "order": 50
+  },
+  {
+    "type": "location",
+    "name": "Mirage Tower",
+    "order": 51
+  },
+  {
+    "type": "location",
+    "name": "Petalburg Gym",
+    "order": 52
+  },
+  {
+    "type": "fight",
+    "name": "Norman",
+    "location": "Petalburg Gym",
+    "team": [
+      {
+        "name": "Slaking",
+        "level": 28,
+        "moves": [
+          {
+            "name": "Encore",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Facade",
+            "type": "Normal",
+            "power": 70,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Yawn",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Feint Attack",
+            "type": "Dark",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Special"
+          }
+        ],
+        "ability": "Truant",
+        "types": [
+          "Normal"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 150,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 160,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 100,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 95,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 100,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      },
+      {
+        "name": "Vigoroth",
+        "level": 30,
+        "moves": [
+          {
+            "name": "Slash",
+            "type": "Normal",
+            "power": 70,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Feint Attack",
+            "type": "Dark",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Facade",
+            "type": "Normal",
+            "power": 70,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Encore",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          }
+        ],
+        "ability": "Vital Spirit",
+        "types": [
+          "Normal"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 55,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 55,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 90,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      },
+      {
+        "name": "Slaking",
+        "level": 31,
+        "moves": [
+          {
+            "name": "Focus Punch",
+            "type": "Fighting",
+            "power": 150,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Slack Off",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Facade",
+            "type": "Normal",
+            "power": 70,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Feint Attack",
+            "type": "Dark",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Special"
+          }
+        ],
+        "ability": "Truant",
+        "types": [
+          "Normal"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 150,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 160,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 100,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 95,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 100,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      }
+    ],
+    "order": 53
+  },
+  {
+    "type": "location",
+    "name": "Route 118",
+    "order": 54
+  },
+  {
+    "type": "location",
+    "name": "Route 119",
+    "order": 55
+  },
+  {
+    "type": "location",
+    "name": "Weather Institute",
+    "order": 56
+  },
+  {
+    "type": "fight",
+    "name": "Courtney",
+    "location": "Weather Institute",
+    "team": [
+      {
+        "name": "Numel",
+        "level": 28,
+        "moves": [
+          {
+            "name": "Tackle",
+            "type": "Normal",
+            "power": 35,
+            "accuracy": 95,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Focus Energy",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Ember",
+            "type": "Fire",
+            "power": 40,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Magnitude",
+            "type": "Ground",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          }
+        ],
+        "ability": "Oblivious",
+        "types": [
+          "Fire",
+          "Ground"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 40,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 45,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 35,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      },
+      {
+        "name": "Mightyena",
+        "level": 28,
+        "moves": [
+          {
+            "name": "Bite",
+            "type": "Dark",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Odor Sleuth",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Roar",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Swagger",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 90,
+            "damageType": "Physical"
+          }
+        ],
+        "ability": "Intimidate",
+        "types": [
+          "Dark"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 90,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 70,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      }
+    ],
+    "order": 57
+  },
+  {
+    "type": "fight",
+    "name": "May",
+    "location": "Weather Institute",
+    "team": [
+      {
+        "name": "Shroomish",
+        "level": 29,
+        "moves": [
+          {
+            "name": "Poison Powder",
+            "type": "Poison",
+            "power": 0,
+            "accuracy": 75,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Leech Seed",
+            "type": "Grass",
+            "power": 0,
+            "accuracy": 90,
+            "damageType": "Special"
+          },
+          {
+            "name": "Mega Drain",
+            "type": "Grass",
+            "power": 40,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Headbutt",
+            "type": "Normal",
+            "power": 70,
+            "accuracy": 100,
+            "damageType": "Physical"
+          }
+        ],
+        "ability": "Effect Spore",
+        "types": [
+          "Grass"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 40,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 40,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 35,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      },
+      {
+        "name": "Numel",
+        "level": 29,
+        "moves": [
+          {
+            "name": "Ember",
+            "type": "Fire",
+            "power": 40,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Magnitude",
+            "type": "Ground",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Focus Energy",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Take Down",
+            "type": "Normal",
+            "power": 90,
+            "accuracy": 85,
+            "damageType": "Physical"
+          }
+        ],
+        "ability": "Oblivious",
+        "types": [
+          "Fire",
+          "Ground"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 40,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 45,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 35,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      },
+      {
+        "name": "Marshtomp",
+        "level": 31,
+        "moves": [
+          {
+            "name": "Mud Shot",
+            "type": "Ground",
+            "power": 55,
+            "accuracy": 95,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Mud Sport",
+            "type": "Ground",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Foresight",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Take Down",
+            "type": "Normal",
+            "power": 90,
+            "accuracy": 85,
+            "damageType": "Physical"
+          }
+        ],
+        "ability": "Torrent",
+        "types": [
+          "Water",
+          "Ground"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 85,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 50,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      }
+    ],
+    "starter": "Fire",
+    "order": 58
+  },
+  {
+    "type": "fight",
+    "name": "May",
+    "location": "Weather Institute",
+    "team": [
+      {
+        "name": "Wailmer",
+        "level": 29,
+        "moves": [
+          {
+            "name": "Water Pulse",
+            "type": "Water",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Whirlpool",
+            "type": "Water",
+            "power": 15,
+            "accuracy": 70,
+            "damageType": "Special"
+          },
+          {
+            "name": "Rollout",
+            "type": "Rock",
+            "power": 30,
+            "accuracy": 90,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Astonish",
+            "type": "Ghost",
+            "power": 30,
+            "accuracy": 100,
+            "damageType": "Physical"
+          }
+        ],
+        "ability": "Water Veil",
+        "types": [
+          "Water"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 130,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 35,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 35,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 60,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      },
+      {
+        "name": "Shroomish",
+        "level": 29,
+        "moves": [
+          {
+            "name": "Poison Powder",
+            "type": "Poison",
+            "power": 0,
+            "accuracy": 75,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Leech Seed",
+            "type": "Grass",
+            "power": 0,
+            "accuracy": 90,
+            "damageType": "Special"
+          },
+          {
+            "name": "Mega Drain",
+            "type": "Grass",
+            "power": 40,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Headbutt",
+            "type": "Normal",
+            "power": 70,
+            "accuracy": 100,
+            "damageType": "Physical"
+          }
+        ],
+        "ability": "Effect Spore",
+        "types": [
+          "Grass"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 40,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 40,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 35,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      },
+      {
+        "name": "Combusken",
+        "level": 31,
+        "moves": [
+          {
+            "name": "Bulk Up",
+            "type": "Fighting",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Double Kick",
+            "type": "Fighting",
+            "power": 30,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Sand Attack",
+            "type": "Ground",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Peck",
+            "type": "Flying",
+            "power": 35,
+            "accuracy": 100,
+            "damageType": "Physical"
+          }
+        ],
+        "ability": "Blaze",
+        "types": [
+          "Fire",
+          "Fighting"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 85,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 85,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 55,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      }
+    ],
+    "starter": "Grass",
+    "order": 59
+  },
+  {
+    "type": "fight",
+    "name": "May",
+    "location": "Weather Institute",
+    "team": [
+      {
+        "name": "Wailmer",
+        "level": 29,
+        "moves": [
+          {
+            "name": "Water Pulse",
+            "type": "Water",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Whirlpool",
+            "type": "Water",
+            "power": 15,
+            "accuracy": 70,
+            "damageType": "Special"
+          },
+          {
+            "name": "Rollout",
+            "type": "Rock",
+            "power": 30,
+            "accuracy": 90,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Astonish",
+            "type": "Ghost",
+            "power": 30,
+            "accuracy": 100,
+            "damageType": "Physical"
+          }
+        ],
+        "ability": "Water Veil",
+        "types": [
+          "Water"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 130,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 35,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 35,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 60,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      },
+      {
+        "name": "Numel",
+        "level": 29,
+        "moves": [
+          {
+            "name": "Ember",
+            "type": "Fire",
+            "power": 40,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Magnitude",
+            "type": "Ground",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Focus Energy",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Take Down",
+            "type": "Normal",
+            "power": 90,
+            "accuracy": 85,
+            "damageType": "Physical"
+          }
+        ],
+        "ability": "Oblivious",
+        "types": [
+          "Fire",
+          "Ground"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 40,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 45,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 35,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      },
+      {
+        "name": "Grovyle",
+        "level": 31,
+        "moves": [
+          {
+            "name": "Pursuit",
+            "type": "Dark",
+            "power": 40,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Leaf Blade",
+            "type": "Grass",
+            "power": 70,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Fury Cutter",
+            "type": "Bug",
+            "power": 10,
+            "accuracy": 95,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Screech",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 85,
+            "damageType": "Physical"
+          }
+        ],
+        "ability": "Overgrow",
+        "types": [
+          "Grass"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 50,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 45,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 85,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 95,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      }
+    ],
+    "starter": "Water",
+    "order": 60
+  },
+  {
+    "type": "location",
+    "name": "Fortree City",
+    "order": 61
+  },
+  {
+    "type": "location",
+    "name": "Fortree City Gym",
+    "order": 62
+  },
+  {
+    "type": "fight",
+    "name": "Winona",
+    "location": "Fortree City Gym",
+    "team": [
+      {
+        "name": "Swellow",
+        "level": 31,
+        "moves": [
+          {
+            "name": "Quick Attack",
+            "type": "Normal",
+            "power": 40,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Aerial Ace",
+            "type": "Flying",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Double Team",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Endeavor",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          }
+        ],
+        "ability": "Guts",
+        "types": [
+          "Normal",
+          "Flying"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 85,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 50,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 50,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 125,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      },
+      {
+        "name": "Pelipper",
+        "level": 30,
+        "moves": [
+          {
+            "name": "Water Gun",
+            "type": "Water",
+            "power": 40,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Supersonic",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 55,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Facade",
+            "type": "Normal",
+            "power": 70,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Encore",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          }
+        ],
+        "ability": "Keen Eye",
+        "types": [
+          "Water",
+          "Flying"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 50,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 100,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 85,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 65,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      },
+      {
+        "name": "Skarmory",
+        "level": 32,
+        "moves": [
+          {
+            "name": "Sand Attack",
+            "type": "Ground",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Fury Attack",
+            "type": "Normal",
+            "power": 15,
+            "accuracy": 85,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Steel Wing",
+            "type": "Steel",
+            "power": 70,
+            "accuracy": 90,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Aerial Ace",
+            "type": "Flying",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Physical"
+          }
+        ],
+        "ability": "Keen Eye",
+        "types": [
+          "Steel",
+          "Flying"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 140,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 40,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 70,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      },
+      {
+        "name": "Altaria",
+        "level": 33,
+        "moves": [
+          {
+            "name": "Earthquake",
+            "type": "Ground",
+            "power": 100,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Dragon Breath",
+            "type": "Dragon",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Dragon Dance",
+            "type": "Dragon",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Aerial Ace",
+            "type": "Flying",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Physical"
+          }
+        ],
+        "ability": "Natural Cure",
+        "types": [
+          "Dragon",
+          "Flying"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 75,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 90,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 105,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 80,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      }
+    ],
+    "order": 63
+  },
+  {
+    "type": "location",
+    "name": "Route 120",
+    "order": 64
+  },
+  {
+    "type": "location",
+    "name": "Route 121",
+    "order": 65
+  },
+  {
+    "type": "location",
+    "name": "Safari Zone",
+    "order": 66
+  },
+  {
+    "type": "location",
+    "name": "Route 122",
+    "order": 67
+  },
+  {
+    "type": "location",
+    "name": "Mt. Pyre",
+    "order": 68
+  },
+  {
+    "type": "location",
+    "name": "Route 123",
+    "order": 69
+  },
+  {
+    "type": "location",
+    "name": "Lilycove City",
+    "order": 70
+  },
+  {
+    "type": "fight",
+    "name": "May",
+    "location": "Lilycove City",
+    "team": [
+      {
+        "name": "Swellow",
+        "level": 31,
+        "moves": [
+          {
+            "name": "Double Team",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Endeavor",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Quick Guard",
+            "type": "Fighting",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Wing Attack",
+            "type": "Flying",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Physical"
+          }
+        ],
+        "ability": "Guts",
+        "types": [
+          "Normal",
+          "Flying"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 85,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 50,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 50,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 125,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      },
+      {
+        "name": "Shroomish",
+        "level": 32,
+        "moves": [
+          {
+            "name": "Headbutt",
+            "type": "Normal",
+            "power": 70,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Poison Powder",
+            "type": "Poison",
+            "power": 0,
+            "accuracy": 75,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Leech Seed",
+            "type": "Grass",
+            "power": 0,
+            "accuracy": 90,
+            "damageType": "Special"
+          },
+          {
+            "name": "Mega Drain",
+            "type": "Grass",
+            "power": 40,
+            "accuracy": 100,
+            "damageType": "Special"
+          }
+        ],
+        "ability": "Effect Spore",
+        "types": [
+          "Grass"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 40,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 40,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 35,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      },
+      {
+        "name": "Numel",
+        "level": 32,
+        "moves": [
+          {
+            "name": "Amnesia",
+            "type": "Psychic",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Magnitude",
+            "type": "Ground",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Focus Energy",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Take Down",
+            "type": "Normal",
+            "power": 90,
+            "accuracy": 85,
+            "damageType": "Physical"
+          }
+        ],
+        "ability": "Magma Armor",
+        "types": [
+          "Fire",
+          "Ground"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 40,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 45,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 35,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      },
+      {
+        "name": "Marshtomp",
+        "level": 34,
+        "moves": [
+          {
+            "name": "Mud Shot",
+            "type": "Ground",
+            "power": 55,
+            "accuracy": 95,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Mud Sport",
+            "type": "Ground",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Foresight",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Take Down",
+            "type": "Normal",
+            "power": 90,
+            "accuracy": 85,
+            "damageType": "Physical"
+          }
+        ],
+        "ability": "Torrent",
+        "types": [
+          "Water",
+          "Ground"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 85,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 50,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      }
+    ],
+    "starter": "Fire",
+    "order": 71
+  },
+  {
+    "type": "fight",
+    "name": "May",
+    "location": "Lilycove City",
+    "team": [
+      {
+        "name": "Swellow",
+        "level": 31,
+        "moves": [
+          {
+            "name": "Double Team",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Endeavor",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Quick Guard",
+            "type": "Fighting",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Wing Attack",
+            "type": "Flying",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Physical"
+          }
+        ],
+        "ability": "Guts",
+        "types": [
+          "Normal",
+          "Flying"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 85,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 50,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 50,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 125,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      },
+      {
+        "name": "Wailmer",
+        "level": 32,
+        "moves": [
+          {
+            "name": "Mist",
+            "type": "Ice",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Astonish",
+            "type": "Ghost",
+            "power": 30,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Water Pulse",
+            "type": "Water",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Whirlpool",
+            "type": "Water",
+            "power": 15,
+            "accuracy": 70,
+            "damageType": "Special"
+          }
+        ],
+        "ability": "Water Veil",
+        "types": [
+          "Water"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 130,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 35,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 35,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 60,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      },
+      {
+        "name": "Shroomish",
+        "level": 32,
+        "moves": [
+          {
+            "name": "Headbutt",
+            "type": "Normal",
+            "power": 70,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Poison Powder",
+            "type": "Poison",
+            "power": 0,
+            "accuracy": 75,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Leech Seed",
+            "type": "Grass",
+            "power": 0,
+            "accuracy": 90,
+            "damageType": "Special"
+          },
+          {
+            "name": "Mega Drain",
+            "type": "Grass",
+            "power": 40,
+            "accuracy": 100,
+            "damageType": "Special"
+          }
+        ],
+        "ability": "Effect Spore",
+        "types": [
+          "Grass"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 40,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 40,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 35,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      },
+      {
+        "name": "Combusken",
+        "level": 34,
+        "moves": [
+          {
+            "name": "Double Kick",
+            "type": "Fighting",
+            "power": 30,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Bulk Up",
+            "type": "Fighting",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Sand Attack",
+            "type": "Ground",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Peck",
+            "type": "Flying",
+            "power": 35,
+            "accuracy": 100,
+            "damageType": "Physical"
+          }
+        ],
+        "ability": "Blaze",
+        "types": [
+          "Fire",
+          "Fighting"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 85,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 85,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 55,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      }
+    ],
+    "starter": "Grass",
+    "order": 72
+  },
+  {
+    "type": "fight",
+    "name": "May",
+    "location": "Lilycove City",
+    "team": [
+      {
+        "name": "Swellow",
+        "level": 31,
+        "moves": [
+          {
+            "name": "Double Team",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Endeavor",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Quick Guard",
+            "type": "Fighting",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Wing Attack",
+            "type": "Flying",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Physical"
+          }
+        ],
+        "ability": "Guts",
+        "types": [
+          "Normal",
+          "Flying"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 85,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 50,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 50,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 125,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      },
+      {
+        "name": "Wailmer",
+        "level": 32,
+        "moves": [
+          {
+            "name": "Mist",
+            "type": "Ice",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Astonish",
+            "type": "Ghost",
+            "power": 30,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Water Pulse",
+            "type": "Water",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Whirlpool",
+            "type": "Water",
+            "power": 15,
+            "accuracy": 70,
+            "damageType": "Special"
+          }
+        ],
+        "ability": "Water Veil",
+        "types": [
+          "Water"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 130,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 35,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 35,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 60,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      },
+      {
+        "name": "Numel",
+        "level": 32,
+        "moves": [
+          {
+            "name": "Amnesia",
+            "type": "Psychic",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Magnitude",
+            "type": "Ground",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Focus Energy",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Take Down",
+            "type": "Normal",
+            "power": 90,
+            "accuracy": 85,
+            "damageType": "Physical"
+          }
+        ],
+        "ability": "Magma Armor",
+        "types": [
+          "Fire",
+          "Ground"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 40,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 45,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 35,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      },
+      {
+        "name": "Grovyle",
+        "level": 34,
+        "moves": [
+          {
+            "name": "Leaf Blade",
+            "type": "Grass",
+            "power": 70,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Fury Cutter",
+            "type": "Bug",
+            "power": 10,
+            "accuracy": 95,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Screech",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 85,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Pursuit",
+            "type": "Dark",
+            "power": 40,
+            "accuracy": 100,
+            "damageType": "Special"
+          }
+        ],
+        "ability": "Overgrow",
+        "types": [
+          "Grass"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 50,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 45,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 85,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 95,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      }
+    ],
+    "starter": "Water",
+    "order": 73
+  },
+  {
+    "type": "location",
+    "name": "Team Magma Hideout",
+    "order": 74
+  },
+  {
+    "type": "fight",
+    "name": "Tabitha",
+    "location": "Team Magma Hideout",
+    "team": [
+      {
+        "name": "Numel",
+        "level": 32,
+        "moves": [
+          {
+            "name": "Take Down",
+            "type": "Normal",
+            "power": 90,
+            "accuracy": 85,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Focus Energy",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Amnesia",
+            "type": "Psychic",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Magnitude",
+            "type": "Ground",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          }
+        ],
+        "ability": "Oblivious",
+        "types": [
+          "Fire",
+          "Ground"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 40,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 45,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 35,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      },
+      {
+        "name": "Mightyena",
+        "level": 32,
+        "moves": [
+          {
+            "name": "Bite",
+            "type": "Dark",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Scary Face",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 90,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Roar",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Swagger",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 90,
+            "damageType": "Physical"
+          }
+        ],
+        "ability": "Intimidate",
+        "types": [
+          "Dark"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 90,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 70,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      },
+      {
+        "name": "Camerupt",
+        "level": 32,
+        "moves": [
+          {
+            "name": "Take Down",
+            "type": "Normal",
+            "power": 90,
+            "accuracy": 85,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Focus Energy",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Amnesia",
+            "type": "Psychic",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Magnitude",
+            "type": "Ground",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          }
+        ],
+        "ability": "Magma Armor",
+        "types": [
+          "Fire",
+          "Ground"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 100,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 105,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 75,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 40,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      }
+    ],
+    "order": 75
+  },
+  {
+    "type": "location",
+    "name": "Route 124",
+    "order": 76
+  },
+  {
+    "type": "location",
+    "name": "Mossdeep City",
+    "order": 77
+  },
+  {
+    "type": "location",
+    "name": "Mossdeep City Gym",
+    "order": 78
+  },
+  {
+    "type": "fight",
+    "name": "Tate & Liza",
+    "location": "Mossdeep City Gym",
+    "team": [
+      {
+        "name": "Lunatone",
+        "level": 42,
+        "moves": [
+          {
+            "name": "Light Screen",
+            "type": "Psychic",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Psychic",
+            "type": "Psychic",
+            "power": 90,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Hypnosis",
+            "type": "Psychic",
+            "power": 0,
+            "accuracy": 60,
+            "damageType": "Special"
+          },
+          {
+            "name": "Calm Mind",
+            "type": "Psychic",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Special"
+          }
+        ],
+        "ability": "Levitate",
+        "types": [
+          "Rock",
+          "Psychic"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 55,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 95,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 85,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 70,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      },
+      {
+        "name": "Solrock",
+        "level": 42,
+        "moves": [
+          {
+            "name": "Sunny Day",
+            "type": "Fire",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Solar Beam",
+            "type": "Grass",
+            "power": 120,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Psychic",
+            "type": "Psychic",
+            "power": 90,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Flamethrower",
+            "type": "Fire",
+            "power": 95,
+            "accuracy": 100,
+            "damageType": "Special"
+          }
+        ],
+        "ability": "Levitate",
+        "types": [
+          "Rock",
+          "Psychic"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 95,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 85,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 55,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 70,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      }
+    ],
+    "order": 79
+  },
+  {
+    "type": "location",
+    "name": "Route 125",
+    "order": 80
+  },
+  {
+    "type": "location",
+    "name": "Shoal Cave",
+    "order": 81
+  },
+  {
+    "type": "location",
+    "name": "Route 127",
+    "order": 82
+  },
+  {
+    "type": "location",
+    "name": "Route 128",
+    "order": 83
+  },
+  {
+    "type": "location",
+    "name": "Seafloor Cavern",
+    "order": 84
+  },
+  {
+    "type": "fight",
+    "name": "Courtney",
+    "location": "Seafloor Cavern",
+    "team": [
+      {
+        "name": "Mightyena",
+        "level": 38,
+        "moves": [
+          {
+            "name": "Take Down",
+            "type": "Normal",
+            "power": 90,
+            "accuracy": 85,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Scary Face",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 90,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Roar",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Swagger",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 90,
+            "damageType": "Physical"
+          }
+        ],
+        "ability": "Intimidate",
+        "types": [
+          "Dark"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 90,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 70,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      },
+      {
+        "name": "Camerupt",
+        "level": 38,
+        "moves": [
+          {
+            "name": "Take Down",
+            "type": "Normal",
+            "power": 90,
+            "accuracy": 85,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Rock Slide",
+            "type": "Rock",
+            "power": 75,
+            "accuracy": 90,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Amnesia",
+            "type": "Psychic",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Earthquake",
+            "type": "Ground",
+            "power": 100,
+            "accuracy": 100,
+            "damageType": "Physical"
+          }
+        ],
+        "ability": "Magma Armor",
+        "types": [
+          "Fire",
+          "Ground"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 100,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 105,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 75,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 40,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      }
+    ],
+    "order": 85
+  },
+  {
+    "type": "fight",
+    "name": "Maxie",
+    "location": "Seafloor Cavern",
+    "team": [
+      {
+        "name": "Mightyena",
+        "level": 41,
+        "moves": [
+          {
+            "name": "Roar",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Swagger",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 90,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Scary Face",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 90,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Take Down",
+            "type": "Normal",
+            "power": 90,
+            "accuracy": 85,
+            "damageType": "Physical"
+          }
+        ],
+        "ability": "Intimidate",
+        "types": [
+          "Dark"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 90,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 70,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      },
+      {
+        "name": "Crobat",
+        "level": 41,
+        "types": [
+          "Poison",
+          "Flying"
+        ],
+        "moves": [
+          {
+            "name": "Bite",
+            "type": "Dark",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Confuse Ray",
+            "type": "Ghost",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Air Cutter",
+            "type": "Flying",
+            "power": 55,
+            "accuracy": 95,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Wing Attack",
+            "type": "Flying",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Physical"
+          }
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 85,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 90,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 130,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)",
+        "ability": "Inner Focus"
+      },
+      {
+        "name": "Camerupt",
+        "level": 43,
+        "moves": [
+          {
+            "name": "Take Down",
+            "type": "Normal",
+            "power": 90,
+            "accuracy": 85,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Amnesia",
+            "type": "Psychic",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Rock Slide",
+            "type": "Rock",
+            "power": 75,
+            "accuracy": 90,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Earthquake",
+            "type": "Ground",
+            "power": 100,
+            "accuracy": 100,
+            "damageType": "Physical"
+          }
+        ],
+        "ability": "Magma Armor",
+        "types": [
+          "Fire",
+          "Ground"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 100,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 105,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 75,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 40,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      }
+    ],
+    "order": 86
+  },
+  {
+    "type": "location",
+    "name": "Route 126",
+    "order": 87
+  },
+  {
+    "type": "location",
+    "name": "Sootopolis City",
+    "order": 88
+  },
+  {
+    "type": "location",
+    "name": "Cave of Origin",
+    "order": 89
+  },
+  {
+    "type": "location",
+    "name": "Sootopolis Gym",
+    "order": 90
+  },
+  {
+    "type": "fight",
+    "name": "Wallace",
+    "location": "Sootopolis Gym",
+    "team": [
+      {
+        "name": "Luvdisc",
+        "level": 40,
+        "moves": [
+          {
+            "name": "Water Pulse",
+            "type": "Water",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Attract",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Sweet Kiss",
+            "type": "Fairy",
+            "power": 0,
+            "accuracy": 75,
+            "damageType": "Special"
+          },
+          {
+            "name": "Flail",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          }
+        ],
+        "ability": "Swift Swim",
+        "types": [
+          "Water"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 43,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 30,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 55,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 40,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 97,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      },
+      {
+        "name": "Whiscash",
+        "level": 42,
+        "types": [
+          "Water",
+          "Ground"
+        ],
+        "moves": [
+          {
+            "name": "Rain Dance",
+            "type": "Water",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Water Pulse",
+            "type": "Water",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Earthquake",
+            "type": "Ground",
+            "power": 100,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Amnesia",
+            "type": "Psychic",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Special"
+          }
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 110,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 78,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 73,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 76,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 71,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 60,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)",
+        "ability": "Oblivious"
+      },
+      {
+        "name": "Sealeo",
+        "level": 40,
+        "moves": [
+          {
+            "name": "Encore",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Body Slam",
+            "type": "Normal",
+            "power": 85,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Aurora Beam",
+            "type": "Ice",
+            "power": 65,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Water Pulse",
+            "type": "Water",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Special"
+          }
+        ],
+        "ability": "Thick Fat",
+        "types": [
+          "Ice",
+          "Water"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 90,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 75,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 45,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      },
+      {
+        "name": "Seaking",
+        "level": 42,
+        "moves": [
+          {
+            "name": "Water Pulse",
+            "type": "Water",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Rain Dance",
+            "type": "Water",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Fury Attack",
+            "type": "Normal",
+            "power": 15,
+            "accuracy": 85,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Horn Drill",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 30,
+            "damageType": "Physical"
+          }
+        ],
+        "ability": "Swift Swim",
+        "types": [
+          "Water"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 92,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 68,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      },
+      {
+        "name": "Milotic",
+        "level": 43,
+        "types": [
+          "Water"
+        ],
+        "moves": [
+          {
+            "name": "Water Pulse",
+            "type": "Water",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Twister",
+            "type": "Dragon",
+            "power": 40,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Recover",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Ice Beam",
+            "type": "Ice",
+            "power": 95,
+            "accuracy": 100,
+            "damageType": "Special"
+          }
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 95,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 79,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 100,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 125,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 81,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)",
+        "ability": "Marvel Scale"
+      }
+    ],
+    "order": 91
+  },
+  {
+    "type": "location",
+    "name": "Route 108",
+    "order": 92
+  },
+  {
+    "type": "location",
+    "name": "Abandoned Ship",
+    "order": 93
+  },
+  {
+    "type": "location",
+    "name": "Route 129",
+    "order": 94
+  },
+  {
+    "type": "location",
+    "name": "Route 130",
+    "order": 95
+  },
+  {
+    "type": "location",
+    "name": "Mirage Island",
+    "order": 96
+  },
+  {
+    "type": "location",
+    "name": "Route 131",
+    "order": 97
+  },
+  {
+    "type": "location",
+    "name": "Pacifidlog Town",
+    "order": 98
+  },
+  {
+    "type": "location",
+    "name": "Route 132",
+    "order": 99
+  },
+  {
+    "type": "location",
+    "name": "Route 133",
+    "order": 100
+  },
+  {
+    "type": "location",
+    "name": "Route 134",
+    "order": 101
+  },
+  {
+    "type": "location",
+    "name": "Ever Grande City",
+    "order": 102
+  },
+  {
+    "type": "location",
+    "name": "Victory Road",
+    "order": 103
+  },
+  {
+    "type": "fight",
+    "name": "Wally",
+    "location": "Victory Road",
+    "team": [
+      {
+        "name": "Altaria",
+        "level": 44,
+        "moves": [
+          {
+            "name": "Aerial Ace",
+            "type": "Flying",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Safeguard",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Dragon Dance",
+            "type": "Dragon",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Dragon Breath",
+            "type": "Dragon",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Special"
+          }
+        ],
+        "ability": "Natural Cure",
+        "types": [
+          "Dragon",
+          "Flying"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 75,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 90,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 105,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 80,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      },
+      {
+        "name": "Delcatty",
+        "level": 43,
+        "moves": [
+          {
+            "name": "Charm",
+            "type": "Fairy",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Sing",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 55,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Assist",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Feint Attack",
+            "type": "Dark",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Special"
+          }
+        ],
+        "ability": "Cute Charm",
+        "types": [
+          "Normal"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 55,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 55,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 70,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      },
+      {
+        "name": "Roselia",
+        "level": 44,
+        "types": [
+          "Grass",
+          "Poison"
+        ],
+        "moves": [
+          {
+            "name": "Magical Leaf",
+            "type": "Grass",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Leech Seed",
+            "type": "Grass",
+            "power": 0,
+            "accuracy": 90,
+            "damageType": "Special"
+          },
+          {
+            "name": "Giga Drain",
+            "type": "Grass",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Toxic",
+            "type": "Poison",
+            "power": 0,
+            "accuracy": 85,
+            "damageType": "Physical"
+          }
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 50,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 45,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 100,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 65,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)",
+        "ability": "Poison Point"
+      },
+      {
+        "name": "Magneton",
+        "level": 41,
+        "types": [
+          "Electric",
+          "Steel"
+        ],
+        "moves": [
+          {
+            "name": "Screech",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 85,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Tri Attack",
+            "type": "Normal",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Supersonic",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 55,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Thunderbolt",
+            "type": "Electric",
+            "power": 95,
+            "accuracy": 100,
+            "damageType": "Special"
+          }
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 50,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 95,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 120,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 70,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)",
+        "ability": "Magnet Pull"
+      },
+      {
+        "name": "Gardevoir",
+        "level": 45,
+        "moves": [
+          {
+            "name": "Psychic",
+            "type": "Psychic",
+            "power": 90,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Future Sight",
+            "type": "Psychic",
+            "power": 80,
+            "accuracy": 90,
+            "damageType": "Special"
+          },
+          {
+            "name": "Calm Mind",
+            "type": "Psychic",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Double Team",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          }
+        ],
+        "ability": "Synchronize",
+        "types": [
+          "Psychic"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 68,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 125,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 115,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 80,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      }
+    ],
+    "order": 104
+  },
+  {
+    "type": "location",
+    "name": "Pokémon League",
+    "order": 105
+  },
+  {
+    "type": "fight",
+    "name": "Sidney",
+    "location": "Pokémon League",
+    "team": [
+      {
+        "name": "Mightyena",
+        "level": 46,
+        "moves": [
+          {
+            "name": "Crunch",
+            "type": "Dark",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Take Down",
+            "type": "Normal",
+            "power": 90,
+            "accuracy": 85,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Sand Attack",
+            "type": "Ground",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Roar",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          }
+        ],
+        "ability": "Intimidate",
+        "types": [
+          "Dark"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 90,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 70,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      },
+      {
+        "name": "Cacturne",
+        "level": 46,
+        "moves": [
+          {
+            "name": "Feint Attack",
+            "type": "Dark",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Needle Arm",
+            "type": "Grass",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Cotton Spore",
+            "type": "Grass",
+            "power": 0,
+            "accuracy": 85,
+            "damageType": "Special"
+          },
+          {
+            "name": "Leech Seed",
+            "type": "Grass",
+            "power": 0,
+            "accuracy": 90,
+            "damageType": "Special"
+          }
+        ],
+        "ability": "Sand Veil",
+        "types": [
+          "Grass",
+          "Dark"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 115,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 115,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 55,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      },
+      {
+        "name": "Shiftry",
+        "level": 48,
+        "moves": [
+          {
+            "name": "Fake Out",
+            "type": "Normal",
+            "power": 40,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Extrasensory",
+            "type": "Psychic",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Double Team",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Swagger",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 90,
+            "damageType": "Physical"
+          }
+        ],
+        "ability": "Chlorophyll",
+        "types": [
+          "Grass",
+          "Dark"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 90,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 100,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 90,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 80,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      },
+      {
+        "name": "Sharpedo",
+        "level": 48,
+        "moves": [
+          {
+            "name": "Surf",
+            "type": "Water",
+            "power": 95,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Crunch",
+            "type": "Dark",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Slash",
+            "type": "Normal",
+            "power": 70,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Swagger",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 90,
+            "damageType": "Physical"
+          }
+        ],
+        "ability": "Rough Skin",
+        "types": [
+          "Water",
+          "Dark"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 120,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 40,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 95,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 40,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 95,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      },
+      {
+        "name": "Absol",
+        "level": 49,
+        "moves": [
+          {
+            "name": "Swords Dance",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Slash",
+            "type": "Normal",
+            "power": 70,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Aerial Ace",
+            "type": "Flying",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Snatch",
+            "type": "Dark",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Special"
+          }
+        ],
+        "ability": "Pressure",
+        "types": [
+          "Dark"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 130,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 75,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 75,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      }
+    ],
+    "order": 106
+  },
+  {
+    "type": "fight",
+    "name": "Phoebe",
+    "location": "Pokémon League",
+    "team": [
+      {
+        "name": "Dusclops",
+        "level": 48,
+        "moves": [
+          {
+            "name": "Curse",
+            "type": "Ghost",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Confuse Ray",
+            "type": "Ghost",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Future Sight",
+            "type": "Psychic",
+            "power": 80,
+            "accuracy": 90,
+            "damageType": "Special"
+          },
+          {
+            "name": "Shadow Punch",
+            "type": "Ghost",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Physical"
+          }
+        ],
+        "ability": "Pressure",
+        "types": [
+          "Ghost"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 40,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 130,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 130,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 25,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      },
+      {
+        "name": "Banette",
+        "level": 49,
+        "moves": [
+          {
+            "name": "Spite",
+            "type": "Ghost",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Will O Wisp",
+            "type": "Fire",
+            "power": 0,
+            "accuracy": 75,
+            "damageType": "Special"
+          },
+          {
+            "name": "Shadow Ball",
+            "type": "Ghost",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Feint Attack",
+            "type": "Dark",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Special"
+          }
+        ],
+        "ability": "Insomnia",
+        "types": [
+          "Ghost"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 64,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 115,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 83,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 63,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 65,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      },
+      {
+        "name": "Banette",
+        "level": 49,
+        "moves": [
+          {
+            "name": "Toxic",
+            "type": "Poison",
+            "power": 0,
+            "accuracy": 85,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Skill Swap",
+            "type": "Psychic",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Shadow Ball",
+            "type": "Ghost",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Psychic",
+            "type": "Psychic",
+            "power": 90,
+            "accuracy": 100,
+            "damageType": "Special"
+          }
+        ],
+        "ability": "Insomnia",
+        "types": [
+          "Ghost"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 64,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 115,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 83,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 63,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 65,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      },
+      {
+        "name": "Sableye",
+        "level": 50,
+        "moves": [
+          {
+            "name": "Feint Attack",
+            "type": "Dark",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Shadow Ball",
+            "type": "Ghost",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Psychic",
+            "type": "Psychic",
+            "power": 90,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Attract",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          }
+        ],
+        "ability": "Keen Eye",
+        "types": [
+          "Dark",
+          "Ghost"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 50,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 75,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 75,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 50,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      },
+      {
+        "name": "Dusclops",
+        "level": 51,
+        "moves": [
+          {
+            "name": "Confuse Ray",
+            "type": "Ghost",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Shadow Ball",
+            "type": "Ghost",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Ice Beam",
+            "type": "Ice",
+            "power": 95,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Earthquake",
+            "type": "Ground",
+            "power": 100,
+            "accuracy": 100,
+            "damageType": "Physical"
+          }
+        ],
+        "ability": "Pressure",
+        "item": "Sitrus Berry",
+        "types": [
+          "Ghost"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 40,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 130,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 130,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 25,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      }
+    ],
+    "order": 107
+  },
+  {
+    "type": "fight",
+    "name": "Glacia",
+    "location": "Pokémon League",
+    "team": [
+      {
+        "name": "Glalie",
+        "level": 50,
+        "moves": [
+          {
+            "name": "Hail",
+            "type": "Ice",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Light Screen",
+            "type": "Psychic",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Ice Beam",
+            "type": "Ice",
+            "power": 95,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Crunch",
+            "type": "Dark",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Special"
+          }
+        ],
+        "ability": "Inner Focus",
+        "types": [
+          "Ice"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 80,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      },
+      {
+        "name": "Sealeo",
+        "level": 50,
+        "moves": [
+          {
+            "name": "Surf",
+            "type": "Water",
+            "power": 95,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Ice Ball",
+            "type": "Ice",
+            "power": 30,
+            "accuracy": 90,
+            "damageType": "Special"
+          },
+          {
+            "name": "Hail",
+            "type": "Ice",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Body Slam",
+            "type": "Normal",
+            "power": 85,
+            "accuracy": 100,
+            "damageType": "Physical"
+          }
+        ],
+        "ability": "Thick Fat",
+        "types": [
+          "Ice",
+          "Water"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 90,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 75,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 45,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      },
+      {
+        "name": "Sealeo",
+        "level": 52,
+        "moves": [
+          {
+            "name": "Hail",
+            "type": "Ice",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Blizzard",
+            "type": "Ice",
+            "power": 120,
+            "accuracy": 70,
+            "damageType": "Special"
+          },
+          {
+            "name": "Dive",
+            "type": "Water",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Attract",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          }
+        ],
+        "ability": "Thick Fat",
+        "types": [
+          "Ice",
+          "Water"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 90,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 75,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 45,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      },
+      {
+        "name": "Glalie",
+        "level": 52,
+        "moves": [
+          {
+            "name": "Hail",
+            "type": "Ice",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Ice Beam",
+            "type": "Ice",
+            "power": 95,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Shadow Ball",
+            "type": "Ghost",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Crunch",
+            "type": "Dark",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Special"
+          }
+        ],
+        "ability": "Inner Focus",
+        "types": [
+          "Ice"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 80,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      },
+      {
+        "name": "Walrein",
+        "level": 53,
+        "moves": [
+          {
+            "name": "Blizzard",
+            "type": "Ice",
+            "power": 120,
+            "accuracy": 70,
+            "damageType": "Special"
+          },
+          {
+            "name": "Surf",
+            "type": "Water",
+            "power": 95,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Body Slam",
+            "type": "Normal",
+            "power": 85,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Sheer Cold",
+            "type": "Ice",
+            "power": 0,
+            "accuracy": 30,
+            "damageType": "Special"
+          }
+        ],
+        "ability": "Thick Fat",
+        "item": "Sitrus Berry",
+        "types": [
+          "Ice",
+          "Water"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 110,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 90,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 95,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 90,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 65,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      }
+    ],
+    "order": 108
+  },
+  {
+    "type": "fight",
+    "name": "Drake",
+    "location": "Pokémon League",
+    "team": [
+      {
+        "name": "Shelgon",
+        "level": 52,
+        "moves": [
+          {
+            "name": "Dragon Claw",
+            "type": "Dragon",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Rock Tomb",
+            "type": "Rock",
+            "power": 50,
+            "accuracy": 80,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Protect",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Crunch",
+            "type": "Dark",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Special"
+          }
+        ],
+        "ability": "Rock Head",
+        "types": [
+          "Dragon"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 95,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 100,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 50,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 50,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      },
+      {
+        "name": "Altaria",
+        "level": 54,
+        "moves": [
+          {
+            "name": "Take Down",
+            "type": "Normal",
+            "power": 90,
+            "accuracy": 85,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Dragon Breath",
+            "type": "Dragon",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Dragon Dance",
+            "type": "Dragon",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Refresh",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          }
+        ],
+        "ability": "Natural Cure",
+        "types": [
+          "Dragon",
+          "Flying"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 75,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 90,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 105,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 80,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      },
+      {
+        "name": "Flygon",
+        "level": 53,
+        "moves": [
+          {
+            "name": "Flamethrower",
+            "type": "Fire",
+            "power": 95,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Dragon Breath",
+            "type": "Dragon",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Crunch",
+            "type": "Dark",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Sand Attack",
+            "type": "Ground",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          }
+        ],
+        "ability": "Levitate",
+        "types": [
+          "Ground",
+          "Dragon"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 100,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 100,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      },
+      {
+        "name": "Flygon",
+        "level": 53,
+        "moves": [
+          {
+            "name": "Fly",
+            "type": "Flying",
+            "power": 70,
+            "accuracy": 95,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Dragon Breath",
+            "type": "Dragon",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Dig",
+            "type": "Ground",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Sandstorm",
+            "type": "Rock",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          }
+        ],
+        "ability": "Levitate",
+        "types": [
+          "Ground",
+          "Dragon"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 100,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 100,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      },
+      {
+        "name": "Salamence",
+        "level": 53,
+        "moves": [
+          {
+            "name": "Flamethrower",
+            "type": "Fire",
+            "power": 95,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Dragon Claw",
+            "type": "Dragon",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Crunch",
+            "type": "Dark",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Fly",
+            "type": "Flying",
+            "power": 70,
+            "accuracy": 95,
+            "damageType": "Physical"
+          }
+        ],
+        "ability": "Intimidate",
+        "item": "Sitrus Berry",
+        "types": [
+          "Dragon",
+          "Flying"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 95,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 135,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 110,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 100,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      }
+    ],
+    "order": 109
+  },
+  {
+    "type": "location",
+    "name": "Pokémon League Champion",
+    "order": 110
+  },
+  {
+    "type": "fight",
+    "name": "Steven",
+    "location": "Pokémon League Champion",
+    "team": [
+      {
+        "name": "Skarmory",
+        "level": 52,
+        "moves": [
+          {
+            "name": "Steel Wing",
+            "type": "Steel",
+            "power": 70,
+            "accuracy": 90,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Toxic",
+            "type": "Poison",
+            "power": 0,
+            "accuracy": 85,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Aerial Ace",
+            "type": "Flying",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Spikes",
+            "type": "Ground",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          }
+        ],
+        "ability": "Keen Eye",
+        "types": [
+          "Steel",
+          "Flying"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 140,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 40,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 70,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      },
+      {
+        "name": "Claydol",
+        "level": 55,
+        "moves": [
+          {
+            "name": "Earthquake",
+            "type": "Ground",
+            "power": 100,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Ancient Power",
+            "type": "Rock",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Light Screen",
+            "type": "Psychic",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Reflect",
+            "type": "Psychic",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Special"
+          }
+        ],
+        "ability": "Levitate",
+        "types": [
+          "Ground",
+          "Psychic"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 105,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 120,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 75,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      },
+      {
+        "name": "Aggron",
+        "level": 56,
+        "moves": [
+          {
+            "name": "Earthquake",
+            "type": "Ground",
+            "power": 100,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Dragon Claw",
+            "type": "Dragon",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Thunder",
+            "type": "Electric",
+            "power": 120,
+            "accuracy": 70,
+            "damageType": "Special"
+          },
+          {
+            "name": "Solar Beam",
+            "type": "Grass",
+            "power": 120,
+            "accuracy": 100,
+            "damageType": "Special"
+          }
+        ],
+        "ability": "Sturdy",
+        "types": [
+          "Steel",
+          "Rock"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 110,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 180,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 50,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      },
+      {
+        "name": "Cradily",
+        "level": 56,
+        "moves": [
+          {
+            "name": "Ancient Power",
+            "type": "Rock",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Confuse Ray",
+            "type": "Ghost",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Sludge Bomb",
+            "type": "Poison",
+            "power": 90,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Giga Drain",
+            "type": "Grass",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Special"
+          }
+        ],
+        "ability": "Suction Cups",
+        "types": [
+          "Rock",
+          "Grass"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 86,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 81,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 97,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 81,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 107,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 43,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      },
+      {
+        "name": "Armaldo",
+        "level": 56,
+        "moves": [
+          {
+            "name": "Ancient Power",
+            "type": "Rock",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Slash",
+            "type": "Normal",
+            "power": 70,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Aerial Ace",
+            "type": "Flying",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Water Pulse",
+            "type": "Water",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Special"
+          }
+        ],
+        "ability": "Battle Armor",
+        "types": [
+          "Rock",
+          "Bug"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 75,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 125,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 100,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 45,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      },
+      {
+        "name": "Metagross",
+        "level": 58,
+        "moves": [
+          {
+            "name": "Meteor Mash",
+            "type": "Steel",
+            "power": 100,
+            "accuracy": 85,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Earthquake",
+            "type": "Ground",
+            "power": 100,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Psychic",
+            "type": "Psychic",
+            "power": 90,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Hyper Beam",
+            "type": "Normal",
+            "power": 150,
+            "accuracy": 90,
+            "damageType": "Physical"
+          }
+        ],
+        "ability": "Clear Body",
+        "item": "Sitrus Berry",
+        "types": [
+          "Steel",
+          "Psychic"
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 135,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 130,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 95,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 90,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 70,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Bulbapedia (Generation II-V base stats)"
+      }
+    ],
+    "order": 111
+  },
+  {
+    "type": "location",
+    "name": "Sky Pillar",
+    "order": 112
+  },
+  {
+    "type": "location",
+    "name": "Artisan Cave",
+    "order": 113
+  }
 ]
