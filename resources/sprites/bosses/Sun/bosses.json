@@ -1,0 +1,26 @@
+{
+  "Acerola": "sm-acerola.png",
+  "Dexio": "sm-dexio.png",
+  "Faba": "sm-faba.png",
+  "Gladion": "sm-gladion.png",
+  "Guzma": "sm-guzma.png",
+  "Hala": "sm-hala.png",
+  "Hapu": "sm-hapu.png",
+  "Hau": "sm-hau.png",
+  "Ilima": "sm-ilima.png",
+  "Kahili": "sm-kahili.png",
+  "Kiawe": "sm-kiawe.png",
+  "Kommo-o": "sm-kommoo.png",
+  "Kukui": "sm-kukui.png",
+  "Lana": "sm-lana.png",
+  "Lusamine": [
+    "sm-lusamine.png",
+    "sm-lusamine-2.png"
+  ],
+  "Mallow": "sm-mallow.png",
+  "Molayne": "sm-molayne.png",
+  "Nanu": "sm-nanu.png",
+  "Olivia": "sm-olivia.png",
+  "Plumeria": "sm-plumeria.png",
+  "Sophocles": "sm-sophocles.png"
+}

@@ -1,12 +1,5301 @@
 [
-    {
-        "type":  "location",
-        "name":  "name",
-        "order":  0
-    },
-    {
-        "type":  "location",
-        "name":  "name 2",
-        "order":  1
-    }
+  {
+    "type": "location",
+    "name": "Starter",
+    "order": 0
+  },
+  {
+    "type": "location",
+    "name": "Aspertia City",
+    "order": 1
+  },
+  {
+    "type": "fight",
+    "name": "Hugh",
+    "location": "Aspertia City",
+    "team": [
+      {
+        "name": "Oshawott",
+        "level": 5,
+        "types": [],
+        "moves": [
+          {
+            "name": "Tackle",
+            "type": "Normal",
+            "power": 40,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Tail Whip",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Torrent"
+      }
+    ],
+    "starter": "Fire",
+    "order": 2
+  },
+  {
+    "type": "fight",
+    "name": "Hugh",
+    "location": "Aspertia City",
+    "team": [
+      {
+        "name": "Tepig",
+        "level": 5,
+        "types": [],
+        "moves": [
+          {
+            "name": "Tackle",
+            "type": "Normal",
+            "power": 40,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Tail Whip",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Blaze"
+      }
+    ],
+    "starter": "Grass",
+    "order": 3
+  },
+  {
+    "type": "fight",
+    "name": "Hugh",
+    "location": "Aspertia City",
+    "team": [
+      {
+        "name": "Snivy",
+        "level": 5,
+        "types": [],
+        "moves": [
+          {
+            "name": "Tackle",
+            "type": "Normal",
+            "power": 40,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Leer",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          }
+        ],
+        "stats": [],
+        "ability": "Overgrow"
+      }
+    ],
+    "starter": "Water",
+    "order": 4
+  },
+  {
+    "type": "location",
+    "name": "Route 19",
+    "order": 5
+  },
+  {
+    "type": "location",
+    "name": "Floccesy Town",
+    "order": 6
+  },
+  {
+    "type": "location",
+    "name": "Route 20",
+    "order": 7
+  },
+  {
+    "type": "location",
+    "name": "Floccesy Ranch",
+    "order": 8
+  },
+  {
+    "type": "fight",
+    "name": "Hugh",
+    "location": "Floccesy Ranch",
+    "team": [
+      {
+        "name": "Oshawott",
+        "level": 8,
+        "types": [],
+        "moves": [
+          {
+            "name": "Tackle",
+            "type": "Normal",
+            "power": 40,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Tail Whip",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Torrent"
+      }
+    ],
+    "starter": "Fire",
+    "order": 9
+  },
+  {
+    "type": "fight",
+    "name": "Hugh",
+    "location": "Floccesy Ranch",
+    "team": [
+      {
+        "name": "Tepig",
+        "level": 8,
+        "types": [],
+        "moves": [
+          {
+            "name": "Tackle",
+            "type": "Normal",
+            "power": 40,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Tail Whip",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Blaze"
+      }
+    ],
+    "starter": "Grass",
+    "order": 10
+  },
+  {
+    "type": "fight",
+    "name": "Hugh",
+    "location": "Floccesy Ranch",
+    "team": [
+      {
+        "name": "Snivy",
+        "level": 8,
+        "types": [],
+        "moves": [
+          {
+            "name": "Tackle",
+            "type": "Normal",
+            "power": 40,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Leer",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          }
+        ],
+        "stats": [],
+        "ability": "Overgrow"
+      }
+    ],
+    "starter": "Water",
+    "order": 11
+  },
+  {
+    "type": "fight",
+    "name": "Cheren",
+    "location": "Aspertia City Gym",
+    "team": [
+      {
+        "name": "Patrat",
+        "level": 11,
+        "types": [],
+        "moves": [
+          {
+            "name": "Tackle",
+            "type": "Normal",
+            "power": 40,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Work Up",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Bite",
+            "type": "Dark",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Special"
+          }
+        ],
+        "stats": [],
+        "ability": "Keen Eye"
+      },
+      {
+        "name": "Lillipup",
+        "level": 13,
+        "types": [],
+        "moves": [
+          {
+            "name": "Tackle",
+            "type": "Normal",
+            "power": 40,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Work Up",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Bite",
+            "type": "Dark",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Special"
+          }
+        ],
+        "stats": [],
+        "ability": "Vital Spirit"
+      }
+    ],
+    "order": 12
+  },
+  {
+    "type": "location",
+    "name": "Virbank City",
+    "order": 13
+  },
+  {
+    "type": "fight",
+    "name": "Roxie",
+    "location": "Virbank City Gym",
+    "team": [
+      {
+        "name": "Koffing",
+        "level": 16,
+        "types": [],
+        "moves": [
+          {
+            "name": "Assurance",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Tackle",
+            "type": "Normal",
+            "power": 40,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Smog",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Levitate"
+      },
+      {
+        "name": "Whirlipede",
+        "level": 18,
+        "types": [],
+        "moves": [
+          {
+            "name": "Venoshock",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Poison Sting",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Protect",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Pursuit",
+            "type": "Dark",
+            "power": 40,
+            "accuracy": 100,
+            "damageType": "Special"
+          }
+        ],
+        "stats": [],
+        "ability": "Poison Point"
+      }
+    ],
+    "order": 14
+  },
+  {
+    "type": "location",
+    "name": "Virbank Complex",
+    "order": 15
+  },
+  {
+    "type": "location",
+    "name": "Castelia City",
+    "order": 16
+  },
+  {
+    "type": "location",
+    "name": "Castelia Sewers",
+    "order": 17
+  },
+  {
+    "type": "fight",
+    "name": "Burgh",
+    "location": "Castelia City Gym",
+    "team": [
+      {
+        "name": "Dwebble",
+        "level": 22,
+        "types": [],
+        "moves": [
+          {
+            "name": "Rock Polish",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Smack Down",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Feint Attack",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Struggle Bug",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Sturdy"
+      },
+      {
+        "name": "Swadloon",
+        "level": 22,
+        "types": [],
+        "moves": [
+          {
+            "name": "String Shot",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Struggle Bug",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Protect",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Razor Leaf",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Leaf Guard"
+      },
+      {
+        "name": "Leavanny",
+        "level": 24,
+        "types": [],
+        "moves": [
+          {
+            "name": "Cut",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Razor Leaf",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "String Shot",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Struggle Bug",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Swarm",
+        "item": "Sitrus Berry"
+      }
+    ],
+    "order": 18
+  },
+  {
+    "type": "location",
+    "name": "Relic Passage",
+    "order": 19
+  },
+  {
+    "type": "location",
+    "name": "Route 4",
+    "order": 20
+  },
+  {
+    "type": "fight",
+    "name": "Colress",
+    "location": "Route 4",
+    "team": [
+      {
+        "name": "Magnemite",
+        "level": 21,
+        "types": [],
+        "moves": [
+          {
+            "name": "Thunder Wave",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Spark",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Magnet Bomb",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Sturdy"
+      },
+      {
+        "name": "Klink",
+        "level": 23,
+        "types": [],
+        "moves": [
+          {
+            "name": "Charge",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Thunder Shock",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Gear Grind",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Plus"
+      }
+    ],
+    "order": 21
+  },
+  {
+    "type": "location",
+    "name": "Desert Resort",
+    "order": 22
+  },
+  {
+    "type": "location",
+    "name": "Relic Castle",
+    "order": 23
+  },
+  {
+    "type": "fight",
+    "name": "Ingo & Emmet",
+    "location": "Nimbasa Subway",
+    "team": [
+      {
+        "name": "Gurdurr",
+        "level": 26,
+        "types": [],
+        "moves": [
+          {
+            "name": "Wake Up Slap",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Low Kick",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Rock Throw",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Chip Away",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Sheer Force"
+      },
+      {
+        "name": "Boldore",
+        "level": 26,
+        "types": [],
+        "moves": [
+          {
+            "name": "Iron Defense",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Mud Slap",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Power Gem",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Smack Down",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Sturdy"
+      }
+    ],
+    "order": 24
+  },
+  {
+    "type": "fight",
+    "name": "Elesa",
+    "location": "Nimbasa City Gym",
+    "team": [
+      {
+        "name": "Emolga",
+        "level": 28,
+        "types": [],
+        "moves": [
+          {
+            "name": "Quick Attack",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Pursuit",
+            "type": "Dark",
+            "power": 40,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Volt Switch",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Static"
+      },
+      {
+        "name": "Flaaffy",
+        "level": 28,
+        "types": [],
+        "moves": [
+          {
+            "name": "Thunder Wave",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Volt Switch",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Take Down",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Static"
+      },
+      {
+        "name": "Zebstrika",
+        "level": 30,
+        "types": [],
+        "moves": [
+          {
+            "name": "Volt Switch",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Pursuit",
+            "type": "Dark",
+            "power": 40,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Flame Charge",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Quick Attack",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Motor Drive",
+        "item": "Sitrus Berry"
+      }
+    ],
+    "order": 25
+  },
+  {
+    "type": "location",
+    "name": "Route 16",
+    "order": 26
+  },
+  {
+    "type": "location",
+    "name": "Lostlorn Forest",
+    "order": 27
+  },
+  {
+    "type": "location",
+    "name": "Route 5",
+    "order": 28
+  },
+  {
+    "type": "location",
+    "name": "Driftveil Drawbridge",
+    "order": 29
+  },
+  {
+    "type": "location",
+    "name": "Driftveil City",
+    "order": 30
+  },
+  {
+    "type": "fight",
+    "name": "Clay",
+    "location": "Driftveil City Gym",
+    "team": [
+      {
+        "name": "Krokorok",
+        "level": 31,
+        "types": [],
+        "moves": [
+          {
+            "name": "Crunch",
+            "type": "Dark",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Torment",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Sand Tomb",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Bulldoze",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Intimidate"
+      },
+      {
+        "name": "Sandslash",
+        "level": 31,
+        "types": [],
+        "moves": [
+          {
+            "name": "Bulldoze",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Rollout",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Crush Claw",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Fury Cutter",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Sand Veil"
+      },
+      {
+        "name": "Excadrill",
+        "level": 33,
+        "types": [],
+        "moves": [
+          {
+            "name": "Slash",
+            "type": "Normal",
+            "power": 70,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Bulldoze",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Metal Claw",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Rock Slide",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Sand Force",
+        "item": "Sitrus Berry"
+      }
+    ],
+    "order": 31
+  },
+  {
+    "type": "fight",
+    "name": "Hugh",
+    "location": "Driftveil Tournament Round 1",
+    "team": [
+      {
+        "name": "Dewott",
+        "level": 25,
+        "types": [],
+        "moves": [
+          {
+            "name": "Aqua Jet",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Water Pulse",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Revenge",
+            "type": "Fighting",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Fury Cutter",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Torrent"
+      },
+      {
+        "name": "Simisage",
+        "level": 25,
+        "types": [],
+        "moves": [
+          {
+            "name": "Seed Bomb",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Leer",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Lick",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Fury Swipes",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Gluttony"
+      },
+      {
+        "name": "Tranquill",
+        "level": 25,
+        "types": [],
+        "moves": [
+          {
+            "name": "Air Cutter",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Roost",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Taunt",
+            "type": "Dark",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Detect",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Super Luck"
+      }
+    ],
+    "starter": "Fire",
+    "order": 32
+  },
+  {
+    "type": "fight",
+    "name": "Hugh",
+    "location": "Driftveil Tournament Round 1",
+    "team": [
+      {
+        "name": "Pignite",
+        "level": 25,
+        "types": [],
+        "moves": [
+          {
+            "name": "Take Down",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Smog",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Heat Crash",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Rollout",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Blaze"
+      },
+      {
+        "name": "Simipour",
+        "level": 25,
+        "types": [],
+        "moves": [
+          {
+            "name": "Scald",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Leer",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Lick",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Fury Swipes",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Gluttony"
+      },
+      {
+        "name": "Tranquill",
+        "level": 25,
+        "types": [],
+        "moves": [
+          {
+            "name": "Air Cutter",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Roost",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Taunt",
+            "type": "Dark",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Detect",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Super Luck"
+      }
+    ],
+    "starter": "Grass",
+    "order": 33
+  },
+  {
+    "type": "fight",
+    "name": "Hugh",
+    "location": "Driftveil Tournament Round 1",
+    "team": [
+      {
+        "name": "Servine",
+        "level": 25,
+        "types": [],
+        "moves": [
+          {
+            "name": "Leech Seed",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Leaf Blade",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Mega Drain",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Slam",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Overgrow"
+      },
+      {
+        "name": "Simisear",
+        "level": 25,
+        "types": [],
+        "moves": [
+          {
+            "name": "Flame Burst",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Leer",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Lick",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Fury Swipes",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Gluttony"
+      },
+      {
+        "name": "Tranquill",
+        "level": 25,
+        "types": [],
+        "moves": [
+          {
+            "name": "Air Cutter",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Roost",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Taunt",
+            "type": "Dark",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Detect",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Super Luck"
+      }
+    ],
+    "starter": "Water",
+    "order": 34
+  },
+  {
+    "type": "fight",
+    "name": "Cheren",
+    "location": "Driftveil Tournament Round 2",
+    "team": [
+      {
+        "name": "Stoutland",
+        "level": 25,
+        "types": [],
+        "moves": [
+          {
+            "name": "Tackle",
+            "type": "Normal",
+            "power": 40,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Work Up",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Odor Sleuth",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Bite",
+            "type": "Dark",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Special"
+          }
+        ],
+        "stats": [],
+        "ability": "Intimidate"
+      },
+      {
+        "name": "Cinccino",
+        "level": 25,
+        "types": [],
+        "moves": [
+          {
+            "name": "Sing",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Work Up",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Wake Up Slap",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Bullet Seed",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Cute Charm"
+      },
+      {
+        "name": "Watchog",
+        "level": 25,
+        "types": [],
+        "moves": [
+          {
+            "name": "Confuse Ray",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Work Up",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Hypnosis",
+            "type": "Psychic",
+            "power": 0,
+            "accuracy": 60,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Bite",
+            "type": "Dark",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Special"
+          }
+        ],
+        "stats": [],
+        "ability": "Illuminate"
+      }
+    ],
+    "order": 35
+  },
+  {
+    "type": "fight",
+    "name": "Colress",
+    "location": "Driftveil Tournament Round 3",
+    "team": [
+      {
+        "name": "Magneton",
+        "level": 25,
+        "types": [
+          "Electric",
+          "Steel"
+        ],
+        "moves": [
+          {
+            "name": "Thunder Wave",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Thunder Shock",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Supersonic",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 55,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Mirror Shot",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 50,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 95,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 120,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 70,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
+        "ability": "Sturdy"
+      },
+      {
+        "name": "Elgyem",
+        "level": 25,
+        "types": [],
+        "moves": [
+          {
+            "name": "Growl",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Headbutt",
+            "type": "Normal",
+            "power": 70,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Psybeam",
+            "type": "Psychic",
+            "power": 65,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Heal Block",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Telepathy"
+      },
+      {
+        "name": "Klink",
+        "level": 25,
+        "types": [],
+        "moves": [
+          {
+            "name": "Charge",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Thunder Shock",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Gear Grind",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Bind",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Plus"
+      }
+    ],
+    "order": 36
+  },
+  {
+    "type": "location",
+    "name": "Route 6",
+    "order": 37
+  },
+  {
+    "type": "location",
+    "name": "Mistralton Cave",
+    "order": 38
+  },
+  {
+    "type": "fight",
+    "name": "Skyla",
+    "location": "Mistralton City Gym",
+    "team": [
+      {
+        "name": "Swoobat",
+        "level": 37,
+        "types": [],
+        "moves": [
+          {
+            "name": "Heart Stamp",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Attract",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Acrobatics",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Assurance",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Unaware"
+      },
+      {
+        "name": "Skarmory",
+        "level": 37,
+        "types": [],
+        "moves": [
+          {
+            "name": "Aerial Ace",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Steel Wing",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Fury Attack",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Agility",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Sturdy",
+        "item": "Sitrus Berry"
+      },
+      {
+        "name": "Swanna",
+        "level": 39,
+        "types": [],
+        "moves": [
+          {
+            "name": "Roost",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Feather Dance",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Air Slash",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Bubble Beam",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Big Pecks",
+        "item": "Sitrus Berry"
+      }
+    ],
+    "order": 39
+  },
+  {
+    "type": "location",
+    "name": "Chargestone Cave",
+    "order": 40
+  },
+  {
+    "type": "location",
+    "name": "Route 7",
+    "order": 41
+  },
+  {
+    "type": "location",
+    "name": "Celestial Tower",
+    "order": 42
+  },
+  {
+    "type": "location",
+    "name": "Reversal Mountain",
+    "order": 43
+  },
+  {
+    "type": "location",
+    "name": "Strange House",
+    "order": 44
+  },
+  {
+    "type": "location",
+    "name": "Undella Town",
+    "order": 45
+  },
+  {
+    "type": "fight",
+    "name": "Hugh",
+    "location": "Undella Town",
+    "team": [
+      {
+        "name": "Unfezant",
+        "level": 39,
+        "types": [],
+        "moves": [
+          {
+            "name": "Taunt",
+            "type": "Dark",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Air Slash",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Razor Wind",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Detect",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Super Luck",
+        "item": "Scope Lens"
+      },
+      {
+        "name": "Simisage",
+        "level": 39,
+        "types": [],
+        "moves": [
+          {
+            "name": "Seed Bomb",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Leer",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Lick",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Fury Swipes",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Gluttony",
+        "item": "Miracle Seed"
+      },
+      {
+        "name": "Samurott",
+        "level": 41,
+        "types": [],
+        "moves": [
+          {
+            "name": "Aqua Jet",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Encore",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Revenge",
+            "type": "Fighting",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Slash",
+            "type": "Normal",
+            "power": 70,
+            "accuracy": 100,
+            "damageType": "Physical"
+          }
+        ],
+        "stats": [],
+        "ability": "Torrent",
+        "item": "Mystic Water"
+      }
+    ],
+    "starter": "Fire",
+    "order": 46
+  },
+  {
+    "type": "fight",
+    "name": "Hugh",
+    "location": "Undella Town",
+    "team": [
+      {
+        "name": "Unfezant",
+        "level": 39,
+        "types": [],
+        "moves": [
+          {
+            "name": "Taunt",
+            "type": "Dark",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Air Slash",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Razor Wind",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Detect",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Super Luck",
+        "item": "Scope Lens"
+      },
+      {
+        "name": "Simipour",
+        "level": 39,
+        "types": [],
+        "moves": [
+          {
+            "name": "Scald",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Leer",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Lick",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Fury Swipes",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Gluttony",
+        "item": "Mystic Water"
+      },
+      {
+        "name": "Emboar",
+        "level": 41,
+        "types": [],
+        "moves": [
+          {
+            "name": "Take Down",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Assurance",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Heat Crash",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Rollout",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Blaze",
+        "item": "Charcoal"
+      }
+    ],
+    "starter": "Grass",
+    "order": 47
+  },
+  {
+    "type": "fight",
+    "name": "Hugh",
+    "location": "Undella Town",
+    "team": [
+      {
+        "name": "Unfezant",
+        "level": 39,
+        "types": [],
+        "moves": [
+          {
+            "name": "Taunt",
+            "type": "Dark",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Air Slash",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Razor Wind",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Detect",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Super Luck",
+        "item": "Scope Lens"
+      },
+      {
+        "name": "Simisear",
+        "level": 39,
+        "types": [],
+        "moves": [
+          {
+            "name": "Flame Burst",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Leer",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Lick",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Fury Swipes",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Gluttony",
+        "item": "Charcoal"
+      },
+      {
+        "name": "Serperior",
+        "level": 41,
+        "types": [],
+        "moves": [
+          {
+            "name": "Coil",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Leaf Blade",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Mega Drain",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Slam",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Overgrow",
+        "item": "Miracle Seed"
+      }
+    ],
+    "starter": "Water",
+    "order": 48
+  },
+  {
+    "type": "location",
+    "name": "Undella Bay",
+    "order": 49
+  },
+  {
+    "type": "location",
+    "name": "Route 13",
+    "order": 50
+  },
+  {
+    "type": "fight",
+    "name": "Zinzolin & Grunt",
+    "location": "Lacunosa Town",
+    "team": [
+      {
+        "name": "Cryogonal",
+        "level": 42,
+        "types": [],
+        "moves": [
+          {
+            "name": "Light Screen",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Reflect",
+            "type": "Psychic",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Slash",
+            "type": "Normal",
+            "power": 70,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Ice Beam",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Levitate"
+      },
+      {
+        "name": "Sneasel",
+        "level": 44,
+        "types": [
+          "Dark",
+          "Ice"
+        ],
+        "moves": [
+          {
+            "name": "Snatch",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Punishment",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Slash",
+            "type": "Normal",
+            "power": 70,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Screech",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 85,
+            "damageType": "Physical"
+          }
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 55,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 95,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 55,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 35,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 75,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 115,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
+        "ability": "Inner Focus"
+      },
+      {
+        "name": "Golbat",
+        "level": 39,
+        "types": [
+          "Poison",
+          "Flying"
+        ],
+        "moves": [
+          {
+            "name": "Air Cutter",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Acrobatics",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Mean Look",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Poison Fang",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 75,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 80,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 75,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 90,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
+        "ability": "Inner Focus"
+      },
+      {
+        "name": "Garbodor",
+        "level": 39,
+        "types": [],
+        "moves": [
+          {
+            "name": "Sludge Bomb",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Clear Smog",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Toxic",
+            "type": "Poison",
+            "power": 0,
+            "accuracy": 90,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Body Slam",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Weak Armor"
+      }
+    ],
+    "order": 51
+  },
+  {
+    "type": "location",
+    "name": "Route 12",
+    "order": 52
+  },
+  {
+    "type": "location",
+    "name": "Village Bridge",
+    "order": 53
+  },
+  {
+    "type": "location",
+    "name": "Route 11",
+    "order": 54
+  },
+  {
+    "type": "location",
+    "name": "Route 9",
+    "order": 55
+  },
+  {
+    "type": "fight",
+    "name": "Drayden",
+    "location": "Opelucid City Gym",
+    "team": [
+      {
+        "name": "Druddigon",
+        "level": 46,
+        "types": [],
+        "moves": [
+          {
+            "name": "Revenge",
+            "type": "Fighting",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Crunch",
+            "type": "Dark",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Slash",
+            "type": "Normal",
+            "power": 70,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Dragon Tail",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Sheer Force"
+      },
+      {
+        "name": "Flygon",
+        "level": 46,
+        "types": [],
+        "moves": [
+          {
+            "name": "Rock Slide",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Dragon Tail",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Crunch",
+            "type": "Dark",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Earth Power",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Levitate"
+      },
+      {
+        "name": "Haxorus",
+        "level": 48,
+        "types": [],
+        "moves": [
+          {
+            "name": "Dragon Dance",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Dragon Tail",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Slash",
+            "type": "Normal",
+            "power": 70,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Assurance",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Mold Breaker",
+        "item": "Sitrus Berry"
+      }
+    ],
+    "order": 56
+  },
+  {
+    "type": "fight",
+    "name": "Zinzolin",
+    "location": "Opelucid City",
+    "team": [
+      {
+        "name": "Cryogonal",
+        "level": 46,
+        "types": [],
+        "moves": [
+          {
+            "name": "Slash",
+            "type": "Normal",
+            "power": 70,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Ice Beam",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Confuse Ray",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Reflect",
+            "type": "Psychic",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          }
+        ],
+        "stats": [],
+        "ability": "Levitate"
+      },
+      {
+        "name": "Cryogonal",
+        "level": 46,
+        "types": [],
+        "moves": [
+          {
+            "name": "Slash",
+            "type": "Normal",
+            "power": 70,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Ice Beam",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Confuse Ray",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Reflect",
+            "type": "Psychic",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          }
+        ],
+        "stats": [],
+        "ability": "Levitate"
+      },
+      {
+        "name": "Weavile",
+        "level": 48,
+        "types": [
+          "Dark",
+          "Ice"
+        ],
+        "moves": [
+          {
+            "name": "Slash",
+            "type": "Normal",
+            "power": 70,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Metal Claw",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Night Slash",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Ice Shard",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 120,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 45,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 85,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 125,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
+        "ability": "Pressure"
+      }
+    ],
+    "order": 57
+  },
+  {
+    "type": "fight",
+    "name": "Shadow",
+    "location": "Opelucid City",
+    "team": [
+      {
+        "name": "Pawniard",
+        "level": 46,
+        "types": [],
+        "moves": [
+          {
+            "name": "Metal Claw",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Feint Attack",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Slash",
+            "type": "Normal",
+            "power": 70,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Scary Face",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Defiant"
+      },
+      {
+        "name": "Pawniard",
+        "level": 46,
+        "types": [],
+        "moves": [
+          {
+            "name": "Metal Claw",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Feint Attack",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Slash",
+            "type": "Normal",
+            "power": 70,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Scary Face",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Inner Focus"
+      },
+      {
+        "name": "Absol",
+        "level": 48,
+        "types": [],
+        "moves": [
+          {
+            "name": "Swords Dance",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Slash",
+            "type": "Normal",
+            "power": 70,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Night Slash",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Future Sight",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Super Luck"
+      }
+    ],
+    "order": 58
+  },
+  {
+    "type": "location",
+    "name": "Seaside Cave",
+    "order": 59
+  },
+  {
+    "type": "location",
+    "name": "Route 21",
+    "order": 60
+  },
+  {
+    "type": "location",
+    "name": "Humilau City",
+    "order": 61
+  },
+  {
+    "type": "fight",
+    "name": "Marlon",
+    "location": "Humilau City Gym",
+    "team": [
+      {
+        "name": "Carracosta",
+        "level": 49,
+        "types": [],
+        "moves": [
+          {
+            "name": "Smack Down",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Shell Smash",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Scald",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Crunch",
+            "type": "Dark",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Special"
+          }
+        ],
+        "stats": [],
+        "ability": "Sturdy"
+      },
+      {
+        "name": "Wailord",
+        "level": 49,
+        "types": [],
+        "moves": [
+          {
+            "name": "Scald",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Amnesia",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Rollout",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Bounce",
+            "type": "Flying",
+            "power": 85,
+            "accuracy": 85,
+            "damageType": "Physical"
+          }
+        ],
+        "stats": [],
+        "ability": "Water Veil"
+      },
+      {
+        "name": "Jellicent",
+        "level": 51,
+        "types": [],
+        "moves": [
+          {
+            "name": "Brine",
+            "type": "Water",
+            "power": 65,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Scald",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Recover",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Ominous Wind",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Cursed Body",
+        "item": "Sitrus Berry"
+      }
+    ],
+    "order": 62
+  },
+  {
+    "type": "location",
+    "name": "Route 22",
+    "order": 63
+  },
+  {
+    "type": "fight",
+    "name": "Zinzolin & grunt",
+    "location": "Command Center",
+    "team": [
+      {
+        "name": "Cryogonal",
+        "level": 48,
+        "types": [],
+        "moves": [
+          {
+            "name": "Slash",
+            "type": "Normal",
+            "power": 70,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Ice Beam",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Confuse Ray",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Reflect",
+            "type": "Psychic",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          }
+        ],
+        "stats": [],
+        "ability": "Levitate"
+      },
+      {
+        "name": "Cryogonal",
+        "level": 48,
+        "types": [],
+        "moves": [
+          {
+            "name": "Slash",
+            "type": "Normal",
+            "power": 70,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Ice Beam",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Confuse Ray",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Light Screen",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Levitate"
+      },
+      {
+        "name": "Weavile",
+        "level": 50,
+        "types": [
+          "Dark",
+          "Ice"
+        ],
+        "moves": [
+          {
+            "name": "Slash",
+            "type": "Normal",
+            "power": 70,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Metal Claw",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Night Slash",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Ice Shard",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 120,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 45,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 85,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 125,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
+        "ability": "Pressure"
+      },
+      {
+        "name": "Liepard",
+        "level": 45,
+        "types": [],
+        "moves": [
+          {
+            "name": "Taunt",
+            "type": "Dark",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Assurance",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Night Slash",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Slash",
+            "type": "Normal",
+            "power": 70,
+            "accuracy": 100,
+            "damageType": "Physical"
+          }
+        ],
+        "stats": [],
+        "ability": "Limber"
+      },
+      {
+        "name": "Watchog",
+        "level": 45,
+        "types": [],
+        "moves": [
+          {
+            "name": "Slam",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Hyper Fang",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Baton Pass",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Mean Look",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Illuminate"
+      },
+      {
+        "name": "Scolipede",
+        "level": 45,
+        "types": [],
+        "moves": [
+          {
+            "name": "Steamroller",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Agility",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Baton Pass",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Toxic",
+            "type": "Poison",
+            "power": 0,
+            "accuracy": 90,
+            "damageType": "Physical"
+          }
+        ],
+        "stats": [],
+        "ability": "Poison Point"
+      }
+    ],
+    "order": 64
+  },
+  {
+    "type": "fight",
+    "name": "Zinzolin",
+    "location": "Kyurem's Location",
+    "team": [
+      {
+        "name": "Cryogonal",
+        "level": 49,
+        "types": [],
+        "moves": [
+          {
+            "name": "Slash",
+            "type": "Normal",
+            "power": 70,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Ice Beam",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Confuse Ray",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Reflect",
+            "type": "Psychic",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          }
+        ],
+        "stats": [],
+        "ability": "Levitate"
+      },
+      {
+        "name": "Cryogonal",
+        "level": 49,
+        "types": [],
+        "moves": [
+          {
+            "name": "Slash",
+            "type": "Normal",
+            "power": 70,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Ice Beam",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Confuse Ray",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Light Screen",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Levitate"
+      },
+      {
+        "name": "Weavile",
+        "level": 51,
+        "types": [
+          "Dark",
+          "Ice"
+        ],
+        "moves": [
+          {
+            "name": "Slash",
+            "type": "Normal",
+            "power": 70,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Metal Claw",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Night Slash",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Ice Shard",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 120,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 45,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 85,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 125,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
+        "ability": "Pressure"
+      }
+    ],
+    "order": 65
+  },
+  {
+    "type": "fight",
+    "name": "Colress",
+    "location": "Control Room",
+    "team": [
+      {
+        "name": "Magneton",
+        "level": 50,
+        "types": [
+          "Electric",
+          "Steel"
+        ],
+        "moves": [
+          {
+            "name": "Thunder Wave",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Volt Switch",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Tri Attack",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Flash Cannon",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 50,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 95,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 120,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 70,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
+        "ability": "Sturdy",
+        "item": "Eviolite"
+      },
+      {
+        "name": "Beheeyem",
+        "level": 50,
+        "types": [],
+        "moves": [
+          {
+            "name": "Psychic",
+            "type": "Psychic",
+            "power": 90,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Calm Mind",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Energy Ball",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Recover",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          }
+        ],
+        "stats": [],
+        "ability": "Synchronize"
+      },
+      {
+        "name": "Metang",
+        "level": 50,
+        "types": [],
+        "moves": [
+          {
+            "name": "Meteor Mash",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Rock Slide",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Agility",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Zen Headbutt",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Clear Body"
+      },
+      {
+        "name": "Magnezone",
+        "level": 50,
+        "types": [],
+        "moves": [
+          {
+            "name": "Discharge",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Thunder Wave",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Flash Cannon",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Explosion",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Sturdy"
+      },
+      {
+        "name": "Klinklang",
+        "level": 52,
+        "types": [],
+        "moves": [
+          {
+            "name": "Shift Gear",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Gear Grind",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Thunderbolt",
+            "type": "Electric",
+            "power": 90,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Giga Impact",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Plus",
+        "item": "Air Balloon"
+      }
+    ],
+    "order": 66
+  },
+  {
+    "type": "location",
+    "name": "Giant Chasm",
+    "order": 67
+  },
+  {
+    "type": "fight",
+    "name": "Ghetsis",
+    "location": "Giant Chasm",
+    "team": [
+      {
+        "name": "Cofagrigus",
+        "level": 50,
+        "types": [],
+        "moves": [
+          {
+            "name": "Shadow Ball",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Psychic",
+            "type": "Psychic",
+            "power": 90,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Protect",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Toxic",
+            "type": "Poison",
+            "power": 0,
+            "accuracy": 90,
+            "damageType": "Physical"
+          }
+        ],
+        "stats": [],
+        "ability": "Mummy",
+        "item": "Leftovers"
+      },
+      {
+        "name": "Seismitoad",
+        "level": 50,
+        "types": [],
+        "moves": [
+          {
+            "name": "Muddy Water",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Earthquake",
+            "type": "Ground",
+            "power": 100,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Drain Punch",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Sludge Wave",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Poison Touch"
+      },
+      {
+        "name": "Eelektross",
+        "level": 50,
+        "types": [],
+        "moves": [
+          {
+            "name": "Flamethrower",
+            "type": "Fire",
+            "power": 90,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Acrobatics",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Thunderbolt",
+            "type": "Electric",
+            "power": 90,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Crunch",
+            "type": "Dark",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Special"
+          }
+        ],
+        "stats": [],
+        "ability": "Levitate"
+      },
+      {
+        "name": "Drapion",
+        "level": 50,
+        "types": [
+          "Poison",
+          "Dark"
+        ],
+        "moves": [
+          {
+            "name": "Night Slash",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Earthquake",
+            "type": "Ground",
+            "power": 100,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Poison Fang",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "X Scissor",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 70,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 90,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 110,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 75,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 95,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
+        "ability": "Sniper"
+      },
+      {
+        "name": "Toxicroak",
+        "level": 50,
+        "types": [
+          "Poison",
+          "Fighting"
+        ],
+        "moves": [
+          {
+            "name": "Brick Break",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Shadow Ball",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Sucker Punch",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Poison Jab",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 83,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 106,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 86,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 85,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
+        "ability": "Anticipation"
+      },
+      {
+        "name": "Hydreigon",
+        "level": 52,
+        "types": [],
+        "moves": [
+          {
+            "name": "Dragon Rush",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Crunch",
+            "type": "Dark",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Rock Slide",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Frustration",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Levitate",
+        "item": "Life Orb"
+      }
+    ],
+    "order": 68
+  },
+  {
+    "type": "location",
+    "name": "Route 23",
+    "order": 69
+  },
+  {
+    "type": "location",
+    "name": "Victory Road",
+    "order": 70
+  },
+  {
+    "type": "fight",
+    "name": "Hugh",
+    "location": "Victory Road",
+    "team": [
+      {
+        "name": "Unfezant",
+        "level": 55,
+        "types": [],
+        "moves": [
+          {
+            "name": "Facade",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Aerial Ace",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "U Turn",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Swagger",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Super Luck",
+        "item": "Scope Lens"
+      },
+      {
+        "name": "Simisage",
+        "level": 55,
+        "types": [],
+        "moves": [
+          {
+            "name": "Energy Ball",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Crunch",
+            "type": "Dark",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Brick Break",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Rock Slide",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Gluttony",
+        "item": "Miracle Seed"
+      },
+      {
+        "name": "Bouffalant",
+        "level": 55,
+        "types": [],
+        "moves": [
+          {
+            "name": "Head Charge",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Wild Charge",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Megahorn",
+            "type": "Bug",
+            "power": 120,
+            "accuracy": 85,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Earthquake",
+            "type": "Ground",
+            "power": 100,
+            "accuracy": 100,
+            "damageType": "Physical"
+          }
+        ],
+        "stats": [],
+        "ability": "Sap Sipper"
+      },
+      {
+        "name": "Samurott",
+        "level": 57,
+        "types": [],
+        "moves": [
+          {
+            "name": "Surf",
+            "type": "Water",
+            "power": 90,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "X Scissor",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Revenge",
+            "type": "Fighting",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Ice Beam",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Torrent",
+        "item": "Mystic Water"
+      }
+    ],
+    "starter": "Fire",
+    "order": 71
+  },
+  {
+    "type": "fight",
+    "name": "Hugh",
+    "location": "Victory Road",
+    "team": [
+      {
+        "name": "Unfezant",
+        "level": 55,
+        "types": [],
+        "moves": [
+          {
+            "name": "Facade",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Aerial Ace",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "U Turn",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Swagger",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Super Luck",
+        "item": "Scope Lens"
+      },
+      {
+        "name": "Simipour",
+        "level": 55,
+        "types": [],
+        "moves": [
+          {
+            "name": "Surf",
+            "type": "Water",
+            "power": 90,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Rock Slide",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Crunch",
+            "type": "Dark",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Brick Break",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Gluttony",
+        "item": "Mystic Water"
+      },
+      {
+        "name": "Bouffalant",
+        "level": 55,
+        "types": [],
+        "moves": [
+          {
+            "name": "Head Charge",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Wild Charge",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Megahorn",
+            "type": "Bug",
+            "power": 120,
+            "accuracy": 85,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Earthquake",
+            "type": "Ground",
+            "power": 100,
+            "accuracy": 100,
+            "damageType": "Physical"
+          }
+        ],
+        "stats": [],
+        "ability": "Sap Sipper"
+      },
+      {
+        "name": "Emboar",
+        "level": 57,
+        "types": [],
+        "moves": [
+          {
+            "name": "Flamethrower",
+            "type": "Fire",
+            "power": 90,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Rock Slide",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Brick Break",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Scald",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Blaze",
+        "item": "Charcoal"
+      }
+    ],
+    "starter": "Grass",
+    "order": 72
+  },
+  {
+    "type": "fight",
+    "name": "Hugh",
+    "location": "Victory Road",
+    "team": [
+      {
+        "name": "Unfezant",
+        "level": 55,
+        "types": [],
+        "moves": [
+          {
+            "name": "Facade",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Aerial Ace",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "U Turn",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Swagger",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Super Luck",
+        "item": "Scope Lens"
+      },
+      {
+        "name": "Simisear",
+        "level": 55,
+        "types": [],
+        "moves": [
+          {
+            "name": "Rock Slide",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Crunch",
+            "type": "Dark",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Brick Break",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Flamethrower",
+            "type": "Fire",
+            "power": 90,
+            "accuracy": 100,
+            "damageType": "Special"
+          }
+        ],
+        "stats": [],
+        "ability": "Gluttony",
+        "item": "Charcoal"
+      },
+      {
+        "name": "Bouffalant",
+        "level": 55,
+        "types": [],
+        "moves": [
+          {
+            "name": "Head Charge",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Wild Charge",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Megahorn",
+            "type": "Bug",
+            "power": 120,
+            "accuracy": 85,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Earthquake",
+            "type": "Ground",
+            "power": 100,
+            "accuracy": 100,
+            "damageType": "Physical"
+          }
+        ],
+        "stats": [],
+        "ability": "Sap Sipper"
+      },
+      {
+        "name": "Serperior",
+        "level": 57,
+        "types": [],
+        "moves": [
+          {
+            "name": "Giga Drain",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Leaf Blade",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Dragon Tail",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Coil",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Overgrow",
+        "item": "Miracle Seed"
+      }
+    ],
+    "starter": "Water",
+    "order": 73
+  },
+  {
+    "type": "fight",
+    "name": "Shauntal",
+    "location": "Pokémon League W Room",
+    "team": [
+      {
+        "name": "Cofagrigus",
+        "level": 56,
+        "types": [],
+        "moves": [
+          {
+            "name": "Grass Knot",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Shadow Ball",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Will O Wisp",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Psychic",
+            "type": "Psychic",
+            "power": 90,
+            "accuracy": 100,
+            "damageType": "Special"
+          }
+        ],
+        "stats": [],
+        "ability": "Mummy"
+      },
+      {
+        "name": "Drifblim",
+        "level": 56,
+        "types": [],
+        "moves": [
+          {
+            "name": "Acrobatics",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Thunderbolt",
+            "type": "Electric",
+            "power": 90,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Shadow Ball",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Psychic",
+            "type": "Psychic",
+            "power": 90,
+            "accuracy": 100,
+            "damageType": "Special"
+          }
+        ],
+        "stats": [],
+        "ability": "Aftermath"
+      },
+      {
+        "name": "Golurk",
+        "level": 56,
+        "types": [],
+        "moves": [
+          {
+            "name": "Heavy Slam",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Earthquake",
+            "type": "Ground",
+            "power": 100,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Brick Break",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Shadow Punch",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Iron Fist"
+      },
+      {
+        "name": "Chandelure",
+        "level": 58,
+        "types": [],
+        "moves": [
+          {
+            "name": "Fire Blast",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Energy Ball",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Shadow Ball",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Psychic",
+            "type": "Psychic",
+            "power": 90,
+            "accuracy": 100,
+            "damageType": "Special"
+          }
+        ],
+        "stats": [],
+        "ability": "Flame Body",
+        "item": "Sitrus Berry"
+      }
+    ],
+    "order": 74
+  },
+  {
+    "type": "fight",
+    "name": "Grimsley",
+    "location": "Pokémon League NW Room",
+    "team": [
+      {
+        "name": "Liepard",
+        "level": 56,
+        "types": [],
+        "moves": [
+          {
+            "name": "Fake Out",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Attract",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Night Slash",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Aerial Ace",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Limber"
+      },
+      {
+        "name": "Scrafty",
+        "level": 56,
+        "types": [],
+        "moves": [
+          {
+            "name": "Rock Tomb",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Crunch",
+            "type": "Dark",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Brick Break",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Poison Jab",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Moxie"
+      },
+      {
+        "name": "Krookodile",
+        "level": 56,
+        "types": [],
+        "moves": [
+          {
+            "name": "Crunch",
+            "type": "Dark",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Dragon Claw",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Rock Tomb",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Earthquake",
+            "type": "Ground",
+            "power": 100,
+            "accuracy": 100,
+            "damageType": "Physical"
+          }
+        ],
+        "stats": [],
+        "ability": "Intimidate"
+      },
+      {
+        "name": "Bisharp",
+        "level": 58,
+        "types": [],
+        "moves": [
+          {
+            "name": "Night Slash",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Aerial Ace",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "X Scissor",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Metal Claw",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Defiant",
+        "item": "Sitrus Berry"
+      }
+    ],
+    "order": 75
+  },
+  {
+    "type": "fight",
+    "name": "Caitlin",
+    "location": "Pokémon League NE Room",
+    "team": [
+      {
+        "name": "Musharna",
+        "level": 56,
+        "types": [],
+        "moves": [
+          {
+            "name": "Reflect",
+            "type": "Psychic",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Yawn",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Dream Eater",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Charge Beam",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Synchronize"
+      },
+      {
+        "name": "Sigilyph",
+        "level": 56,
+        "types": [],
+        "moves": [
+          {
+            "name": "Psychic",
+            "type": "Psychic",
+            "power": 90,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Shadow Ball",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Ice Beam",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Air Slash",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Wonder Skin"
+      },
+      {
+        "name": "Reuniclus",
+        "level": 56,
+        "types": [],
+        "moves": [
+          {
+            "name": "Psychic",
+            "type": "Psychic",
+            "power": 90,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Energy Ball",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Focus Blast",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Recover",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          }
+        ],
+        "stats": [],
+        "ability": "Magic Guard"
+      },
+      {
+        "name": "Gothitelle",
+        "level": 58,
+        "types": [],
+        "moves": [
+          {
+            "name": "Calm Mind",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Psychic",
+            "type": "Psychic",
+            "power": 90,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Shadow Ball",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Thunderbolt",
+            "type": "Electric",
+            "power": 90,
+            "accuracy": 100,
+            "damageType": "Special"
+          }
+        ],
+        "stats": [],
+        "ability": "Frisk",
+        "item": "Sitrus Berry"
+      }
+    ],
+    "order": 76
+  },
+  {
+    "type": "fight",
+    "name": "Marshal",
+    "location": "Pokémon League E Room",
+    "team": [
+      {
+        "name": "Throh",
+        "level": 56,
+        "types": [],
+        "moves": [
+          {
+            "name": "Storm Throw",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Bulldoze",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Rock Tomb",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Payback",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Guts"
+      },
+      {
+        "name": "Sawk",
+        "level": 56,
+        "types": [],
+        "moves": [
+          {
+            "name": "Brick Break",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Rock Slide",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Retaliate",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Payback",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Sturdy"
+      },
+      {
+        "name": "Mienshao",
+        "level": 56,
+        "types": [],
+        "moves": [
+          {
+            "name": "High Jump Kick",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "U Turn",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Bounce",
+            "type": "Flying",
+            "power": 85,
+            "accuracy": 85,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Retaliate",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Regenerator"
+      },
+      {
+        "name": "Conkeldurr",
+        "level": 58,
+        "types": [],
+        "moves": [
+          {
+            "name": "Hammer Arm",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Bulk Up",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Stone Edge",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Retaliate",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Sheer Force",
+        "item": "Sitrus Berry"
+      }
+    ],
+    "order": 77
+  },
+  {
+    "type": "fight",
+    "name": "Iris",
+    "location": "Pokémon League Champion",
+    "team": [
+      {
+        "name": "Hydreigon",
+        "level": 57,
+        "types": [],
+        "moves": [
+          {
+            "name": "Dragon Pulse",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Surf",
+            "type": "Water",
+            "power": 90,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Flamethrower",
+            "type": "Fire",
+            "power": 90,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Charge Beam",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Levitate"
+      },
+      {
+        "name": "Druddigon",
+        "level": 57,
+        "types": [],
+        "moves": [
+          {
+            "name": "Dragon Tail",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Rock Slide",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Flamethrower",
+            "type": "Fire",
+            "power": 90,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Focus Blast",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Sheer Force",
+        "item": "Life Orb"
+      },
+      {
+        "name": "Aggron",
+        "level": 57,
+        "types": [],
+        "moves": [
+          {
+            "name": "Rock Slide",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Double Edge",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Earthquake",
+            "type": "Ground",
+            "power": 100,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Autotomize",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Rock Head"
+      },
+      {
+        "name": "Archeops",
+        "level": 57,
+        "types": [],
+        "moves": [
+          {
+            "name": "Acrobatics",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Rock Slide",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Dragon Claw",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Endeavor",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Physical"
+          }
+        ],
+        "stats": [],
+        "ability": "Defeatist"
+      },
+      {
+        "name": "Lapras",
+        "level": 57,
+        "types": [],
+        "moves": [
+          {
+            "name": "Surf",
+            "type": "Water",
+            "power": 90,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Ice Beam",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Thunderbolt",
+            "type": "Electric",
+            "power": 90,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Sing",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Water Absorb"
+      },
+      {
+        "name": "Haxorus",
+        "level": 59,
+        "types": [],
+        "moves": [
+          {
+            "name": "Dual Chop",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Dragon Dance",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          },
+          {
+            "name": "Earthquake",
+            "type": "Ground",
+            "power": 100,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "X Scissor",
+            "type": null,
+            "power": null,
+            "accuracy": null,
+            "damageType": null
+          }
+        ],
+        "stats": [],
+        "ability": "Mold Breaker",
+        "item": "Focus Sash"
+      }
+    ],
+    "order": 78
+  },
+  {
+    "type": "location",
+    "name": "Marvelous Bridge",
+    "order": 79
+  },
+  {
+    "type": "location",
+    "name": "Route 15",
+    "order": 80
+  },
+  {
+    "type": "location",
+    "name": "Route 14",
+    "order": 81
+  },
+  {
+    "type": "location",
+    "name": "Abundant Shrine",
+    "order": 82
+  },
+  {
+    "type": "location",
+    "name": "Moor of Icirrus",
+    "order": 83
+  },
+  {
+    "type": "location",
+    "name": "Icirrus City",
+    "order": 84
+  },
+  {
+    "type": "location",
+    "name": "Dragonspiral Tower",
+    "order": 85
+  },
+  {
+    "type": "location",
+    "name": "Twist Mountain",
+    "order": 86
+  },
+  {
+    "type": "location",
+    "name": "Clay Tunnel",
+    "order": 87
+  },
+  {
+    "type": "location",
+    "name": "Underground Ruins",
+    "order": 88
+  },
+  {
+    "type": "location",
+    "name": "Pinwheel Forest",
+    "order": 89
+  },
+  {
+    "type": "location",
+    "name": "Nacrene City",
+    "order": 90
+  },
+  {
+    "type": "location",
+    "name": "Route 3",
+    "order": 91
+  },
+  {
+    "type": "location",
+    "name": "Wellspring Cave",
+    "order": 92
+  },
+  {
+    "type": "location",
+    "name": "Striaton City",
+    "order": 93
+  },
+  {
+    "type": "location",
+    "name": "Dreamyard",
+    "order": 94
+  },
+  {
+    "type": "location",
+    "name": "Route 2",
+    "order": 95
+  },
+  {
+    "type": "location",
+    "name": "Accumula Town",
+    "order": 96
+  },
+  {
+    "type": "location",
+    "name": "Route 1",
+    "order": 97
+  },
+  {
+    "type": "location",
+    "name": "Route 17",
+    "order": 98
+  },
+  {
+    "type": "location",
+    "name": "Route 18",
+    "order": 99
+  },
+  {
+    "type": "location",
+    "name": "P2 Laboratory",
+    "order": 100
+  },
+  {
+    "type": "location",
+    "name": "Nature Preserve",
+    "order": 101
+  }
 ]
