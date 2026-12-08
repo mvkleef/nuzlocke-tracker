@@ -1467,9 +1467,15 @@
     }
 
     function getSpriteUrl(species) {
-      return getPokemonData(species).then(pokemon => {
-        return pokemon && pokemon.sprites && pokemon.sprites.front_default;
-      });
+      const pokemonName = normalizePokemonName(species);
+      const pokemon = POKEMON_DATA.find(entry =>
+        normalizePokemonName(entry.name) === pokemonName
+      );
+      if (pokemon && pokemon.sprite) {
+        return Promise.resolve(`resources/sprites/mons/Base/${encodeURIComponent(pokemon.sprite)}`);
+      }
+
+      return Promise.resolve('resources/sprites/mons/0.png');
     }
 
     function getPokemonEvolutionOptions(species) {

@@ -458,7 +458,7 @@
           }
         ],
         "statsSource": "PokeAPI",
-        "Item": "Oran Berry",
+        "item": "Oran Berry",
         "ability": "Sturdy"
       }
     ],
@@ -1145,7 +1145,7 @@
           }
         ],
         "statsSource": "PokeAPI",
-        "Item": "Sitrus Berry",
+        "item": "Sitrus Berry",
         "ability": "Thick Fat"
       }
     ],
@@ -2220,7 +2220,7 @@
           }
         ],
         "statsSource": "PokeAPI",
-        "Item": "Sitrus Berry",
+        "item": "Sitrus Berry",
         "ability": "Static"
       }
     ],
@@ -2853,7 +2853,7 @@
           }
         ],
         "statsSource": "PokeAPI",
-        "Item": "White Herb",
+        "item": "White Herb",
         "ability": "White Smoke"
       }
     ],
@@ -3161,7 +3161,7 @@
           }
         ],
         "statsSource": "PokeAPI",
-        "Item": "Sitrus Berry",
+        "item": "Sitrus Berry",
         "ability": "Truant"
       }
     ],
@@ -4377,7 +4377,7 @@
           }
         ],
         "statsSource": "PokeAPI",
-        "Item": "Oran Berry",
+        "item": "Oran Berry",
         "ability": "Natural Cure"
       }
     ],
@@ -6273,7 +6273,7 @@
           }
         ],
         "statsSource": "PokeAPI",
-        "Item": "Sitrus Berry",
+        "item": "Sitrus Berry",
         "ability": "Levitate"
       },
       {
@@ -6346,7 +6346,7 @@
           }
         ],
         "statsSource": "PokeAPI",
-        "Item": "Sitrus Berry",
+        "item": "Sitrus Berry",
         "ability": "Levitate"
       }
     ],
@@ -7561,7 +7561,7 @@
           }
         ],
         "statsSource": "PokeAPI",
-        "Item": "Chesto Berry",
+        "item": "Chesto Berry",
         "ability": "Swift Swim"
       }
     ],
@@ -8375,7 +8375,7 @@
           }
         ],
         "statsSource": "PokeAPI",
-        "Item": "Sitrus Berry",
+        "item": "Sitrus Berry",
         "ability": "Pressure"
       }
     ],
@@ -8740,7 +8740,7 @@
           }
         ],
         "statsSource": "PokeAPI",
-        "Item": "Sitrus Berry",
+        "item": "Sitrus Berry",
         "ability": "Pressure"
       }
     ],
@@ -9107,7 +9107,7 @@
           }
         ],
         "statsSource": "PokeAPI",
-        "Item": "Sitrus Berry",
+        "item": "Sitrus Berry",
         "ability": "Thick Fat"
       }
     ],
@@ -9475,7 +9475,7 @@
           }
         ],
         "statsSource": "PokeAPI",
-        "Item": "Sitrus Berry",
+        "item": "Sitrus Berry",
         "ability": "Intimidate"
       }
     ],
@@ -9914,7 +9914,7 @@
           }
         ],
         "statsSource": "PokeAPI",
-        "Item": "Sitrus Berry",
+        "item": "Sitrus Berry",
         "ability": "Marvel Scale"
       }
     ],
@@ -10355,7 +10355,7 @@
           }
         ],
         "statsSource": "PokeAPI",
-        "Item": "Sitrus Berry",
+        "item": "Sitrus Berry",
         "ability": "Clear Body"
       }
     ],

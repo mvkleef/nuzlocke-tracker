@@ -10991,7 +10991,7 @@
           }
         ],
         "statsSource": "PokeAPI",
-        "Item": "Sitrus Berry",
+        "item": "Sitrus Berry",
         "ability": "Marvel Scale"
       },
       {
