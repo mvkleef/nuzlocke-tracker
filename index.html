@@ -1100,7 +1100,9 @@
           const patch = mergeGamePatches(gamePatch, modePatch);
           const definitions = applyGamePatchToDefinitions(gameData, patch)
             .filter(definition => definition.type === 'location' || definition.type === 'fight')
-            .sort((first, second) => first.order - second.order);
+            .sort((first, second) =>
+              (first.displayOrder ?? first.order) - (second.displayOrder ?? second.order)
+            );
 
           return {
             ...gameFile,
