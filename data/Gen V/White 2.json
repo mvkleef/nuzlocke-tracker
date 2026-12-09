@@ -30,10 +30,10 @@
           },
           {
             "name": "Tail Whip",
-            "type": null,
+            "type": "Normal",
             "power": null,
-            "accuracy": null,
-            "damageType": null
+            "accuracy": 100,
+            "damageType": "Status"
           }
         ],
         "stats": [
@@ -96,10 +96,10 @@
           },
           {
             "name": "Tail Whip",
-            "type": null,
+            "type": "Normal",
             "power": null,
-            "accuracy": null,
-            "damageType": null
+            "accuracy": 100,
+            "damageType": "Status"
           }
         ],
         "stats": [
@@ -248,10 +248,10 @@
           },
           {
             "name": "Tail Whip",
-            "type": null,
+            "type": "Normal",
             "power": null,
-            "accuracy": null,
-            "damageType": null
+            "accuracy": 100,
+            "damageType": "Status"
           }
         ],
         "stats": [
@@ -314,10 +314,10 @@
           },
           {
             "name": "Tail Whip",
-            "type": null,
+            "type": "Normal",
             "power": null,
-            "accuracy": null,
-            "damageType": null
+            "accuracy": 100,
+            "damageType": "Status"
           }
         ],
         "stats": [
@@ -446,10 +446,10 @@
           },
           {
             "name": "Work Up",
-            "type": null,
+            "type": "Normal",
             "power": null,
             "accuracy": null,
-            "damageType": null
+            "damageType": "Status"
           },
           {
             "name": "Bite",
@@ -510,10 +510,10 @@
           },
           {
             "name": "Work Up",
-            "type": null,
+            "type": "Normal",
             "power": null,
             "accuracy": null,
-            "damageType": null
+            "damageType": "Status"
           },
           {
             "name": "Bite",
@@ -580,10 +580,10 @@
         "moves": [
           {
             "name": "Assurance",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Dark",
+            "power": 50,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Tackle",
@@ -594,10 +594,10 @@
           },
           {
             "name": "Smog",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Poison",
+            "power": 20,
+            "accuracy": 70,
+            "damageType": "Special"
           }
         ],
         "stats": [
@@ -645,24 +645,24 @@
         "moves": [
           {
             "name": "Venoshock",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Poison",
+            "power": 65,
+            "accuracy": 100,
+            "damageType": "Special"
           },
           {
             "name": "Poison Sting",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Poison",
+            "power": 15,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Protect",
-            "type": null,
+            "type": "Normal",
             "power": null,
             "accuracy": null,
-            "damageType": null
+            "damageType": "Status"
           },
           {
             "name": "Pursuit",
@@ -740,31 +740,31 @@
         "moves": [
           {
             "name": "Rock Polish",
-            "type": null,
+            "type": "Rock",
             "power": null,
             "accuracy": null,
-            "damageType": null
+            "damageType": "Status"
           },
           {
             "name": "Smack Down",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Rock",
+            "power": 50,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Feint Attack",
-            "type": null,
-            "power": null,
+            "type": "Dark",
+            "power": 60,
             "accuracy": null,
-            "damageType": null
+            "damageType": "Physical"
           },
           {
             "name": "Struggle Bug",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Bug",
+            "power": 30,
+            "accuracy": 100,
+            "damageType": "Special"
           }
         ],
         "stats": [
@@ -812,31 +812,31 @@
         "moves": [
           {
             "name": "String Shot",
-            "type": null,
+            "type": "Bug",
             "power": null,
-            "accuracy": null,
-            "damageType": null
+            "accuracy": 95,
+            "damageType": "Status"
           },
           {
             "name": "Struggle Bug",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Bug",
+            "power": 30,
+            "accuracy": 100,
+            "damageType": "Special"
           },
           {
             "name": "Protect",
-            "type": null,
+            "type": "Normal",
             "power": null,
             "accuracy": null,
-            "damageType": null
+            "damageType": "Status"
           },
           {
             "name": "Razor Leaf",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Grass",
+            "power": 55,
+            "accuracy": 95,
+            "damageType": "Physical"
           }
         ],
         "stats": [
@@ -884,31 +884,31 @@
         "moves": [
           {
             "name": "Cut",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Normal",
+            "power": 50,
+            "accuracy": 95,
+            "damageType": "Physical"
           },
           {
             "name": "Razor Leaf",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Grass",
+            "power": 55,
+            "accuracy": 95,
+            "damageType": "Physical"
           },
           {
             "name": "String Shot",
-            "type": null,
+            "type": "Bug",
             "power": null,
-            "accuracy": null,
-            "damageType": null
+            "accuracy": 95,
+            "damageType": "Status"
           },
           {
             "name": "Struggle Bug",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Bug",
+            "power": 30,
+            "accuracy": 100,
+            "damageType": "Special"
           }
         ],
         "stats": [
@@ -975,24 +975,24 @@
         "moves": [
           {
             "name": "Thunder Wave",
-            "type": null,
+            "type": "Electric",
             "power": null,
-            "accuracy": null,
-            "damageType": null
+            "accuracy": 100,
+            "damageType": "Status"
           },
           {
             "name": "Spark",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Electric",
+            "power": 65,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Magnet Bomb",
-            "type": null,
-            "power": null,
+            "type": "Steel",
+            "power": 60,
             "accuracy": null,
-            "damageType": null
+            "damageType": "Physical"
           }
         ],
         "stats": [
@@ -1039,24 +1039,24 @@
         "moves": [
           {
             "name": "Charge",
-            "type": null,
+            "type": "Electric",
             "power": null,
             "accuracy": null,
-            "damageType": null
+            "damageType": "Status"
           },
           {
             "name": "Thunder Shock",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Electric",
+            "power": 40,
+            "accuracy": 100,
+            "damageType": "Special"
           },
           {
             "name": "Gear Grind",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Steel",
+            "power": 50,
+            "accuracy": 85,
+            "damageType": "Physical"
           }
         ],
         "stats": [
@@ -1121,31 +1121,31 @@
         "moves": [
           {
             "name": "Wake Up Slap",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Fighting",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Low Kick",
-            "type": null,
+            "type": "Fighting",
             "power": null,
-            "accuracy": null,
-            "damageType": null
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Rock Throw",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Rock",
+            "power": 50,
+            "accuracy": 90,
+            "damageType": "Physical"
           },
           {
             "name": "Chip Away",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Normal",
+            "power": 70,
+            "accuracy": 100,
+            "damageType": "Physical"
           }
         ],
         "stats": [
@@ -1192,31 +1192,31 @@
         "moves": [
           {
             "name": "Iron Defense",
-            "type": null,
+            "type": "Steel",
             "power": null,
             "accuracy": null,
-            "damageType": null
+            "damageType": "Status"
           },
           {
             "name": "Mud Slap",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Ground",
+            "power": 20,
+            "accuracy": 100,
+            "damageType": "Special"
           },
           {
             "name": "Power Gem",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Rock",
+            "power": 70,
+            "accuracy": 100,
+            "damageType": "Special"
           },
           {
             "name": "Smack Down",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Rock",
+            "power": 50,
+            "accuracy": 100,
+            "damageType": "Physical"
           }
         ],
         "stats": [
@@ -1272,10 +1272,10 @@
         "moves": [
           {
             "name": "Quick Attack",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Normal",
+            "power": 40,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Pursuit",
@@ -1286,10 +1286,10 @@
           },
           {
             "name": "Volt Switch",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Electric",
+            "power": 70,
+            "accuracy": 100,
+            "damageType": "Special"
           }
         ],
         "stats": [
@@ -1336,24 +1336,24 @@
         "moves": [
           {
             "name": "Thunder Wave",
-            "type": null,
+            "type": "Electric",
             "power": null,
-            "accuracy": null,
-            "damageType": null
+            "accuracy": 100,
+            "damageType": "Status"
           },
           {
             "name": "Volt Switch",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Electric",
+            "power": 70,
+            "accuracy": 100,
+            "damageType": "Special"
           },
           {
             "name": "Take Down",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Normal",
+            "power": 90,
+            "accuracy": 85,
+            "damageType": "Physical"
           }
         ],
         "stats": [
@@ -1400,10 +1400,10 @@
         "moves": [
           {
             "name": "Volt Switch",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Electric",
+            "power": 70,
+            "accuracy": 100,
+            "damageType": "Special"
           },
           {
             "name": "Pursuit",
@@ -1414,17 +1414,17 @@
           },
           {
             "name": "Flame Charge",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Fire",
+            "power": 50,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Quick Attack",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Normal",
+            "power": 40,
+            "accuracy": 100,
+            "damageType": "Physical"
           }
         ],
         "stats": [
@@ -1513,24 +1513,24 @@
           },
           {
             "name": "Torment",
-            "type": null,
+            "type": "Dark",
             "power": null,
-            "accuracy": null,
-            "damageType": null
+            "accuracy": 100,
+            "damageType": "Status"
           },
           {
             "name": "Sand Tomb",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Ground",
+            "power": 35,
+            "accuracy": 85,
+            "damageType": "Physical"
           },
           {
             "name": "Bulldoze",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Ground",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Physical"
           }
         ],
         "stats": [
@@ -1577,31 +1577,31 @@
         "moves": [
           {
             "name": "Bulldoze",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Ground",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Rollout",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Rock",
+            "power": 30,
+            "accuracy": 90,
+            "damageType": "Physical"
           },
           {
             "name": "Crush Claw",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Normal",
+            "power": 75,
+            "accuracy": 95,
+            "damageType": "Physical"
           },
           {
             "name": "Fury Cutter",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Bug",
+            "power": 20,
+            "accuracy": 95,
+            "damageType": "Physical"
           }
         ],
         "stats": [
@@ -1656,24 +1656,24 @@
           },
           {
             "name": "Bulldoze",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Ground",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Metal Claw",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Steel",
+            "power": 50,
+            "accuracy": 95,
+            "damageType": "Physical"
           },
           {
             "name": "Rock Slide",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Rock",
+            "power": 75,
+            "accuracy": 90,
+            "damageType": "Physical"
           }
         ],
         "stats": [
@@ -1729,17 +1729,17 @@
         "moves": [
           {
             "name": "Aqua Jet",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Water",
+            "power": 40,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Water Pulse",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Water",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Special"
           },
           {
             "name": "Revenge",
@@ -1750,10 +1750,10 @@
           },
           {
             "name": "Fury Cutter",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Bug",
+            "power": 20,
+            "accuracy": 95,
+            "damageType": "Physical"
           }
         ],
         "stats": [
@@ -1800,10 +1800,10 @@
         "moves": [
           {
             "name": "Seed Bomb",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Grass",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Leer",
@@ -1814,17 +1814,17 @@
           },
           {
             "name": "Lick",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Ghost",
+            "power": 20,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Fury Swipes",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Normal",
+            "power": 18,
+            "accuracy": 80,
+            "damageType": "Physical"
           }
         ],
         "stats": [
@@ -1872,17 +1872,17 @@
         "moves": [
           {
             "name": "Air Cutter",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Flying",
+            "power": 55,
+            "accuracy": 95,
+            "damageType": "Special"
           },
           {
             "name": "Roost",
-            "type": null,
+            "type": "Flying",
             "power": null,
             "accuracy": null,
-            "damageType": null
+            "damageType": "Status"
           },
           {
             "name": "Taunt",
@@ -1893,10 +1893,10 @@
           },
           {
             "name": "Detect",
-            "type": null,
+            "type": "Fighting",
             "power": null,
             "accuracy": null,
-            "damageType": null
+            "damageType": "Status"
           }
         ],
         "stats": [
@@ -1953,31 +1953,31 @@
         "moves": [
           {
             "name": "Take Down",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Normal",
+            "power": 90,
+            "accuracy": 85,
+            "damageType": "Physical"
           },
           {
             "name": "Smog",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Poison",
+            "power": 20,
+            "accuracy": 70,
+            "damageType": "Special"
           },
           {
             "name": "Heat Crash",
-            "type": null,
+            "type": "Fire",
             "power": null,
-            "accuracy": null,
-            "damageType": null
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Rollout",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Rock",
+            "power": 30,
+            "accuracy": 90,
+            "damageType": "Physical"
           }
         ],
         "stats": [
@@ -2024,10 +2024,10 @@
         "moves": [
           {
             "name": "Scald",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Water",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Special"
           },
           {
             "name": "Leer",
@@ -2038,17 +2038,17 @@
           },
           {
             "name": "Lick",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Ghost",
+            "power": 20,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Fury Swipes",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Normal",
+            "power": 18,
+            "accuracy": 80,
+            "damageType": "Physical"
           }
         ],
         "stats": [
@@ -2096,17 +2096,17 @@
         "moves": [
           {
             "name": "Air Cutter",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Flying",
+            "power": 55,
+            "accuracy": 95,
+            "damageType": "Special"
           },
           {
             "name": "Roost",
-            "type": null,
+            "type": "Flying",
             "power": null,
             "accuracy": null,
-            "damageType": null
+            "damageType": "Status"
           },
           {
             "name": "Taunt",
@@ -2117,10 +2117,10 @@
           },
           {
             "name": "Detect",
-            "type": null,
+            "type": "Fighting",
             "power": null,
             "accuracy": null,
-            "damageType": null
+            "damageType": "Status"
           }
         ],
         "stats": [
@@ -2176,31 +2176,31 @@
         "moves": [
           {
             "name": "Leech Seed",
-            "type": null,
+            "type": "Grass",
             "power": null,
-            "accuracy": null,
-            "damageType": null
+            "accuracy": 90,
+            "damageType": "Status"
           },
           {
             "name": "Leaf Blade",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Grass",
+            "power": 90,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Mega Drain",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Grass",
+            "power": 40,
+            "accuracy": 100,
+            "damageType": "Special"
           },
           {
             "name": "Slam",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Normal",
+            "power": 80,
+            "accuracy": 75,
+            "damageType": "Physical"
           }
         ],
         "stats": [
@@ -2247,10 +2247,10 @@
         "moves": [
           {
             "name": "Flame Burst",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Fire",
+            "power": 70,
+            "accuracy": 100,
+            "damageType": "Special"
           },
           {
             "name": "Leer",
@@ -2261,17 +2261,17 @@
           },
           {
             "name": "Lick",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Ghost",
+            "power": 20,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Fury Swipes",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Normal",
+            "power": 18,
+            "accuracy": 80,
+            "damageType": "Physical"
           }
         ],
         "stats": [
@@ -2319,17 +2319,17 @@
         "moves": [
           {
             "name": "Air Cutter",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Flying",
+            "power": 55,
+            "accuracy": 95,
+            "damageType": "Special"
           },
           {
             "name": "Roost",
-            "type": null,
+            "type": "Flying",
             "power": null,
             "accuracy": null,
-            "damageType": null
+            "damageType": "Status"
           },
           {
             "name": "Taunt",
@@ -2340,10 +2340,10 @@
           },
           {
             "name": "Detect",
-            "type": null,
+            "type": "Fighting",
             "power": null,
             "accuracy": null,
-            "damageType": null
+            "damageType": "Status"
           }
         ],
         "stats": [
@@ -2406,17 +2406,17 @@
           },
           {
             "name": "Work Up",
-            "type": null,
+            "type": "Normal",
             "power": null,
             "accuracy": null,
-            "damageType": null
+            "damageType": "Status"
           },
           {
             "name": "Odor Sleuth",
-            "type": null,
+            "type": "Normal",
             "power": null,
             "accuracy": null,
-            "damageType": null
+            "damageType": "Status"
           },
           {
             "name": "Bite",
@@ -2470,31 +2470,31 @@
         "moves": [
           {
             "name": "Sing",
-            "type": null,
+            "type": "Normal",
             "power": null,
-            "accuracy": null,
-            "damageType": null
+            "accuracy": 55,
+            "damageType": "Status"
           },
           {
             "name": "Work Up",
-            "type": null,
+            "type": "Normal",
             "power": null,
             "accuracy": null,
-            "damageType": null
+            "damageType": "Status"
           },
           {
             "name": "Wake Up Slap",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Fighting",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Bullet Seed",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Grass",
+            "power": 25,
+            "accuracy": 100,
+            "damageType": "Physical"
           }
         ],
         "stats": [
@@ -2541,17 +2541,17 @@
         "moves": [
           {
             "name": "Confuse Ray",
-            "type": null,
+            "type": "Ghost",
             "power": null,
-            "accuracy": null,
-            "damageType": null
+            "accuracy": 100,
+            "damageType": "Status"
           },
           {
             "name": "Work Up",
-            "type": null,
+            "type": "Normal",
             "power": null,
             "accuracy": null,
-            "damageType": null
+            "damageType": "Status"
           },
           {
             "name": "Hypnosis",
@@ -2621,17 +2621,17 @@
         "moves": [
           {
             "name": "Thunder Wave",
-            "type": null,
+            "type": "Electric",
             "power": null,
-            "accuracy": null,
-            "damageType": null
+            "accuracy": 100,
+            "damageType": "Status"
           },
           {
             "name": "Thunder Shock",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Electric",
+            "power": 40,
+            "accuracy": 100,
+            "damageType": "Special"
           },
           {
             "name": "Supersonic",
@@ -2642,10 +2642,10 @@
           },
           {
             "name": "Mirror Shot",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Steel",
+            "power": 65,
+            "accuracy": 85,
+            "damageType": "Special"
           }
         ],
         "stats": [
@@ -2713,10 +2713,10 @@
           },
           {
             "name": "Heal Block",
-            "type": null,
+            "type": "Psychic",
             "power": null,
-            "accuracy": null,
-            "damageType": null
+            "accuracy": 100,
+            "damageType": "Status"
           }
         ],
         "stats": [
@@ -2763,31 +2763,31 @@
         "moves": [
           {
             "name": "Charge",
-            "type": null,
+            "type": "Electric",
             "power": null,
             "accuracy": null,
-            "damageType": null
+            "damageType": "Status"
           },
           {
             "name": "Thunder Shock",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Electric",
+            "power": 40,
+            "accuracy": 100,
+            "damageType": "Special"
           },
           {
             "name": "Gear Grind",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Steel",
+            "power": 50,
+            "accuracy": 85,
+            "damageType": "Physical"
           },
           {
             "name": "Bind",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Normal",
+            "power": 15,
+            "accuracy": 85,
+            "damageType": "Physical"
           }
         ],
         "stats": [
@@ -2853,31 +2853,31 @@
         "moves": [
           {
             "name": "Heart Stamp",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Psychic",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Attract",
-            "type": null,
+            "type": "Normal",
             "power": null,
-            "accuracy": null,
-            "damageType": null
+            "accuracy": 100,
+            "damageType": "Status"
           },
           {
             "name": "Acrobatics",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Flying",
+            "power": 55,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Assurance",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Dark",
+            "power": 50,
+            "accuracy": 100,
+            "damageType": "Physical"
           }
         ],
         "stats": [
@@ -2925,31 +2925,31 @@
         "moves": [
           {
             "name": "Aerial Ace",
-            "type": null,
-            "power": null,
+            "type": "Flying",
+            "power": 60,
             "accuracy": null,
-            "damageType": null
+            "damageType": "Physical"
           },
           {
             "name": "Steel Wing",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Steel",
+            "power": 70,
+            "accuracy": 90,
+            "damageType": "Physical"
           },
           {
             "name": "Fury Attack",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Normal",
+            "power": 15,
+            "accuracy": 85,
+            "damageType": "Physical"
           },
           {
             "name": "Agility",
-            "type": null,
+            "type": "Psychic",
             "power": null,
             "accuracy": null,
-            "damageType": null
+            "damageType": "Status"
           }
         ],
         "stats": [
@@ -2998,31 +2998,31 @@
         "moves": [
           {
             "name": "Roost",
-            "type": null,
+            "type": "Flying",
             "power": null,
             "accuracy": null,
-            "damageType": null
+            "damageType": "Status"
           },
           {
             "name": "Feather Dance",
-            "type": null,
+            "type": "Flying",
             "power": null,
-            "accuracy": null,
-            "damageType": null
+            "accuracy": 100,
+            "damageType": "Status"
           },
           {
             "name": "Air Slash",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Flying",
+            "power": 75,
+            "accuracy": 95,
+            "damageType": "Special"
           },
           {
             "name": "Bubble Beam",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Water",
+            "power": 65,
+            "accuracy": 100,
+            "damageType": "Special"
           }
         ],
         "stats": [
@@ -3116,24 +3116,24 @@
           },
           {
             "name": "Air Slash",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Flying",
+            "power": 75,
+            "accuracy": 95,
+            "damageType": "Special"
           },
           {
             "name": "Razor Wind",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Normal",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Special"
           },
           {
             "name": "Detect",
-            "type": null,
+            "type": "Fighting",
             "power": null,
             "accuracy": null,
-            "damageType": null
+            "damageType": "Status"
           }
         ],
         "stats": [
@@ -3181,10 +3181,10 @@
         "moves": [
           {
             "name": "Seed Bomb",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Grass",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Leer",
@@ -3195,17 +3195,17 @@
           },
           {
             "name": "Lick",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Ghost",
+            "power": 20,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Fury Swipes",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Normal",
+            "power": 18,
+            "accuracy": 80,
+            "damageType": "Physical"
           }
         ],
         "stats": [
@@ -3253,17 +3253,17 @@
         "moves": [
           {
             "name": "Aqua Jet",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Water",
+            "power": 40,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Encore",
-            "type": null,
+            "type": "Normal",
             "power": null,
-            "accuracy": null,
-            "damageType": null
+            "accuracy": 100,
+            "damageType": "Status"
           },
           {
             "name": "Revenge",
@@ -3342,24 +3342,24 @@
           },
           {
             "name": "Air Slash",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Flying",
+            "power": 75,
+            "accuracy": 95,
+            "damageType": "Special"
           },
           {
             "name": "Razor Wind",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Normal",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Special"
           },
           {
             "name": "Detect",
-            "type": null,
+            "type": "Fighting",
             "power": null,
             "accuracy": null,
-            "damageType": null
+            "damageType": "Status"
           }
         ],
         "stats": [
@@ -3407,10 +3407,10 @@
         "moves": [
           {
             "name": "Scald",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Water",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Special"
           },
           {
             "name": "Leer",
@@ -3421,17 +3421,17 @@
           },
           {
             "name": "Lick",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Ghost",
+            "power": 20,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Fury Swipes",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Normal",
+            "power": 18,
+            "accuracy": 80,
+            "damageType": "Physical"
           }
         ],
         "stats": [
@@ -3480,31 +3480,31 @@
         "moves": [
           {
             "name": "Take Down",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Normal",
+            "power": 90,
+            "accuracy": 85,
+            "damageType": "Physical"
           },
           {
             "name": "Assurance",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Dark",
+            "power": 50,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Heat Crash",
-            "type": null,
+            "type": "Fire",
             "power": null,
-            "accuracy": null,
-            "damageType": null
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Rollout",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Rock",
+            "power": 30,
+            "accuracy": 90,
+            "damageType": "Physical"
           }
         ],
         "stats": [
@@ -3569,24 +3569,24 @@
           },
           {
             "name": "Air Slash",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Flying",
+            "power": 75,
+            "accuracy": 95,
+            "damageType": "Special"
           },
           {
             "name": "Razor Wind",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Normal",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Special"
           },
           {
             "name": "Detect",
-            "type": null,
+            "type": "Fighting",
             "power": null,
             "accuracy": null,
-            "damageType": null
+            "damageType": "Status"
           }
         ],
         "stats": [
@@ -3634,10 +3634,10 @@
         "moves": [
           {
             "name": "Flame Burst",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Fire",
+            "power": 70,
+            "accuracy": 100,
+            "damageType": "Special"
           },
           {
             "name": "Leer",
@@ -3648,17 +3648,17 @@
           },
           {
             "name": "Lick",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Ghost",
+            "power": 20,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Fury Swipes",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Normal",
+            "power": 18,
+            "accuracy": 80,
+            "damageType": "Physical"
           }
         ],
         "stats": [
@@ -3706,31 +3706,31 @@
         "moves": [
           {
             "name": "Coil",
-            "type": null,
+            "type": "Poison",
             "power": null,
             "accuracy": null,
-            "damageType": null
+            "damageType": "Status"
           },
           {
             "name": "Leaf Blade",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Grass",
+            "power": 90,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Mega Drain",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Grass",
+            "power": 40,
+            "accuracy": 100,
+            "damageType": "Special"
           },
           {
             "name": "Slam",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Normal",
+            "power": 80,
+            "accuracy": 75,
+            "damageType": "Physical"
           }
         ],
         "stats": [
@@ -3797,10 +3797,10 @@
         "moves": [
           {
             "name": "Light Screen",
-            "type": null,
+            "type": "Psychic",
             "power": null,
             "accuracy": null,
-            "damageType": null
+            "damageType": "Status"
           },
           {
             "name": "Reflect",
@@ -3818,10 +3818,10 @@
           },
           {
             "name": "Ice Beam",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Ice",
+            "power": 95,
+            "accuracy": 100,
+            "damageType": "Special"
           }
         ],
         "stats": [
@@ -3869,17 +3869,17 @@
         "moves": [
           {
             "name": "Snatch",
-            "type": null,
+            "type": "Dark",
             "power": null,
             "accuracy": null,
-            "damageType": null
+            "damageType": "Status"
           },
           {
             "name": "Punishment",
-            "type": null,
+            "type": "Dark",
             "power": null,
-            "accuracy": null,
-            "damageType": null
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Slash",
@@ -3941,31 +3941,31 @@
         "moves": [
           {
             "name": "Air Cutter",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Flying",
+            "power": 55,
+            "accuracy": 95,
+            "damageType": "Special"
           },
           {
             "name": "Acrobatics",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Flying",
+            "power": 55,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Mean Look",
-            "type": null,
+            "type": "Normal",
             "power": null,
             "accuracy": null,
-            "damageType": null
+            "damageType": "Status"
           },
           {
             "name": "Poison Fang",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Poison",
+            "power": 50,
+            "accuracy": 100,
+            "damageType": "Physical"
           }
         ],
         "stats": [
@@ -4012,17 +4012,17 @@
         "moves": [
           {
             "name": "Sludge Bomb",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Poison",
+            "power": 90,
+            "accuracy": 100,
+            "damageType": "Special"
           },
           {
             "name": "Clear Smog",
-            "type": null,
-            "power": null,
+            "type": "Poison",
+            "power": 50,
             "accuracy": null,
-            "damageType": null
+            "damageType": "Special"
           },
           {
             "name": "Toxic",
@@ -4033,10 +4033,10 @@
           },
           {
             "name": "Body Slam",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Normal",
+            "power": 85,
+            "accuracy": 100,
+            "damageType": "Physical"
           }
         ],
         "stats": [
@@ -4132,10 +4132,10 @@
           },
           {
             "name": "Dragon Tail",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Dragon",
+            "power": 60,
+            "accuracy": 90,
+            "damageType": "Physical"
           }
         ],
         "stats": [
@@ -4183,17 +4183,17 @@
         "moves": [
           {
             "name": "Rock Slide",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Rock",
+            "power": 75,
+            "accuracy": 90,
+            "damageType": "Physical"
           },
           {
             "name": "Dragon Tail",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Dragon",
+            "power": 60,
+            "accuracy": 90,
+            "damageType": "Physical"
           },
           {
             "name": "Crunch",
@@ -4204,10 +4204,10 @@
           },
           {
             "name": "Earth Power",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Ground",
+            "power": 90,
+            "accuracy": 100,
+            "damageType": "Special"
           }
         ],
         "stats": [
@@ -4254,17 +4254,17 @@
         "moves": [
           {
             "name": "Dragon Dance",
-            "type": null,
+            "type": "Dragon",
             "power": null,
             "accuracy": null,
-            "damageType": null
+            "damageType": "Status"
           },
           {
             "name": "Dragon Tail",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Dragon",
+            "power": 60,
+            "accuracy": 90,
+            "damageType": "Physical"
           },
           {
             "name": "Slash",
@@ -4275,10 +4275,10 @@
           },
           {
             "name": "Assurance",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Dark",
+            "power": 50,
+            "accuracy": 100,
+            "damageType": "Physical"
           }
         ],
         "stats": [
@@ -4341,17 +4341,17 @@
           },
           {
             "name": "Ice Beam",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Ice",
+            "power": 95,
+            "accuracy": 100,
+            "damageType": "Special"
           },
           {
             "name": "Confuse Ray",
-            "type": null,
+            "type": "Ghost",
             "power": null,
-            "accuracy": null,
-            "damageType": null
+            "accuracy": 100,
+            "damageType": "Status"
           },
           {
             "name": "Reflect",
@@ -4412,17 +4412,17 @@
           },
           {
             "name": "Ice Beam",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Ice",
+            "power": 95,
+            "accuracy": 100,
+            "damageType": "Special"
           },
           {
             "name": "Confuse Ray",
-            "type": null,
+            "type": "Ghost",
             "power": null,
-            "accuracy": null,
-            "damageType": null
+            "accuracy": 100,
+            "damageType": "Status"
           },
           {
             "name": "Reflect",
@@ -4484,24 +4484,24 @@
           },
           {
             "name": "Metal Claw",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Steel",
+            "power": 50,
+            "accuracy": 95,
+            "damageType": "Physical"
           },
           {
             "name": "Night Slash",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Dark",
+            "power": 70,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Ice Shard",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Ice",
+            "power": 40,
+            "accuracy": 100,
+            "damageType": "Physical"
           }
         ],
         "stats": [
@@ -4557,17 +4557,17 @@
         "moves": [
           {
             "name": "Metal Claw",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Steel",
+            "power": 50,
+            "accuracy": 95,
+            "damageType": "Physical"
           },
           {
             "name": "Feint Attack",
-            "type": null,
-            "power": null,
+            "type": "Dark",
+            "power": 60,
             "accuracy": null,
-            "damageType": null
+            "damageType": "Physical"
           },
           {
             "name": "Slash",
@@ -4578,10 +4578,10 @@
           },
           {
             "name": "Scary Face",
-            "type": null,
+            "type": "Normal",
             "power": null,
-            "accuracy": null,
-            "damageType": null
+            "accuracy": 100,
+            "damageType": "Status"
           }
         ],
         "stats": [
@@ -4629,17 +4629,17 @@
         "moves": [
           {
             "name": "Metal Claw",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Steel",
+            "power": 50,
+            "accuracy": 95,
+            "damageType": "Physical"
           },
           {
             "name": "Feint Attack",
-            "type": null,
-            "power": null,
+            "type": "Dark",
+            "power": 60,
             "accuracy": null,
-            "damageType": null
+            "damageType": "Physical"
           },
           {
             "name": "Slash",
@@ -4650,10 +4650,10 @@
           },
           {
             "name": "Scary Face",
-            "type": null,
+            "type": "Normal",
             "power": null,
-            "accuracy": null,
-            "damageType": null
+            "accuracy": 100,
+            "damageType": "Status"
           }
         ],
         "stats": [
@@ -4700,10 +4700,10 @@
         "moves": [
           {
             "name": "Swords Dance",
-            "type": null,
+            "type": "Normal",
             "power": null,
             "accuracy": null,
-            "damageType": null
+            "damageType": "Status"
           },
           {
             "name": "Slash",
@@ -4714,17 +4714,17 @@
           },
           {
             "name": "Night Slash",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Dark",
+            "power": 70,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Future Sight",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Psychic",
+            "power": 100,
+            "accuracy": 100,
+            "damageType": "Special"
           }
         ],
         "stats": [
@@ -4795,24 +4795,24 @@
         "moves": [
           {
             "name": "Smack Down",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Rock",
+            "power": 50,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Shell Smash",
-            "type": null,
+            "type": "Normal",
             "power": null,
             "accuracy": null,
-            "damageType": null
+            "damageType": "Status"
           },
           {
             "name": "Scald",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Water",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Special"
           },
           {
             "name": "Crunch",
@@ -4866,24 +4866,24 @@
         "moves": [
           {
             "name": "Scald",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Water",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Special"
           },
           {
             "name": "Amnesia",
-            "type": null,
+            "type": "Psychic",
             "power": null,
             "accuracy": null,
-            "damageType": null
+            "damageType": "Status"
           },
           {
             "name": "Rollout",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Rock",
+            "power": 30,
+            "accuracy": 90,
+            "damageType": "Physical"
           },
           {
             "name": "Bounce",
@@ -4945,10 +4945,10 @@
           },
           {
             "name": "Scald",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Water",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Special"
           },
           {
             "name": "Recover",
@@ -4959,10 +4959,10 @@
           },
           {
             "name": "Ominous Wind",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Ghost",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Special"
           }
         ],
         "stats": [
@@ -5030,17 +5030,17 @@
           },
           {
             "name": "Ice Beam",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Ice",
+            "power": 95,
+            "accuracy": 100,
+            "damageType": "Special"
           },
           {
             "name": "Confuse Ray",
-            "type": null,
+            "type": "Ghost",
             "power": null,
-            "accuracy": null,
-            "damageType": null
+            "accuracy": 100,
+            "damageType": "Status"
           },
           {
             "name": "Reflect",
@@ -5101,24 +5101,24 @@
           },
           {
             "name": "Ice Beam",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Ice",
+            "power": 95,
+            "accuracy": 100,
+            "damageType": "Special"
           },
           {
             "name": "Confuse Ray",
-            "type": null,
+            "type": "Ghost",
             "power": null,
-            "accuracy": null,
-            "damageType": null
+            "accuracy": 100,
+            "damageType": "Status"
           },
           {
             "name": "Light Screen",
-            "type": null,
+            "type": "Psychic",
             "power": null,
             "accuracy": null,
-            "damageType": null
+            "damageType": "Status"
           }
         ],
         "stats": [
@@ -5173,24 +5173,24 @@
           },
           {
             "name": "Metal Claw",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Steel",
+            "power": 50,
+            "accuracy": 95,
+            "damageType": "Physical"
           },
           {
             "name": "Night Slash",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Dark",
+            "power": 70,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Ice Shard",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Ice",
+            "power": 40,
+            "accuracy": 100,
+            "damageType": "Physical"
           }
         ],
         "stats": [
@@ -5244,17 +5244,17 @@
           },
           {
             "name": "Assurance",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Dark",
+            "power": 50,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Night Slash",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Dark",
+            "power": 70,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Slash",
@@ -5308,31 +5308,31 @@
         "moves": [
           {
             "name": "Slam",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Normal",
+            "power": 80,
+            "accuracy": 75,
+            "damageType": "Physical"
           },
           {
             "name": "Hyper Fang",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Normal",
+            "power": 80,
+            "accuracy": 90,
+            "damageType": "Physical"
           },
           {
             "name": "Baton Pass",
-            "type": null,
+            "type": "Normal",
             "power": null,
             "accuracy": null,
-            "damageType": null
+            "damageType": "Status"
           },
           {
             "name": "Mean Look",
-            "type": null,
+            "type": "Normal",
             "power": null,
             "accuracy": null,
-            "damageType": null
+            "damageType": "Status"
           }
         ],
         "stats": [
@@ -5380,24 +5380,24 @@
         "moves": [
           {
             "name": "Steamroller",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Bug",
+            "power": 65,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Agility",
-            "type": null,
+            "type": "Psychic",
             "power": null,
             "accuracy": null,
-            "damageType": null
+            "damageType": "Status"
           },
           {
             "name": "Baton Pass",
-            "type": null,
+            "type": "Normal",
             "power": null,
             "accuracy": null,
-            "damageType": null
+            "damageType": "Status"
           },
           {
             "name": "Toxic",
@@ -5466,17 +5466,17 @@
           },
           {
             "name": "Ice Beam",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Ice",
+            "power": 95,
+            "accuracy": 100,
+            "damageType": "Special"
           },
           {
             "name": "Confuse Ray",
-            "type": null,
+            "type": "Ghost",
             "power": null,
-            "accuracy": null,
-            "damageType": null
+            "accuracy": 100,
+            "damageType": "Status"
           },
           {
             "name": "Reflect",
@@ -5537,24 +5537,24 @@
           },
           {
             "name": "Ice Beam",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Ice",
+            "power": 95,
+            "accuracy": 100,
+            "damageType": "Special"
           },
           {
             "name": "Confuse Ray",
-            "type": null,
+            "type": "Ghost",
             "power": null,
-            "accuracy": null,
-            "damageType": null
+            "accuracy": 100,
+            "damageType": "Status"
           },
           {
             "name": "Light Screen",
-            "type": null,
+            "type": "Psychic",
             "power": null,
             "accuracy": null,
-            "damageType": null
+            "damageType": "Status"
           }
         ],
         "stats": [
@@ -5609,24 +5609,24 @@
           },
           {
             "name": "Metal Claw",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Steel",
+            "power": 50,
+            "accuracy": 95,
+            "damageType": "Physical"
           },
           {
             "name": "Night Slash",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Dark",
+            "power": 70,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Ice Shard",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Ice",
+            "power": 40,
+            "accuracy": 100,
+            "damageType": "Physical"
           }
         ],
         "stats": [
@@ -5682,31 +5682,31 @@
         "moves": [
           {
             "name": "Thunder Wave",
-            "type": null,
+            "type": "Electric",
             "power": null,
-            "accuracy": null,
-            "damageType": null
+            "accuracy": 100,
+            "damageType": "Status"
           },
           {
             "name": "Volt Switch",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Electric",
+            "power": 70,
+            "accuracy": 100,
+            "damageType": "Special"
           },
           {
             "name": "Tri Attack",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Normal",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Special"
           },
           {
             "name": "Flash Cannon",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Steel",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Special"
           }
         ],
         "stats": [
@@ -5761,17 +5761,17 @@
           },
           {
             "name": "Calm Mind",
-            "type": null,
+            "type": "Psychic",
             "power": null,
             "accuracy": null,
-            "damageType": null
+            "damageType": "Status"
           },
           {
             "name": "Energy Ball",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Grass",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Special"
           },
           {
             "name": "Recover",
@@ -5826,31 +5826,31 @@
         "moves": [
           {
             "name": "Meteor Mash",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Steel",
+            "power": 100,
+            "accuracy": 85,
+            "damageType": "Physical"
           },
           {
             "name": "Rock Slide",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Rock",
+            "power": 75,
+            "accuracy": 90,
+            "damageType": "Physical"
           },
           {
             "name": "Agility",
-            "type": null,
+            "type": "Psychic",
             "power": null,
             "accuracy": null,
-            "damageType": null
+            "damageType": "Status"
           },
           {
             "name": "Zen Headbutt",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Psychic",
+            "power": 80,
+            "accuracy": 90,
+            "damageType": "Physical"
           }
         ],
         "stats": [
@@ -5898,31 +5898,31 @@
         "moves": [
           {
             "name": "Discharge",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Electric",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Special"
           },
           {
             "name": "Thunder Wave",
-            "type": null,
+            "type": "Electric",
             "power": null,
-            "accuracy": null,
-            "damageType": null
+            "accuracy": 100,
+            "damageType": "Status"
           },
           {
             "name": "Flash Cannon",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Steel",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Special"
           },
           {
             "name": "Explosion",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Normal",
+            "power": 250,
+            "accuracy": 100,
+            "damageType": "Physical"
           }
         ],
         "stats": [
@@ -5969,17 +5969,17 @@
         "moves": [
           {
             "name": "Shift Gear",
-            "type": null,
+            "type": "Steel",
             "power": null,
             "accuracy": null,
-            "damageType": null
+            "damageType": "Status"
           },
           {
             "name": "Gear Grind",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Steel",
+            "power": 50,
+            "accuracy": 85,
+            "damageType": "Physical"
           },
           {
             "name": "Thunderbolt",
@@ -5990,10 +5990,10 @@
           },
           {
             "name": "Giga Impact",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Normal",
+            "power": 150,
+            "accuracy": 90,
+            "damageType": "Physical"
           }
         ],
         "stats": [
@@ -6054,10 +6054,10 @@
         "moves": [
           {
             "name": "Shadow Ball",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Ghost",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Special"
           },
           {
             "name": "Psychic",
@@ -6068,10 +6068,10 @@
           },
           {
             "name": "Protect",
-            "type": null,
+            "type": "Normal",
             "power": null,
             "accuracy": null,
-            "damageType": null
+            "damageType": "Status"
           },
           {
             "name": "Toxic",
@@ -6127,10 +6127,10 @@
         "moves": [
           {
             "name": "Muddy Water",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Water",
+            "power": 95,
+            "accuracy": 85,
+            "damageType": "Special"
           },
           {
             "name": "Earthquake",
@@ -6141,17 +6141,17 @@
           },
           {
             "name": "Drain Punch",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Fighting",
+            "power": 75,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Sludge Wave",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Poison",
+            "power": 95,
+            "accuracy": 100,
+            "damageType": "Special"
           }
         ],
         "stats": [
@@ -6205,10 +6205,10 @@
           },
           {
             "name": "Acrobatics",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Flying",
+            "power": 55,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Thunderbolt",
@@ -6270,10 +6270,10 @@
         "moves": [
           {
             "name": "Night Slash",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Dark",
+            "power": 70,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Earthquake",
@@ -6284,17 +6284,17 @@
           },
           {
             "name": "Poison Fang",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Poison",
+            "power": 50,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "X Scissor",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Bug",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Physical"
           }
         ],
         "stats": [
@@ -6342,31 +6342,31 @@
         "moves": [
           {
             "name": "Brick Break",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Fighting",
+            "power": 75,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Shadow Ball",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Ghost",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Special"
           },
           {
             "name": "Sucker Punch",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Dark",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Poison Jab",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Poison",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Physical"
           }
         ],
         "stats": [
@@ -6414,10 +6414,10 @@
         "moves": [
           {
             "name": "Dragon Rush",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Dragon",
+            "power": 100,
+            "accuracy": 75,
+            "damageType": "Physical"
           },
           {
             "name": "Crunch",
@@ -6428,17 +6428,17 @@
           },
           {
             "name": "Rock Slide",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Rock",
+            "power": 75,
+            "accuracy": 90,
+            "damageType": "Physical"
           },
           {
             "name": "Frustration",
-            "type": null,
+            "type": "Normal",
             "power": null,
-            "accuracy": null,
-            "damageType": null
+            "accuracy": 100,
+            "damageType": "Physical"
           }
         ],
         "stats": [
@@ -6505,31 +6505,31 @@
         "moves": [
           {
             "name": "Facade",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Normal",
+            "power": 70,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Aerial Ace",
-            "type": null,
-            "power": null,
+            "type": "Flying",
+            "power": 60,
             "accuracy": null,
-            "damageType": null
+            "damageType": "Physical"
           },
           {
             "name": "U Turn",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Bug",
+            "power": 70,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Swagger",
-            "type": null,
+            "type": "Normal",
             "power": null,
-            "accuracy": null,
-            "damageType": null
+            "accuracy": 90,
+            "damageType": "Status"
           }
         ],
         "stats": [
@@ -6577,10 +6577,10 @@
         "moves": [
           {
             "name": "Energy Ball",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Grass",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Special"
           },
           {
             "name": "Crunch",
@@ -6591,17 +6591,17 @@
           },
           {
             "name": "Brick Break",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Fighting",
+            "power": 75,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Rock Slide",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Rock",
+            "power": 75,
+            "accuracy": 90,
+            "damageType": "Physical"
           }
         ],
         "stats": [
@@ -6649,17 +6649,17 @@
         "moves": [
           {
             "name": "Head Charge",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Normal",
+            "power": 120,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Wild Charge",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Electric",
+            "power": 90,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Megahorn",
@@ -6727,10 +6727,10 @@
           },
           {
             "name": "X Scissor",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Bug",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Revenge",
@@ -6741,10 +6741,10 @@
           },
           {
             "name": "Ice Beam",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Ice",
+            "power": 95,
+            "accuracy": 100,
+            "damageType": "Special"
           }
         ],
         "stats": [
@@ -6802,31 +6802,31 @@
         "moves": [
           {
             "name": "Facade",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Normal",
+            "power": 70,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Aerial Ace",
-            "type": null,
-            "power": null,
+            "type": "Flying",
+            "power": 60,
             "accuracy": null,
-            "damageType": null
+            "damageType": "Physical"
           },
           {
             "name": "U Turn",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Bug",
+            "power": 70,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Swagger",
-            "type": null,
+            "type": "Normal",
             "power": null,
-            "accuracy": null,
-            "damageType": null
+            "accuracy": 90,
+            "damageType": "Status"
           }
         ],
         "stats": [
@@ -6881,10 +6881,10 @@
           },
           {
             "name": "Rock Slide",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Rock",
+            "power": 75,
+            "accuracy": 90,
+            "damageType": "Physical"
           },
           {
             "name": "Crunch",
@@ -6895,10 +6895,10 @@
           },
           {
             "name": "Brick Break",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Fighting",
+            "power": 75,
+            "accuracy": 100,
+            "damageType": "Physical"
           }
         ],
         "stats": [
@@ -6946,17 +6946,17 @@
         "moves": [
           {
             "name": "Head Charge",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Normal",
+            "power": 120,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Wild Charge",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Electric",
+            "power": 90,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Megahorn",
@@ -7025,24 +7025,24 @@
           },
           {
             "name": "Rock Slide",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Rock",
+            "power": 75,
+            "accuracy": 90,
+            "damageType": "Physical"
           },
           {
             "name": "Brick Break",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Fighting",
+            "power": 75,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Scald",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Water",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Special"
           }
         ],
         "stats": [
@@ -7100,31 +7100,31 @@
         "moves": [
           {
             "name": "Facade",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Normal",
+            "power": 70,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Aerial Ace",
-            "type": null,
-            "power": null,
+            "type": "Flying",
+            "power": 60,
             "accuracy": null,
-            "damageType": null
+            "damageType": "Physical"
           },
           {
             "name": "U Turn",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Bug",
+            "power": 70,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Swagger",
-            "type": null,
+            "type": "Normal",
             "power": null,
-            "accuracy": null,
-            "damageType": null
+            "accuracy": 90,
+            "damageType": "Status"
           }
         ],
         "stats": [
@@ -7172,10 +7172,10 @@
         "moves": [
           {
             "name": "Rock Slide",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Rock",
+            "power": 75,
+            "accuracy": 90,
+            "damageType": "Physical"
           },
           {
             "name": "Crunch",
@@ -7186,10 +7186,10 @@
           },
           {
             "name": "Brick Break",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Fighting",
+            "power": 75,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Flamethrower",
@@ -7244,17 +7244,17 @@
         "moves": [
           {
             "name": "Head Charge",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Normal",
+            "power": 120,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Wild Charge",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Electric",
+            "power": 90,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Megahorn",
@@ -7315,31 +7315,31 @@
         "moves": [
           {
             "name": "Giga Drain",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Grass",
+            "power": 75,
+            "accuracy": 100,
+            "damageType": "Special"
           },
           {
             "name": "Leaf Blade",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Grass",
+            "power": 90,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Dragon Tail",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Dragon",
+            "power": 60,
+            "accuracy": 90,
+            "damageType": "Physical"
           },
           {
             "name": "Coil",
-            "type": null,
+            "type": "Poison",
             "power": null,
             "accuracy": null,
-            "damageType": null
+            "damageType": "Status"
           }
         ],
         "stats": [
@@ -7396,24 +7396,24 @@
         "moves": [
           {
             "name": "Grass Knot",
-            "type": null,
+            "type": "Grass",
             "power": null,
-            "accuracy": null,
-            "damageType": null
+            "accuracy": 100,
+            "damageType": "Special"
           },
           {
             "name": "Shadow Ball",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Ghost",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Special"
           },
           {
             "name": "Will O Wisp",
-            "type": null,
+            "type": "Fire",
             "power": null,
-            "accuracy": null,
-            "damageType": null
+            "accuracy": 75,
+            "damageType": "Status"
           },
           {
             "name": "Psychic",
@@ -7468,10 +7468,10 @@
         "moves": [
           {
             "name": "Acrobatics",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Flying",
+            "power": 55,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Thunderbolt",
@@ -7482,10 +7482,10 @@
           },
           {
             "name": "Shadow Ball",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Ghost",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Special"
           },
           {
             "name": "Psychic",
@@ -7540,10 +7540,10 @@
         "moves": [
           {
             "name": "Heavy Slam",
-            "type": null,
+            "type": "Steel",
             "power": null,
-            "accuracy": null,
-            "damageType": null
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Earthquake",
@@ -7554,17 +7554,17 @@
           },
           {
             "name": "Brick Break",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Fighting",
+            "power": 75,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Shadow Punch",
-            "type": null,
-            "power": null,
+            "type": "Ghost",
+            "power": 60,
             "accuracy": null,
-            "damageType": null
+            "damageType": "Physical"
           }
         ],
         "stats": [
@@ -7612,24 +7612,24 @@
         "moves": [
           {
             "name": "Fire Blast",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Fire",
+            "power": 120,
+            "accuracy": 85,
+            "damageType": "Special"
           },
           {
             "name": "Energy Ball",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Grass",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Special"
           },
           {
             "name": "Shadow Ball",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Ghost",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Special"
           },
           {
             "name": "Psychic",
@@ -7692,31 +7692,31 @@
         "moves": [
           {
             "name": "Fake Out",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Normal",
+            "power": 40,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Attract",
-            "type": null,
+            "type": "Normal",
             "power": null,
-            "accuracy": null,
-            "damageType": null
+            "accuracy": 100,
+            "damageType": "Status"
           },
           {
             "name": "Night Slash",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Dark",
+            "power": 70,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Aerial Ace",
-            "type": null,
-            "power": null,
+            "type": "Flying",
+            "power": 60,
             "accuracy": null,
-            "damageType": null
+            "damageType": "Physical"
           }
         ],
         "stats": [
@@ -7764,10 +7764,10 @@
         "moves": [
           {
             "name": "Rock Tomb",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Rock",
+            "power": 50,
+            "accuracy": 80,
+            "damageType": "Physical"
           },
           {
             "name": "Crunch",
@@ -7778,17 +7778,17 @@
           },
           {
             "name": "Brick Break",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Fighting",
+            "power": 75,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Poison Jab",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Poison",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Physical"
           }
         ],
         "stats": [
@@ -7843,17 +7843,17 @@
           },
           {
             "name": "Dragon Claw",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Dragon",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Rock Tomb",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Rock",
+            "power": 50,
+            "accuracy": 80,
+            "damageType": "Physical"
           },
           {
             "name": "Earthquake",
@@ -7908,31 +7908,31 @@
         "moves": [
           {
             "name": "Night Slash",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Dark",
+            "power": 70,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Aerial Ace",
-            "type": null,
-            "power": null,
+            "type": "Flying",
+            "power": 60,
             "accuracy": null,
-            "damageType": null
+            "damageType": "Physical"
           },
           {
             "name": "X Scissor",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Bug",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Metal Claw",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Steel",
+            "power": 50,
+            "accuracy": 95,
+            "damageType": "Physical"
           }
         ],
         "stats": [
@@ -8002,17 +8002,17 @@
           },
           {
             "name": "Dream Eater",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Psychic",
+            "power": 100,
+            "accuracy": 100,
+            "damageType": "Special"
           },
           {
             "name": "Charge Beam",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Electric",
+            "power": 50,
+            "accuracy": 90,
+            "damageType": "Special"
           }
         ],
         "stats": [
@@ -8067,24 +8067,24 @@
           },
           {
             "name": "Shadow Ball",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Ghost",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Special"
           },
           {
             "name": "Ice Beam",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Ice",
+            "power": 95,
+            "accuracy": 100,
+            "damageType": "Special"
           },
           {
             "name": "Air Slash",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Flying",
+            "power": 75,
+            "accuracy": 95,
+            "damageType": "Special"
           }
         ],
         "stats": [
@@ -8138,17 +8138,17 @@
           },
           {
             "name": "Energy Ball",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Grass",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Special"
           },
           {
             "name": "Focus Blast",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Fighting",
+            "power": 120,
+            "accuracy": 70,
+            "damageType": "Special"
           },
           {
             "name": "Recover",
@@ -8202,10 +8202,10 @@
         "moves": [
           {
             "name": "Calm Mind",
-            "type": null,
+            "type": "Psychic",
             "power": null,
             "accuracy": null,
-            "damageType": null
+            "damageType": "Status"
           },
           {
             "name": "Psychic",
@@ -8216,10 +8216,10 @@
           },
           {
             "name": "Shadow Ball",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Ghost",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Special"
           },
           {
             "name": "Thunderbolt",
@@ -8282,31 +8282,31 @@
         "moves": [
           {
             "name": "Storm Throw",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Fighting",
+            "power": 40,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Bulldoze",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Ground",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Rock Tomb",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Rock",
+            "power": 50,
+            "accuracy": 80,
+            "damageType": "Physical"
           },
           {
             "name": "Payback",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Dark",
+            "power": 50,
+            "accuracy": 100,
+            "damageType": "Physical"
           }
         ],
         "stats": [
@@ -8353,31 +8353,31 @@
         "moves": [
           {
             "name": "Brick Break",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Fighting",
+            "power": 75,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Rock Slide",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Rock",
+            "power": 75,
+            "accuracy": 90,
+            "damageType": "Physical"
           },
           {
             "name": "Retaliate",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Normal",
+            "power": 70,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Payback",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Dark",
+            "power": 50,
+            "accuracy": 100,
+            "damageType": "Physical"
           }
         ],
         "stats": [
@@ -8424,17 +8424,17 @@
         "moves": [
           {
             "name": "High Jump Kick",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Fighting",
+            "power": 130,
+            "accuracy": 90,
+            "damageType": "Physical"
           },
           {
             "name": "U Turn",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Bug",
+            "power": 70,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Bounce",
@@ -8445,10 +8445,10 @@
           },
           {
             "name": "Retaliate",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Normal",
+            "power": 70,
+            "accuracy": 100,
+            "damageType": "Physical"
           }
         ],
         "stats": [
@@ -8495,31 +8495,31 @@
         "moves": [
           {
             "name": "Hammer Arm",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Fighting",
+            "power": 100,
+            "accuracy": 90,
+            "damageType": "Physical"
           },
           {
             "name": "Bulk Up",
-            "type": null,
+            "type": "Fighting",
             "power": null,
             "accuracy": null,
-            "damageType": null
+            "damageType": "Status"
           },
           {
             "name": "Stone Edge",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Rock",
+            "power": 100,
+            "accuracy": 80,
+            "damageType": "Physical"
           },
           {
             "name": "Retaliate",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Normal",
+            "power": 70,
+            "accuracy": 100,
+            "damageType": "Physical"
           }
         ],
         "stats": [
@@ -8576,10 +8576,10 @@
         "moves": [
           {
             "name": "Dragon Pulse",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Dragon",
+            "power": 90,
+            "accuracy": 100,
+            "damageType": "Special"
           },
           {
             "name": "Surf",
@@ -8597,10 +8597,10 @@
           },
           {
             "name": "Charge Beam",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Electric",
+            "power": 50,
+            "accuracy": 90,
+            "damageType": "Special"
           }
         ],
         "stats": [
@@ -8647,17 +8647,17 @@
         "moves": [
           {
             "name": "Dragon Tail",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Dragon",
+            "power": 60,
+            "accuracy": 90,
+            "damageType": "Physical"
           },
           {
             "name": "Rock Slide",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Rock",
+            "power": 75,
+            "accuracy": 90,
+            "damageType": "Physical"
           },
           {
             "name": "Flamethrower",
@@ -8668,10 +8668,10 @@
           },
           {
             "name": "Focus Blast",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Fighting",
+            "power": 120,
+            "accuracy": 70,
+            "damageType": "Special"
           }
         ],
         "stats": [
@@ -8720,17 +8720,17 @@
         "moves": [
           {
             "name": "Rock Slide",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Rock",
+            "power": 75,
+            "accuracy": 90,
+            "damageType": "Physical"
           },
           {
             "name": "Double Edge",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Normal",
+            "power": 120,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Earthquake",
@@ -8741,10 +8741,10 @@
           },
           {
             "name": "Autotomize",
-            "type": null,
+            "type": "Steel",
             "power": null,
             "accuracy": null,
-            "damageType": null
+            "damageType": "Status"
           }
         ],
         "stats": [
@@ -8792,24 +8792,24 @@
         "moves": [
           {
             "name": "Acrobatics",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Flying",
+            "power": 55,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Rock Slide",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Rock",
+            "power": 75,
+            "accuracy": 90,
+            "damageType": "Physical"
           },
           {
             "name": "Dragon Claw",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Dragon",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Physical"
           },
           {
             "name": "Endeavor",
@@ -8871,10 +8871,10 @@
           },
           {
             "name": "Ice Beam",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Ice",
+            "power": 95,
+            "accuracy": 100,
+            "damageType": "Special"
           },
           {
             "name": "Thunderbolt",
@@ -8885,10 +8885,10 @@
           },
           {
             "name": "Sing",
-            "type": null,
+            "type": "Normal",
             "power": null,
-            "accuracy": null,
-            "damageType": null
+            "accuracy": 55,
+            "damageType": "Status"
           }
         ],
         "stats": [
@@ -8935,17 +8935,17 @@
         "moves": [
           {
             "name": "Dual Chop",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Dragon",
+            "power": 40,
+            "accuracy": 90,
+            "damageType": "Physical"
           },
           {
             "name": "Dragon Dance",
-            "type": null,
+            "type": "Dragon",
             "power": null,
             "accuracy": null,
-            "damageType": null
+            "damageType": "Status"
           },
           {
             "name": "Earthquake",
@@ -8956,10 +8956,10 @@
           },
           {
             "name": "X Scissor",
-            "type": null,
-            "power": null,
-            "accuracy": null,
-            "damageType": null
+            "type": "Bug",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Physical"
           }
         ],
         "stats": [
