@@ -549,12 +549,19 @@
     "id": "Romhacks/Radical Red",
     "generation": "Romhacks",
     "name": "Radical Red",
+    "patchFile": "radical-red.json",
     "modes": [
       {
         "id": "standard",
         "name": "Standard",
         "fileName": "Radical Red.json",
         "default": true
+      },
+      {
+        "id": "hardcore",
+        "name": "Hardcore",
+        "fileName": "Radical Red - Hardcore.json",
+        "default": false
       }
     ]
   },

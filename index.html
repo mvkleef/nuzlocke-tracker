@@ -788,9 +788,13 @@
     const SAVES_STORAGE_KEY = 'nuzlocke_saves';
     const STARTER_TYPES = ['Fire', 'Water', 'Grass'];
     const pokemonRequests = new Map();
+    const resolvedPokemonRequests = new Map();
     const evolutionChainRequests = new Map();
     const bossSpriteManifestPromises = new Map();
     const pokemonEffectDataPromises = new Map();
+    const gamePokemonEffectDataPromises = new Map();
+    const gamePatchRequests = new Map();
+    const gameMoveDescriptionPromises = new Map();
     let bossSpriteGameIndexPromise = null;
     let moveDescriptionsPromise = null;
     let natureEffectsPromise = null;
@@ -821,6 +825,210 @@
       const migratedSaves = [importedSave];
       localStorage.setItem(SAVES_STORAGE_KEY, JSON.stringify(migratedSaves));
       return migratedSaves;
+    }
+
+    function isPlainObject(value) {
+      return value !== null && typeof value === 'object' && !Array.isArray(value);
+    }
+
+    function normalizePatchRecords(records, category, fileName) {
+      if (!isPlainObject(records)) {
+        throw new Error(`Game patch ${fileName} must contain a ${category} object.`);
+      }
+
+      const normalizedRecords = new Map();
+      Object.entries(records).forEach(([name, record]) => {
+        const key = category === 'pokemon' ? normalizePokemonName(name) : normalizeLookupName(name);
+        if (!key || !isPlainObject(record) || normalizedRecords.has(key)) {
+          throw new Error(`Game patch ${fileName} contains an invalid or duplicate ${category} entry: ${name}.`);
+        }
+        if (category === 'pokemon') {
+          if (record.name !== undefined && (typeof record.name !== 'string' || !record.name.trim())) {
+            throw new Error(`Game patch ${fileName} has an invalid species name for ${name}.`);
+          }
+          if (record.types !== undefined && (!Array.isArray(record.types) ||
+            record.types.some(type => typeof type !== 'string' || !type.trim()))) {
+            throw new Error(`Game patch ${fileName} has invalid types for ${name}.`);
+          }
+          if (record.baseStats !== undefined && (!isPlainObject(record.baseStats) ||
+            Object.values(record.baseStats).some(value => !Number.isFinite(value) || value < 0))) {
+            throw new Error(`Game patch ${fileName} has invalid base stats for ${name}.`);
+          }
+          if (record.abilities !== undefined && (!Array.isArray(record.abilities) ||
+            record.abilities.some(ability => typeof ability !== 'string' || !ability.trim()))) {
+            throw new Error(`Game patch ${fileName} has invalid abilities for ${name}.`);
+          }
+          if (record.defaultAbility !== undefined && typeof record.defaultAbility !== 'string') {
+            throw new Error(`Game patch ${fileName} has an invalid default ability for ${name}.`);
+          }
+          if (record.defaultAbility && Array.isArray(record.abilities) &&
+            !record.abilities.some(ability => normalizeLookupName(ability) === normalizeLookupName(record.defaultAbility))) {
+            throw new Error(`Game patch ${fileName} default ability for ${name} is not in its ability list.`);
+          }
+          if (record.baseSpecies !== undefined && typeof record.baseSpecies !== 'string') {
+            throw new Error(`Game patch ${fileName} has an invalid base species for ${name}.`);
+          }
+          if (record.newSpecies !== undefined && typeof record.newSpecies !== 'boolean') {
+            throw new Error(`Game patch ${fileName} has an invalid newSpecies flag for ${name}.`);
+          }
+          if (record.evolutions !== undefined && (!Array.isArray(record.evolutions) ||
+            record.evolutions.some(evolution => typeof evolution !== 'string' || !evolution.trim()))) {
+            throw new Error(`Game patch ${fileName} has invalid evolutions for ${name}.`);
+          }
+          if (record.sprite !== undefined && (typeof record.sprite !== 'string' || !record.sprite.trim() ||
+            record.sprite.includes('\\') || record.sprite.split('/').some(part => !part || part === '.' || part === '..'))) {
+            throw new Error(`Game patch ${fileName} has an invalid sprite path for ${name}.`);
+          }
+        } else if (category === 'moves') {
+          if (['type', 'damageType', 'damageClass', 'description', 'effect'].some(field =>
+            record[field] !== undefined && typeof record[field] !== 'string')) {
+            throw new Error(`Game patch ${fileName} has invalid move text data for ${name}.`);
+          }
+          if (['power', 'accuracy', 'priority'].some(field =>
+            record[field] !== undefined && !Number.isFinite(record[field]))) {
+            throw new Error(`Game patch ${fileName} has invalid move numeric data for ${name}.`);
+          }
+          if (record.descriptions !== undefined && (!isPlainObject(record.descriptions) ||
+            Object.values(record.descriptions).some(description => typeof description !== 'string'))) {
+            throw new Error(`Game patch ${fileName} has invalid move descriptions for ${name}.`);
+          }
+        } else if (['description', 'effect'].some(field =>
+          record[field] !== undefined && typeof record[field] !== 'string')) {
+          throw new Error(`Game patch ${fileName} has invalid ability text data for ${name}.`);
+        } else if (record.descriptions !== undefined && (!isPlainObject(record.descriptions) ||
+          Object.values(record.descriptions).some(description => typeof description !== 'string'))) {
+          throw new Error(`Game patch ${fileName} has invalid ability descriptions for ${name}.`);
+        }
+        normalizedRecords.set(key, record);
+      });
+      return normalizedRecords;
+    }
+
+    function loadGamePatch(fileName) {
+      if (!fileName) return Promise.resolve(null);
+      if (!/^[\w .-]+\.json$/i.test(fileName)) {
+        return Promise.reject(new Error(`Invalid game patch filename: ${fileName}`));
+      }
+      if (!gamePatchRequests.has(fileName)) {
+        const request = fetch(`resources/game-patches/${encodeURIComponent(fileName)}`)
+          .then(response => {
+            if (!response.ok) throw new Error(`Game patch request failed for ${fileName}: ${response.status}`);
+            return response.json();
+          })
+          .then(patch => {
+            if (!isPlainObject(patch) || patch.schemaVersion !== 1) {
+              throw new Error(`Game patch ${fileName} must use schema version 1.`);
+            }
+            if (patch.version !== undefined && typeof patch.version !== 'string') {
+              throw new Error(`Game patch ${fileName} has an invalid version.`);
+            }
+            return {
+              version: patch.version || '',
+              pokemon: normalizePatchRecords(patch.pokemon, 'pokemon', fileName),
+              moves: normalizePatchRecords(patch.moves, 'moves', fileName),
+              abilities: normalizePatchRecords(patch.abilities, 'abilities', fileName)
+            };
+          })
+          .catch(error => {
+            gamePatchRequests.delete(fileName);
+            console.error(`Unable to load game patch resources/game-patches/${fileName}.`, error);
+            throw error;
+          });
+        gamePatchRequests.set(fileName, request);
+      }
+      return gamePatchRequests.get(fileName);
+    }
+
+    function mergeGamePatches(basePatch, modePatch) {
+      if (!basePatch) return modePatch;
+      if (!modePatch) return basePatch;
+
+      const mergedPatch = {
+        version: [basePatch.version, modePatch.version].filter(Boolean).join(' + '),
+        pokemon: new Map(basePatch.pokemon),
+        moves: new Map(basePatch.moves),
+        abilities: new Map(basePatch.abilities)
+      };
+      ['pokemon', 'moves', 'abilities'].forEach(category => {
+        modePatch[category].forEach((record, key) => {
+          mergedPatch[category].set(key, {
+            ...(mergedPatch[category].get(key) || {}),
+            ...record
+          });
+        });
+      });
+      return mergedPatch;
+    }
+
+    function getGamePatchRecord(game, category, name) {
+      const records = game && game.patch && game.patch[category];
+      if (!(records instanceof Map)) return null;
+      const key = category === 'pokemon' ? normalizePokemonName(name) : normalizeLookupName(name);
+      return records.get(key) || null;
+    }
+
+    function getGameContextKey(game) {
+      return game ? `${game.groupId}:${game.modeId}` : 'official';
+    }
+
+    function applyGamePatchToPokemon(pokemon, patch) {
+      if (!patch) return pokemon;
+      const speciesPatch = patch.pokemon.get(normalizePokemonName(pokemon.name));
+      const patchedPokemon = { ...pokemon };
+
+      if (speciesPatch) {
+        if (typeof speciesPatch.name === 'string') patchedPokemon.name = speciesPatch.name;
+        if (Array.isArray(speciesPatch.types)) patchedPokemon.types = [...speciesPatch.types];
+
+        if (isPlainObject(speciesPatch.baseStats)) {
+          const stats = Array.isArray(pokemon.stats) ? pokemon.stats.map(stat => ({ ...stat })) : [];
+          Object.entries(speciesPatch.baseStats).forEach(([name, value]) => {
+            const existingIndex = stats.findIndex(stat => normalizeLookupName(stat.name) === normalizeLookupName(name));
+            if (existingIndex >= 0) {
+              stats[existingIndex].value = value;
+            } else {
+              stats.push({ name, value, EV: 0 });
+            }
+          });
+          patchedPokemon.stats = stats;
+          patchedPokemon.statsSource = `Game patch${patch.version ? ` ${patch.version}` : ''}`;
+        }
+
+        if (pokemon.abilityOverride !== true) {
+          if (speciesPatch.defaultAbility) {
+            patchedPokemon.ability = speciesPatch.defaultAbility;
+          } else if (Array.isArray(speciesPatch.abilities) && speciesPatch.abilities.length) {
+            const allowedAbilities = speciesPatch.abilities.map(normalizeLookupName);
+            if (!allowedAbilities.includes(normalizeLookupName(patchedPokemon.ability))) {
+              patchedPokemon.ability = speciesPatch.abilities[0];
+            }
+          }
+        }
+      }
+
+      if (Array.isArray(pokemon.moves)) {
+        patchedPokemon.moves = pokemon.moves.map(move => {
+          const movePatch = patch.moves.get(normalizeLookupName(move.name));
+          if (!movePatch) return move;
+          const patchedMove = { ...move };
+          ['type', 'power', 'accuracy', 'damageType', 'priority'].forEach(field => {
+            if (movePatch[field] !== undefined) patchedMove[field] = movePatch[field];
+          });
+          return patchedMove;
+        });
+      }
+      return patchedPokemon;
+    }
+
+    function applyGamePatchToDefinitions(definitions, patch) {
+      if (!patch) return definitions;
+      return definitions.map(definition => {
+        if (definition.type !== 'fight' || !Array.isArray(definition.team)) return definition;
+        return {
+          ...definition,
+          team: definition.team.map(pokemon => applyGamePatchToPokemon(pokemon, patch))
+        };
+      });
     }
 
     let saves = loadSaves();
@@ -880,12 +1088,17 @@
         });
 
         GAMES = (await Promise.all(GAME_GROUPS.map(async gameFile => Promise.all(gameFile.modes.map(async mode => {
-          const gameResponse = await fetch(`data/${encodeURIComponent(gameFile.generation)}/${encodeURIComponent(mode.fileName)}`);
+          const [gameResponse, gamePatch, modePatch] = await Promise.all([
+            fetch(`data/${encodeURIComponent(gameFile.generation)}/${encodeURIComponent(mode.fileName)}`),
+            loadGamePatch(gameFile.patchFile),
+            loadGamePatch(mode.patchFile)
+          ]);
           if (!gameResponse.ok) throw new Error(`Game data request failed for ${mode.fileName}: ${gameResponse.status}`);
           const gameData = await gameResponse.json();
           if (!Array.isArray(gameData)) throw new Error(`Game data must be an array: ${mode.fileName}`);
           const filePath = `${gameFile.generation}/${mode.fileName}`;
-          const definitions = gameData
+          const patch = mergeGamePatches(gamePatch, modePatch);
+          const definitions = applyGamePatchToDefinitions(gameData, patch)
             .filter(definition => definition.type === 'location' || definition.type === 'fight')
             .sort((first, second) => first.order - second.order);
 
@@ -899,6 +1112,7 @@
             modeName: mode.name,
             modeCount: gameFile.modes.length,
             defaultMode: mode.id === gameFile.defaultModeId,
+            patch,
             imageFileName: gameFile.imageFileName || gameFile.modes.find(item => item.id === gameFile.defaultModeId).fileName.replace(/\.json$/i, '.webp'),
             definitions,
             locations: definitions
@@ -1552,7 +1766,11 @@
       return pokemonName;
     }
 
-    function getPokemonData(species) {
+    function getActiveGame() {
+      return state ? findGameById(state.gameId) : null;
+    }
+
+    function getOfficialPokemonData(species) {
       const pokemonName = normalizePokemonName(species);
       if (!pokemonRequests.has(pokemonName)) {
         pokemonRequests.set(pokemonName, fetch(`https://pokeapi.co/api/v2/pokemon/${encodeURIComponent(pokemonName)}`)
@@ -1570,7 +1788,59 @@
       return pokemonRequests.get(pokemonName);
     }
 
-    function getSpriteUrl(species) {
+    function applyPatchToApiPokemon(pokemon, species, speciesPatch) {
+      const result = pokemon ? { ...pokemon } : {
+        name: speciesPatch.name || species,
+        species: { name: normalizePokemonName(species), url: null },
+        types: [],
+        stats: [],
+        abilities: []
+      };
+      if (speciesPatch.name) result.name = speciesPatch.name;
+      if (Array.isArray(speciesPatch.types)) {
+        result.types = speciesPatch.types.map((name, index) => ({
+          slot: index + 1,
+          type: { name, url: null }
+        }));
+      }
+      if (isPlainObject(speciesPatch.baseStats)) {
+        result.stats = Object.entries(speciesPatch.baseStats).map(([name, baseStat]) => ({
+          base_stat: baseStat,
+          stat: { name: normalizeLookupName(name), url: null }
+        }));
+      }
+      if (Array.isArray(speciesPatch.abilities)) {
+        result.abilities = speciesPatch.abilities.map((name, index) => ({
+          ability: { name: normalizeLookupName(name), url: null },
+          is_hidden: false,
+          slot: index + 1
+        }));
+      }
+      return result;
+    }
+
+    function getPokemonData(species, game = getActiveGame()) {
+      const pokemonName = normalizePokemonName(species);
+      const speciesPatch = getGamePatchRecord(game, 'pokemon', pokemonName);
+      if (!speciesPatch) return getOfficialPokemonData(species);
+
+      const cacheKey = `${getGameContextKey(game)}:${pokemonName}`;
+      if (!resolvedPokemonRequests.has(cacheKey)) {
+        const request = speciesPatch.newSpecies
+          ? Promise.resolve(applyPatchToApiPokemon(null, species, speciesPatch))
+          : getOfficialPokemonData(speciesPatch.baseSpecies || species)
+            .then(pokemon => applyPatchToApiPokemon(pokemon, species, speciesPatch));
+        resolvedPokemonRequests.set(cacheKey, request);
+      }
+      return resolvedPokemonRequests.get(cacheKey);
+    }
+
+    function getSpriteUrl(species, game = getActiveGame()) {
+      const speciesPatch = getGamePatchRecord(game, 'pokemon', species);
+      if (speciesPatch && speciesPatch.sprite) {
+        const spritePath = speciesPatch.sprite.split('/').map(encodeURIComponent).join('/');
+        return Promise.resolve(`resources/sprites/mons/${spritePath}`);
+      }
       const pokemonName = normalizePokemonName(species);
       const pokemon = POKEMON_DATA.find(entry =>
         normalizePokemonName(entry.name) === pokemonName
@@ -1582,10 +1852,36 @@
       return Promise.resolve('resources/sprites/mons/0.png');
     }
 
+    function getPokemonSearchEntries(game) {
+      const entries = new Map(POKEMON_DATA.map(pokemon => [
+        normalizePokemonName(pokemon.name),
+        pokemon
+      ]));
+      const patchedPokemon = game && game.patch && game.patch.pokemon;
+      if (patchedPokemon instanceof Map) {
+        patchedPokemon.forEach((speciesPatch, speciesId) => {
+          const name = speciesPatch.name || formatPokemonName(speciesId);
+          const key = normalizePokemonName(name);
+          const existing = entries.get(key) || entries.get(speciesId);
+          entries.set(key, {
+            name,
+            sprite: speciesPatch.sprite || existing && existing.sprite || ''
+          });
+        });
+      }
+      return [...entries.values()];
+    }
+
     function getPokemonEvolutionOptions(species) {
       const pokemonName = normalizePokemonName(species);
-      if (!evolutionChainRequests.has(pokemonName)) {
-        const request = getPokemonData(species)
+      const game = getActiveGame();
+      const speciesPatch = getGamePatchRecord(game, 'pokemon', pokemonName);
+      if (speciesPatch && Array.isArray(speciesPatch.evolutions)) {
+        return Promise.resolve([...speciesPatch.evolutions]);
+      }
+      const cacheKey = `${getGameContextKey(game)}:${pokemonName}`;
+      if (!evolutionChainRequests.has(cacheKey)) {
+        const request = getPokemonData(species, game)
           .then(pokemon => {
             if (!pokemon) return [];
             const speciesUrl = pokemon.species && pokemon.species.url;
@@ -1630,14 +1926,14 @@
               });
           })
           .catch(error => {
-            evolutionChainRequests.delete(pokemonName);
+            evolutionChainRequests.delete(cacheKey);
             console.error(`Unable to load evolution options for ${species}.`, error);
             return [];
           });
-        evolutionChainRequests.set(pokemonName, request);
+        evolutionChainRequests.set(cacheKey, request);
       }
 
-      return evolutionChainRequests.get(pokemonName);
+      return evolutionChainRequests.get(cacheKey);
     }
 
     function getBossSpriteGameIndex() {
@@ -1746,7 +2042,12 @@
       return [...new Set(preferredLanguages)];
     }
 
-    function loadMoveDescriptions() {
+    function loadMoveDescriptions(game) {
+      const contextKey = getGameContextKey(game);
+      if (gameMoveDescriptionPromises.has(contextKey)) {
+        return gameMoveDescriptionPromises.get(contextKey);
+      }
+
       if (!moveDescriptionsPromise) {
         moveDescriptionsPromise = fetch('resources/moves.json')
           .then(response => {
@@ -1779,7 +2080,41 @@
             throw error;
           });
       }
-      return moveDescriptionsPromise;
+
+      const request = moveDescriptionsPromise.then(baseMoves => {
+        const moves = new Map(baseMoves);
+        const patchedMoves = game && game.patch && game.patch.moves;
+        if (!(patchedMoves instanceof Map)) return moves;
+
+        patchedMoves.forEach((movePatch, name) => {
+          const current = moves.get(name) || {
+            descriptions: new Map(),
+            priority: null,
+            meta: null,
+            damageClass: null,
+            type: null
+          };
+          const descriptions = new Map(current.descriptions);
+          if (isPlainObject(movePatch.descriptions)) {
+            Object.entries(movePatch.descriptions).forEach(([language, description]) => {
+              descriptions.set(language.toLowerCase(), description);
+            });
+          }
+          const description = movePatch.description || movePatch.effect;
+          if (description) descriptions.set('en', description);
+          moves.set(name, {
+            ...current,
+            descriptions,
+            priority: movePatch.priority !== undefined ? movePatch.priority : current.priority,
+            meta: movePatch.meta !== undefined ? movePatch.meta : current.meta,
+            damageClass: (movePatch.damageClass || movePatch.damageType || '').toLowerCase() || current.damageClass,
+            type: movePatch.type || current.type
+          });
+        });
+        return moves;
+      });
+      gameMoveDescriptionPromises.set(contextKey, request);
+      return request;
     }
 
     const SOUND_MOVE_NAMES = new Set([
@@ -2260,7 +2595,7 @@
       };
     }
 
-    function loadPokemonEffectData(resource) {
+    function loadPokemonEffectData(resource, game) {
       const fileNames = { item: 'items', ability: 'abilities' };
       const fileName = fileNames[resource];
       if (!fileName) throw new Error(`Unsupported Pokemon effect resource: ${resource}`);
@@ -2297,10 +2632,34 @@
           });
         pokemonEffectDataPromises.set(resource, request);
       }
-      return pokemonEffectDataPromises.get(resource);
+      const baseRequest = pokemonEffectDataPromises.get(resource);
+      const patchedAbilities = resource === 'ability' && game && game.patch && game.patch.abilities;
+      if (!(patchedAbilities instanceof Map)) return baseRequest;
+
+      const contextKey = `${resource}:${getGameContextKey(game)}`;
+      if (!gamePokemonEffectDataPromises.has(contextKey)) {
+        const request = baseRequest.then(baseData => {
+          const data = new Map(baseData);
+          patchedAbilities.forEach((abilityPatch, name) => {
+            const currentDescriptions = data.get(name) || new Map();
+            const descriptions = new Map(currentDescriptions);
+            if (isPlainObject(abilityPatch.descriptions)) {
+              Object.entries(abilityPatch.descriptions).forEach(([language, description]) => {
+                descriptions.set(language.toLowerCase(), description);
+              });
+            }
+            const description = abilityPatch.description || abilityPatch.effect;
+            if (description) descriptions.set('en', description);
+            data.set(name, descriptions);
+          });
+          return data;
+        });
+        gamePokemonEffectDataPromises.set(contextKey, request);
+      }
+      return gamePokemonEffectDataPromises.get(contextKey);
     }
 
-    function createPokemonEffectTooltip(label, value) {
+    function createPokemonEffectTooltip(label, value, game) {
       const resource = label === 'Item' ? 'item' : 'ability';
       const fileName = resource === 'item' ? 'items' : 'abilities';
       const subject = resource === 'item' ? 'held item' : 'ability';
@@ -2324,7 +2683,7 @@
       const loadEffect = () => {
         if (requested) return;
         requested = true;
-        loadPokemonEffectData(resource).then(dataByName => {
+        loadPokemonEffectData(resource, game).then(dataByName => {
           const descriptions = dataByName.get(normalizeLookupName(value));
           const description = descriptions && (
             getPreferredLanguages().map(language => descriptions.get(language)).find(Boolean) ||
@@ -2340,7 +2699,7 @@
       return container;
     }
 
-    function createMoveInfoButton(move, pokemon, generation) {
+    function createMoveInfoButton(move, pokemon, generation, game) {
       const moveName = move.name;
       const info = document.createElement('button');
       info.type = 'button';
@@ -2353,7 +2712,7 @@
       const loadDescription = () => {
         if (requested) return;
         requested = true;
-        loadMoveDescriptions().then(moveDataByName => {
+        loadMoveDescriptions(game).then(moveDataByName => {
           const moveData = moveDataByName.get(normalizeLookupName(moveName));
           const descriptions = moveData && moveData.descriptions;
           const description = descriptions && getPreferredLanguages()
@@ -2520,7 +2879,7 @@
       });
     }
 
-    function createBossPokemonThreatIndicator(pokemon, getActivePartyTypes) {
+    function createBossPokemonThreatIndicator(pokemon, getActivePartyTypes, game) {
       const indicator = document.createElement('button');
       indicator.type = 'button';
       indicator.className = 'boss-pokemon-threat';
@@ -2548,7 +2907,7 @@
           sprite.className = 'boss-pokemon-threat-sprite';
           sprite.alt = `${displayName} sprite`;
           sprite.title = displayName;
-          getSpriteUrl(encounter.species).then(spriteUrl => {
+          getSpriteUrl(encounter.species, game).then(spriteUrl => {
             if (spriteUrl) sprite.src = spriteUrl;
             else sprite.hidden = true;
           });
@@ -2657,7 +3016,8 @@
       };
     }
 
-    function createBossPokemonCard(pokemon, getActivePartyTypes, generation) {
+    function createBossPokemonCard(pokemon, getActivePartyTypes, game) {
+      const generation = game.generation;
       const card = document.createElement('article');
       card.className = 'boss-pokemon-card';
       const firstType = Array.isArray(pokemon.types) ? pokemon.types[0] : null;
@@ -2689,7 +3049,7 @@
       name.className = 'boss-pokemon-name';
       name.textContent = pokemon.name;
       nameLine.appendChild(name);
-      nameLine.appendChild(createBossPokemonThreatIndicator(pokemon, getActivePartyTypes));
+      nameLine.appendChild(createBossPokemonThreatIndicator(pokemon, getActivePartyTypes, game));
       const genderValue = pokemon.gender && typeof pokemon.gender === 'object' ? pokemon.gender.name : pokemon.gender;
       const gender = String(genderValue || '').trim().toLowerCase();
       const genderIcon = gender === 'm' || gender === 'male' || gender === '♂'
@@ -2725,7 +3085,7 @@
         const fieldValue = label === 'Nature'
           ? createNatureTooltip(text)
           : hasEffectTooltip
-            ? createPokemonEffectTooltip(label, text)
+            ? createPokemonEffectTooltip(label, text, game)
             : document.createElement('strong');
         if (label !== 'Nature' && !hasEffectTooltip) fieldValue.textContent = text;
         field.append(fieldLabel, fieldValue);
@@ -2744,7 +3104,7 @@
         moveName.textContent = move.name;
         const moveNameLine = document.createElement('div');
         moveNameLine.className = 'boss-move-name-line';
-        const moveInfo = createMoveInfoButton(move, pokemon, generation);
+        const moveInfo = createMoveInfoButton(move, pokemon, generation, game);
         moveNameLine.append(moveName, moveInfo);
         const moveMeta = document.createElement('div');
         moveMeta.className = 'boss-move-meta';
@@ -2815,7 +3175,7 @@
         moveRows.push({ line: moveNameLine, move, renderMove });
       });
       if (moveRows.length) {
-        loadMoveDescriptions().then(moveDataByName => {
+        loadMoveDescriptions(game).then(moveDataByName => {
           moveRows.forEach(({ line, move, renderMove }) => {
             const moveData = moveDataByName.get(normalizeLookupName(move.name));
             renderMove(moveData);
@@ -2854,7 +3214,7 @@
       const sprite = document.createElement('img');
       sprite.className = 'boss-pokemon-sprite';
       sprite.alt = `${pokemon.name} sprite`;
-      getSpriteUrl(pokemon.name).then(spriteUrl => {
+      getSpriteUrl(pokemon.name, game).then(spriteUrl => {
         if (spriteUrl) sprite.src = spriteUrl;
         else sprite.hidden = true;
       });
@@ -2981,6 +3341,7 @@
     }
 
     function createPokemonSpeciesSearch(slot) {
+      const game = getActiveGame();
       const container = document.createElement('div');
       container.className = 'pokemon-search';
 
@@ -3035,12 +3396,13 @@
         activeIndex = -1;
         input.removeAttribute('aria-activedescendant');
         const query = normalizePokemonSearch(input.value);
-        if (!query || !POKEMON_DATA.length) {
+        const pokemonEntries = getPokemonSearchEntries(game);
+        if (!query || !pokemonEntries.length) {
           closeSuggestions();
           return;
         }
 
-        const matches = POKEMON_DATA.filter(pokemon => {
+        const matches = pokemonEntries.filter(pokemon => {
           return normalizePokemonSearch(pokemon.name).includes(query);
         });
         if (!matches.length) {
@@ -3058,13 +3420,16 @@
           option.setAttribute('aria-selected', 'false');
           const sprite = document.createElement('img');
           sprite.className = 'pokemon-suggestion-sprite';
-          sprite.src = `resources/sprites/mons/Base/${encodeURIComponent(pokemon.sprite)}`;
           sprite.alt = '';
           sprite.loading = 'lazy';
           sprite.onerror = () => {
             sprite.onerror = null;
             sprite.src = 'resources/sprites/mons/0.png';
           };
+          getSpriteUrl(pokemon.name, game).then(spriteUrl => {
+            if (spriteUrl) sprite.src = spriteUrl;
+            else sprite.hidden = true;
+          });
           const label = document.createElement('span');
           label.textContent = formatPokemonName(pokemon.name);
           option.append(sprite, label);
@@ -3115,7 +3480,7 @@
       const getActivePartyTypes = () => {
         if (!activePartyTypesPromise) {
           activePartyTypesPromise = Promise.all(activeParty.map(async encounter => {
-            const pokemon = await getPokemonData(encounter.species);
+            const pokemon = await getPokemonData(encounter.species, game);
             const types = pokemon && Array.isArray(pokemon.types)
               ? pokemon.types.map(pokemonType => getTypeName(pokemonType && pokemonType.type)).filter(Boolean)
               : [];
@@ -3439,7 +3804,7 @@
           const sprite = document.createElement('img');
           sprite.alt = `${pokemon.name} sprite`;
           sprite.title = pokemon.name;
-          getSpriteUrl(pokemon.name).then(spriteUrl => {
+          getSpriteUrl(pokemon.name, game).then(spriteUrl => {
             if (spriteUrl) sprite.src = spriteUrl;
             else sprite.hidden = true;
           });
@@ -3481,7 +3846,7 @@
         team.hidden = !expanded;
         if (Array.isArray(fight.team) && fight.team.length) {
           fight.team.forEach(pokemon => team.appendChild(
-            createBossPokemonCard(pokemon, getActivePartyTypes, game.generation)
+            createBossPokemonCard(pokemon, getActivePartyTypes, game)
           ));
         } else {
           const noTeam = document.createElement('p');

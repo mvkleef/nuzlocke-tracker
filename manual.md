@@ -28,6 +28,61 @@ Games are listed in `resources/games.json`. Each entry has a generation, a game 
 
 Mode files use the same JSON structure as other game data files. Each new save records the selected mode's data file ID so it continues to load the correct variant.
 
+## Game data patches
+
+Game-specific Pokémon, move, and ability overrides belong in `resources/game-patches/`, not in the shared PokeAPI-derived resource files. Set `patchFile` on a game entry in `resources/games.json` to apply that patch to all of the game's modes. A mode may also specify its own `patchFile`; its entries are merged over the game patch.
+
+Radical Red currently references `resources/game-patches/radical-red.json`. It is an empty schema-valid placeholder, linked at the game level so both Standard and Hardcore saves will use it as entries are added.
+
+Patch files use schema version 1 and map normalized names to overrides. Omitted values inherit from PokeAPI. Pokémon `baseStats` use the six standard stat names; `types` and `abilities` replace the official lists. `defaultAbility` takes precedence in boss teams; set `abilityOverride: true` on a boss-team Pokémon only when that trainer specifically uses a different ability. Move overrides update matching moves in boss teams while leaving the fight's selected move list intact. Patch-supplied sprite paths are relative to `resources/sprites/mons/`.
+
+```json
+{
+  "schemaVersion": 1,
+  "version": "1.0",
+  "pokemon": {
+    "pikachu": {
+      "types": ["Electric", "Fighting"],
+      "baseStats": {
+        "HP": 35, "Attack": 55, "Defense": 40,
+        "Special Attack": 50, "Special Defense": 50, "Speed": 90
+      },
+      "abilities": ["Static", "Lightning Rod"],
+      "defaultAbility": "Static"
+    },
+    "custom-species": {
+      "name": "Custom Species",
+      "newSpecies": true,
+      "types": ["Fire"],
+      "baseStats": {
+        "HP": 60, "Attack": 70, "Defense": 50,
+        "Special Attack": 80, "Special Defense": 60, "Speed": 75
+      },
+      "abilities": ["Blaze"],
+      "sprite": "Romhacks/Example Hack/custom-species.png",
+      "evolutions": []
+    }
+  },
+  "moves": {
+    "custom-move": {
+      "type": "Fire",
+      "power": 80,
+      "accuracy": 100,
+      "damageType": "Special",
+      "priority": 0,
+      "description": "Move description."
+    }
+  },
+  "abilities": {
+    "custom-ability": {
+      "description": "Ability description."
+    }
+  }
+}
+```
+
+For boss-fight JSONs, use a referenced game/mode patch as the authoritative source for patched species and move data before consulting PokeAPI. Keep fight-specific choices such as a trainer's selected moves and held items in that fight's team entry, and mark intentional per-fight ability exceptions with `abilityOverride: true`. The app applies patch data only in the matching game/mode context; it does not change the shared PokeAPI resource files. Ability descriptions can be patched, but new ability mechanics still require explicit application code.
+
 ## Boss fight sprites
 
 Place a game's boss sprites in `resources/sprites/bosses/<game name>/`, add the game name to `resources/sprites/bosses/index.json`, and map the images in that folder's `bosses.json`, keyed by boss fight name. A filename string is reused for every fight with that name; an array assigns images to repeated fights in order and cycles if there are more fights than images.
