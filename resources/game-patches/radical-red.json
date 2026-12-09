@@ -22446,8 +22446,8 @@
       },
       "sprite": "Base/1025.png"
     },
-    "doduo-s": {
-      "name": "Doduo-S",
+    "doduo-sevii": {
+      "name": "Doduo-Sevii",
       "types": [
         "Fire",
         "Ground"
@@ -22461,10 +22461,10 @@
         "Speed": 75
       },
       "baseSpecies": "doduo",
-      "sprite": "Base/84.png"
+      "sprite": "Custom/Radical Red/Doduo-Sevii.png"
     },
-    "dodrio-s": {
-      "name": "Dodrio-S",
+    "dodrio-sevii": {
+      "name": "Dodrio-Sevii",
       "types": [
         "Fire",
         "Ground"
@@ -22478,10 +22478,10 @@
         "Speed": 110
       },
       "baseSpecies": "dodrio",
-      "sprite": "Base/85.png"
+      "sprite": "Custom/Radical Red/Dodrio-Sevii.png"
     },
-    "teddiursa-s": {
-      "name": "Teddiursa-S",
+    "teddiursa-sevii": {
+      "name": "Teddiursa-Sevii",
       "types": [
         "Ghost"
       ],
@@ -22494,10 +22494,10 @@
         "Speed": 50
       },
       "baseSpecies": "teddiursa",
-      "sprite": "Base/216.png"
+      "sprite": "Custom/Radical Red/Teddiursa-Sevii.png"
     },
-    "ursaring-s": {
-      "name": "Ursaring-S",
+    "ursaring-sevii": {
+      "name": "Ursaring-Sevii",
       "types": [
         "Ghost",
         "Fighting"
@@ -22511,10 +22511,10 @@
         "Speed": 55
       },
       "baseSpecies": "ursaring",
-      "sprite": "Base/217.png"
+      "sprite": "Custom/Radical Red/Ursaring-Sevii.png"
     },
-    "mantyke-s": {
-      "name": "Mantyke-S",
+    "mantyke-sevii": {
+      "name": "Mantyke-Sevii",
       "types": [
         "Electric",
         "Poison"
@@ -22528,10 +22528,10 @@
         "Speed": 70
       },
       "baseSpecies": "mantyke",
-      "sprite": "Base/458.png"
+      "sprite": "Custom/Radical Red/Mantyke-Sevii.png"
     },
-    "mantine-s": {
-      "name": "Mantine-S",
+    "mantine-sevii": {
+      "name": "Mantine-Sevii",
       "types": [
         "Electric",
         "Poison"
@@ -22545,10 +22545,10 @@
         "Speed": 95
       },
       "baseSpecies": "mantine",
-      "sprite": "Base/226.png"
+      "sprite": "Custom/Radical Red/Mantine-Sevii.png"
     },
-    "feebas-s": {
-      "name": "Feebas-S",
+    "feebas-sevii": {
+      "name": "Feebas-Sevii",
       "types": [
         "Water",
         "Ground"
@@ -22562,10 +22562,10 @@
         "Speed": 80
       },
       "baseSpecies": "feebas",
-      "sprite": "Base/349.png"
+      "sprite": "Custom/Radical Red/Feebas-Sevii.png"
     },
-    "milotic-s": {
-      "name": "Milotic-S",
+    "milotic-sevii": {
+      "name": "Milotic-Sevii",
       "types": [
         "Fairy",
         "Ground"
@@ -22579,10 +22579,10 @@
         "Speed": 81
       },
       "baseSpecies": "milotic",
-      "sprite": "Base/350.png"
+      "sprite": "Custom/Radical Red/Milotic-Sevii.png"
     },
-    "carnivine-s": {
-      "name": "Carnivine-S",
+    "carnivine-sevii": {
+      "name": "Carnivine-Sevii",
       "types": [
         "Poison",
         "Steel"
@@ -22596,10 +22596,10 @@
         "Speed": 36
       },
       "baseSpecies": "carnivine",
-      "sprite": "Base/455.png"
+      "sprite": "Custom/Radical Red/Carnivine-Sevii.png"
     },
-    "blitzle-s": {
-      "name": "Blitzle-S",
+    "blitzle-sevii": {
+      "name": "Blitzle-Sevii",
       "types": [
         "Ice",
         "Electric"
@@ -22613,10 +22613,10 @@
         "Speed": 76
       },
       "baseSpecies": "blitzle",
-      "sprite": "Base/522.png"
+      "sprite": "Custom/Radical Red/Blitzle-Sevii.png"
     },
-    "zebstrika-s": {
-      "name": "Zebstrika-S",
+    "zebstrika-sevii": {
+      "name": "Zebstrika-Sevii",
       "types": [
         "Ice",
         "Electric"
@@ -22630,10 +22630,10 @@
         "Speed": 116
       },
       "baseSpecies": "zebstrika",
-      "sprite": "Base/523.png"
+      "sprite": "Custom/Radical Red/Zebstrika-Sevii.png"
     },
-    "clauncher-s": {
-      "name": "Clauncher-S",
+    "clauncher-sevii": {
+      "name": "Clauncher-Sevii",
       "types": [
         "Bug",
         "Dark"
@@ -22647,10 +22647,10 @@
         "Speed": 59
       },
       "baseSpecies": "clauncher",
-      "sprite": "Base/692.png"
+      "sprite": "Custom/Radical Red/Clauncher-Sevii.png"
     },
-    "clawitzer-s": {
-      "name": "Clawitzer-S",
+    "clawitzer-sevii": {
+      "name": "Clawitzer-Sevii",
       "types": [
         "Bug",
         "Dark"
@@ -22664,10 +22664,10 @@
         "Speed": 97
       },
       "baseSpecies": "clawitzer",
-      "sprite": "Base/693.png"
+      "sprite": "Custom/Radical Red/Clawitzer-Sevii.png"
     },
-    "noibat-s": {
-      "name": "Noibat-S",
+    "noibat-sevii": {
+      "name": "Noibat-Sevii",
       "types": [
         "Rock",
         "Dragon"
@@ -22681,10 +22681,10 @@
         "Speed": 55
       },
       "baseSpecies": "noibat",
-      "sprite": "Base/714.png"
+      "sprite": "Custom/Radical Red/Noibat-Sevii.png"
     },
-    "noivern-s": {
-      "name": "Noivern-S",
+    "noivern-sevii": {
+      "name": "Noivern-Sevii",
       "types": [
         "Rock",
         "Dragon"
@@ -22698,23 +22698,7 @@
         "Speed": 123
       },
       "baseSpecies": "noivern",
-      "sprite": "Base/715.png"
-    },
-    "wishiwashi-sevi": {
-      "name": "Wishiwashi-Sevii",
-      "types": [
-        "Ghost"
-      ],
-      "baseStats": {
-        "HP": 55,
-        "Attack": 20,
-        "Defense": 20,
-        "Special Attack": 25,
-        "Special Defense": 25,
-        "Speed": 35
-      },
-      "baseSpecies": "wishiwashi-solo",
-      "sprite": "Base/746.png"
+      "sprite": "Custom/Radical Red/Noivern-Sevii.png"
     },
     "wishiwashi-sevii": {
       "name": "Wishiwashi-Sevii",
@@ -22730,44 +22714,10 @@
         "Speed": 35
       },
       "baseSpecies": "wishiwashi-solo",
-      "sprite": "Base/746.png"
+      "sprite": "Custom/Radical Red/Wishiwashi-Sevii.png"
     },
-    "wishiwashi-sevi-s": {
-      "name": "Wishiwashi-Sevii-School",
-      "types": [
-        "Ghost",
-        "Dragon"
-      ],
-      "baseStats": {
-        "HP": 55,
-        "Attack": 140,
-        "Defense": 130,
-        "Special Attack": 140,
-        "Special Defense": 135,
-        "Speed": 25
-      },
-      "baseSpecies": "wishiwashi-school",
-      "sprite": "Base/746.png"
-    },
-    "wishiwashi-sevii-school": {
-      "name": "Wishiwashi-Sevii-School",
-      "types": [
-        "Ghost",
-        "Dragon"
-      ],
-      "baseStats": {
-        "HP": 55,
-        "Attack": 140,
-        "Defense": 130,
-        "Special Attack": 140,
-        "Special Defense": 135,
-        "Speed": 25
-      },
-      "baseSpecies": "wishiwashi-school",
-      "sprite": "Base/746.png"
-    },
-    "dhelmise-s": {
-      "name": "Dhelmise-S",
+    "dhelmise-sevii": {
+      "name": "Dhelmise-Sevii",
       "types": [
         "Water",
         "Grass"
@@ -22781,10 +22731,10 @@
         "Speed": 40
       },
       "baseSpecies": "dhelmise",
-      "sprite": "Base/781.png"
+      "sprite": "Custom/Radical Red/Dhelmise-Sevii.png"
     },
-    "sizzlipede-s": {
-      "name": "Sizzlipede-S",
+    "sizzlipede-sevii": {
+      "name": "Sizzlipede-Sevii",
       "types": [
         "Ground",
         "Bug"
@@ -22798,10 +22748,10 @@
         "Speed": 45
       },
       "baseSpecies": "sizzlipede",
-      "sprite": "Base/850.png"
+      "sprite": "Custom/Radical Red/Sizzlipede-Sevii.png"
     },
-    "centiskorch-s": {
-      "name": "Centiskorch-S",
+    "centiskorch-sevii": {
+      "name": "Centiskorch-Sevii",
       "types": [
         "Ground",
         "Bug"
@@ -22815,44 +22765,10 @@
         "Speed": 90
       },
       "baseSpecies": "centiskorch",
-      "sprite": "Base/851.png"
+      "sprite": "Custom/Radical Red/Centiskorch-Sevii.png"
     },
-    "centiskorch-s-mega": {
-      "name": "Centiskorch-MegaS",
-      "types": [
-        "Ground",
-        "Bug"
-      ],
-      "baseStats": {
-        "HP": 100,
-        "Attack": 150,
-        "Defense": 80,
-        "Special Attack": 75,
-        "Special Defense": 100,
-        "Speed": 120
-      },
-      "baseSpecies": "centiskorch",
-      "sprite": "Base/851.png"
-    },
-    "centiskorch-megas": {
-      "name": "Centiskorch-MegaS",
-      "types": [
-        "Ground",
-        "Bug"
-      ],
-      "baseStats": {
-        "HP": 100,
-        "Attack": 150,
-        "Defense": 80,
-        "Special Attack": 75,
-        "Special Defense": 100,
-        "Speed": 120
-      },
-      "baseSpecies": "centiskorch",
-      "sprite": "Base/851.png"
-    },
-    "nymble-s": {
-      "name": "Nymble-S",
+    "nymble-sevii": {
+      "name": "Nymble-Sevii",
       "types": [
         "Bug",
         "Dragon"
@@ -22866,10 +22782,10 @@
         "Speed": 45
       },
       "baseSpecies": "nymble",
-      "sprite": "Base/919.png"
+      "sprite": "Custom/Radical Red/Nymble-Sevii.png"
     },
-    "lokix-s": {
-      "name": "Lokix-S",
+    "lokix-sevii": {
+      "name": "Lokix-Sevii",
       "types": [
         "Bug",
         "Dragon"
@@ -22883,7 +22799,7 @@
         "Speed": 92
       },
       "baseSpecies": "lokix",
-      "sprite": "Base/920.png"
+      "sprite": "Custom/Radical Red/Lokix-Sevii.png"
     },
     "chillet": {
       "name": "Chillet",

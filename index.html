@@ -3833,7 +3833,14 @@
           .map(pokemon => pokemon.level)
           .filter(level => level !== null && level !== undefined && level !== '' && Number.isFinite(Number(level)))
           .map(Number);
-        if (teamLevels.length) {
+        const hasLevelCapOverride = fight.levelCap !== null
+          && fight.levelCap !== undefined
+          && fight.levelCap !== ''
+          && Number.isFinite(Number(fight.levelCap));
+        const displayedLevelCap = hasLevelCapOverride
+          ? Number(fight.levelCap)
+          : teamLevels.length ? Math.max(...teamLevels) : null;
+        if (displayedLevelCap !== null) {
           const levelCap = document.createElement('div');
           levelCap.className = 'fight-level-cap';
           const label = document.createElement('span');
@@ -3841,7 +3848,7 @@
           label.textContent = 'Lvl cap';
           const value = document.createElement('strong');
           value.className = 'fight-level-cap-value';
-          value.textContent = Math.max(...teamLevels);
+          value.textContent = displayedLevelCap;
           levelCap.append(label, value);
           actions.appendChild(levelCap);
         }

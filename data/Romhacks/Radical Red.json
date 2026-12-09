@@ -500,6 +500,7 @@
     "type": "fight",
     "name": "Gary",
     "location": "Route 22",
+    "levelCap": 82,
     "team": [
       {
         "name": "Staraptor",
@@ -959,6 +960,7 @@
     "type": "fight",
     "name": "Gary",
     "location": "Route 22",
+    "levelCap": 82,
     "team": [
       {
         "name": "Staraptor",
@@ -1419,6 +1421,7 @@
     "type": "fight",
     "name": "Gary",
     "location": "Route 22",
+    "levelCap": 82,
     "team": [
       {
         "name": "Staraptor",
@@ -2294,6 +2297,7 @@
     "type": "fight",
     "name": "Gary",
     "location": "Cerulean City",
+    "levelCap": 27,
     "team": [
       {
         "name": "Kirlia",
@@ -2596,6 +2600,7 @@
     "type": "fight",
     "name": "Gary",
     "location": "Cerulean City",
+    "levelCap": 27,
     "team": [
       {
         "name": "Kirlia",
@@ -2898,6 +2903,7 @@
     "type": "fight",
     "name": "Gary",
     "location": "Cerulean City",
+    "levelCap": 27,
     "team": [
       {
         "name": "Kirlia",
@@ -3236,6 +3242,7 @@
     "type": "fight",
     "name": "Brendan",
     "location": "S.S. Anne",
+    "levelCap": 34,
     "team": [
       {
         "name": "Loudred",
@@ -3548,6 +3555,7 @@
     "type": "fight",
     "name": "Whitney",
     "location": "Route 11",
+    "levelCap": 34,
     "team": [
       {
         "name": "Tinkaton",
@@ -4000,6 +4008,7 @@
     "type": "fight",
     "name": "Brendan",
     "location": "Safari Zone",
+    "levelCap": 68,
     "team": [
       {
         "name": "Metagross",
@@ -4493,6 +4502,7 @@
     "type": "fight",
     "name": "Pryce (Team A)",
     "location": "Seafoam Islands",
+    "levelCap": 73,
     "team": [
       {
         "name": "Jynx",
@@ -4956,6 +4966,7 @@
     "type": "fight",
     "name": "Jasmine (Team A)",
     "location": "Cinnabar Island",
+    "levelCap": 73,
     "team": [
       {
         "name": "Steelix",
@@ -5413,6 +5424,7 @@
     "type": "fight",
     "name": "Jasmine (Team B)",
     "location": "Cinnabar Island",
+    "levelCap": 73,
     "team": [
       {
         "name": "Bronzong",
@@ -5870,6 +5882,7 @@
     "type": "fight",
     "name": "Jasmine (Team C)",
     "location": "Cinnabar Island",
+    "levelCap": 73,
     "team": [
       {
         "name": "Forretress",
@@ -9047,6 +9060,7 @@
     "type": "fight",
     "name": "Gary",
     "location": "Silph Co. Rival",
+    "levelCap": 56,
     "team": [
       {
         "name": "Staraptor",
@@ -9430,6 +9444,7 @@
     "type": "fight",
     "name": "Gary",
     "location": "Silph Co. Rival",
+    "levelCap": 56,
     "team": [
       {
         "name": "Staraptor",
@@ -9815,6 +9830,7 @@
     "type": "fight",
     "name": "Gary",
     "location": "Silph Co. Rival",
+    "levelCap": 56,
     "team": [
       {
         "name": "Staraptor",
@@ -11348,6 +11364,7 @@
     "type": "fight",
     "name": "Bugsy",
     "location": "Route 25",
+    "levelCap": 27,
     "team": [
       {
         "name": "Lokix",
@@ -11657,6 +11674,7 @@
     "type": "fight",
     "name": "Bugsy",
     "location": "Route 25",
+    "levelCap": 44,
     "team": [
       {
         "name": "Kleavor",
@@ -12116,6 +12134,7 @@
     "type": "fight",
     "name": "Morty",
     "location": "Lavender Town",
+    "levelCap": 44,
     "team": [
       {
         "name": "Mimikyu",
@@ -12574,6 +12593,7 @@
     "type": "fight",
     "name": "Chuck",
     "location": "Saffron City Dojo",
+    "levelCap": 59,
     "team": [
       {
         "name": "Hitmontop",
@@ -16217,6 +16237,7 @@
     "type": "fight",
     "name": "Brock (Rematch)",
     "location": "Pewter City Gym",
+    "levelCap": 68,
     "team": [
       {
         "name": "Great Tusk",
@@ -16676,6 +16697,7 @@
     "type": "fight",
     "name": "Misty (Rematch)",
     "location": "Cerulean City Gym",
+    "levelCap": 68,
     "team": [
       {
         "name": "Palafin-Hero",
@@ -17134,6 +17156,7 @@
     "type": "fight",
     "name": "Lt. Surge (Rematch)",
     "location": "Vermillion City Gym",
+    "levelCap": 68,
     "team": [
       {
         "name": "Iron Treads",
@@ -17591,6 +17614,7 @@
     "type": "fight",
     "name": "Erika (Rematch)",
     "location": "Celadon City Gym",
+    "levelCap": 68,
     "team": [
       {
         "name": "Ogerpon-C",

@@ -18,6 +18,7 @@
     "type": "fight",
     "name": "Gary",
     "location": "Route 22",
+    "levelCap": 16,
     "team": [
       {
         "name": "Snubbull",
@@ -251,6 +252,7 @@
     "type": "fight",
     "name": "Gary",
     "location": "Route 22",
+    "levelCap": 16,
     "team": [
       {
         "name": "Snubbull",
@@ -484,6 +486,7 @@
     "type": "fight",
     "name": "Gary",
     "location": "Route 22",
+    "levelCap": 16,
     "team": [
       {
         "name": "Snubbull",
@@ -728,6 +731,7 @@
     "type": "fight",
     "name": "Gary",
     "location": "Route 22",
+    "levelCap": 82,
     "team": [
       {
         "name": "Zapdos",
@@ -1186,6 +1190,7 @@
     "type": "fight",
     "name": "Gary",
     "location": "Route 22",
+    "levelCap": 82,
     "team": [
       {
         "name": "Charizard-Mega-Y",
@@ -1645,6 +1650,7 @@
     "type": "fight",
     "name": "Gary",
     "location": "Route 22",
+    "levelCap": 82,
     "team": [
       {
         "name": "Iron Hands",
@@ -2115,6 +2121,7 @@
     "type": "fight",
     "name": "Brendan",
     "location": "Viridian Forest",
+    "levelCap": 16,
     "team": [
       {
         "name": "Meditite",
@@ -2442,6 +2449,7 @@
     "type": "fight",
     "name": "Admin Archer",
     "location": "Mt. Moon",
+    "levelCap": 23,
     "team": [
       {
         "name": "Glimmet",
@@ -2829,6 +2837,7 @@
     "type": "fight",
     "name": "Gary",
     "location": "Cerulean City",
+    "levelCap": 28,
     "team": [
       {
         "name": "Hitmonlee",
@@ -3284,6 +3293,7 @@
     "type": "fight",
     "name": "Gary",
     "location": "Cerulean City",
+    "levelCap": 28,
     "team": [
       {
         "name": "Hitmontop",
@@ -3739,6 +3749,7 @@
     "type": "fight",
     "name": "Gary",
     "location": "Cerulean City",
+    "levelCap": 28,
     "team": [
       {
         "name": "Hitmonchan",
@@ -4230,6 +4241,7 @@
     "type": "fight",
     "name": "Brendan",
     "location": "S.S. Anne",
+    "levelCap": 28,
     "team": [
       {
         "name": "Crawdaunt",
@@ -4691,6 +4703,7 @@
     "type": "fight",
     "name": "Whitney",
     "location": "Route 11",
+    "levelCap": 28,
     "team": [
       {
         "name": "Pyroar",
@@ -5220,6 +5233,7 @@
     "type": "fight",
     "name": "Brendan",
     "location": "Safari Zone",
+    "levelCap": 68,
     "team": [
       {
         "name": "Gengar",
@@ -5713,6 +5727,7 @@
     "type": "fight",
     "name": "Pryce (Team A)",
     "location": "Seafoam Islands",
+    "levelCap": 73,
     "team": [
       {
         "name": "Jynx",
@@ -6170,6 +6185,7 @@
     "type": "fight",
     "name": "Pryce (Team B)",
     "location": "Seafoam Islands",
+    "levelCap": 73,
     "team": [
       {
         "name": "Sandslash-Alola",
@@ -6626,6 +6642,7 @@
     "type": "fight",
     "name": "Pryce (Team C)",
     "location": "Seafoam Islands",
+    "levelCap": 73,
     "team": [
       {
         "name": "Jynx",
@@ -7088,6 +7105,7 @@
     "type": "fight",
     "name": "Jasmine",
     "location": "Cinnabar Island",
+    "levelCap": 73,
     "team": [
       {
         "name": "Gliscor",
@@ -7606,6 +7624,7 @@
     "type": "fight",
     "name": "Admin Archer",
     "location": "Cerulean Cave",
+    "levelCap": 79,
     "team": [
       {
         "name": "Ninetales",
@@ -7988,6 +8007,7 @@
     "type": "fight",
     "name": "Admin Ariana",
     "location": "Cerulean Cave",
+    "levelCap": 79,
     "team": [
       {
         "name": "Wailord",
@@ -12423,6 +12443,7 @@
     "type": "fight",
     "name": "Brock",
     "location": "Pewter City Gym",
+    "levelCap": 68,
     "team": [
       {
         "name": "Iron Boulder",
@@ -12882,6 +12903,7 @@
     "type": "fight",
     "name": "Misty",
     "location": "Cerulean City Gym",
+    "levelCap": 68,
     "team": [
       {
         "name": "Iron Bundle",
@@ -13340,6 +13362,7 @@
     "type": "fight",
     "name": "Lt. Surge",
     "location": "Vermillion City Gym",
+    "levelCap": 68,
     "team": [
       {
         "name": "Pawmot",
@@ -13798,6 +13821,7 @@
     "type": "fight",
     "name": "Erika",
     "location": "Celadon City Gym",
+    "levelCap": 68,
     "team": [
       {
         "name": "Meowscarada",
@@ -14256,6 +14280,7 @@
     "type": "fight",
     "name": "Falkner",
     "location": "Pewter City Museum",
+    "levelCap": 16,
     "team": [
       {
         "name": "Trumbeak",
@@ -14639,6 +14664,7 @@
     "type": "fight",
     "name": "Bugsy",
     "location": "Route 25",
+    "levelCap": 44,
     "team": [
       {
         "name": "Kleavor",
@@ -15098,6 +15124,7 @@
     "type": "fight",
     "name": "Morty",
     "location": "Lavender Town",
+    "levelCap": 36,
     "team": [
       {
         "name": "Krookodile",
@@ -15556,6 +15583,7 @@
     "type": "fight",
     "name": "Chuck",
     "location": "Saffron City Dojo",
+    "levelCap": 36,
     "team": [
       {
         "name": "Iron Crown",
@@ -20609,6 +20637,7 @@
     "type": "fight",
     "name": "Giovanni",
     "location": "Celadon City Game Corner",
+    "levelCap": 47,
     "team": [
       {
         "name": "Infernape",
@@ -21989,6 +22018,7 @@
     "type": "fight",
     "name": "Gary",
     "location": "Silph Co. Rival",
+    "levelCap": 56,
     "team": [
       {
         "name": "Azelf",
@@ -22445,6 +22475,7 @@
     "type": "fight",
     "name": "Gary",
     "location": "Silph Co. Rival",
+    "levelCap": 56,
     "team": [
       {
         "name": "Azelf",
@@ -22903,6 +22934,7 @@
     "type": "fight",
     "name": "Gary",
     "location": "Silph Co. Rival",
+    "levelCap": 56,
     "team": [
       {
         "name": "Azelf",
@@ -23360,6 +23392,7 @@
     "type": "fight",
     "name": "Brendan",
     "location": "Route 23",
+    "levelCap": 82,
     "team": [
       {
         "name": "Tyrantrum",
