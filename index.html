@@ -52,6 +52,11 @@
     .new-save-form label { display: grid; gap: 6px; }
     .soullink-toggle { display: flex; align-items: center; gap: 8px; }
     .soullink-toggle input { width: auto; }
+    .game-mode-selector { margin: 0; padding: 0; border: 0; }
+    .game-mode-selector legend { margin-bottom: 6px; font-weight: 600; }
+    .game-mode-options { display: flex; flex-wrap: wrap; gap: 8px 16px; }
+    .new-save-form .game-mode-option { display: flex; align-items: center; gap: 6px; }
+    .game-mode-option input { width: auto; }
     .soullink-name-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
     .existing-saves h2 { margin-top: 0; }
     .game-picker { display: grid; gap: 8px; }
@@ -632,6 +637,10 @@
             <input type="checkbox" id="newSaveSoullink" onchange="toggleSoullinkFields()" />
             <label for="newSaveSoullink">Soullink save</label>
           </div>
+          <fieldset class="game-mode-selector" id="gameModeSelector" hidden>
+            <legend>Game mode</legend>
+            <div class="game-mode-options" id="gameModeOptions"></div>
+          </fieldset>
           <div class="soullink-name-fields" id="soullinkNameFields" hidden>
             <label>Player 1<input type="text" name="soullinkName" maxlength="40" /></label>
             <label>Player 2<input type="text" name="soullinkName" maxlength="40" /></label>
@@ -727,6 +736,7 @@
 
   <script>
     let GAMES = [];
+    let GAME_GROUPS = [];
     let POKEMON_DATA = [];
     const LEGACY_GAME_IDS = {
       'Gen III/Fire Red.json': ['Pokemon FireRed.csv'],
@@ -843,27 +853,59 @@
         const catalog = await catalogResponse.json();
         if (!Array.isArray(catalog)) throw new Error('Game catalog must be an array.');
 
-        GAMES = await Promise.all(catalog.map(async gameFile => {
-          const gameResponse = await fetch(`data/${encodeURIComponent(gameFile.generation)}/${encodeURIComponent(gameFile.fileName)}`);
-          if (!gameResponse.ok) throw new Error(`Game data request failed for ${gameFile.fileName}: ${gameResponse.status}`);
+        GAME_GROUPS = catalog.map(gameFile => {
+          if (!gameFile || typeof gameFile.generation !== 'string') {
+            throw new Error('Each game catalog entry must have a generation.');
+          }
+          const name = gameFile.name || gameFile.fileName && gameFile.fileName.replace(/\.json$/i, '');
+          const modes = Array.isArray(gameFile.modes)
+            ? gameFile.modes
+            : [{ id: 'standard', name: 'Standard', fileName: gameFile.fileName }];
+          if (typeof name !== 'string' || !name || modes.length === 0) {
+            throw new Error('Each game catalog entry must have a name and at least one mode.');
+          }
+          if (modes.some(mode => !mode || typeof mode.fileName !== 'string' ||
+            typeof mode.id !== 'string' || !mode.id || typeof mode.name !== 'string' || !mode.name)) {
+            throw new Error(`Game catalog entry "${name}" contains an invalid mode.`);
+          }
+          const defaultMode = modes.find(mode => mode.id === 'standard') ||
+            modes.find(mode => mode.default === true) || modes[0];
+          return {
+            ...gameFile,
+            id: gameFile.id || `${gameFile.generation}/${name}`,
+            name,
+            modes,
+            defaultModeId: defaultMode.id
+          };
+        });
+
+        GAMES = (await Promise.all(GAME_GROUPS.map(async gameFile => Promise.all(gameFile.modes.map(async mode => {
+          const gameResponse = await fetch(`data/${encodeURIComponent(gameFile.generation)}/${encodeURIComponent(mode.fileName)}`);
+          if (!gameResponse.ok) throw new Error(`Game data request failed for ${mode.fileName}: ${gameResponse.status}`);
           const gameData = await gameResponse.json();
-          if (!Array.isArray(gameData)) throw new Error(`Game data must be an array: ${gameFile.fileName}`);
-          const filePath = `${gameFile.generation}/${gameFile.fileName}`;
+          if (!Array.isArray(gameData)) throw new Error(`Game data must be an array: ${mode.fileName}`);
+          const filePath = `${gameFile.generation}/${mode.fileName}`;
           const definitions = gameData
             .filter(definition => definition.type === 'location' || definition.type === 'fight')
             .sort((first, second) => first.order - second.order);
 
           return {
             ...gameFile,
+            groupId: gameFile.id || `${gameFile.generation}/${gameFile.name}`,
             id: filePath.replace(/\.json$/i, '.csv'),
             legacyIds: LEGACY_GAME_IDS[filePath] || [],
-            name: gameFile.fileName.replace(/\.json$/i, ''),
+            fileName: mode.fileName,
+            modeId: mode.id,
+            modeName: mode.name,
+            modeCount: gameFile.modes.length,
+            defaultMode: mode.id === gameFile.defaultModeId,
+            imageFileName: gameFile.imageFileName || gameFile.modes.find(item => item.id === gameFile.defaultModeId).fileName.replace(/\.json$/i, '.webp'),
             definitions,
             locations: definitions
               .filter(definition => definition.type === 'location')
               .map(definition => definition.name)
           };
-        }));
+        }))))).flat();
         document.getElementById('randomGameButton').disabled = GAMES.length === 0;
       } catch (error) {
         console.error('Unable to load game options from the data folder.', error);
@@ -876,39 +918,40 @@
       }
 
       const groups = new Map();
-      GAMES.forEach(game => {
-        let group = groups.get(game.generation);
+      GAME_GROUPS.forEach(gameGroup => {
+        let group = groups.get(gameGroup.generation);
         if (!group) {
           group = document.createElement('section');
           group.className = 'game-category';
           const heading = document.createElement('h2');
-          heading.textContent = game.generation;
+          heading.textContent = gameGroup.generation;
           const grid = document.createElement('div');
           grid.className = 'game-grid';
           group.append(heading, grid);
-          groups.set(game.generation, group);
+          groups.set(gameGroup.generation, group);
           document.getElementById('gameCategories').appendChild(group);
         }
         const card = document.createElement('button');
         card.type = 'button';
         card.className = 'game-card';
-        card.dataset.gameId = game.id;
+        card.dataset.gameId = gameGroup.id;
         card.setAttribute('aria-pressed', 'false');
-        card.addEventListener('click', () => selectGame(game));
+        card.addEventListener('click', () => selectGame(gameGroup));
 
         const image = document.createElement('img');
         image.addEventListener('error', () => {
           image.hidden = true;
         });
-        image.alt = `${game.name} logo`;
-        const imageFileName = game.fileName.replace(/\.json$/i, '.webp');
-        image.src = `data/${encodeURIComponent(game.generation)}/${encodeURIComponent(imageFileName)}`;
+        image.alt = `${gameGroup.name} logo`;
+        const defaultMode = GAMES.find(game => game.groupId === gameGroup.id && game.defaultMode);
+        const imageFileName = gameGroup.imageFileName || defaultMode && defaultMode.imageFileName;
+        if (imageFileName) image.src = `data/${encodeURIComponent(gameGroup.generation)}/${encodeURIComponent(imageFileName)}`;
         const name = document.createElement('span');
-        name.textContent = game.name;
+        name.textContent = gameGroup.name;
         card.append(image, name);
-        groups.get(game.generation).querySelector('.game-grid').appendChild(card);
+        groups.get(gameGroup.generation).querySelector('.game-grid').appendChild(card);
       });
-      if (GAMES.length) selectGame(GAMES[0]);
+      if (GAME_GROUPS.length) selectGame(GAME_GROUPS[0]);
       renderSaveList();
     }
 
@@ -916,22 +959,73 @@
       return GAMES.find(game => game.id === id || game.legacyIds.includes(id));
     }
 
-    function selectGame(game) {
+    function selectGame(gameGroup) {
+      const currentGame = findGameById(document.getElementById('newGame').value);
+      const game = currentGame && currentGame.groupId === gameGroup.id
+        ? currentGame
+        : GAMES.find(item => item.groupId === gameGroup.id && item.defaultMode);
+      if (!game) return;
       const saveNameInput = document.getElementById('newSaveName');
       const currentSaveName = saveNameInput.value.trim();
       if (!currentSaveName || currentSaveName === autoGeneratedSaveName) {
-        autoGeneratedSaveName = `${game.name} Nuzlocke`;
+        autoGeneratedSaveName = `${getGameModeTitle(game)} Nuzlocke`;
         saveNameInput.value = autoGeneratedSaveName;
       }
       document.getElementById('newGame').value = game.id;
       document.querySelectorAll('.game-card').forEach(card => {
-        card.setAttribute('aria-pressed', String(card.dataset.gameId === game.id));
+        card.setAttribute('aria-pressed', String(card.dataset.gameId === game.groupId));
+      });
+      renderGameModes(game.groupId, game.id);
+    }
+
+    function getGameModeTitle(game) {
+      return game.modeCount > 1 ? `${game.name} ${game.modeName}` : game.name;
+    }
+
+    function renderGameModes(gameGroupId, selectedGameId) {
+      const selector = document.getElementById('gameModeSelector');
+      const options = document.getElementById('gameModeOptions');
+      options.replaceChildren();
+      const modes = GAMES.filter(game => game.groupId === gameGroupId);
+      selector.hidden = modes.length <= 1;
+      if (modes.length <= 1) return;
+
+      modes.forEach(game => {
+        const label = document.createElement('label');
+        label.className = 'game-mode-option';
+        const input = document.createElement('input');
+        input.type = 'checkbox';
+        input.dataset.gameId = game.id;
+        input.checked = game.id === selectedGameId;
+        input.addEventListener('change', () => {
+          if (!input.checked) {
+            input.checked = true;
+            return;
+          }
+          selectGameMode(game);
+        });
+        const name = document.createElement('span');
+        name.textContent = game.modeName;
+        label.append(input, name);
+        options.appendChild(label);
       });
     }
 
+    function selectGameMode(game) {
+      document.getElementById('newGame').value = game.id;
+      document.querySelectorAll('#gameModeOptions input').forEach(input => {
+        input.checked = input.dataset.gameId === game.id;
+      });
+      const saveNameInput = document.getElementById('newSaveName');
+      if (!saveNameInput.value.trim() || saveNameInput.value.trim() === autoGeneratedSaveName) {
+        autoGeneratedSaveName = `${getGameModeTitle(game)} Nuzlocke`;
+        saveNameInput.value = autoGeneratedSaveName;
+      }
+    }
+
     function selectRandomGame() {
-      if (!GAMES.length) return;
-      selectGame(GAMES[Math.floor(Math.random() * GAMES.length)]);
+      if (!GAME_GROUPS.length) return;
+      selectGame(GAME_GROUPS[Math.floor(Math.random() * GAME_GROUPS.length)]);
     }
 
     function persistSaves() {
@@ -985,6 +1079,8 @@
         name,
         gameId: game.id,
         gameName: game.name,
+        gameModeId: game.modeId,
+        gameModeName: game.modeName,
         starter: 'Fire',
         soullink,
         soullinkNames,
@@ -999,7 +1095,7 @@
       persistSaves();
       form.reset();
       toggleSoullinkFields();
-      if (GAMES.length) selectGame(GAMES[0]);
+      if (GAME_GROUPS.length) selectGame(GAME_GROUPS[0]);
       openSave(newSave.id);
     }
 
@@ -1015,7 +1111,9 @@
       }
       if (typeof state.soullink !== 'boolean') state.soullink = false;
       if (!Array.isArray(state.soullinkNames)) state.soullinkNames = [];
-      document.getElementById('activeSaveTitle').textContent = `${state.gameName} — ${state.name}`;
+      const savedGame = findGameById(state.gameId);
+      const modeLabel = savedGame && savedGame.modeCount > 1 ? ` (${savedGame.modeName})` : '';
+      document.getElementById('activeSaveTitle').textContent = `${state.gameName}${modeLabel} — ${state.name}`;
       document.getElementById('saveScreen').hidden = true;
       document.getElementById('trackerScreen').hidden = false;
       render();
@@ -1059,7 +1157,7 @@
           image.addEventListener('error', () => {
             image.hidden = true;
           });
-          const imageFileName = savedGameData.fileName.replace(/\.json$/i, '.webp');
+          const imageFileName = savedGameData.imageFileName;
           image.src = `data/${encodeURIComponent(savedGameData.generation)}/${encodeURIComponent(imageFileName)}`;
           entry.appendChild(image);
         }
@@ -1068,7 +1166,13 @@
         const name = document.createElement('strong');
         name.textContent = savedGame.name;
         const game = document.createElement('small');
-        game.textContent = savedGame.gameName;
+        let savedMode = '';
+        if (savedGameData && savedGameData.modeCount > 1) {
+          savedMode = savedGameData.modeName;
+        } else if (!savedGameData && savedGame.gameModeName !== 'Standard') {
+          savedMode = savedGame.gameModeName;
+        }
+        game.textContent = savedMode ? `${savedGame.gameName} (${savedMode})` : savedGame.gameName;
         details.append(name, game);
 
         const actions = document.createElement('div');

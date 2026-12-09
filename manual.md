@@ -10,6 +10,24 @@ Run `node resources/scripts/fetch-pokemon.js` from the repository root to fetch 
 
 The fetch scripts require Node.js 18 or later and an internet connection. The Pokemon script also requires the local sprites in `resources/sprites/mons/Base`; forms use a matching variant image when available and otherwise fall back to their base sprite. The scripts only run when started manually and replace existing output files after all data has downloaded successfully.
 
+## Game modes
+
+Games are listed in `resources/games.json`. Each entry has a generation, a game name, and a `modes` array. Put each mode's location and fight data in its own JSON file under `data/<generation>/`, then add a mode entry with a unique `id`, display `name`, and `fileName`. Use the mode ID `standard` for the default mode; if there is only one mode, the mode picker is hidden.
+
+```json
+{
+  "id": "Gen IX/Scarlet",
+  "generation": "Gen IX",
+  "name": "Scarlet",
+  "modes": [
+    { "id": "standard", "name": "Standard", "fileName": "Scarlet.json" },
+    { "id": "hard-mode", "name": "Hard Mode", "fileName": "Scarlet - Hard Mode.json" }
+  ]
+}
+```
+
+Mode files use the same JSON structure as other game data files. Each new save records the selected mode's data file ID so it continues to load the correct variant.
+
 ## Boss fight sprites
 
 Place a game's boss sprites in `resources/sprites/bosses/<game name>/`, add the game name to `resources/sprites/bosses/index.json`, and map the images in that folder's `bosses.json`, keyed by boss fight name. A filename string is reused for every fight with that name; an array assigns images to repeated fights in order and cycles if there are more fights than images.

@@ -1,202 +1,652 @@
 [
-    {
-        "generation":  "Gen I",
-        "fileName":  "Blue.json"
-    },
-    {
-        "generation":  "Gen I",
-        "fileName":  "Red.json"
-    },
-    {
-        "generation":  "Gen I",
-        "fileName":  "Yellow.json"
-    },
-    {
-        "generation":  "Gen II",
-        "fileName":  "Crystal.json"
-    },
-    {
-        "generation":  "Gen II",
-        "fileName":  "Gold.json"
-    },
-    {
-        "generation":  "Gen II",
-        "fileName":  "Silver.json"
-    },
-    {
-        "generation":  "Gen III",
-        "fileName":  "Emerald.json"
-    },
-    {
-        "generation":  "Gen III",
-        "fileName":  "Fire Red.json"
-    },
-    {
-        "generation":  "Gen III",
-        "fileName":  "Leaf Green.json"
-    },
-    {
-        "generation":  "Gen III",
-        "fileName":  "Ruby.json"
-    },
-    {
-        "generation":  "Gen III",
-        "fileName":  "Sapphire.json"
-    },
-    {
-        "generation":  "Gen IV",
-        "fileName":  "Diamond.json"
-    },
-    {
-        "generation":  "Gen IV",
-        "fileName":  "Heart Gold.json"
-    },
-    {
-        "generation":  "Gen IV",
-        "fileName":  "Pearl.json"
-    },
-    {
-        "generation":  "Gen IV",
-        "fileName":  "Platinum.json"
-    },
-    {
-        "generation":  "Gen IV",
-        "fileName":  "Soul Silver.json"
-    },
-    {
-        "generation":  "Gen V",
-        "fileName":  "Black 2.json"
-    },
-    {
-        "generation":  "Gen V",
-        "fileName":  "Black.json"
-    },
-    {
-        "generation":  "Gen V",
-        "fileName":  "White 2.json"
-    },
-    {
-        "generation":  "Gen V",
-        "fileName":  "White.json"
-    },
-    {
-        "generation":  "Gen VI",
-        "fileName":  "Alpha Sapphire.json"
-    },
-    {
-        "generation":  "Gen VI",
-        "fileName":  "Omega Ruby.json"
-    },
-    {
-        "generation":  "Gen VI",
-        "fileName":  "X.json"
-    },
-    {
-        "generation":  "Gen VI",
-        "fileName":  "Y.json"
-    },
-    {
-        "generation":  "Gen VII",
-        "fileName":  "Moon.json"
-    },
-    {
-        "generation":  "Gen VII",
-        "fileName":  "Sun.json"
-    },
-    {
-        "generation":  "Gen VII",
-        "fileName":  "Ultra Moon.json"
-    },
-    {
-        "generation":  "Gen VII",
-        "fileName":  "Ultra Sun.json"
-    },
-    {
-        "generation":  "Gen VIII",
-        "fileName":  "Brilliant Diamond.json"
-    },
-    {
-        "generation":  "Gen VIII",
-        "fileName":  "Shield.json"
-    },
-    {
-        "generation":  "Gen VIII",
-        "fileName":  "Shining Pearl.json"
-    },
-    {
-        "generation":  "Gen VIII",
-        "fileName":  "Sword.json"
-    },
-    {
-        "generation":  "Gen IX",
-        "fileName":  "Scarlet.json"
-    },
-    {
-        "generation":  "Gen IX",
-        "fileName":  "Violet.json"
-    },
-    {
-        "generation":  "Romhacks",
-        "fileName":  "Blaze Black \u0026 Volt White 2 Redux.json"
-    },
-    {
-        "generation":  "Romhacks",
-        "fileName":  "Blaze Black.json"
-    },
-    {
-        "generation":  "Romhacks",
-        "fileName":  "Blazing Emerald.json"
-    },
-    {
-        "generation":  "Romhacks",
-        "fileName":  "Emerald Kaizo.json"
-    },
-    {
-        "generation":  "Romhacks",
-        "fileName":  "Emerald Run \u0026 Bun.json"
-    },
-    {
-        "generation":  "Romhacks",
-        "fileName":  "Glazed.json"
-    },
-    {
-        "generation":  "Romhacks",
-        "fileName":  "Inclement Emerald.json"
-    },
-    {
-        "generation":  "Romhacks",
-        "fileName":  "New Generations.json"
-    },
-    {
-        "generation":  "Romhacks",
-        "fileName":  "Radical Red.json"
-    },
-    {
-        "generation":  "Romhacks",
-        "fileName":  "Renegade Platinum.json"
-    },
-    {
-        "generation":  "Romhacks",
-        "fileName":  "Rising Ruby.json"
-    },
-    {
-        "generation":  "Romhacks",
-        "fileName":  "Sacred Gold.json"
-    },
-    {
-        "generation":  "Romhacks",
-        "fileName":  "Sinking Sapphire.json"
-    },
-    {
-        "generation":  "Romhacks",
-        "fileName":  "Storm Silver.json"
-    },
-    {
-        "generation":  "Romhacks",
-        "fileName":  "Unbound.json"
-    },
-    {
-        "generation":  "Romhacks",
-        "fileName":  "Volt White.json"
-    }
+  {
+    "id": "Gen I/Blue",
+    "generation": "Gen I",
+    "name": "Blue",
+    "modes": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "fileName": "Blue.json",
+        "default": true
+      }
+    ]
+  },
+  {
+    "id": "Gen I/Red",
+    "generation": "Gen I",
+    "name": "Red",
+    "modes": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "fileName": "Red.json",
+        "default": true
+      }
+    ]
+  },
+  {
+    "id": "Gen I/Yellow",
+    "generation": "Gen I",
+    "name": "Yellow",
+    "modes": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "fileName": "Yellow.json",
+        "default": true
+      }
+    ]
+  },
+  {
+    "id": "Gen II/Crystal",
+    "generation": "Gen II",
+    "name": "Crystal",
+    "modes": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "fileName": "Crystal.json",
+        "default": true
+      }
+    ]
+  },
+  {
+    "id": "Gen II/Gold",
+    "generation": "Gen II",
+    "name": "Gold",
+    "modes": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "fileName": "Gold.json",
+        "default": true
+      }
+    ]
+  },
+  {
+    "id": "Gen II/Silver",
+    "generation": "Gen II",
+    "name": "Silver",
+    "modes": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "fileName": "Silver.json",
+        "default": true
+      }
+    ]
+  },
+  {
+    "id": "Gen III/Emerald",
+    "generation": "Gen III",
+    "name": "Emerald",
+    "modes": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "fileName": "Emerald.json",
+        "default": true
+      }
+    ]
+  },
+  {
+    "id": "Gen III/Fire Red",
+    "generation": "Gen III",
+    "name": "Fire Red",
+    "modes": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "fileName": "Fire Red.json",
+        "default": true
+      }
+    ]
+  },
+  {
+    "id": "Gen III/Leaf Green",
+    "generation": "Gen III",
+    "name": "Leaf Green",
+    "modes": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "fileName": "Leaf Green.json",
+        "default": true
+      }
+    ]
+  },
+  {
+    "id": "Gen III/Ruby",
+    "generation": "Gen III",
+    "name": "Ruby",
+    "modes": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "fileName": "Ruby.json",
+        "default": true
+      }
+    ]
+  },
+  {
+    "id": "Gen III/Sapphire",
+    "generation": "Gen III",
+    "name": "Sapphire",
+    "modes": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "fileName": "Sapphire.json",
+        "default": true
+      }
+    ]
+  },
+  {
+    "id": "Gen IV/Diamond",
+    "generation": "Gen IV",
+    "name": "Diamond",
+    "modes": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "fileName": "Diamond.json",
+        "default": true
+      }
+    ]
+  },
+  {
+    "id": "Gen IV/Heart Gold",
+    "generation": "Gen IV",
+    "name": "Heart Gold",
+    "modes": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "fileName": "Heart Gold.json",
+        "default": true
+      }
+    ]
+  },
+  {
+    "id": "Gen IV/Pearl",
+    "generation": "Gen IV",
+    "name": "Pearl",
+    "modes": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "fileName": "Pearl.json",
+        "default": true
+      }
+    ]
+  },
+  {
+    "id": "Gen IV/Platinum",
+    "generation": "Gen IV",
+    "name": "Platinum",
+    "modes": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "fileName": "Platinum.json",
+        "default": true
+      }
+    ]
+  },
+  {
+    "id": "Gen IV/Soul Silver",
+    "generation": "Gen IV",
+    "name": "Soul Silver",
+    "modes": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "fileName": "Soul Silver.json",
+        "default": true
+      }
+    ]
+  },
+  {
+    "id": "Gen V/Black 2",
+    "generation": "Gen V",
+    "name": "Black 2",
+    "modes": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "fileName": "Black 2.json",
+        "default": true
+      }
+    ]
+  },
+  {
+    "id": "Gen V/Black",
+    "generation": "Gen V",
+    "name": "Black",
+    "modes": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "fileName": "Black.json",
+        "default": true
+      }
+    ]
+  },
+  {
+    "id": "Gen V/White 2",
+    "generation": "Gen V",
+    "name": "White 2",
+    "modes": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "fileName": "White 2.json",
+        "default": true
+      }
+    ]
+  },
+  {
+    "id": "Gen V/White",
+    "generation": "Gen V",
+    "name": "White",
+    "modes": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "fileName": "White.json",
+        "default": true
+      }
+    ]
+  },
+  {
+    "id": "Gen VI/Alpha Sapphire",
+    "generation": "Gen VI",
+    "name": "Alpha Sapphire",
+    "modes": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "fileName": "Alpha Sapphire.json",
+        "default": true
+      }
+    ]
+  },
+  {
+    "id": "Gen VI/Omega Ruby",
+    "generation": "Gen VI",
+    "name": "Omega Ruby",
+    "modes": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "fileName": "Omega Ruby.json",
+        "default": true
+      }
+    ]
+  },
+  {
+    "id": "Gen VI/X",
+    "generation": "Gen VI",
+    "name": "X",
+    "modes": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "fileName": "X.json",
+        "default": true
+      }
+    ]
+  },
+  {
+    "id": "Gen VI/Y",
+    "generation": "Gen VI",
+    "name": "Y",
+    "modes": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "fileName": "Y.json",
+        "default": true
+      }
+    ]
+  },
+  {
+    "id": "Gen VII/Moon",
+    "generation": "Gen VII",
+    "name": "Moon",
+    "modes": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "fileName": "Moon.json",
+        "default": true
+      }
+    ]
+  },
+  {
+    "id": "Gen VII/Sun",
+    "generation": "Gen VII",
+    "name": "Sun",
+    "modes": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "fileName": "Sun.json",
+        "default": true
+      }
+    ]
+  },
+  {
+    "id": "Gen VII/Ultra Moon",
+    "generation": "Gen VII",
+    "name": "Ultra Moon",
+    "modes": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "fileName": "Ultra Moon.json",
+        "default": true
+      }
+    ]
+  },
+  {
+    "id": "Gen VII/Ultra Sun",
+    "generation": "Gen VII",
+    "name": "Ultra Sun",
+    "modes": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "fileName": "Ultra Sun.json",
+        "default": true
+      }
+    ]
+  },
+  {
+    "id": "Gen VIII/Brilliant Diamond",
+    "generation": "Gen VIII",
+    "name": "Brilliant Diamond",
+    "modes": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "fileName": "Brilliant Diamond.json",
+        "default": true
+      }
+    ]
+  },
+  {
+    "id": "Gen VIII/Shield",
+    "generation": "Gen VIII",
+    "name": "Shield",
+    "modes": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "fileName": "Shield.json",
+        "default": true
+      }
+    ]
+  },
+  {
+    "id": "Gen VIII/Shining Pearl",
+    "generation": "Gen VIII",
+    "name": "Shining Pearl",
+    "modes": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "fileName": "Shining Pearl.json",
+        "default": true
+      }
+    ]
+  },
+  {
+    "id": "Gen VIII/Sword",
+    "generation": "Gen VIII",
+    "name": "Sword",
+    "modes": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "fileName": "Sword.json",
+        "default": true
+      }
+    ]
+  },
+  {
+    "id": "Gen IX/Scarlet",
+    "generation": "Gen IX",
+    "name": "Scarlet",
+    "modes": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "fileName": "Scarlet.json",
+        "default": true
+      }
+    ]
+  },
+  {
+    "id": "Gen IX/Violet",
+    "generation": "Gen IX",
+    "name": "Violet",
+    "modes": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "fileName": "Violet.json",
+        "default": true
+      }
+    ]
+  },
+  {
+    "id": "Romhacks/Blaze Black & Volt White 2 Redux",
+    "generation": "Romhacks",
+    "name": "Blaze Black & Volt White 2 Redux",
+    "modes": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "fileName": "Blaze Black & Volt White 2 Redux.json",
+        "default": true
+      }
+    ]
+  },
+  {
+    "id": "Romhacks/Blaze Black",
+    "generation": "Romhacks",
+    "name": "Blaze Black",
+    "modes": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "fileName": "Blaze Black.json",
+        "default": true
+      }
+    ]
+  },
+  {
+    "id": "Romhacks/Blazing Emerald",
+    "generation": "Romhacks",
+    "name": "Blazing Emerald",
+    "modes": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "fileName": "Blazing Emerald.json",
+        "default": true
+      }
+    ]
+  },
+  {
+    "id": "Romhacks/Emerald Kaizo",
+    "generation": "Romhacks",
+    "name": "Emerald Kaizo",
+    "modes": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "fileName": "Emerald Kaizo.json",
+        "default": true
+      }
+    ]
+  },
+  {
+    "id": "Romhacks/Emerald Run & Bun",
+    "generation": "Romhacks",
+    "name": "Emerald Run & Bun",
+    "modes": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "fileName": "Emerald Run & Bun.json",
+        "default": true
+      }
+    ]
+  },
+  {
+    "id": "Romhacks/Glazed",
+    "generation": "Romhacks",
+    "name": "Glazed",
+    "modes": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "fileName": "Glazed.json",
+        "default": true
+      }
+    ]
+  },
+  {
+    "id": "Romhacks/Inclement Emerald",
+    "generation": "Romhacks",
+    "name": "Inclement Emerald",
+    "modes": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "fileName": "Inclement Emerald.json",
+        "default": true
+      }
+    ]
+  },
+  {
+    "id": "Romhacks/New Generations",
+    "generation": "Romhacks",
+    "name": "New Generations",
+    "modes": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "fileName": "New Generations.json",
+        "default": true
+      }
+    ]
+  },
+  {
+    "id": "Romhacks/Radical Red",
+    "generation": "Romhacks",
+    "name": "Radical Red",
+    "modes": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "fileName": "Radical Red.json",
+        "default": true
+      }
+    ]
+  },
+  {
+    "id": "Romhacks/Renegade Platinum",
+    "generation": "Romhacks",
+    "name": "Renegade Platinum",
+    "modes": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "fileName": "Renegade Platinum.json",
+        "default": true
+      }
+    ]
+  },
+  {
+    "id": "Romhacks/Rising Ruby",
+    "generation": "Romhacks",
+    "name": "Rising Ruby",
+    "modes": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "fileName": "Rising Ruby.json",
+        "default": true
+      }
+    ]
+  },
+  {
+    "id": "Romhacks/Sacred Gold",
+    "generation": "Romhacks",
+    "name": "Sacred Gold",
+    "modes": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "fileName": "Sacred Gold.json",
+        "default": true
+      }
+    ]
+  },
+  {
+    "id": "Romhacks/Sinking Sapphire",
+    "generation": "Romhacks",
+    "name": "Sinking Sapphire",
+    "modes": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "fileName": "Sinking Sapphire.json",
+        "default": true
+      }
+    ]
+  },
+  {
+    "id": "Romhacks/Storm Silver",
+    "generation": "Romhacks",
+    "name": "Storm Silver",
+    "modes": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "fileName": "Storm Silver.json",
+        "default": true
+      }
+    ]
+  },
+  {
+    "id": "Romhacks/Unbound",
+    "generation": "Romhacks",
+    "name": "Unbound",
+    "modes": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "fileName": "Unbound.json",
+        "default": true
+      }
+    ]
+  },
+  {
+    "id": "Romhacks/Volt White",
+    "generation": "Romhacks",
+    "name": "Volt White",
+    "modes": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "fileName": "Volt White.json",
+        "default": true
+      }
+    ]
+  }
 ]
