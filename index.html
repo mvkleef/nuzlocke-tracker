@@ -306,6 +306,8 @@
       image-rendering: pixelated;
     }
     .fight-info { display: grid; gap: 4px; min-width: 0; flex: 1; }
+    .fight-name-line { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+    .boss-move-info.fight-effect-info { color: #f85149; }
     .fight-location { color: var(--muted); }
     .fight-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-left: auto; }
     .fight-team-preview { display: flex; align-items: center; gap: 2px; }
@@ -3790,12 +3792,25 @@
 
         const info = document.createElement('div');
         info.className = 'fight-info';
+        const nameLine = document.createElement('div');
+        nameLine.className = 'fight-name-line';
         const name = document.createElement('strong');
         name.textContent = fight.name;
+        nameLine.appendChild(name);
+        (Array.isArray(fight.battleEffects) ? fight.battleEffects : []).forEach(effect => {
+          if (!effect || typeof effect.description !== 'string' || !effect.description.trim()) return;
+          const effectInfo = document.createElement('button');
+          effectInfo.type = 'button';
+          effectInfo.className = 'boss-move-info fight-effect-info';
+          effectInfo.textContent = 'i';
+          effectInfo.dataset.tooltip = effect.description;
+          effectInfo.setAttribute('aria-label', `Battle effect: ${effect.description}`);
+          nameLine.appendChild(effectInfo);
+        });
         const location = document.createElement('span');
         location.className = 'fight-location';
         location.textContent = `📍 ${fight.location}`;
-        info.append(name, location);
+        info.append(nameLine, location);
 
         const actions = document.createElement('div');
         actions.className = 'fight-actions';

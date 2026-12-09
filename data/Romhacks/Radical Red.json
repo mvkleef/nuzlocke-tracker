@@ -7455,6 +7455,12 @@
         "nature": "Timid"
       }
     ],
+    "battleEffects": [
+      {
+        "type": "double-battle",
+        "description": "Double battle"
+      }
+    ],
     "order": 76,
     "displayOrder": 73.7
   },
@@ -8368,6 +8374,12 @@
         "abilityOverride": true,
         "nature": "Naive",
         "item": "Houndoominite"
+      }
+    ],
+    "battleEffects": [
+      {
+        "type": "double-battle",
+        "description": "Double battle"
       }
     ],
     "order": 79,
@@ -14845,6 +14857,12 @@
         "item": "Gardevoirite"
       }
     ],
+    "battleEffects": [
+      {
+        "type": "double-battle",
+        "description": "Double battle"
+      }
+    ],
     "order": 98,
     "displayOrder": 41.8
   },
@@ -18482,6 +18500,12 @@
         "item": "Focus Sash"
       }
     ],
+    "battleEffects": [
+      {
+        "type": "double-battle",
+        "description": "Double battle"
+      }
+    ],
     "order": 106,
     "displayOrder": 66.1
   },
@@ -18938,6 +18962,12 @@
         "abilityOverride": true,
         "nature": "Jolly",
         "item": "Dragon Fang"
+      }
+    ],
+    "battleEffects": [
+      {
+        "type": "double-battle",
+        "description": "Double battle"
       }
     ],
     "order": 107,

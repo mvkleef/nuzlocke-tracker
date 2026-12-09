@@ -8737,6 +8737,12 @@
         "nature": "Timid"
       }
     ],
+    "battleEffects": [
+      {
+        "type": "double-battle",
+        "description": "Double battle"
+      }
+    ],
     "order": 74,
     "displayOrder": 73.7
   },
@@ -11025,6 +11031,12 @@
         "abilityOverride": true,
         "nature": "Quiet",
         "item": "Mystic Water"
+      }
+    ],
+    "battleEffects": [
+      {
+        "type": "double-battle",
+        "description": "Double battle"
       }
     ],
     "order": 79,
@@ -16455,6 +16467,12 @@
         "item": "Swampertite"
       }
     ],
+    "battleEffects": [
+      {
+        "type": "double-battle",
+        "description": "Double battle"
+      }
+    ],
     "order": 91,
     "displayOrder": 66.1
   },
@@ -16911,6 +16929,12 @@
         "abilityOverride": true,
         "nature": "Naive",
         "item": "Abomasite"
+      }
+    ],
+    "battleEffects": [
+      {
+        "type": "double-battle",
+        "description": "Double battle"
       }
     ],
     "order": 92,
@@ -21492,6 +21516,12 @@
         "abilityOverride": true,
         "nature": "Naive",
         "item": "Houndoominite"
+      }
+    ],
+    "battleEffects": [
+      {
+        "type": "double-battle",
+        "description": "Double battle"
       }
     ],
     "order": 102,
