@@ -2291,7 +2291,8 @@
   {
     "type": "location",
     "name": "Route 24",
-    "order": 19
+    "order": 19,
+    "displayOrder": 19.51
   },
   {
     "type": "fight",
@@ -2594,7 +2595,7 @@
     ],
     "starter": "Fire",
     "order": 20,
-    "displayOrder": 24.1
+    "displayOrder": 17.5002
   },
   {
     "type": "fight",
@@ -2897,7 +2898,7 @@
     ],
     "starter": "Grass",
     "order": 21,
-    "displayOrder": 24.2
+    "displayOrder": 17.5003
   },
   {
     "type": "fight",
@@ -3201,7 +3202,7 @@
     ],
     "starter": "Water",
     "order": 22,
-    "displayOrder": 24.3
+    "displayOrder": 17.5004
   },
   {
     "type": "location",
@@ -3211,7 +3212,8 @@
   {
     "type": "location",
     "name": "Cerulean City",
-    "order": 24
+    "order": 24,
+    "displayOrder": 17.5001
   },
   {
     "type": "location",
@@ -3231,12 +3233,14 @@
   {
     "type": "location",
     "name": "Digletts Cave",
-    "order": 28
+    "order": 28,
+    "displayOrder": 27.1
   },
   {
     "type": "location",
     "name": "S.S. Anne",
-    "order": 29
+    "order": 29,
+    "displayOrder": 27.2
   },
   {
     "type": "fight",
@@ -3544,12 +3548,13 @@
       }
     ],
     "order": 30,
-    "displayOrder": 29.5
+    "displayOrder": 27.7
   },
   {
     "type": "location",
     "name": "Route 11",
-    "order": 31
+    "order": 31,
+    "displayOrder": 27.3
   },
   {
     "type": "fight",
@@ -3932,7 +3937,7 @@
       }
     ],
     "order": 32,
-    "displayOrder": 31.5
+    "displayOrder": 27.4
   },
   {
     "type": "location",
@@ -7932,7 +7937,7 @@
       }
     ],
     "order": 77,
-    "displayOrder": 40.5
+    "displayOrder": 40.5003
   },
   {
     "type": "fight",
@@ -13655,7 +13660,7 @@
       }
     ],
     "order": 95,
-    "displayOrder": 24.5
+    "displayOrder": 23.6
   },
   {
     "type": "fight",
@@ -14037,7 +14042,7 @@
       }
     ],
     "order": 96,
-    "displayOrder": 27.5
+    "displayOrder": 27.8
   },
   {
     "type": "fight",
@@ -14420,7 +14425,7 @@
       }
     ],
     "order": 97,
-    "displayOrder": 40.5
+    "displayOrder": 40.4995
   },
   {
     "type": "fight",
@@ -25434,7 +25439,7 @@
   {
     "type": "fight",
     "name": "Grunt",
-    "location": "Digletts Cave",
+    "location": "Cerulean City",
     "team": [
       {
         "name": "Persian-Alola",
@@ -25735,7 +25740,7 @@
       }
     ],
     "order": 123,
-    "displayOrder": 28.501042,
+    "displayOrder": 23.7,
     "levelCap": 27
   },
   {
@@ -26044,7 +26049,7 @@
       }
     ],
     "order": 124,
-    "displayOrder": 40.501042999999996,
+    "displayOrder": 40.5,
     "levelCap": 47
   },
   {
@@ -26353,7 +26358,7 @@
       }
     ],
     "order": 125,
-    "displayOrder": 40.502044,
+    "displayOrder": 40.5001,
     "levelCap": 47
   },
   {
@@ -26662,7 +26667,7 @@
       }
     ],
     "order": 126,
-    "displayOrder": 40.503045,
+    "displayOrder": 40.5002,
     "levelCap": 47
   },
   {
@@ -29352,7 +29357,7 @@
       }
     ],
     "order": 137,
-    "displayOrder": 29.499062,
+    "displayOrder": 27.5,
     "levelCap": 27
   },
   {
@@ -29734,7 +29739,7 @@
       }
     ],
     "order": 138,
-    "displayOrder": 29.499594,
+    "displayOrder": 27.6,
     "levelCap": 27
   },
   {
@@ -30062,7 +30067,7 @@
       }
     ],
     "order": 140,
-    "displayOrder": 36.501065,
+    "displayOrder": 40.5004,
     "levelCap": 56
   },
   {
@@ -40774,7 +40779,7 @@
       }
     ],
     "order": 173,
-    "displayOrder": 40.502140999999995,
+    "displayOrder": 40.2,
     "levelCap": 59
   },
   {
@@ -41083,7 +41088,7 @@
       }
     ],
     "order": 174,
-    "displayOrder": 40.502098999999994,
+    "displayOrder": 40.1,
     "levelCap": 59
   },
   {
