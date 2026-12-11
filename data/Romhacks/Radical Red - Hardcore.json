@@ -6183,6 +6183,12 @@
         "item": "Glalitite"
       }
     ],
+    "battleEffects": [
+      {
+        "type": "weather",
+        "description": "Permanent Snow"
+      }
+    ],
     "order": 55,
     "displayOrder": 54.5
   },
@@ -6638,6 +6644,12 @@
         "abilityOverride": true,
         "nature": "Jolly",
         "item": "Glalitite"
+      }
+    ],
+    "battleEffects": [
+      {
+        "type": "weather",
+        "description": "Permanent Snow"
       }
     ],
     "order": 56,
@@ -7096,6 +7108,12 @@
         "abilityOverride": true,
         "nature": "Jolly",
         "item": "Glalitite"
+      }
+    ],
+    "battleEffects": [
+      {
+        "type": "weather",
+        "description": "Permanent Snow"
       }
     ],
     "order": 57,
@@ -11982,6 +12000,12 @@
         "item": "Charizardite X"
       }
     ],
+    "battleEffects": [
+      {
+        "type": "weather",
+        "description": "Permanent Sun"
+      }
+    ],
     "order": 81,
     "displayOrder": 58.8
   },
@@ -12901,6 +12925,12 @@
         "item": "Aerodactylite"
       }
     ],
+    "battleEffects": [
+      {
+        "type": "weather",
+        "description": "Permanent Sandstorm"
+      }
+    ],
     "order": 83,
     "displayOrder": 46.7
   },
@@ -13358,6 +13388,12 @@
         "abilityOverride": true,
         "nature": "Jolly",
         "item": "Gyaradosite"
+      }
+    ],
+    "battleEffects": [
+      {
+        "type": "weather",
+        "description": "Permanent Rain"
       }
     ],
     "order": 84,
@@ -13819,6 +13855,12 @@
         "item": "Manectite"
       }
     ],
+    "battleEffects": [
+      {
+        "type": "terrain",
+        "description": "Permanent Electric Terrain"
+      }
+    ],
     "order": 85,
     "displayOrder": 46.9
   },
@@ -14276,6 +14318,12 @@
         "abilityOverride": true,
         "nature": "Modest",
         "item": "Ampharosite"
+      }
+    ],
+    "battleEffects": [
+      {
+        "type": "terrain",
+        "description": "Permanent Grassy Terrain"
       }
     ],
     "order": 86,
@@ -22930,6 +22978,12 @@
         "ability": "Levitate",
         "abilityOverride": true,
         "item": "Magnet"
+      }
+    ],
+    "battleEffects": [
+      {
+        "type": "weather",
+        "description": "Permanent Rain"
       }
     ],
     "order": 109,
@@ -35513,6 +35567,12 @@
         "item": "Thick Club"
       }
     ],
+    "battleEffects": [
+      {
+        "type": "stat-boost",
+        "description": "Omni-boosted"
+      }
+    ],
     "order": 148,
     "displayOrder": 40.5004,
     "levelCap": 56
@@ -35971,6 +36031,12 @@
         "item": "Leftovers"
       }
     ],
+    "battleEffects": [
+      {
+        "type": "weather",
+        "description": "Permanent Snow"
+      }
+    ],
     "order": 149,
     "displayOrder": 50.50860199999998,
     "levelCap": 68
@@ -36279,6 +36345,12 @@
         "item": "Ghostium Z"
       }
     ],
+    "battleEffects": [
+      {
+        "type": "weather",
+        "description": "Permanent Snow"
+      }
+    ],
     "order": 150,
     "displayOrder": 50.50960199999999,
     "levelCap": 68
@@ -36512,6 +36584,12 @@
         "ability": "Thermal Exchange",
         "abilityOverride": true,
         "item": "Dragonium Z"
+      }
+    ],
+    "battleEffects": [
+      {
+        "type": "weather",
+        "description": "Permanent Snow"
       }
     ],
     "order": 151,
@@ -36899,6 +36977,12 @@
         "item": "Focus Sash"
       }
     ],
+    "battleEffects": [
+      {
+        "type": "weather",
+        "description": "Permanent Sun"
+      }
+    ],
     "order": 152,
     "displayOrder": 50.501082999999994,
     "levelCap": 68
@@ -37279,6 +37363,12 @@
         "ability": "Sweet Veil Self Sufficient (mega)",
         "abilityOverride": true,
         "item": "Alcremite"
+      }
+    ],
+    "battleEffects": [
+      {
+        "type": "weather",
+        "description": "Permanent Sun"
       }
     ],
     "order": 153,
@@ -37662,6 +37752,12 @@
         "ability": "Natural Cure Pixilate (mega)",
         "abilityOverride": true,
         "item": "Altarianite"
+      }
+    ],
+    "battleEffects": [
+      {
+        "type": "weather",
+        "description": "Permanent Sun"
       }
     ],
     "order": 154,
@@ -38119,6 +38215,16 @@
         "item": "Electrium Z"
       }
     ],
+    "battleEffects": [
+      {
+        "type": "weather",
+        "description": "Permanent Sun"
+      },
+      {
+        "type": "double-battle",
+        "description": "Double battle"
+      }
+    ],
     "order": 155,
     "displayOrder": 50.50433799999999,
     "levelCap": 68
@@ -38500,6 +38606,12 @@
         "ability": "Stalwart",
         "abilityOverride": true,
         "item": "Ghostium Z"
+      }
+    ],
+    "battleEffects": [
+      {
+        "type": "weather",
+        "description": "Permanent Sun"
       }
     ],
     "order": 156,
@@ -38886,6 +38998,12 @@
         "item": "Icium Z"
       }
     ],
+    "battleEffects": [
+      {
+        "type": "weather",
+        "description": "Permanent Sun"
+      }
+    ],
     "order": 157,
     "displayOrder": 50.506512999999984,
     "levelCap": 68
@@ -39269,6 +39387,12 @@
         "item": "Rocky Helmet"
       }
     ],
+    "battleEffects": [
+      {
+        "type": "weather",
+        "description": "Permanent Sun"
+      }
+    ],
     "order": 158,
     "displayOrder": 50.507601999999984,
     "levelCap": 68
@@ -39503,6 +39627,12 @@
         "item": "Life Orb"
       }
     ],
+    "battleEffects": [
+      {
+        "type": "weather",
+        "description": "Permanent Sandstorm"
+      }
+    ],
     "order": 159,
     "displayOrder": 42.50109,
     "levelCap": 68
@@ -39661,6 +39791,12 @@
         "ability": "Sand Rush",
         "abilityOverride": true,
         "item": "Electric Gem"
+      }
+    ],
+    "battleEffects": [
+      {
+        "type": "weather",
+        "description": "Permanent Sandstorm"
       }
     ],
     "order": 160,
@@ -39895,6 +40031,12 @@
         "ability": "Sand Veil",
         "abilityOverride": true,
         "item": "Rock Gem"
+      }
+    ],
+    "battleEffects": [
+      {
+        "type": "weather",
+        "description": "Permanent Sandstorm"
       }
     ],
     "order": 161,
@@ -40280,6 +40422,12 @@
         "item": "Lopunnite"
       }
     ],
+    "battleEffects": [
+      {
+        "type": "weather",
+        "description": "Permanent Sandstorm"
+      }
+    ],
     "order": 162,
     "displayOrder": 42.50436599999999,
     "levelCap": 68
@@ -40663,6 +40811,12 @@
         "ability": "Sand Rush",
         "abilityOverride": true,
         "item": "Life Orb"
+      }
+    ],
+    "battleEffects": [
+      {
+        "type": "weather",
+        "description": "Permanent Sandstorm"
       }
     ],
     "order": 163,
@@ -41104,6 +41258,12 @@
         "item": "Shell Bell"
       }
     ],
+    "battleEffects": [
+      {
+        "type": "weather",
+        "description": "Permanent Sandstorm"
+      }
+    ],
     "order": 164,
     "displayOrder": 42.506554999999985,
     "levelCap": 68
@@ -41489,6 +41649,12 @@
         "item": "Life Orb"
       }
     ],
+    "battleEffects": [
+      {
+        "type": "weather",
+        "description": "Permanent Rain"
+      }
+    ],
     "order": 165,
     "displayOrder": 44.501096,
     "levelCap": 68
@@ -41870,6 +42036,12 @@
         "ability": "Sheer Force",
         "abilityOverride": true,
         "item": "Life Orb"
+      }
+    ],
+    "battleEffects": [
+      {
+        "type": "weather",
+        "description": "Permanent Rain"
       }
     ],
     "order": 166,
@@ -42255,6 +42427,16 @@
         "item": "Flying Gem"
       }
     ],
+    "battleEffects": [
+      {
+        "type": "weather",
+        "description": "Permanent Rain"
+      },
+      {
+        "type": "double-battle",
+        "description": "Double battle"
+      }
+    ],
     "order": 167,
     "displayOrder": 44.50329099999999,
     "levelCap": 68
@@ -42638,6 +42820,12 @@
         "ability": "Volt Absorb",
         "abilityOverride": true,
         "item": "Flying Gem"
+      }
+    ],
+    "battleEffects": [
+      {
+        "type": "weather",
+        "description": "Permanent Rain"
       }
     ],
     "order": 168,
@@ -44399,6 +44587,12 @@
         "item": "Centiskite"
       }
     ],
+    "battleEffects": [
+      {
+        "type": "weather",
+        "description": "Permanent Sun"
+      }
+    ],
     "order": 172,
     "displayOrder": 58.650103,
     "levelCap": 76
@@ -44780,6 +44974,12 @@
         "ability": "Solar Power",
         "abilityOverride": true,
         "item": "Firium Z"
+      }
+    ],
+    "battleEffects": [
+      {
+        "type": "weather",
+        "description": "Permanent Sun"
       }
     ],
     "order": 173,
@@ -45164,6 +45364,16 @@
         "ability": "Flame Body",
         "abilityOverride": true,
         "item": "Fire Gem"
+      }
+    ],
+    "battleEffects": [
+      {
+        "type": "weather",
+        "description": "Permanent Sun"
+      },
+      {
+        "type": "double-battle",
+        "description": "Double battle"
       }
     ],
     "order": 174,
@@ -56514,6 +56724,12 @@
         "ability": "Moxie Skill Link (mega)",
         "abilityOverride": true,
         "item": "Heracronite"
+      }
+    ],
+    "battleEffects": [
+      {
+        "type": "weather",
+        "description": "Permanent Snow"
       }
     ],
     "order": 200,

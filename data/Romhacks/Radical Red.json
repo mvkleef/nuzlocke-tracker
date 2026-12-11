@@ -4959,6 +4959,12 @@
         "item": "Glalitite"
       }
     ],
+    "battleEffects": [
+      {
+        "type": "weather",
+        "description": "Permanent Snow"
+      }
+    ],
     "order": 55,
     "displayOrder": 54.5
   },
@@ -10518,6 +10524,12 @@
         "item": "Sitrus Berry"
       }
     ],
+    "battleEffects": [
+      {
+        "type": "weather",
+        "description": "Permanent Rain"
+      }
+    ],
     "order": 90,
     "displayOrder": 23.5
   },
@@ -14162,6 +14174,12 @@
         "item": "Charizardite Y"
       }
     ],
+    "battleEffects": [
+      {
+        "type": "weather",
+        "description": "Permanent Sun"
+      }
+    ],
     "order": 100,
     "displayOrder": 58.8
   },
@@ -15081,6 +15099,12 @@
         "item": "Aerodactylite"
       }
     ],
+    "battleEffects": [
+      {
+        "type": "weather",
+        "description": "Permanent Sandstorm"
+      }
+    ],
     "order": 102,
     "displayOrder": 46.7
   },
@@ -15538,6 +15562,12 @@
         "abilityOverride": true,
         "nature": "Timid",
         "item": "Focus Sash"
+      }
+    ],
+    "battleEffects": [
+      {
+        "type": "weather",
+        "description": "Permanent Rain"
       }
     ],
     "order": 103,
@@ -15998,6 +16028,12 @@
         "item": "Assault Vest"
       }
     ],
+    "battleEffects": [
+      {
+        "type": "terrain",
+        "description": "Permanent Electric Terrain"
+      }
+    ],
     "order": 104,
     "displayOrder": 46.9
   },
@@ -16456,6 +16492,12 @@
         "abilityOverride": true,
         "nature": "Modest",
         "item": "Venusaurite"
+      }
+    ],
+    "battleEffects": [
+      {
+        "type": "terrain",
+        "description": "Permanent Grassy Terrain"
       }
     ],
     "order": 105,
@@ -28218,6 +28260,12 @@
         "item": "Thick Club"
       }
     ],
+    "battleEffects": [
+      {
+        "type": "stat-boost",
+        "description": "Omni-boosted"
+      }
+    ],
     "order": 140,
     "displayOrder": 40.5004,
     "levelCap": 56
@@ -28603,6 +28651,12 @@
         "item": "Leftovers"
       }
     ],
+    "battleEffects": [
+      {
+        "type": "weather",
+        "description": "Permanent Snow"
+      }
+    ],
     "order": 141,
     "displayOrder": 50.50850399999999,
     "levelCap": 68
@@ -28836,6 +28890,12 @@
         "item": "Assault Vest"
       }
     ],
+    "battleEffects": [
+      {
+        "type": "weather",
+        "description": "Permanent Snow"
+      }
+    ],
     "order": 142,
     "displayOrder": 50.50950399999999,
     "levelCap": 68
@@ -28994,6 +29054,12 @@
         "ability": "Slush Rush",
         "abilityOverride": true,
         "item": "Magnet"
+      }
+    ],
+    "battleEffects": [
+      {
+        "type": "weather",
+        "description": "Permanent Snow"
       }
     ],
     "order": 143,
@@ -29304,6 +29370,12 @@
         "ability": "Chlorophyll",
         "abilityOverride": true,
         "item": "Focus Sash"
+      }
+    ],
+    "battleEffects": [
+      {
+        "type": "weather",
+        "description": "Permanent Sun"
       }
     ],
     "order": 144,
@@ -29688,6 +29760,12 @@
         "item": "Alcremite"
       }
     ],
+    "battleEffects": [
+      {
+        "type": "weather",
+        "description": "Permanent Sun"
+      }
+    ],
     "order": 145,
     "displayOrder": 50.502139,
     "levelCap": 68
@@ -29994,6 +30072,12 @@
         "ability": "Natural Cure Pixilate",
         "abilityOverride": true,
         "item": "Altarianite"
+      }
+    ],
+    "battleEffects": [
+      {
+        "type": "weather",
+        "description": "Permanent Sun"
       }
     ],
     "order": 146,
@@ -30377,6 +30461,16 @@
         "item": "Magnet"
       }
     ],
+    "battleEffects": [
+      {
+        "type": "weather",
+        "description": "Permanent Sun"
+      },
+      {
+        "type": "double-battle",
+        "description": "Double battle"
+      }
+    ],
     "order": 147,
     "displayOrder": 50.504281999999996,
     "levelCap": 68
@@ -30684,6 +30778,12 @@
         "ability": "Stalwart",
         "abilityOverride": true,
         "item": "Spell Tag"
+      }
+    ],
+    "battleEffects": [
+      {
+        "type": "weather",
+        "description": "Permanent Sun"
       }
     ],
     "order": 148,
@@ -30996,6 +31096,12 @@
         "item": "Soft Sand"
       }
     ],
+    "battleEffects": [
+      {
+        "type": "weather",
+        "description": "Permanent Sun"
+      }
+    ],
     "order": 149,
     "displayOrder": 50.50642899999999,
     "levelCap": 68
@@ -31305,6 +31411,12 @@
         "item": "Life Orb"
       }
     ],
+    "battleEffects": [
+      {
+        "type": "weather",
+        "description": "Permanent Sun"
+      }
+    ],
     "order": 150,
     "displayOrder": 50.50750399999999,
     "levelCap": 68
@@ -31539,6 +31651,12 @@
         "item": "Life Orb"
       }
     ],
+    "battleEffects": [
+      {
+        "type": "weather",
+        "description": "Permanent Sandstorm"
+      }
+    ],
     "order": 151,
     "displayOrder": 42.501076,
     "levelCap": 68
@@ -31622,6 +31740,12 @@
         "ability": "Sand Rush",
         "abilityOverride": true,
         "item": "Magnet"
+      }
+    ],
+    "battleEffects": [
+      {
+        "type": "weather",
+        "description": "Permanent Sandstorm"
       }
     ],
     "order": 152,
@@ -31780,6 +31904,12 @@
         "ability": "Thick Fat",
         "abilityOverride": true,
         "item": "Assault Vest"
+      }
+    ],
+    "battleEffects": [
+      {
+        "type": "weather",
+        "description": "Permanent Sandstorm"
       }
     ],
     "order": 153,
@@ -32087,6 +32217,12 @@
         "ability": "Sand Rush",
         "abilityOverride": true,
         "item": "Spell Tag"
+      }
+    ],
+    "battleEffects": [
+      {
+        "type": "weather",
+        "description": "Permanent Sandstorm"
       }
     ],
     "order": 154,
@@ -32397,6 +32533,12 @@
         "ability": "Sand Rush",
         "abilityOverride": true,
         "item": "Life Orb"
+      }
+    ],
+    "battleEffects": [
+      {
+        "type": "weather",
+        "description": "Permanent Sandstorm"
       }
     ],
     "order": 155,
@@ -32763,6 +32905,12 @@
         "item": "Shell Bell"
       }
     ],
+    "battleEffects": [
+      {
+        "type": "weather",
+        "description": "Permanent Sandstorm"
+      }
+    ],
     "order": 156,
     "displayOrder": 42.50647099999998,
     "levelCap": 68
@@ -33071,6 +33219,12 @@
         "ability": "Analytic",
         "abilityOverride": true,
         "item": "Life Orb"
+      }
+    ],
+    "battleEffects": [
+      {
+        "type": "weather",
+        "description": "Permanent Rain"
       }
     ],
     "order": 157,
@@ -33383,6 +33537,12 @@
         "item": "Life Orb"
       }
     ],
+    "battleEffects": [
+      {
+        "type": "weather",
+        "description": "Permanent Rain"
+      }
+    ],
     "order": 158,
     "displayOrder": 44.50216499999999,
     "levelCap": 68
@@ -33690,6 +33850,16 @@
         "ability": "Gooey",
         "abilityOverride": true,
         "item": "Assault Vest"
+      }
+    ],
+    "battleEffects": [
+      {
+        "type": "weather",
+        "description": "Permanent Rain"
+      },
+      {
+        "type": "double-battle",
+        "description": "Double battle"
       }
     ],
     "order": 159,
@@ -34000,6 +34170,12 @@
         "ability": "Swift Swim",
         "abilityOverride": true,
         "item": "White Herb"
+      }
+    ],
+    "battleEffects": [
+      {
+        "type": "weather",
+        "description": "Permanent Rain"
       }
     ],
     "order": 160,
@@ -34383,6 +34559,12 @@
         "ability": "Chlorophyll",
         "abilityOverride": true,
         "item": "Focus Sash"
+      }
+    ],
+    "battleEffects": [
+      {
+        "type": "weather",
+        "description": "Permanent Sun"
       }
     ],
     "order": 161,
@@ -34769,6 +34951,12 @@
         "item": "Firium Z"
       }
     ],
+    "battleEffects": [
+      {
+        "type": "weather",
+        "description": "Permanent Sun"
+      }
+    ],
     "order": 162,
     "displayOrder": 58.65014433333334,
     "levelCap": 76
@@ -35152,6 +35340,16 @@
         "ability": "Flame Body",
         "abilityOverride": true,
         "item": "Charcoal"
+      }
+    ],
+    "battleEffects": [
+      {
+        "type": "weather",
+        "description": "Permanent Sun"
+      },
+      {
+        "type": "double-battle",
+        "description": "Double battle"
       }
     ],
     "order": 163,
@@ -45050,6 +45248,12 @@
         "ability": "Moxie Skill Link",
         "abilityOverride": true,
         "item": "Heracronite"
+      }
+    ],
+    "battleEffects": [
+      {
+        "type": "weather",
+        "description": "Permanent Snow"
       }
     ],
     "order": 187,
