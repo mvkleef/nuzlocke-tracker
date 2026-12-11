@@ -2994,7 +2994,10 @@
     },
     {
         "name":  "lycanroc-midday",
-        "sprite":  "745.png"
+        "sprite":  "745.png",
+        "aliases":  [
+            "lycanroc"
+        ]
     },
     {
         "name":  "wishiwashi-solo",
@@ -3527,7 +3530,10 @@
     },
     {
         "name":  "morpeko-full-belly",
-        "sprite":  "877.png"
+        "sprite":  "877.png",
+        "aliases":  [
+            "morpeko"
+        ]
     },
     {
         "name":  "cufant",
@@ -3941,7 +3947,10 @@
     },
     {
         "name":  "tatsugiri-curly",
-        "sprite":  "978.png"
+        "sprite":  "978.png",
+        "aliases":  [
+            "tatsugiri"
+        ]
     },
     {
         "name":  "annihilape",
@@ -3957,7 +3966,10 @@
     },
     {
         "name":  "dudunsparce-two-segment",
-        "sprite":  "982.png"
+        "sprite":  "982.png",
+        "aliases":  [
+            "dudunsparce"
+        ]
     },
     {
         "name":  "kingambit",
@@ -4077,11 +4089,17 @@
     },
     {
         "name":  "poltchageist",
-        "sprite":  "1012.png"
+        "sprite":  "1012.png",
+        "aliases":  [
+            "poltchageist-counterfeit"
+        ]
     },
     {
         "name":  "sinistcha",
-        "sprite":  "1013.png"
+        "sprite":  "1013.png",
+        "aliases":  [
+            "sinistcha-unremarkable"
+        ]
     },
     {
         "name":  "okidogi",
@@ -4097,7 +4115,10 @@
     },
     {
         "name":  "ogerpon",
-        "sprite":  "1017.png"
+        "sprite":  "1017.png",
+        "aliases":  [
+            "ogerpon-teal"
+        ]
     },
     {
         "name":  "archaludon",
@@ -5013,15 +5034,24 @@
     },
     {
         "name":  "ogerpon-wellspring-mask",
-        "sprite":  "1017.png"
+        "sprite":  "1017.png",
+        "aliases":  [
+            "ogerpon-wellspring"
+        ]
     },
     {
         "name":  "ogerpon-hearthflame-mask",
-        "sprite":  "1017.png"
+        "sprite":  "1017.png",
+        "aliases":  [
+            "ogerpon-hearthflame"
+        ]
     },
     {
         "name":  "ogerpon-cornerstone-mask",
-        "sprite":  "1017.png"
+        "sprite":  "1017.png",
+        "aliases":  [
+            "ogerpon-cornerstone"
+        ]
     },
     {
         "name":  "terapagos-terastal",
