@@ -786,6 +786,7 @@
     let GAMES = [];
     let GAME_GROUPS = [];
     let POKEMON_DATA = [];
+    let POKEMON_DATA_BY_NAME = new Map();
     const LEGACY_GAME_IDS = {
       'Gen III/Fire Red.json': ['Pokemon FireRed.csv'],
       'Gen III/Leaf Green.json': ['Pokemon LeafGreen.csv'],
@@ -1131,14 +1132,28 @@
           const pokemonData = await pokemonResponse.json();
           if (!Array.isArray(pokemonData) || pokemonData.length === 0 || pokemonData.some(pokemon =>
             !pokemon || typeof pokemon.name !== 'string' || !pokemon.name.trim() ||
-            typeof pokemon.sprite !== 'string' || !pokemon.sprite.trim()
+            typeof pokemon.sprite !== 'string' || !pokemon.sprite.trim() ||
+            (pokemon.apiName !== undefined && (typeof pokemon.apiName !== 'string' || !pokemon.apiName.trim())) ||
+            (pokemon.aliases !== undefined && (!Array.isArray(pokemon.aliases) ||
+              pokemon.aliases.some(alias => typeof alias !== 'string' || !alias.trim())))
           )) {
             throw new Error('Pokemon data must be a non-empty array of objects with name and sprite fields.');
           }
           POKEMON_DATA = [...new Map(pokemonData.map(pokemon => [
             pokemon.name.trim(),
-            { name: pokemon.name.trim(), sprite: pokemon.sprite.trim() }
+            {
+              name: pokemon.name.trim(),
+              sprite: pokemon.sprite.trim(),
+              ...(pokemon.apiName ? { apiName: pokemon.apiName.trim() } : {}),
+              ...(pokemon.aliases ? { aliases: pokemon.aliases.map(alias => alias.trim()) } : {})
+            }
           ])).values()];
+          POKEMON_DATA_BY_NAME = new Map();
+          POKEMON_DATA.forEach(pokemon => {
+            [pokemon.name, ...(pokemon.aliases || [])].forEach(name => {
+              POKEMON_DATA_BY_NAME.set(normalizePokemonName(name), pokemon);
+            });
+          });
         } catch (error) {
           console.error('Unable to load Pokemon names from resources/pokemon/pokemon.json.', error);
           const warning = document.getElementById('pokemonNamesWarning');
@@ -1978,8 +1993,10 @@
 
     function getOfficialPokemonData(species) {
       const pokemonName = normalizePokemonName(species);
+      const catalogEntry = POKEMON_DATA_BY_NAME.get(pokemonName);
+      const apiPokemonName = catalogEntry && catalogEntry.apiName || pokemonName;
       if (!pokemonRequests.has(pokemonName)) {
-        pokemonRequests.set(pokemonName, fetch(`https://pokeapi.co/api/v2/pokemon/${encodeURIComponent(pokemonName)}`)
+        pokemonRequests.set(pokemonName, fetch(`https://pokeapi.co/api/v2/pokemon/${encodeURIComponent(apiPokemonName)}`)
           .then(response => {
             if (!response.ok) throw new Error(`PokeAPI request failed: ${response.status}`);
             return response.json();
@@ -2048,9 +2065,7 @@
         return Promise.resolve(`resources/sprites/mons/${spritePath}`);
       }
       const pokemonName = normalizePokemonName(species);
-      const pokemon = POKEMON_DATA.find(entry =>
-        normalizePokemonName(entry.name) === pokemonName
-      );
+      const pokemon = POKEMON_DATA_BY_NAME.get(pokemonName);
       if (pokemon && pokemon.sprite) {
         return Promise.resolve(`resources/sprites/mons/Base/${encodeURIComponent(pokemon.sprite)}`);
       }

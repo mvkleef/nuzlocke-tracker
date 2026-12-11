@@ -2364,12 +2364,20 @@
         "sprite":  "591.png"
     },
     {
-        "name":  "frillish-male",
-        "sprite":  "592.png"
+        "name":  "frillish",
+        "sprite":  "592.png",
+        "apiName":  "frillish-male",
+        "aliases":  [
+            "frillish-male"
+        ]
     },
     {
-        "name":  "jellicent-male",
-        "sprite":  "593.png"
+        "name":  "jellicent",
+        "sprite":  "593.png",
+        "apiName":  "jellicent-male",
+        "aliases":  [
+            "jellicent-male"
+        ]
     },
     {
         "name":  "alomomola",
@@ -2668,8 +2676,12 @@
         "sprite":  "667.png"
     },
     {
-        "name":  "pyroar-male",
-        "sprite":  "668.png"
+        "name":  "pyroar",
+        "sprite":  "668.png",
+        "apiName":  "pyroar-male",
+        "aliases":  [
+            "pyroar-male"
+        ]
     },
     {
         "name":  "flabebe",
@@ -2708,8 +2720,13 @@
         "sprite":  "677.png"
     },
     {
-        "name":  "meowstic-male",
-        "sprite":  "678.png"
+        "name":  "meowstic",
+        "sprite":  "678.png",
+        "apiName":  "meowstic-male",
+        "aliases":  [
+            "meowstic-male",
+            "meowstic-female"
+        ]
     },
     {
         "name":  "honedge",
@@ -3500,8 +3517,13 @@
         "sprite":  "875.png"
     },
     {
-        "name":  "indeedee-male",
-        "sprite":  "876.png"
+        "name":  "indeedee",
+        "sprite":  "876.png",
+        "apiName":  "indeedee-male",
+        "aliases":  [
+            "indeedee-male",
+            "indeedee-female"
+        ]
     },
     {
         "name":  "morpeko-full-belly",
@@ -3604,8 +3626,13 @@
         "sprite":  "901.png"
     },
     {
-        "name":  "basculegion-male",
-        "sprite":  "902.png"
+        "name":  "basculegion",
+        "sprite":  "902.png",
+        "apiName":  "basculegion-male",
+        "aliases":  [
+            "basculegion-male",
+            "basculegion-female"
+        ]
     },
     {
         "name":  "sneasler",
@@ -3660,8 +3687,13 @@
         "sprite":  "915.png"
     },
     {
-        "name":  "oinkologne-male",
-        "sprite":  "916.png"
+        "name":  "oinkologne",
+        "sprite":  "916.png",
+        "apiName":  "oinkologne-male",
+        "aliases":  [
+            "oinkologne-male",
+            "oinkologne-female"
+        ]
     },
     {
         "name":  "tarountula",
@@ -4196,10 +4228,6 @@
         "sprite":  "647.png"
     },
     {
-        "name":  "meowstic-female",
-        "sprite":  "678.png"
-    },
-    {
         "name":  "aegislash-blade",
         "sprite":  "681.png"
     },
@@ -4228,180 +4256,8 @@
         "sprite":  "711.png"
     },
     {
-        "name":  "venusaur-mega",
-        "sprite":  "3.png"
-    },
-    {
-        "name":  "charizard-mega-x",
-        "sprite":  "6.png"
-    },
-    {
-        "name":  "charizard-mega-y",
-        "sprite":  "6.png"
-    },
-    {
-        "name":  "blastoise-mega",
-        "sprite":  "9.png"
-    },
-    {
-        "name":  "alakazam-mega",
-        "sprite":  "65.png"
-    },
-    {
-        "name":  "gengar-mega",
-        "sprite":  "94.png"
-    },
-    {
-        "name":  "kangaskhan-mega",
-        "sprite":  "115.png"
-    },
-    {
-        "name":  "pinsir-mega",
-        "sprite":  "127.png"
-    },
-    {
-        "name":  "gyarados-mega",
-        "sprite":  "130.png"
-    },
-    {
-        "name":  "aerodactyl-mega",
-        "sprite":  "142.png"
-    },
-    {
-        "name":  "mewtwo-mega-x",
-        "sprite":  "150.png"
-    },
-    {
-        "name":  "mewtwo-mega-y",
-        "sprite":  "150.png"
-    },
-    {
-        "name":  "ampharos-mega",
-        "sprite":  "181.png"
-    },
-    {
-        "name":  "scizor-mega",
-        "sprite":  "212.png"
-    },
-    {
-        "name":  "heracross-mega",
-        "sprite":  "214.png"
-    },
-    {
-        "name":  "houndoom-mega",
-        "sprite":  "229.png"
-    },
-    {
-        "name":  "tyranitar-mega",
-        "sprite":  "248.png"
-    },
-    {
-        "name":  "blaziken-mega",
-        "sprite":  "257.png"
-    },
-    {
-        "name":  "gardevoir-mega",
-        "sprite":  "282.png"
-    },
-    {
-        "name":  "mawile-mega",
-        "sprite":  "303.png"
-    },
-    {
-        "name":  "aggron-mega",
-        "sprite":  "306.png"
-    },
-    {
-        "name":  "medicham-mega",
-        "sprite":  "308.png"
-    },
-    {
-        "name":  "manectric-mega",
-        "sprite":  "310.png"
-    },
-    {
-        "name":  "banette-mega",
-        "sprite":  "354.png"
-    },
-    {
-        "name":  "absol-mega",
-        "sprite":  "359.png"
-    },
-    {
-        "name":  "garchomp-mega",
-        "sprite":  "445.png"
-    },
-    {
-        "name":  "lucario-mega",
-        "sprite":  "448.png"
-    },
-    {
-        "name":  "abomasnow-mega",
-        "sprite":  "460.png"
-    },
-    {
         "name":  "floette-eternal",
         "sprite":  "670.png"
-    },
-    {
-        "name":  "latias-mega",
-        "sprite":  "380.png"
-    },
-    {
-        "name":  "latios-mega",
-        "sprite":  "381.png"
-    },
-    {
-        "name":  "swampert-mega",
-        "sprite":  "260.png"
-    },
-    {
-        "name":  "sceptile-mega",
-        "sprite":  "254.png"
-    },
-    {
-        "name":  "sableye-mega",
-        "sprite":  "302.png"
-    },
-    {
-        "name":  "altaria-mega",
-        "sprite":  "334.png"
-    },
-    {
-        "name":  "gallade-mega",
-        "sprite":  "475.png"
-    },
-    {
-        "name":  "audino-mega",
-        "sprite":  "531.png"
-    },
-    {
-        "name":  "sharpedo-mega",
-        "sprite":  "319.png"
-    },
-    {
-        "name":  "slowbro-mega",
-        "sprite":  "80.png"
-    },
-    {
-        "name":  "steelix-mega",
-        "sprite":  "208.png"
-    },
-    {
-        "name":  "pidgeot-mega",
-        "sprite":  "18.png"
-    },
-    {
-        "name":  "glalie-mega",
-        "sprite":  "362.png"
-    },
-    {
-        "name":  "diancie-mega",
-        "sprite":  "719.png"
-    },
-    {
-        "name":  "metagross-mega",
-        "sprite":  "376.png"
     },
     {
         "name":  "kyogre-primal",
@@ -4410,10 +4266,6 @@
     {
         "name":  "groudon-primal",
         "sprite":  "383.png"
-    },
-    {
-        "name":  "rayquaza-mega",
-        "sprite":  "384.png"
     },
     {
         "name":  "pikachu-rock-star",
@@ -4442,22 +4294,6 @@
     {
         "name":  "hoopa-unbound",
         "sprite":  "720.png"
-    },
-    {
-        "name":  "camerupt-mega",
-        "sprite":  "323.png"
-    },
-    {
-        "name":  "lopunny-mega",
-        "sprite":  "428.png"
-    },
-    {
-        "name":  "salamence-mega",
-        "sprite":  "373.png"
-    },
-    {
-        "name":  "beedrill-mega",
-        "sprite":  "15.png"
     },
     {
         "name":  "rattata-alola",
@@ -4840,10 +4676,6 @@
         "sprite":  "875.png"
     },
     {
-        "name":  "indeedee-female",
-        "sprite":  "876.png"
-    },
-    {
         "name":  "morpeko-hangry",
         "sprite":  "877.png"
     },
@@ -5088,10 +4920,6 @@
         "sprite":  "550.png"
     },
     {
-        "name":  "basculegion-female",
-        "sprite":  "902.png"
-    },
-    {
         "name":  "enamorus-therian",
         "sprite":  "905.png"
     },
@@ -5110,10 +4938,6 @@
     {
         "name":  "wooper-paldea",
         "sprite":  "194.png"
-    },
-    {
-        "name":  "oinkologne-female",
-        "sprite":  "916.png"
     },
     {
         "name":  "dudunsparce-three-segment",
@@ -5206,201 +5030,5 @@
     {
         "name":  "terapagos-stellar",
         "sprite":  "1024.png"
-    },
-    {
-        "name":  "clefable-mega",
-        "sprite":  "36.png"
-    },
-    {
-        "name":  "victreebel-mega",
-        "sprite":  "71.png"
-    },
-    {
-        "name":  "starmie-mega",
-        "sprite":  "121.png"
-    },
-    {
-        "name":  "dragonite-mega",
-        "sprite":  "149.png"
-    },
-    {
-        "name":  "meganium-mega",
-        "sprite":  "154.png"
-    },
-    {
-        "name":  "feraligatr-mega",
-        "sprite":  "160.png"
-    },
-    {
-        "name":  "skarmory-mega",
-        "sprite":  "227.png"
-    },
-    {
-        "name":  "froslass-mega",
-        "sprite":  "478.png"
-    },
-    {
-        "name":  "emboar-mega",
-        "sprite":  "500.png"
-    },
-    {
-        "name":  "excadrill-mega",
-        "sprite":  "530.png"
-    },
-    {
-        "name":  "scolipede-mega",
-        "sprite":  "545.png"
-    },
-    {
-        "name":  "scrafty-mega",
-        "sprite":  "560.png"
-    },
-    {
-        "name":  "eelektross-mega",
-        "sprite":  "604.png"
-    },
-    {
-        "name":  "chandelure-mega",
-        "sprite":  "609.png"
-    },
-    {
-        "name":  "chesnaught-mega",
-        "sprite":  "652.png"
-    },
-    {
-        "name":  "delphox-mega",
-        "sprite":  "655.png"
-    },
-    {
-        "name":  "greninja-mega",
-        "sprite":  "658.png"
-    },
-    {
-        "name":  "pyroar-mega",
-        "sprite":  "668.png"
-    },
-    {
-        "name":  "floette-mega",
-        "sprite":  "670.png"
-    },
-    {
-        "name":  "malamar-mega",
-        "sprite":  "687.png"
-    },
-    {
-        "name":  "barbaracle-mega",
-        "sprite":  "689.png"
-    },
-    {
-        "name":  "dragalge-mega",
-        "sprite":  "691.png"
-    },
-    {
-        "name":  "hawlucha-mega",
-        "sprite":  "701.png"
-    },
-    {
-        "name":  "zygarde-mega",
-        "sprite":  "718.png"
-    },
-    {
-        "name":  "drampa-mega",
-        "sprite":  "780.png"
-    },
-    {
-        "name":  "falinks-mega",
-        "sprite":  "870.png"
-    },
-    {
-        "name":  "raichu-mega-x",
-        "sprite":  "26.png"
-    },
-    {
-        "name":  "raichu-mega-y",
-        "sprite":  "26.png"
-    },
-    {
-        "name":  "chimecho-mega",
-        "sprite":  "358.png"
-    },
-    {
-        "name":  "absol-mega-z",
-        "sprite":  "359.png"
-    },
-    {
-        "name":  "staraptor-mega",
-        "sprite":  "398.png"
-    },
-    {
-        "name":  "garchomp-mega-z",
-        "sprite":  "445.png"
-    },
-    {
-        "name":  "lucario-mega-z",
-        "sprite":  "448.png"
-    },
-    {
-        "name":  "heatran-mega",
-        "sprite":  "485.png"
-    },
-    {
-        "name":  "darkrai-mega",
-        "sprite":  "491.png"
-    },
-    {
-        "name":  "golurk-mega",
-        "sprite":  "623.png"
-    },
-    {
-        "name":  "meowstic-male-mega",
-        "sprite":  "678.png"
-    },
-    {
-        "name":  "crabominable-mega",
-        "sprite":  "740.png"
-    },
-    {
-        "name":  "golisopod-mega",
-        "sprite":  "768.png"
-    },
-    {
-        "name":  "magearna-mega",
-        "sprite":  "801.png"
-    },
-    {
-        "name":  "magearna-original-mega",
-        "sprite":  "801.png"
-    },
-    {
-        "name":  "zeraora-mega",
-        "sprite":  "807.png"
-    },
-    {
-        "name":  "scovillain-mega",
-        "sprite":  "952.png"
-    },
-    {
-        "name":  "glimmora-mega",
-        "sprite":  "970.png"
-    },
-    {
-        "name":  "tatsugiri-curly-mega",
-        "sprite":  "978.png"
-    },
-    {
-        "name":  "tatsugiri-droopy-mega",
-        "sprite":  "978.png"
-    },
-    {
-        "name":  "tatsugiri-stretchy-mega",
-        "sprite":  "978.png"
-    },
-    {
-        "name":  "baxcalibur-mega",
-        "sprite":  "998.png"
-    },
-    {
-        "name":  "meowstic-female-mega",
-        "sprite":  "678.png"
     }
 ]

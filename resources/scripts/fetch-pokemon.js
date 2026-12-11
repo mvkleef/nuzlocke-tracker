@@ -42,14 +42,52 @@ function getPokemonId(url) {
   return Number(match[1]);
 }
 
+function isMegaPokemon(name) {
+  return /(?:^|-)mega(?:-|$)/i.test(name);
+}
+
+function getGenderNeutralName(name) {
+  if (/^nidoran-(?:f|m)$/i.test(name)) return name;
+  return name.replace(/-(?:female|male|f|m)$/i, '');
+}
+
+function normalizePokemonData(pokemonData) {
+  const groupedPokemon = new Map();
+  pokemonData.filter(pokemon => !isMegaPokemon(pokemon.name)).forEach(pokemon => {
+    const name = getGenderNeutralName(pokemon.name);
+    if (!groupedPokemon.has(name)) groupedPokemon.set(name, []);
+    groupedPokemon.get(name).push(pokemon);
+  });
+
+  return [...groupedPokemon.entries()].map(([name, forms]) => {
+    const selectedForm = forms.find(form => form.name === name)
+      || forms.find(form => /-(?:male|m)$/i.test(form.name))
+      || forms[0];
+    const normalized = { name, sprite: selectedForm.sprite };
+    if (selectedForm.name !== name || selectedForm.apiName) {
+      normalized.apiName = selectedForm.apiName || selectedForm.name;
+    }
+    const aliases = [...new Set(forms.flatMap(form => [
+      form.name,
+      ...(Array.isArray(form.aliases) ? form.aliases : [])
+    ]).filter(formName => formName !== name))];
+    if (aliases.length) normalized.aliases = aliases;
+    return normalized;
+  });
+}
+
+function serializePokemonData(pokemonData) {
+  return `${JSON.stringify(pokemonData, null, 4).replace(/": /g, '":  ')}\n`;
+}
+
 function createPokemonData(entries, spriteFiles) {
   const pokemon = entries.map(entry => ({
     name: entry.name,
     id: getPokemonId(entry.url)
-  }));
+  })).filter(entry => !isMegaPokemon(entry.name));
   const basePokemon = pokemon.filter(entry => spriteFiles.has(`${entry.id}.png`));
 
-  return pokemon.map(entry => {
+  const pokemonData = pokemon.map(entry => {
     const directSprite = `${entry.id}.png`;
     if (spriteFiles.has(directSprite)) {
       return { name: entry.name, sprite: directSprite };
@@ -80,6 +118,7 @@ function createPokemonData(entries, spriteFiles) {
     }
     return { name: entry.name, sprite };
   });
+  return normalizePokemonData(pokemonData);
 }
 
 async function writePokemonData(pokemonData) {
@@ -88,7 +127,7 @@ async function writePokemonData(pokemonData) {
 
   try {
     await fs.mkdir(path.dirname(outputPath), { recursive: true });
-    await fs.writeFile(temporaryPath, JSON.stringify(pokemonData, null, 2), 'utf8');
+    await fs.writeFile(temporaryPath, serializePokemonData(pokemonData), 'utf8');
     await fs.rename(temporaryPath, outputPath);
   } catch (error) {
     await fs.rm(temporaryPath, { force: true });
@@ -105,7 +144,11 @@ async function main() {
   await writePokemonData(pokemonData);
 }
 
-main().catch(error => {
-  console.error(`Failed to download Pokemon data: ${error.message}`);
-  process.exitCode = 1;
-});
+if (require.main === module) {
+  main().catch(error => {
+    console.error(`Failed to download Pokemon data: ${error.message}`);
+    process.exitCode = 1;
+  });
+}
+
+module.exports = { createPokemonData, normalizePokemonData, serializePokemonData };
