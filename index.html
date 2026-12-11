@@ -151,15 +151,17 @@
     }
     .tracker-header .save-toolbar > strong { grid-column: 2; text-align: center; }
     .tracker-header .run-meta { grid-column: 3; justify-self: end; align-items: center; }
-    .tracker-header .starter-selection {
-      grid-column: 1;
+    .tracker-header .starter-controls {
+      grid-column: 1 / -1;
       grid-row: 3;
       display: flex;
       align-items: center;
-      gap: 8px;
-      justify-self: start;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
       margin-top: 8px;
     }
+    .tracker-header .starter-selection { display: flex; align-items: center; gap: 8px; }
     .starter-option { display: flex; align-items: center; gap: 4px; cursor: pointer; }
     .starter-option input[type="checkbox"] {
       width: 16px;
@@ -169,6 +171,9 @@
       accent-color: #3fb950;
     }
     .starter-option img { width: 54px; height: 20px; object-fit: contain; }
+    .extra-location-options { display: flex; align-items: center; justify-content: flex-end; flex-wrap: wrap; gap: 12px; }
+    .extra-location-option { display: flex; align-items: center; gap: 6px; cursor: pointer; white-space: nowrap; }
+    .extra-location-option input { margin: 0; accent-color: #3fb950; }
     @media (max-width: 720px) {
       .tracker-header { row-gap: 12px; }
       .tracker-header > h1 { font-size: 1.15rem; }
@@ -708,19 +713,22 @@
           <button class="secondary" onclick="resetRun()">Reset</button>
         </div>
       </div>
-      <div class="starter-selection" role="group" aria-label="Starter type">
-        <label class="starter-option">
-          <input type="checkbox" name="starterType" value="Fire" aria-label="Fire starter" checked>
-          <img src="resources/sprites/types/fire.png" alt="">
-        </label>
-        <label class="starter-option">
-          <input type="checkbox" name="starterType" value="Water" aria-label="Water starter">
-          <img src="resources/sprites/types/water.png" alt="">
-        </label>
-        <label class="starter-option">
-          <input type="checkbox" name="starterType" value="Grass" aria-label="Grass starter">
-          <img src="resources/sprites/types/grass.png" alt="">
-        </label>
+      <div class="starter-controls">
+        <div class="starter-selection" role="group" aria-label="Starter type">
+          <label class="starter-option">
+            <input type="checkbox" name="starterType" value="Fire" aria-label="Fire starter" checked>
+            <img src="resources/sprites/types/fire.png" alt="">
+          </label>
+          <label class="starter-option">
+            <input type="checkbox" name="starterType" value="Water" aria-label="Water starter">
+            <img src="resources/sprites/types/water.png" alt="">
+          </label>
+          <label class="starter-option">
+            <input type="checkbox" name="starterType" value="Grass" aria-label="Grass starter">
+            <img src="resources/sprites/types/grass.png" alt="">
+          </label>
+        </div>
+        <div class="extra-location-options" id="extraLocationOptions" role="group" aria-label="Extra locations"></div>
       </div>
     </header>
     <div class="summary-grid">
@@ -836,6 +844,7 @@
     };
     const SAVES_STORAGE_KEY = 'nuzlocke_saves';
     const STARTER_TYPES = ['Fire', 'Water', 'Grass'];
+    const EXTRA_LOCATION_TYPES = ['gift', 'raid'];
     const pokemonRequests = new Map();
     const resolvedPokemonRequests = new Map();
     const evolutionChainRequests = new Map();
@@ -1106,11 +1115,18 @@
               .sort((first, second) =>
                 (first.displayOrder ?? first.order) - (second.displayOrder ?? second.order)
               );
+            const locations = definitions.filter(definition => definition.type === 'location');
+            locations.forEach(location => {
+              if (location.extra !== undefined && !EXTRA_LOCATION_TYPES.includes(location.extra)) {
+                throw new Error(`Location ${location.name} in ${game.fileName} has an invalid extra value.`);
+              }
+            });
             game.patch = patch;
             game.definitions = definitions;
-            game.locations = definitions
-              .filter(definition => definition.type === 'location')
-              .map(definition => definition.name);
+            game.locations = locations.map(definition => definition.name);
+            game.locationExtras = new Map(locations
+              .filter(location => location.extra !== undefined)
+              .map(location => [location.name, location.extra]));
             return game;
           })
           .catch(error => {
@@ -1397,6 +1413,41 @@
       save();
     }
 
+    function setExtraLocationVisibility(extra, visible) {
+      if (!state || !EXTRA_LOCATION_TYPES.includes(extra)) return;
+      if (!isPlainObject(state.showExtraLocations)) state.showExtraLocations = {};
+      state.showExtraLocations[extra] = visible;
+      savePreservingScroll();
+    }
+
+    function isExtraLocationVisible(game, route) {
+      const extra = game && game.locationExtras instanceof Map
+        ? game.locationExtras.get(route)
+        : null;
+      return !extra || Boolean(state.showExtraLocations && state.showExtraLocations[extra] === true);
+    }
+
+    function renderExtraLocationOptions(game) {
+      const container = document.getElementById('extraLocationOptions');
+      container.replaceChildren();
+      const availableExtras = game && game.locationExtras instanceof Map
+        ? new Set(game.locationExtras.values())
+        : new Set();
+      EXTRA_LOCATION_TYPES
+        .filter(extra => availableExtras.has(extra))
+        .forEach(extra => {
+          const label = document.createElement('label');
+          label.className = 'extra-location-option';
+          const input = document.createElement('input');
+          input.type = 'checkbox';
+          input.setAttribute('aria-label', `Add ${extra} locations`);
+          input.checked = Boolean(state.showExtraLocations && state.showExtraLocations[extra] === true);
+          input.addEventListener('change', () => setExtraLocationVisibility(extra, input.checked));
+          label.append(input, document.createTextNode(`Add ${extra} locations`));
+          container.appendChild(label);
+        });
+    }
+
     function savePreservingScroll() {
       const scrollX = window.scrollX;
       const scrollY = window.scrollY;
@@ -1453,6 +1504,7 @@
         gameModeId: game.modeId,
         gameModeName: game.modeName,
         starter: 'Fire',
+        showExtraLocations: { gift: false, raid: false },
         soullink,
         soullinkNames,
         encounters: [],
@@ -1493,6 +1545,7 @@
       if (!Array.isArray(state.routeSlots)) state.routeSlots = [];
       if (!Array.isArray(state.defeatedFights)) state.defeatedFights = [];
       if (!Array.isArray(state.expandedFights)) state.expandedFights = [];
+      if (!isPlainObject(state.showExtraLocations)) state.showExtraLocations = {};
       if (!STARTER_TYPES.includes(state.starter)) {
         state.starter = 'Fire';
         persistSaves();
@@ -3735,6 +3788,7 @@
       document.querySelectorAll('.starter-selection input').forEach(input => {
         input.checked = input.value === state.starter;
       });
+      renderExtraLocationOptions(game);
       const drafts = new Map(
         [...encounterList.querySelectorAll('.add-form')].map(row => {
           const status = row.querySelector('[name="status"]');
@@ -4158,16 +4212,20 @@
       if (game) {
         game.definitions.forEach(definition => {
           if (definition.type === 'location') {
-            state.routeSlots
-              .filter(item => item.route === definition.name && !renderedRouteSlots.has(item.id))
-              .forEach(renderRouteSlot);
+            if (isExtraLocationVisible(game, definition.name)) {
+              state.routeSlots
+                .filter(item => item.route === definition.name && !renderedRouteSlots.has(item.id))
+                .forEach(renderRouteSlot);
+            }
           } else if (definition.type === 'fight' && fightMatchesStarter(definition)) {
             renderFight(definition);
           }
         });
       }
       state.routeSlots.forEach(slot => {
-        if (!renderedRouteSlots.has(slot.id)) renderRouteSlot(slot);
+        if (!renderedRouteSlots.has(slot.id) && isExtraLocationVisible(game, slot.route)) {
+          renderRouteSlot(slot);
+        }
       });
 
       const remainingFights = game && game.definitions.some(definition =>
@@ -4175,10 +4233,11 @@
         fightMatchesStarter(definition) &&
         !state.defeatedFights.includes(definition.order)
       );
-      if (state.routeSlots.length === 0 && !remainingFights) {
+      const hasVisibleLocations = state.routeSlots.some(slot => isExtraLocationVisible(game, slot.route));
+      if (!hasVisibleLocations && !remainingFights) {
         const emptyMessage = document.createElement('p');
         emptyMessage.className = 'empty-saves';
-        emptyMessage.textContent = 'All locations have been recorded.';
+        emptyMessage.textContent = 'All visible locations have been recorded.';
         encounterList.appendChild(emptyMessage);
       }
 

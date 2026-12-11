@@ -28,6 +28,8 @@ Games are listed in `resources/games.json`. Each entry has a generation, a game 
 
 Mode files use the same JSON structure as other game data files. Each new save records the selected mode's data file ID so it continues to load the correct variant.
 
+A location definition may include `"extra": "gift"` or `"extra": "raid"`. These locations are hidden by default and can be shown with the matching checkbox beside the starter selection.
+
 ## Game data patches
 
 Game-specific Pokémon, move, and ability overrides belong in `resources/game-patches/`, not in the shared PokeAPI-derived resource files. Set `patchFile` on a game entry in `resources/games.json` to apply that patch to all of the game's modes. A mode may also specify its own `patchFile`; its entries are merged over the game patch.
