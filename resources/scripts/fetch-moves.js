@@ -47,7 +47,7 @@ async function getMoveDetails(entries) {
     }
 
     results.forEach((result, index) => {
-      moves[offset + index] = result.value;
+      moves[offset + index] = compactMove(result.value);
     });
     console.log(`Loaded ${Math.min(offset + batch.length, entries.length)} of ${entries.length} moves.`);
   }
@@ -55,13 +55,66 @@ async function getMoveDetails(entries) {
   return moves;
 }
 
+function compactMove(move) {
+  if (!move || typeof move.name !== 'string' || !move.name.trim()) {
+    throw new Error('PokeAPI returned a move without a valid name.');
+  }
+
+  const meta = {};
+  ['category', 'ailment'].forEach(field => {
+    const name = move.meta && move.meta[field] && move.meta[field].name;
+    if (typeof name === 'string' && name) meta[field] = { name };
+  });
+  [
+    'ailment_chance',
+    'flinch_chance',
+    'stat_chance',
+    'drain',
+    'healing',
+    'min_turns',
+    'max_turns',
+    'max_hits'
+  ].forEach(field => {
+    if (move.meta && Object.prototype.hasOwnProperty.call(move.meta, field)) {
+      meta[field] = move.meta[field];
+    }
+  });
+
+  const effectEntries = (Array.isArray(move.effect_entries) ? move.effect_entries : [])
+    .map(entry => {
+      const language = entry.language && entry.language.name;
+      if (typeof language !== 'string' || !language.trim() ||
+          typeof entry.short_effect !== 'string' || !entry.short_effect.trim()) return null;
+      return { language: { name: language }, short_effect: entry.short_effect };
+    })
+    .filter(Boolean);
+  const namedValue = value => value && typeof value.name === 'string'
+    ? { name: value.name }
+    : null;
+
+  return {
+    name: move.name,
+    priority: Number.isFinite(move.priority) ? move.priority : null,
+    meta: Object.keys(meta).length ? meta : null,
+    damage_class: namedValue(move.damage_class),
+    type: namedValue(move.type),
+    effect_entries: effectEntries
+  };
+}
+
 async function main() {
   const entries = await getMoveEntries();
   const moves = await getMoveDetails(entries);
-  const outputPath = path.join(process.cwd(), 'moves.json');
+  const outputPath = path.join(__dirname, '..', 'moves.json');
+  const temporaryPath = `${outputPath}.tmp`;
 
-  await fs.rm(outputPath, { force: true });
-  await fs.writeFile(outputPath, JSON.stringify(moves, null, 2), 'utf8');
+  try {
+    await fs.writeFile(temporaryPath, JSON.stringify(moves), 'utf8');
+    await fs.rename(temporaryPath, outputPath);
+  } catch (error) {
+    await fs.rm(temporaryPath, { force: true });
+    throw error;
+  }
   console.log(`Saved ${moves.length} moves to ${outputPath}`);
 }
 

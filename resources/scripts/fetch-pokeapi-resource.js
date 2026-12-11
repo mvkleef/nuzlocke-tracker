@@ -54,7 +54,7 @@ async function getDetails(resource, entries) {
     }
 
     results.forEach((result, index) => {
-      details[offset + index] = result.value;
+      details[offset + index] = compactEffectEntry(result.value, resource);
     });
     console.log(`Loaded ${Math.min(offset + batch.length, entries.length)} of ${entries.length} ${pluralResource}.`);
   }
@@ -62,12 +62,35 @@ async function getDetails(resource, entries) {
   return details;
 }
 
+function compactEffectEntry(entry, resource) {
+  if (!entry || typeof entry.name !== 'string' || !entry.name.trim()) {
+    throw new Error(`PokeAPI returned an invalid ${resource} detail.`);
+  }
+
+  const effectEntries = (Array.isArray(entry.effect_entries) ? entry.effect_entries : [])
+    .map(effectEntry => {
+      const language = effectEntry.language && effectEntry.language.name;
+      if (typeof language !== 'string' || !language.trim()) return null;
+
+      const compactEntry = { language: { name: language } };
+      if (typeof effectEntry.short_effect === 'string') compactEntry.short_effect = effectEntry.short_effect;
+      if (typeof effectEntry.effect === 'string') compactEntry.effect = effectEntry.effect;
+      if (![compactEntry.short_effect, compactEntry.effect].some(value =>
+        typeof value === 'string' && value.trim()
+      )) return null;
+      return compactEntry;
+    })
+    .filter(Boolean);
+
+  return { name: entry.name, effect_entries: effectEntries };
+}
+
 async function writeDetails(fileName, details) {
   const outputPath = path.join(__dirname, '..', `${fileName}.json`);
   const temporaryPath = `${outputPath}.tmp`;
 
   try {
-    await fs.writeFile(temporaryPath, JSON.stringify(details, null, 2), 'utf8');
+    await fs.writeFile(temporaryPath, JSON.stringify(details), 'utf8');
     await fs.rename(temporaryPath, outputPath);
   } catch (error) {
     await fs.rm(temporaryPath, { force: true });

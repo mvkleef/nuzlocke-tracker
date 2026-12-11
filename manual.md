@@ -1,10 +1,10 @@
 ## Downloading PokeAPI data
 
-Run `node resources/scripts/fetch-moves.js` from the repository root to fetch full move details from PokeAPI and write them to `moves.json` in the current working directory.
+Run `node resources/scripts/fetch-moves.js` from the repository root to fetch move descriptions and battle data used by the app and write compact records to `resources/moves.json`.
 
-Run `node resources/scripts/fetch-items.js` from the repository root to fetch full held item details from PokeAPI and write them to `resources/items.json`.
+Run `node resources/scripts/fetch-items.js` from the repository root to fetch held item descriptions used by the app and write compact records to `resources/items.json`.
 
-Run `node resources/scripts/fetch-abilities.js` from the repository root to fetch full ability details from PokeAPI and write them to `resources/abilities.json`.
+Run `node resources/scripts/fetch-abilities.js` from the repository root to fetch ability descriptions used by the app and write compact records to `resources/abilities.json`.
 
 Run `node resources/scripts/fetch-pokemon.js` from the repository root to fetch every Pokemon resource returned by PokeAPI, including alternate forms, and write its name and local sprite filename to `resources/pokemon/pokemon.json`.
 
