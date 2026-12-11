@@ -12065,301 +12065,8 @@
     "order": 99
   },
   {
-    "type": "location",
-    "name": "Apple Hills",
-    "order": 100
-  },
-  {
-    "type": "location",
-    "name": "Reveler's Road",
-    "order": 101
-  },
-  {
-    "type": "location",
-    "name": "Kitakami Hall",
-    "order": 102
-  },
-  {
-    "type": "location",
-    "name": "Loyalty Plaza",
-    "order": 103
-  },
-  {
-    "type": "location",
-    "name": "Oni Mountain",
-    "order": 104
-  },
-  {
-    "type": "location",
-    "name": "Oni Mountain Summit",
-    "order": 105
-  },
-  {
-    "type": "location",
-    "name": "Dreaded Den",
-    "order": 106
-  },
-  {
-    "type": "location",
-    "name": "Wistful Fields",
-    "order": 107
-  },
-  {
-    "type": "location",
-    "name": "Paradise Barrens",
-    "order": 108
-  },
-  {
-    "type": "location",
-    "name": "Crystal Pool",
-    "order": 109
-  },
-  {
-    "type": "location",
-    "name": "Chilling Waterhead",
-    "order": 110
-  },
-  {
-    "type": "location",
-    "name": "Infernal Pass",
-    "order": 111
-  },
-  {
-    "type": "location",
-    "name": "Fellhorn Gorge",
-    "order": 112
-  },
-  {
-    "type": "location",
-    "name": "Mossfell Confluence",
-    "order": 113
-  },
-  {
-    "type": "location",
-    "name": "Kitakami Wilds",
-    "order": 114
-  },
-  {
-    "type": "location",
-    "name": "Timeless Woods",
-    "order": 115
-  },
-  {
-    "type": "location",
-    "name": "Oni's Maw",
-    "order": 116
-  },
-  {
     "type": "fight",
     "name": "Carmine",
-    "location": "Mossui Town",
-    "team": [
-      {
-        "name": "Poochyena",
-        "level": 12,
-        "types": [
-          "Dark"
-        ],
-        "moves": [
-          {
-            "name": "Bite",
-            "type": "Dark",
-            "power": 60,
-            "accuracy": 100,
-            "damageType": "Physical"
-          },
-          {
-            "name": "Tackle",
-            "type": "Normal",
-            "power": 40,
-            "accuracy": 100,
-            "damageType": "Physical"
-          },
-          {
-            "name": "Howl",
-            "type": "Normal",
-            "power": 0,
-            "accuracy": 100,
-            "damageType": "Status"
-          }
-        ],
-        "stats": [
-          {
-            "name": "HP",
-            "value": 35,
-            "EV": 0
-          },
-          {
-            "name": "Attack",
-            "value": 55,
-            "EV": 0
-          },
-          {
-            "name": "Defense",
-            "value": 35,
-            "EV": 0
-          },
-          {
-            "name": "Special Attack",
-            "value": 30,
-            "EV": 0
-          },
-          {
-            "name": "Special Defense",
-            "value": 30,
-            "EV": 0
-          },
-          {
-            "name": "Speed",
-            "value": 35,
-            "EV": 0
-          }
-        ],
-        "statsSource": "PokeAPI",
-        "ability": "Run Away"
-      },
-      {
-        "name": "Vulpix",
-        "level": 12,
-        "types": [
-          "Fire"
-        ],
-        "moves": [
-          {
-            "name": "Ember",
-            "type": "Fire",
-            "power": 40,
-            "accuracy": 100,
-            "damageType": "Special"
-          },
-          {
-            "name": "Disable",
-            "type": "Normal",
-            "power": 0,
-            "accuracy": 100,
-            "damageType": "Status"
-          },
-          {
-            "name": "Quick Attack",
-            "type": "Normal",
-            "power": 40,
-            "accuracy": 100,
-            "damageType": "Physical"
-          },
-          {
-            "name": "Spite",
-            "type": "Ghost",
-            "power": 0,
-            "accuracy": 100,
-            "damageType": "Status"
-          }
-        ],
-        "stats": [
-          {
-            "name": "HP",
-            "value": 38,
-            "EV": 0
-          },
-          {
-            "name": "Attack",
-            "value": 41,
-            "EV": 0
-          },
-          {
-            "name": "Defense",
-            "value": 40,
-            "EV": 0
-          },
-          {
-            "name": "Special Attack",
-            "value": 50,
-            "EV": 0
-          },
-          {
-            "name": "Special Defense",
-            "value": 65,
-            "EV": 0
-          },
-          {
-            "name": "Speed",
-            "value": 65,
-            "EV": 0
-          }
-        ],
-        "statsSource": "PokeAPI",
-        "ability": "Flash Fire"
-      },
-      {
-        "name": "Poltchageist-Counterfeit",
-        "level": 13,
-        "types": [
-          "Grass",
-          "Ghost"
-        ],
-        "moves": [
-          {
-            "name": "Mega Drain",
-            "type": "Grass",
-            "power": 40,
-            "accuracy": 100,
-            "damageType": "Special"
-          },
-          {
-            "name": "Astonish",
-            "type": "Ghost",
-            "power": 30,
-            "accuracy": 100,
-            "damageType": "Physical"
-          },
-          {
-            "name": "Withdraw",
-            "type": "Water",
-            "power": 0,
-            "accuracy": 100,
-            "damageType": "Status"
-          }
-        ],
-        "stats": [
-          {
-            "name": "HP",
-            "value": 40,
-            "EV": 0
-          },
-          {
-            "name": "Attack",
-            "value": 45,
-            "EV": 0
-          },
-          {
-            "name": "Defense",
-            "value": 45,
-            "EV": 0
-          },
-          {
-            "name": "Special Attack",
-            "value": 74,
-            "EV": 0
-          },
-          {
-            "name": "Special Defense",
-            "value": 54,
-            "EV": 0
-          },
-          {
-            "name": "Speed",
-            "value": 50,
-            "EV": 0
-          }
-        ],
-        "statsSource": "PokeAPI",
-        "ability": "Hospitality"
-      }
-    ],
-    "order": 117
-  },
-  {
-    "type": "fight",
-    "name": "Carmine (after The Way Home)",
     "location": "Mossui Town",
     "team": [
       {
@@ -12577,155 +12284,11 @@
         "ability": "Hospitality"
       }
     ],
-    "order": 118
+    "order": 100
   },
   {
     "type": "fight",
     "name": "Kieran",
-    "location": "Mossui Town",
-    "team": [
-      {
-        "name": "Sentret",
-        "level": 12,
-        "types": [
-          "Normal"
-        ],
-        "moves": [
-          {
-            "name": "Scratch",
-            "type": "Normal",
-            "power": 40,
-            "accuracy": 100,
-            "damageType": "Physical"
-          },
-          {
-            "name": "Defense Curl",
-            "type": "Normal",
-            "power": 0,
-            "accuracy": 100,
-            "damageType": "Status"
-          },
-          {
-            "name": "Quick Attack",
-            "type": "Normal",
-            "power": 40,
-            "accuracy": 100,
-            "damageType": "Physical"
-          }
-        ],
-        "stats": [
-          {
-            "name": "HP",
-            "value": 35,
-            "EV": 0
-          },
-          {
-            "name": "Attack",
-            "value": 46,
-            "EV": 0
-          },
-          {
-            "name": "Defense",
-            "value": 34,
-            "EV": 0
-          },
-          {
-            "name": "Special Attack",
-            "value": 35,
-            "EV": 0
-          },
-          {
-            "name": "Special Defense",
-            "value": 45,
-            "EV": 0
-          },
-          {
-            "name": "Speed",
-            "value": 20,
-            "EV": 0
-          }
-        ],
-        "statsSource": "PokeAPI",
-        "ability": "Run Away"
-      },
-      {
-        "name": "Yanma",
-        "level": 12,
-        "types": [
-          "Bug",
-          "Flying"
-        ],
-        "moves": [
-          {
-            "name": "Quick Attack",
-            "type": "Normal",
-            "power": 40,
-            "accuracy": 100,
-            "damageType": "Physical"
-          },
-          {
-            "name": "Air Cutter",
-            "type": "Flying",
-            "power": 60,
-            "accuracy": 95,
-            "damageType": "Special"
-          },
-          {
-            "name": "Swift",
-            "type": "Normal",
-            "power": 60,
-            "accuracy": 100,
-            "damageType": "Special"
-          },
-          {
-            "name": "Struggle Bug",
-            "type": "Bug",
-            "power": 50,
-            "accuracy": 100,
-            "damageType": "Special"
-          }
-        ],
-        "stats": [
-          {
-            "name": "HP",
-            "value": 65,
-            "EV": 0
-          },
-          {
-            "name": "Attack",
-            "value": 65,
-            "EV": 0
-          },
-          {
-            "name": "Defense",
-            "value": 45,
-            "EV": 0
-          },
-          {
-            "name": "Special Attack",
-            "value": 75,
-            "EV": 0
-          },
-          {
-            "name": "Special Defense",
-            "value": 45,
-            "EV": 0
-          },
-          {
-            "name": "Speed",
-            "value": 95,
-            "EV": 0
-          }
-        ],
-        "statsSource": "PokeAPI",
-        "ability": "Compound Eyes"
-      }
-    ],
-    "order": 119
-  },
-  {
-    "type": "fight",
-    "name": "Kieran (after The Way Home)",
     "location": "Mossui Town",
     "team": [
       {
@@ -12872,233 +12435,31 @@
         "ability": "Compound Eyes"
       }
     ],
-    "order": 120
+    "order": 101
+  },
+  {
+    "type": "location",
+    "name": "Apple Hills",
+    "order": 102
+  },
+  {
+    "type": "location",
+    "name": "Reveler's Road",
+    "order": 103
+  },
+  {
+    "type": "location",
+    "name": "Kitakami Hall",
+    "order": 104
+  },
+  {
+    "type": "location",
+    "name": "Dreaded Den",
+    "order": 105
   },
   {
     "type": "fight",
     "name": "Kieran",
-    "location": "Dreaded Den",
-    "team": [
-      {
-        "name": "Poliwag",
-        "level": 15,
-        "types": [
-          "Water"
-        ],
-        "moves": [
-          {
-            "name": "Water Gun",
-            "type": "Water",
-            "power": 40,
-            "accuracy": 100,
-            "damageType": "Special"
-          },
-          {
-            "name": "Pound",
-            "type": "Normal",
-            "power": 40,
-            "accuracy": 100,
-            "damageType": "Physical"
-          },
-          {
-            "name": "Haze",
-            "type": "Ice",
-            "power": 0,
-            "accuracy": 100,
-            "damageType": "Status"
-          },
-          {
-            "name": "Mud Shot",
-            "type": "Ground",
-            "power": 55,
-            "accuracy": 95,
-            "damageType": "Special"
-          }
-        ],
-        "stats": [
-          {
-            "name": "HP",
-            "value": 40,
-            "EV": 0
-          },
-          {
-            "name": "Attack",
-            "value": 50,
-            "EV": 0
-          },
-          {
-            "name": "Defense",
-            "value": 40,
-            "EV": 0
-          },
-          {
-            "name": "Special Attack",
-            "value": 40,
-            "EV": 0
-          },
-          {
-            "name": "Special Defense",
-            "value": 40,
-            "EV": 0
-          },
-          {
-            "name": "Speed",
-            "value": 90,
-            "EV": 0
-          }
-        ],
-        "statsSource": "PokeAPI",
-        "ability": "Water Absorb"
-      },
-      {
-        "name": "Yanma",
-        "level": 16,
-        "types": [
-          "Bug",
-          "Flying"
-        ],
-        "moves": [
-          {
-            "name": "Quick Attack",
-            "type": "Normal",
-            "power": 40,
-            "accuracy": 100,
-            "damageType": "Physical"
-          },
-          {
-            "name": "Air Cutter",
-            "type": "Flying",
-            "power": 60,
-            "accuracy": 95,
-            "damageType": "Special"
-          },
-          {
-            "name": "Swift",
-            "type": "Normal",
-            "power": 60,
-            "accuracy": 100,
-            "damageType": "Special"
-          },
-          {
-            "name": "Struggle Bug",
-            "type": "Bug",
-            "power": 50,
-            "accuracy": 100,
-            "damageType": "Special"
-          }
-        ],
-        "stats": [
-          {
-            "name": "HP",
-            "value": 65,
-            "EV": 0
-          },
-          {
-            "name": "Attack",
-            "value": 65,
-            "EV": 0
-          },
-          {
-            "name": "Defense",
-            "value": 45,
-            "EV": 0
-          },
-          {
-            "name": "Special Attack",
-            "value": 75,
-            "EV": 0
-          },
-          {
-            "name": "Special Defense",
-            "value": 45,
-            "EV": 0
-          },
-          {
-            "name": "Speed",
-            "value": 95,
-            "EV": 0
-          }
-        ],
-        "statsSource": "PokeAPI",
-        "ability": "Compound Eyes"
-      },
-      {
-        "name": "Furret",
-        "level": 16,
-        "types": [
-          "Normal"
-        ],
-        "moves": [
-          {
-            "name": "Dig",
-            "type": "Ground",
-            "power": 80,
-            "accuracy": 100,
-            "damageType": "Physical"
-          },
-          {
-            "name": "Quick Attack",
-            "type": "Normal",
-            "power": 40,
-            "accuracy": 100,
-            "damageType": "Physical"
-          },
-          {
-            "name": "Defense Curl",
-            "type": "Normal",
-            "power": 0,
-            "accuracy": 100,
-            "damageType": "Status"
-          },
-          {
-            "name": "Fury Swipes",
-            "type": "Normal",
-            "power": 18,
-            "accuracy": 80,
-            "damageType": "Physical"
-          }
-        ],
-        "stats": [
-          {
-            "name": "HP",
-            "value": 85,
-            "EV": 0
-          },
-          {
-            "name": "Attack",
-            "value": 76,
-            "EV": 0
-          },
-          {
-            "name": "Defense",
-            "value": 64,
-            "EV": 0
-          },
-          {
-            "name": "Special Attack",
-            "value": 45,
-            "EV": 0
-          },
-          {
-            "name": "Special Defense",
-            "value": 55,
-            "EV": 0
-          },
-          {
-            "name": "Speed",
-            "value": 90,
-            "EV": 0
-          }
-        ],
-        "statsSource": "PokeAPI",
-        "ability": "Run Away"
-      }
-    ],
-    "order": 121
-  },
-  {
-    "type": "fight",
-    "name": "Kieran (after The Way Home)",
     "location": "Dreaded Den",
     "team": [
       {
@@ -13316,306 +12677,11 @@
         "ability": "Water Absorb"
       }
     ],
-    "order": 122
+    "order": 106
   },
   {
     "type": "fight",
     "name": "Carmine",
-    "location": "Mossui Town",
-    "team": [
-      {
-        "name": "Morpeko",
-        "level": 16,
-        "types": [
-          "Electric",
-          "Dark"
-        ],
-        "moves": [
-          {
-            "name": "Thunder Shock",
-            "type": "Electric",
-            "power": 40,
-            "accuracy": 100,
-            "damageType": "Special"
-          },
-          {
-            "name": "Power Trip",
-            "type": "Dark",
-            "power": 20,
-            "accuracy": 100,
-            "damageType": "Physical"
-          },
-          {
-            "name": "Bite",
-            "type": "Dark",
-            "power": 60,
-            "accuracy": 100,
-            "damageType": "Physical"
-          },
-          {
-            "name": "Leer",
-            "type": "Normal",
-            "power": 0,
-            "accuracy": 100,
-            "damageType": "Status"
-          }
-        ],
-        "stats": [
-          {
-            "name": "HP",
-            "value": 58,
-            "EV": 0
-          },
-          {
-            "name": "Attack",
-            "value": 95,
-            "EV": 0
-          },
-          {
-            "name": "Defense",
-            "value": 58,
-            "EV": 0
-          },
-          {
-            "name": "Special Attack",
-            "value": 70,
-            "EV": 0
-          },
-          {
-            "name": "Special Defense",
-            "value": 58,
-            "EV": 0
-          },
-          {
-            "name": "Speed",
-            "value": 97,
-            "EV": 0
-          }
-        ],
-        "statsSource": "PokeAPI",
-        "ability": "Hunger Switch"
-      },
-      {
-        "name": "Swadloon",
-        "level": 16,
-        "types": [
-          "Bug",
-          "Grass"
-        ],
-        "moves": [
-          {
-            "name": "Struggle Bug",
-            "type": "Bug",
-            "power": 50,
-            "accuracy": 100,
-            "damageType": "Special"
-          },
-          {
-            "name": "Sticky Web",
-            "type": "Bug",
-            "power": 0,
-            "accuracy": 100,
-            "damageType": "Status"
-          },
-          {
-            "name": "Razor Leaf",
-            "type": "Grass",
-            "power": 55,
-            "accuracy": 95,
-            "damageType": "Physical"
-          },
-          {
-            "name": "Trailblaze",
-            "type": "Grass",
-            "power": 50,
-            "accuracy": 100,
-            "damageType": "Physical"
-          }
-        ],
-        "stats": [
-          {
-            "name": "HP",
-            "value": 55,
-            "EV": 0
-          },
-          {
-            "name": "Attack",
-            "value": 63,
-            "EV": 0
-          },
-          {
-            "name": "Defense",
-            "value": 90,
-            "EV": 0
-          },
-          {
-            "name": "Special Attack",
-            "value": 50,
-            "EV": 0
-          },
-          {
-            "name": "Special Defense",
-            "value": 80,
-            "EV": 0
-          },
-          {
-            "name": "Speed",
-            "value": 42,
-            "EV": 0
-          }
-        ],
-        "statsSource": "PokeAPI",
-        "ability": "Leaf Guard"
-      },
-      {
-        "name": "Mightyena",
-        "level": 18,
-        "types": [
-          "Dark"
-        ],
-        "moves": [
-          {
-            "name": "Bite",
-            "type": "Dark",
-            "power": 60,
-            "accuracy": 100,
-            "damageType": "Physical"
-          },
-          {
-            "name": "Take Down",
-            "type": "Normal",
-            "power": 90,
-            "accuracy": 85,
-            "damageType": "Physical"
-          },
-          {
-            "name": "Howl",
-            "type": "Normal",
-            "power": 0,
-            "accuracy": 100,
-            "damageType": "Status"
-          },
-          {
-            "name": "Fire Fang",
-            "type": "Fire",
-            "power": 65,
-            "accuracy": 95,
-            "damageType": "Physical"
-          }
-        ],
-        "stats": [
-          {
-            "name": "HP",
-            "value": 70,
-            "EV": 0
-          },
-          {
-            "name": "Attack",
-            "value": 95,
-            "EV": 0
-          },
-          {
-            "name": "Defense",
-            "value": 70,
-            "EV": 0
-          },
-          {
-            "name": "Special Attack",
-            "value": 60,
-            "EV": 0
-          },
-          {
-            "name": "Special Defense",
-            "value": 60,
-            "EV": 0
-          },
-          {
-            "name": "Speed",
-            "value": 70,
-            "EV": 0
-          }
-        ],
-        "statsSource": "Radical Red 4.1",
-        "ability": "Intimidate"
-      },
-      {
-        "name": "Poltchageist-Counterfeit",
-        "level": 19,
-        "types": [
-          "Grass",
-          "Ghost"
-        ],
-        "moves": [
-          {
-            "name": "Mega Drain",
-            "type": "Grass",
-            "power": 40,
-            "accuracy": 100,
-            "damageType": "Special"
-          },
-          {
-            "name": "Astonish",
-            "type": "Ghost",
-            "power": 30,
-            "accuracy": 100,
-            "damageType": "Physical"
-          },
-          {
-            "name": "Withdraw",
-            "type": "Water",
-            "power": 0,
-            "accuracy": 100,
-            "damageType": "Status"
-          },
-          {
-            "name": "Stun Spore",
-            "type": "Grass",
-            "power": 0,
-            "accuracy": 75,
-            "damageType": "Status"
-          }
-        ],
-        "stats": [
-          {
-            "name": "HP",
-            "value": 40,
-            "EV": 0
-          },
-          {
-            "name": "Attack",
-            "value": 45,
-            "EV": 0
-          },
-          {
-            "name": "Defense",
-            "value": 45,
-            "EV": 0
-          },
-          {
-            "name": "Special Attack",
-            "value": 74,
-            "EV": 0
-          },
-          {
-            "name": "Special Defense",
-            "value": 54,
-            "EV": 0
-          },
-          {
-            "name": "Speed",
-            "value": 50,
-            "EV": 0
-          }
-        ],
-        "statsSource": "PokeAPI",
-        "ability": "Hospitality"
-      }
-    ],
-    "order": 123
-  },
-  {
-    "type": "fight",
-    "name": "Carmine (after The Way Home)",
     "location": "Mossui Town",
     "team": [
       {
@@ -13908,91 +12974,16 @@
         "item": "Occa Berry"
       }
     ],
-    "order": 124
+    "order": 107
+  },
+  {
+    "type": "location",
+    "name": "Crystal Pool",
+    "order": 108
   },
   {
     "type": "fight",
     "name": "Milotic (Crystal Pool encounter)",
-    "location": "Crystal Pool",
-    "team": [
-      {
-        "name": "Milotic",
-        "level": 30,
-        "types": [
-          "Water"
-        ],
-        "moves": [
-          {
-            "name": "Twister",
-            "type": "Dragon",
-            "power": 40,
-            "accuracy": 100,
-            "damageType": "Special"
-          },
-          {
-            "name": "Water Pulse",
-            "type": "Water",
-            "power": 60,
-            "accuracy": 100,
-            "damageType": "Special"
-          },
-          {
-            "name": "Disarming Voice",
-            "type": "Fairy",
-            "power": 40,
-            "accuracy": 100,
-            "damageType": "Special"
-          },
-          {
-            "name": "Rain Dance",
-            "type": "Water",
-            "power": 0,
-            "accuracy": 100,
-            "damageType": "Status"
-          }
-        ],
-        "stats": [
-          {
-            "name": "HP",
-            "value": 95,
-            "EV": 0
-          },
-          {
-            "name": "Attack",
-            "value": 60,
-            "EV": 0
-          },
-          {
-            "name": "Defense",
-            "value": 84,
-            "EV": 0
-          },
-          {
-            "name": "Special Attack",
-            "value": 100,
-            "EV": 0
-          },
-          {
-            "name": "Special Defense",
-            "value": 125,
-            "EV": 0
-          },
-          {
-            "name": "Speed",
-            "value": 86,
-            "EV": 0
-          }
-        ],
-        "statsSource": "Radical Red 4.1",
-        "ability": "Marvel Scale",
-        "teraType": "Ghost"
-      }
-    ],
-    "order": 125
-  },
-  {
-    "type": "fight",
-    "name": "Milotic (Crystal Pool encounter, after The Way Home)",
     "location": "Crystal Pool",
     "team": [
       {
@@ -14068,305 +13059,16 @@
         "teraType": "Ghost"
       }
     ],
-    "order": 126
+    "order": 109
+  },
+  {
+    "type": "location",
+    "name": "Paradise Barrens",
+    "order": 110
   },
   {
     "type": "fight",
     "name": "Kieran",
-    "location": "Paradise Barrens",
-    "team": [
-      {
-        "name": "Yanma",
-        "level": 22,
-        "types": [
-          "Bug",
-          "Flying"
-        ],
-        "moves": [
-          {
-            "name": "Quick Attack",
-            "type": "Normal",
-            "power": 40,
-            "accuracy": 100,
-            "damageType": "Physical"
-          },
-          {
-            "name": "Air Cutter",
-            "type": "Flying",
-            "power": 60,
-            "accuracy": 95,
-            "damageType": "Special"
-          },
-          {
-            "name": "Swift",
-            "type": "Normal",
-            "power": 60,
-            "accuracy": 100,
-            "damageType": "Special"
-          },
-          {
-            "name": "Struggle Bug",
-            "type": "Bug",
-            "power": 50,
-            "accuracy": 100,
-            "damageType": "Special"
-          }
-        ],
-        "stats": [
-          {
-            "name": "HP",
-            "value": 65,
-            "EV": 0
-          },
-          {
-            "name": "Attack",
-            "value": 65,
-            "EV": 0
-          },
-          {
-            "name": "Defense",
-            "value": 45,
-            "EV": 0
-          },
-          {
-            "name": "Special Attack",
-            "value": 75,
-            "EV": 0
-          },
-          {
-            "name": "Special Defense",
-            "value": 45,
-            "EV": 0
-          },
-          {
-            "name": "Speed",
-            "value": 95,
-            "EV": 0
-          }
-        ],
-        "statsSource": "PokeAPI",
-        "ability": "Compound Eyes"
-      },
-      {
-        "name": "Poliwhirl",
-        "level": 22,
-        "types": [
-          "Water"
-        ],
-        "moves": [
-          {
-            "name": "Water Pulse",
-            "type": "Water",
-            "power": 60,
-            "accuracy": 100,
-            "damageType": "Special"
-          },
-          {
-            "name": "Take Down",
-            "type": "Normal",
-            "power": 90,
-            "accuracy": 85,
-            "damageType": "Physical"
-          },
-          {
-            "name": "Mud Shot",
-            "type": "Ground",
-            "power": 55,
-            "accuracy": 95,
-            "damageType": "Special"
-          },
-          {
-            "name": "Haze",
-            "type": "Ice",
-            "power": 0,
-            "accuracy": 100,
-            "damageType": "Status"
-          }
-        ],
-        "stats": [
-          {
-            "name": "HP",
-            "value": 65,
-            "EV": 0
-          },
-          {
-            "name": "Attack",
-            "value": 65,
-            "EV": 0
-          },
-          {
-            "name": "Defense",
-            "value": 65,
-            "EV": 0
-          },
-          {
-            "name": "Special Attack",
-            "value": 50,
-            "EV": 0
-          },
-          {
-            "name": "Special Defense",
-            "value": 50,
-            "EV": 0
-          },
-          {
-            "name": "Speed",
-            "value": 90,
-            "EV": 0
-          }
-        ],
-        "statsSource": "PokeAPI",
-        "ability": "Water Absorb"
-      },
-      {
-        "name": "Furret",
-        "level": 23,
-        "types": [
-          "Normal"
-        ],
-        "moves": [
-          {
-            "name": "Dig",
-            "type": "Ground",
-            "power": 80,
-            "accuracy": 100,
-            "damageType": "Physical"
-          },
-          {
-            "name": "Quick Attack",
-            "type": "Normal",
-            "power": 40,
-            "accuracy": 100,
-            "damageType": "Physical"
-          },
-          {
-            "name": "Defense Curl",
-            "type": "Normal",
-            "power": 0,
-            "accuracy": 100,
-            "damageType": "Status"
-          },
-          {
-            "name": "Fury Swipes",
-            "type": "Normal",
-            "power": 18,
-            "accuracy": 80,
-            "damageType": "Physical"
-          }
-        ],
-        "stats": [
-          {
-            "name": "HP",
-            "value": 85,
-            "EV": 0
-          },
-          {
-            "name": "Attack",
-            "value": 76,
-            "EV": 0
-          },
-          {
-            "name": "Defense",
-            "value": 64,
-            "EV": 0
-          },
-          {
-            "name": "Special Attack",
-            "value": 45,
-            "EV": 0
-          },
-          {
-            "name": "Special Defense",
-            "value": 55,
-            "EV": 0
-          },
-          {
-            "name": "Speed",
-            "value": 90,
-            "EV": 0
-          }
-        ],
-        "statsSource": "PokeAPI",
-        "ability": "Run Away"
-      },
-      {
-        "name": "Dipplin",
-        "level": 25,
-        "types": [
-          "Grass",
-          "Dragon"
-        ],
-        "moves": [
-          {
-            "name": "Syrup Bomb",
-            "type": "Grass",
-            "power": 60,
-            "accuracy": 85,
-            "damageType": "Special"
-          },
-          {
-            "name": "Double Hit",
-            "type": "Normal",
-            "power": 35,
-            "accuracy": 90,
-            "damageType": "Physical"
-          },
-          {
-            "name": "Dragon Breath",
-            "type": "Dragon",
-            "power": 60,
-            "accuracy": 100,
-            "damageType": "Special"
-          },
-          {
-            "name": "Defense Curl",
-            "type": "Normal",
-            "power": 0,
-            "accuracy": 100,
-            "damageType": "Status"
-          }
-        ],
-        "stats": [
-          {
-            "name": "HP",
-            "value": 80,
-            "EV": 0
-          },
-          {
-            "name": "Attack",
-            "value": 80,
-            "EV": 0
-          },
-          {
-            "name": "Defense",
-            "value": 110,
-            "EV": 0
-          },
-          {
-            "name": "Special Attack",
-            "value": 95,
-            "EV": 0
-          },
-          {
-            "name": "Special Defense",
-            "value": 80,
-            "EV": 0
-          },
-          {
-            "name": "Speed",
-            "value": 40,
-            "EV": 0
-          }
-        ],
-        "statsSource": "PokeAPI",
-        "ability": "Supersweet Syrup"
-      }
-    ],
-    "order": 127
-  },
-  {
-    "type": "fight",
-    "name": "Kieran (after The Way Home)",
     "location": "Paradise Barrens",
     "team": [
       {
@@ -14657,378 +13359,16 @@
         "ability": "Supersweet Syrup"
       }
     ],
-    "order": 128
+    "order": 111
+  },
+  {
+    "type": "location",
+    "name": "Loyalty Plaza",
+    "order": 112
   },
   {
     "type": "fight",
     "name": "Kieran",
-    "location": "Loyalty Plaza",
-    "team": [
-      {
-        "name": "Yanma",
-        "level": 26,
-        "types": [
-          "Bug",
-          "Flying"
-        ],
-        "moves": [
-          {
-            "name": "Quick Attack",
-            "type": "Normal",
-            "power": 40,
-            "accuracy": 100,
-            "damageType": "Physical"
-          },
-          {
-            "name": "Air Cutter",
-            "type": "Flying",
-            "power": 60,
-            "accuracy": 95,
-            "damageType": "Special"
-          },
-          {
-            "name": "Swift",
-            "type": "Normal",
-            "power": 60,
-            "accuracy": 100,
-            "damageType": "Special"
-          },
-          {
-            "name": "Bug Buzz",
-            "type": "Bug",
-            "power": 90,
-            "accuracy": 100,
-            "damageType": "Special"
-          }
-        ],
-        "stats": [
-          {
-            "name": "HP",
-            "value": 65,
-            "EV": 0
-          },
-          {
-            "name": "Attack",
-            "value": 65,
-            "EV": 0
-          },
-          {
-            "name": "Defense",
-            "value": 45,
-            "EV": 0
-          },
-          {
-            "name": "Special Attack",
-            "value": 75,
-            "EV": 0
-          },
-          {
-            "name": "Special Defense",
-            "value": 45,
-            "EV": 0
-          },
-          {
-            "name": "Speed",
-            "value": 95,
-            "EV": 0
-          }
-        ],
-        "statsSource": "PokeAPI",
-        "ability": "Compound Eyes"
-      },
-      {
-        "name": "Gligar",
-        "level": 25,
-        "types": [
-          "Ground",
-          "Flying"
-        ],
-        "moves": [
-          {
-            "name": "Aerial Ace",
-            "type": "Flying",
-            "power": 60,
-            "accuracy": 100,
-            "damageType": "Physical"
-          },
-          {
-            "name": "Bulldoze",
-            "type": "Ground",
-            "power": 60,
-            "accuracy": 100,
-            "damageType": "Physical"
-          },
-          {
-            "name": "Fury Cutter",
-            "type": "Bug",
-            "power": 40,
-            "accuracy": 95,
-            "damageType": "Physical"
-          },
-          {
-            "name": "Quick Attack",
-            "type": "Normal",
-            "power": 40,
-            "accuracy": 100,
-            "damageType": "Physical"
-          }
-        ],
-        "stats": [
-          {
-            "name": "HP",
-            "value": 65,
-            "EV": 0
-          },
-          {
-            "name": "Attack",
-            "value": 75,
-            "EV": 0
-          },
-          {
-            "name": "Defense",
-            "value": 105,
-            "EV": 0
-          },
-          {
-            "name": "Special Attack",
-            "value": 35,
-            "EV": 0
-          },
-          {
-            "name": "Special Defense",
-            "value": 65,
-            "EV": 0
-          },
-          {
-            "name": "Speed",
-            "value": 85,
-            "EV": 0
-          }
-        ],
-        "statsSource": "PokeAPI",
-        "ability": "Hyper Cutter"
-      },
-      {
-        "name": "Cramorant",
-        "level": 25,
-        "types": [
-          "Flying",
-          "Water"
-        ],
-        "moves": [
-          {
-            "name": "Dive",
-            "type": "Water",
-            "power": 80,
-            "accuracy": 100,
-            "damageType": "Physical"
-          },
-          {
-            "name": "Pluck",
-            "type": "Flying",
-            "power": 60,
-            "accuracy": 100,
-            "damageType": "Physical"
-          },
-          {
-            "name": "Fury Attack",
-            "type": "Normal",
-            "power": 15,
-            "accuracy": 85,
-            "damageType": "Physical"
-          },
-          {
-            "name": "Surf",
-            "type": "Water",
-            "power": 90,
-            "accuracy": 100,
-            "damageType": "Special"
-          }
-        ],
-        "stats": [
-          {
-            "name": "HP",
-            "value": 85,
-            "EV": 0
-          },
-          {
-            "name": "Attack",
-            "value": 85,
-            "EV": 0
-          },
-          {
-            "name": "Defense",
-            "value": 65,
-            "EV": 0
-          },
-          {
-            "name": "Special Attack",
-            "value": 100,
-            "EV": 0
-          },
-          {
-            "name": "Special Defense",
-            "value": 95,
-            "EV": 0
-          },
-          {
-            "name": "Speed",
-            "value": 105,
-            "EV": 0
-          }
-        ],
-        "statsSource": "Radical Red 4.1",
-        "ability": "Gulp Missile"
-      },
-      {
-        "name": "Dipplin",
-        "level": 26,
-        "types": [
-          "Grass",
-          "Dragon"
-        ],
-        "moves": [
-          {
-            "name": "Syrup Bomb",
-            "type": "Grass",
-            "power": 60,
-            "accuracy": 85,
-            "damageType": "Special"
-          },
-          {
-            "name": "Double Hit",
-            "type": "Normal",
-            "power": 35,
-            "accuracy": 90,
-            "damageType": "Physical"
-          },
-          {
-            "name": "Dragon Breath",
-            "type": "Dragon",
-            "power": 60,
-            "accuracy": 100,
-            "damageType": "Special"
-          },
-          {
-            "name": "Defense Curl",
-            "type": "Normal",
-            "power": 0,
-            "accuracy": 100,
-            "damageType": "Status"
-          }
-        ],
-        "stats": [
-          {
-            "name": "HP",
-            "value": 80,
-            "EV": 0
-          },
-          {
-            "name": "Attack",
-            "value": 80,
-            "EV": 0
-          },
-          {
-            "name": "Defense",
-            "value": 110,
-            "EV": 0
-          },
-          {
-            "name": "Special Attack",
-            "value": 95,
-            "EV": 0
-          },
-          {
-            "name": "Special Defense",
-            "value": 80,
-            "EV": 0
-          },
-          {
-            "name": "Speed",
-            "value": 40,
-            "EV": 0
-          }
-        ],
-        "statsSource": "PokeAPI",
-        "ability": "Supersweet Syrup"
-      },
-      {
-        "name": "Poliwhirl",
-        "level": 28,
-        "types": [
-          "Water"
-        ],
-        "moves": [
-          {
-            "name": "Liquidation",
-            "type": "Water",
-            "power": 85,
-            "accuracy": 100,
-            "damageType": "Physical"
-          },
-          {
-            "name": "Brick Break",
-            "type": "Fighting",
-            "power": 75,
-            "accuracy": 100,
-            "damageType": "Physical"
-          },
-          {
-            "name": "Take Down",
-            "type": "Normal",
-            "power": 90,
-            "accuracy": 85,
-            "damageType": "Physical"
-          },
-          {
-            "name": "Mud Shot",
-            "type": "Ground",
-            "power": 55,
-            "accuracy": 95,
-            "damageType": "Special"
-          }
-        ],
-        "stats": [
-          {
-            "name": "HP",
-            "value": 65,
-            "EV": 0
-          },
-          {
-            "name": "Attack",
-            "value": 65,
-            "EV": 0
-          },
-          {
-            "name": "Defense",
-            "value": 65,
-            "EV": 0
-          },
-          {
-            "name": "Special Attack",
-            "value": 50,
-            "EV": 0
-          },
-          {
-            "name": "Special Defense",
-            "value": 50,
-            "EV": 0
-          },
-          {
-            "name": "Speed",
-            "value": 90,
-            "EV": 0
-          }
-        ],
-        "statsSource": "PokeAPI",
-        "ability": "Water Absorb"
-      }
-    ],
-    "order": 129
-  },
-  {
-    "type": "fight",
-    "name": "Kieran (after The Way Home)",
     "location": "Loyalty Plaza",
     "team": [
       {
@@ -15392,91 +13732,16 @@
         "ability": "Water Absorb"
       }
     ],
-    "order": 130
+    "order": 113
+  },
+  {
+    "type": "location",
+    "name": "Wistful Fields",
+    "order": 114
   },
   {
     "type": "fight",
     "name": "Titanic Munkidori",
-    "location": "Wistful Fields",
-    "team": [
-      {
-        "name": "Munkidori",
-        "level": 35,
-        "types": [
-          "Poison",
-          "Psychic"
-        ],
-        "moves": [
-          {
-            "name": "Confusion",
-            "type": "Psychic",
-            "power": 50,
-            "accuracy": 100,
-            "damageType": "Special"
-          },
-          {
-            "name": "Clear Smog",
-            "type": "Poison",
-            "power": 50,
-            "accuracy": 100,
-            "damageType": "Special"
-          },
-          {
-            "name": "Psybeam",
-            "type": "Psychic",
-            "power": 65,
-            "accuracy": 100,
-            "damageType": "Special"
-          },
-          {
-            "name": "Spite",
-            "type": "Ghost",
-            "power": 0,
-            "accuracy": 100,
-            "damageType": "Status"
-          }
-        ],
-        "stats": [
-          {
-            "name": "HP",
-            "value": 88,
-            "EV": 0
-          },
-          {
-            "name": "Attack",
-            "value": 75,
-            "EV": 0
-          },
-          {
-            "name": "Defense",
-            "value": 66,
-            "EV": 0
-          },
-          {
-            "name": "Special Attack",
-            "value": 130,
-            "EV": 0
-          },
-          {
-            "name": "Special Defense",
-            "value": 90,
-            "EV": 0
-          },
-          {
-            "name": "Speed",
-            "value": 106,
-            "EV": 0
-          }
-        ],
-        "statsSource": "PokeAPI",
-        "ability": "Toxic Chain"
-      }
-    ],
-    "order": 131
-  },
-  {
-    "type": "fight",
-    "name": "Titanic Munkidori (after The Way Home)",
     "location": "Wistful Fields",
     "team": [
       {
@@ -15552,91 +13817,11 @@
         "ability": "Toxic Chain"
       }
     ],
-    "order": 132
+    "order": 115
   },
   {
     "type": "fight",
     "name": "Titanic Okidogi",
-    "location": "Paradise Barrens",
-    "team": [
-      {
-        "name": "Okidogi",
-        "level": 35,
-        "types": [
-          "Poison",
-          "Fighting"
-        ],
-        "moves": [
-          {
-            "name": "Bite",
-            "type": "Dark",
-            "power": 60,
-            "accuracy": 100,
-            "damageType": "Physical"
-          },
-          {
-            "name": "Poison Fang",
-            "type": "Poison",
-            "power": 50,
-            "accuracy": 100,
-            "damageType": "Physical"
-          },
-          {
-            "name": "Low Kick",
-            "type": "Fighting",
-            "power": 0,
-            "accuracy": 100,
-            "damageType": "Physical"
-          },
-          {
-            "name": "Brutal Swing",
-            "type": "Dark",
-            "power": 60,
-            "accuracy": 100,
-            "damageType": "Physical"
-          }
-        ],
-        "stats": [
-          {
-            "name": "HP",
-            "value": 88,
-            "EV": 0
-          },
-          {
-            "name": "Attack",
-            "value": 128,
-            "EV": 0
-          },
-          {
-            "name": "Defense",
-            "value": 115,
-            "EV": 0
-          },
-          {
-            "name": "Special Attack",
-            "value": 58,
-            "EV": 0
-          },
-          {
-            "name": "Special Defense",
-            "value": 86,
-            "EV": 0
-          },
-          {
-            "name": "Speed",
-            "value": 80,
-            "EV": 0
-          }
-        ],
-        "statsSource": "PokeAPI",
-        "ability": "Toxic Chain"
-      }
-    ],
-    "order": 133
-  },
-  {
-    "type": "fight",
-    "name": "Titanic Okidogi (after The Way Home)",
     "location": "Paradise Barrens",
     "team": [
       {
@@ -15712,91 +13897,21 @@
         "ability": "Toxic Chain"
       }
     ],
-    "order": 134
+    "order": 116
+  },
+  {
+    "type": "location",
+    "name": "Oni Mountain",
+    "order": 117
+  },
+  {
+    "type": "location",
+    "name": "Oni Mountain Summit",
+    "order": 118
   },
   {
     "type": "fight",
     "name": "Titanic Fezandipiti",
-    "location": "Oni Mountain",
-    "team": [
-      {
-        "name": "Fezandipiti",
-        "level": 35,
-        "types": [
-          "Poison",
-          "Fairy"
-        ],
-        "moves": [
-          {
-            "name": "Quick Attack",
-            "type": "Normal",
-            "power": 40,
-            "accuracy": 100,
-            "damageType": "Physical"
-          },
-          {
-            "name": "Wing Attack",
-            "type": "Flying",
-            "power": 60,
-            "accuracy": 100,
-            "damageType": "Physical"
-          },
-          {
-            "name": "Poison Jab",
-            "type": "Poison",
-            "power": 80,
-            "accuracy": 100,
-            "damageType": "Physical"
-          },
-          {
-            "name": "Dazzling Gleam",
-            "type": "Fairy",
-            "power": 80,
-            "accuracy": 100,
-            "damageType": "Special"
-          }
-        ],
-        "stats": [
-          {
-            "name": "HP",
-            "value": 88,
-            "EV": 0
-          },
-          {
-            "name": "Attack",
-            "value": 91,
-            "EV": 0
-          },
-          {
-            "name": "Defense",
-            "value": 82,
-            "EV": 0
-          },
-          {
-            "name": "Special Attack",
-            "value": 70,
-            "EV": 0
-          },
-          {
-            "name": "Special Defense",
-            "value": 125,
-            "EV": 0
-          },
-          {
-            "name": "Speed",
-            "value": 99,
-            "EV": 0
-          }
-        ],
-        "statsSource": "PokeAPI",
-        "ability": "Toxic Chain"
-      }
-    ],
-    "order": 135
-  },
-  {
-    "type": "fight",
-    "name": "Titanic Fezandipiti (after The Way Home)",
     "location": "Oni Mountain",
     "team": [
       {
@@ -15872,451 +13987,46 @@
         "ability": "Toxic Chain"
       }
     ],
-    "order": 136
+    "order": 119
+  },
+  {
+    "type": "location",
+    "name": "Chilling Waterhead",
+    "order": 120
+  },
+  {
+    "type": "location",
+    "name": "Infernal Pass",
+    "order": 121
+  },
+  {
+    "type": "location",
+    "name": "Fellhorn Gorge",
+    "order": 122
+  },
+  {
+    "type": "location",
+    "name": "Mossfell Confluence",
+    "order": 123
+  },
+  {
+    "type": "location",
+    "name": "Kitakami Wilds",
+    "order": 124
+  },
+  {
+    "type": "location",
+    "name": "Timeless Woods",
+    "order": 125
+  },
+  {
+    "type": "location",
+    "name": "Oni's Maw",
+    "order": 126
   },
   {
     "type": "fight",
     "name": "Kieran",
-    "location": "Dreaded Den",
-    "team": [
-      {
-        "name": "Shiftry",
-        "level": 33,
-        "types": [
-          "Grass",
-          "Dark"
-        ],
-        "moves": [
-          {
-            "name": "Bullet Seed",
-            "type": "Grass",
-            "power": 25,
-            "accuracy": 100,
-            "damageType": "Physical"
-          },
-          {
-            "name": "Fake Out",
-            "type": "Normal",
-            "power": 40,
-            "accuracy": 100,
-            "damageType": "Physical"
-          },
-          {
-            "name": "Payback",
-            "type": "Dark",
-            "power": 50,
-            "accuracy": 100,
-            "damageType": "Physical"
-          },
-          {
-            "name": "Aerial Ace",
-            "type": "Flying",
-            "power": 60,
-            "accuracy": 100,
-            "damageType": "Physical"
-          }
-        ],
-        "stats": [
-          {
-            "name": "HP",
-            "value": 90,
-            "EV": 0
-          },
-          {
-            "name": "Attack",
-            "value": 120,
-            "EV": 0
-          },
-          {
-            "name": "Defense",
-            "value": 60,
-            "EV": 0
-          },
-          {
-            "name": "Special Attack",
-            "value": 110,
-            "EV": 0
-          },
-          {
-            "name": "Special Defense",
-            "value": 60,
-            "EV": 0
-          },
-          {
-            "name": "Speed",
-            "value": 80,
-            "EV": 0
-          }
-        ],
-        "statsSource": "Radical Red 4.1",
-        "ability": "Chlorophyll"
-      },
-      {
-        "name": "Yanmega",
-        "level": 37,
-        "types": [
-          "Bug",
-          "Flying"
-        ],
-        "moves": [
-          {
-            "name": "Air Cutter",
-            "type": "Flying",
-            "power": 60,
-            "accuracy": 95,
-            "damageType": "Special"
-          },
-          {
-            "name": "Quick Attack",
-            "type": "Normal",
-            "power": 40,
-            "accuracy": 100,
-            "damageType": "Physical"
-          },
-          {
-            "name": "Ancient Power",
-            "type": "Rock",
-            "power": 60,
-            "accuracy": 100,
-            "damageType": "Special"
-          },
-          {
-            "name": "Bug Buzz",
-            "type": "Bug",
-            "power": 90,
-            "accuracy": 100,
-            "damageType": "Special"
-          }
-        ],
-        "stats": [
-          {
-            "name": "HP",
-            "value": 86,
-            "EV": 0
-          },
-          {
-            "name": "Attack",
-            "value": 76,
-            "EV": 0
-          },
-          {
-            "name": "Defense",
-            "value": 86,
-            "EV": 0
-          },
-          {
-            "name": "Special Attack",
-            "value": 116,
-            "EV": 0
-          },
-          {
-            "name": "Special Defense",
-            "value": 56,
-            "EV": 0
-          },
-          {
-            "name": "Speed",
-            "value": 95,
-            "EV": 0
-          }
-        ],
-        "statsSource": "Radical Red 4.1",
-        "ability": "Tinted Lens"
-      },
-      {
-        "name": "Dipplin",
-        "level": 36,
-        "types": [
-          "Grass",
-          "Dragon"
-        ],
-        "moves": [
-          {
-            "name": "Syrup Bomb",
-            "type": "Grass",
-            "power": 60,
-            "accuracy": 85,
-            "damageType": "Special"
-          },
-          {
-            "name": "Double Hit",
-            "type": "Normal",
-            "power": 35,
-            "accuracy": 90,
-            "damageType": "Physical"
-          },
-          {
-            "name": "Dragon Breath",
-            "type": "Dragon",
-            "power": 60,
-            "accuracy": 100,
-            "damageType": "Special"
-          },
-          {
-            "name": "Defense Curl",
-            "type": "Normal",
-            "power": 0,
-            "accuracy": 100,
-            "damageType": "Status"
-          }
-        ],
-        "stats": [
-          {
-            "name": "HP",
-            "value": 80,
-            "EV": 0
-          },
-          {
-            "name": "Attack",
-            "value": 80,
-            "EV": 0
-          },
-          {
-            "name": "Defense",
-            "value": 110,
-            "EV": 0
-          },
-          {
-            "name": "Special Attack",
-            "value": 95,
-            "EV": 0
-          },
-          {
-            "name": "Special Defense",
-            "value": 80,
-            "EV": 0
-          },
-          {
-            "name": "Speed",
-            "value": 40,
-            "EV": 0
-          }
-        ],
-        "statsSource": "PokeAPI",
-        "ability": "Supersweet Syrup"
-      },
-      {
-        "name": "Probopass",
-        "level": 33,
-        "types": [
-          "Rock",
-          "Steel"
-        ],
-        "moves": [
-          {
-            "name": "Power Gem",
-            "type": "Rock",
-            "power": 80,
-            "accuracy": 100,
-            "damageType": "Special"
-          },
-          {
-            "name": "Rock Tomb",
-            "type": "Rock",
-            "power": 60,
-            "accuracy": 95,
-            "damageType": "Physical"
-          },
-          {
-            "name": "Rock Blast",
-            "type": "Rock",
-            "power": 25,
-            "accuracy": 90,
-            "damageType": "Physical"
-          },
-          {
-            "name": "Spark",
-            "type": "Electric",
-            "power": 65,
-            "accuracy": 100,
-            "damageType": "Physical"
-          }
-        ],
-        "stats": [
-          {
-            "name": "HP",
-            "value": 65,
-            "EV": 0
-          },
-          {
-            "name": "Attack",
-            "value": 45,
-            "EV": 0
-          },
-          {
-            "name": "Defense",
-            "value": 145,
-            "EV": 0
-          },
-          {
-            "name": "Special Attack",
-            "value": 80,
-            "EV": 0
-          },
-          {
-            "name": "Special Defense",
-            "value": 150,
-            "EV": 0
-          },
-          {
-            "name": "Speed",
-            "value": 40,
-            "EV": 0
-          }
-        ],
-        "statsSource": "Radical Red 4.1",
-        "ability": "Sturdy"
-      },
-      {
-        "name": "Poliwrath",
-        "level": 38,
-        "types": [
-          "Water",
-          "Fighting"
-        ],
-        "moves": [
-          {
-            "name": "Brick Break",
-            "type": "Fighting",
-            "power": 75,
-            "accuracy": 100,
-            "damageType": "Physical"
-          },
-          {
-            "name": "Belly Drum",
-            "type": "Normal",
-            "power": 0,
-            "accuracy": 100,
-            "damageType": "Status"
-          },
-          {
-            "name": "Liquidation",
-            "type": "Water",
-            "power": 85,
-            "accuracy": 100,
-            "damageType": "Physical"
-          },
-          {
-            "name": "Ice Punch",
-            "type": "Ice",
-            "power": 75,
-            "accuracy": 100,
-            "damageType": "Physical"
-          }
-        ],
-        "stats": [
-          {
-            "name": "HP",
-            "value": 90,
-            "EV": 0
-          },
-          {
-            "name": "Attack",
-            "value": 95,
-            "EV": 0
-          },
-          {
-            "name": "Defense",
-            "value": 95,
-            "EV": 0
-          },
-          {
-            "name": "Special Attack",
-            "value": 70,
-            "EV": 0
-          },
-          {
-            "name": "Special Defense",
-            "value": 90,
-            "EV": 0
-          },
-          {
-            "name": "Speed",
-            "value": 70,
-            "EV": 0
-          }
-        ],
-        "statsSource": "PokeAPI",
-        "ability": "Water Absorb"
-      },
-      {
-        "name": "Gliscor",
-        "level": 37,
-        "types": [
-          "Ground",
-          "Flying"
-        ],
-        "moves": [
-          {
-            "name": "Aerial Ace",
-            "type": "Flying",
-            "power": 60,
-            "accuracy": 100,
-            "damageType": "Physical"
-          },
-          {
-            "name": "Bulldoze",
-            "type": "Ground",
-            "power": 60,
-            "accuracy": 100,
-            "damageType": "Physical"
-          },
-          {
-            "name": "Poison Tail",
-            "type": "Poison",
-            "power": 50,
-            "accuracy": 100,
-            "damageType": "Physical"
-          },
-          {
-            "name": "Harden",
-            "type": "Normal",
-            "power": 0,
-            "accuracy": 100,
-            "damageType": "Status"
-          }
-        ],
-        "stats": [
-          {
-            "name": "HP",
-            "value": 75,
-            "EV": 0
-          },
-          {
-            "name": "Attack",
-            "value": 95,
-            "EV": 0
-          },
-          {
-            "name": "Defense",
-            "value": 125,
-            "EV": 0
-          },
-          {
-            "name": "Special Attack",
-            "value": 45,
-            "EV": 0
-          },
-          {
-            "name": "Special Defense",
-            "value": 75,
-            "EV": 0
-          },
-          {
-            "name": "Speed",
-            "value": 95,
-            "EV": 0
-          }
-        ],
-        "statsSource": "Radical Red 4.1",
-        "ability": "Hyper Cutter"
-      }
-    ],
-    "order": 137
-  },
-  {
-    "type": "fight",
-    "name": "Kieran (after The Way Home)",
     "location": "Dreaded Den",
     "team": [
       {
@@ -16758,92 +14468,11 @@
         "item": "Yache Berry"
       }
     ],
-    "order": 138
+    "order": 127
   },
   {
     "type": "fight",
     "name": "Ogerpon (Hearthflame Mask)",
-    "location": "Dreaded Den",
-    "team": [
-      {
-        "name": "Ogerpon",
-        "level": 20,
-        "types": [
-          "Grass"
-        ],
-        "moves": [
-          {
-            "name": "Ivy Cudgel",
-            "type": "Fire",
-            "power": 100,
-            "accuracy": 100,
-            "damageType": "Physical"
-          },
-          {
-            "name": "Slam",
-            "type": "Normal",
-            "power": 80,
-            "accuracy": 75,
-            "damageType": "Physical"
-          },
-          {
-            "name": "Growth",
-            "type": "Normal",
-            "power": 0,
-            "accuracy": 100,
-            "damageType": "Status"
-          },
-          {
-            "name": "Vine Whip",
-            "type": "Grass",
-            "power": 45,
-            "accuracy": 100,
-            "damageType": "Physical"
-          }
-        ],
-        "stats": [
-          {
-            "name": "HP",
-            "value": 80,
-            "EV": 0
-          },
-          {
-            "name": "Attack",
-            "value": 120,
-            "EV": 0
-          },
-          {
-            "name": "Defense",
-            "value": 84,
-            "EV": 0
-          },
-          {
-            "name": "Special Attack",
-            "value": 60,
-            "EV": 0
-          },
-          {
-            "name": "Special Defense",
-            "value": 96,
-            "EV": 0
-          },
-          {
-            "name": "Speed",
-            "value": 110,
-            "EV": 0
-          }
-        ],
-        "statsSource": "PokeAPI",
-        "ability": "Mold Breaker",
-        "item": "Hearthflame Mask",
-        "teraType": "Fire"
-      }
-    ],
-    "order": 139
-  },
-  {
-    "type": "fight",
-    "name": "Ogerpon (Hearthflame Mask, after The Way Home)",
     "location": "Dreaded Den",
     "team": [
       {
@@ -16921,92 +14550,11 @@
         "teraType": "Fire"
       }
     ],
-    "order": 140
+    "order": 128
   },
   {
     "type": "fight",
     "name": "Ogerpon (Wellspring Mask)",
-    "location": "Dreaded Den",
-    "team": [
-      {
-        "name": "Ogerpon",
-        "level": 20,
-        "types": [
-          "Grass"
-        ],
-        "moves": [
-          {
-            "name": "Ivy Cudgel",
-            "type": "Water",
-            "power": 100,
-            "accuracy": 100,
-            "damageType": "Physical"
-          },
-          {
-            "name": "Slam",
-            "type": "Normal",
-            "power": 80,
-            "accuracy": 75,
-            "damageType": "Physical"
-          },
-          {
-            "name": "Growth",
-            "type": "Normal",
-            "power": 0,
-            "accuracy": 100,
-            "damageType": "Status"
-          },
-          {
-            "name": "Vine Whip",
-            "type": "Grass",
-            "power": 45,
-            "accuracy": 100,
-            "damageType": "Physical"
-          }
-        ],
-        "stats": [
-          {
-            "name": "HP",
-            "value": 80,
-            "EV": 0
-          },
-          {
-            "name": "Attack",
-            "value": 120,
-            "EV": 0
-          },
-          {
-            "name": "Defense",
-            "value": 84,
-            "EV": 0
-          },
-          {
-            "name": "Special Attack",
-            "value": 60,
-            "EV": 0
-          },
-          {
-            "name": "Special Defense",
-            "value": 96,
-            "EV": 0
-          },
-          {
-            "name": "Speed",
-            "value": 110,
-            "EV": 0
-          }
-        ],
-        "statsSource": "PokeAPI",
-        "ability": "Water Absorb",
-        "item": "Wellspring Mask",
-        "teraType": "Water"
-      }
-    ],
-    "order": 141
-  },
-  {
-    "type": "fight",
-    "name": "Ogerpon (Wellspring Mask, after The Way Home)",
     "location": "Dreaded Den",
     "team": [
       {
@@ -17084,92 +14632,11 @@
         "teraType": "Water"
       }
     ],
-    "order": 142
+    "order": 129
   },
   {
     "type": "fight",
     "name": "Ogerpon (Cornerstone Mask)",
-    "location": "Dreaded Den",
-    "team": [
-      {
-        "name": "Ogerpon",
-        "level": 20,
-        "types": [
-          "Grass"
-        ],
-        "moves": [
-          {
-            "name": "Ivy Cudgel",
-            "type": "Rock",
-            "power": 100,
-            "accuracy": 100,
-            "damageType": "Physical"
-          },
-          {
-            "name": "Slam",
-            "type": "Normal",
-            "power": 80,
-            "accuracy": 75,
-            "damageType": "Physical"
-          },
-          {
-            "name": "Growth",
-            "type": "Normal",
-            "power": 0,
-            "accuracy": 100,
-            "damageType": "Status"
-          },
-          {
-            "name": "Vine Whip",
-            "type": "Grass",
-            "power": 45,
-            "accuracy": 100,
-            "damageType": "Physical"
-          }
-        ],
-        "stats": [
-          {
-            "name": "HP",
-            "value": 80,
-            "EV": 0
-          },
-          {
-            "name": "Attack",
-            "value": 120,
-            "EV": 0
-          },
-          {
-            "name": "Defense",
-            "value": 84,
-            "EV": 0
-          },
-          {
-            "name": "Special Attack",
-            "value": 60,
-            "EV": 0
-          },
-          {
-            "name": "Special Defense",
-            "value": 96,
-            "EV": 0
-          },
-          {
-            "name": "Speed",
-            "value": 110,
-            "EV": 0
-          }
-        ],
-        "statsSource": "PokeAPI",
-        "ability": "Sturdy",
-        "item": "Cornerstone Mask",
-        "teraType": "Rock"
-      }
-    ],
-    "order": 143
-  },
-  {
-    "type": "fight",
-    "name": "Ogerpon (Cornerstone Mask, after The Way Home)",
     "location": "Dreaded Den",
     "team": [
       {
@@ -17247,91 +14714,11 @@
         "teraType": "Rock"
       }
     ],
-    "order": 144
+    "order": 130
   },
   {
     "type": "fight",
     "name": "Ogerpon (Teal Mask)",
-    "location": "Dreaded Den",
-    "team": [
-      {
-        "name": "Ogerpon",
-        "level": 20,
-        "types": [
-          "Grass"
-        ],
-        "moves": [
-          {
-            "name": "Ivy Cudgel",
-            "type": "Grass",
-            "power": 100,
-            "accuracy": 100,
-            "damageType": "Physical"
-          },
-          {
-            "name": "Slam",
-            "type": "Normal",
-            "power": 80,
-            "accuracy": 75,
-            "damageType": "Physical"
-          },
-          {
-            "name": "Growth",
-            "type": "Normal",
-            "power": 0,
-            "accuracy": 100,
-            "damageType": "Status"
-          },
-          {
-            "name": "Vine Whip",
-            "type": "Grass",
-            "power": 45,
-            "accuracy": 100,
-            "damageType": "Physical"
-          }
-        ],
-        "stats": [
-          {
-            "name": "HP",
-            "value": 80,
-            "EV": 0
-          },
-          {
-            "name": "Attack",
-            "value": 120,
-            "EV": 0
-          },
-          {
-            "name": "Defense",
-            "value": 84,
-            "EV": 0
-          },
-          {
-            "name": "Special Attack",
-            "value": 60,
-            "EV": 0
-          },
-          {
-            "name": "Special Defense",
-            "value": 96,
-            "EV": 0
-          },
-          {
-            "name": "Speed",
-            "value": 110,
-            "EV": 0
-          }
-        ],
-        "statsSource": "PokeAPI",
-        "ability": "Defiant",
-        "teraType": "Grass"
-      }
-    ],
-    "order": 145
-  },
-  {
-    "type": "fight",
-    "name": "Ogerpon (Teal Mask, after The Way Home)",
     "location": "Dreaded Den",
     "team": [
       {
@@ -17407,377 +14794,11 @@
         "teraType": "Grass"
       }
     ],
-    "order": 146
+    "order": 131
   },
   {
     "type": "fight",
     "name": "Carmine",
-    "location": "Loyalty Plaza",
-    "team": [
-      {
-        "name": "Mightyena",
-        "level": 33,
-        "types": [
-          "Dark"
-        ],
-        "moves": [
-          {
-            "name": "Crunch",
-            "type": "Dark",
-            "power": 80,
-            "accuracy": 100,
-            "damageType": "Physical"
-          },
-          {
-            "name": "Howl",
-            "type": "Normal",
-            "power": 0,
-            "accuracy": 100,
-            "damageType": "Status"
-          },
-          {
-            "name": "Take Down",
-            "type": "Normal",
-            "power": 90,
-            "accuracy": 85,
-            "damageType": "Physical"
-          },
-          {
-            "name": "Fire Fang",
-            "type": "Fire",
-            "power": 65,
-            "accuracy": 95,
-            "damageType": "Physical"
-          }
-        ],
-        "stats": [
-          {
-            "name": "HP",
-            "value": 70,
-            "EV": 0
-          },
-          {
-            "name": "Attack",
-            "value": 95,
-            "EV": 0
-          },
-          {
-            "name": "Defense",
-            "value": 70,
-            "EV": 0
-          },
-          {
-            "name": "Special Attack",
-            "value": 60,
-            "EV": 0
-          },
-          {
-            "name": "Special Defense",
-            "value": 60,
-            "EV": 0
-          },
-          {
-            "name": "Speed",
-            "value": 70,
-            "EV": 0
-          }
-        ],
-        "statsSource": "Radical Red 4.1",
-        "ability": "Intimidate"
-      },
-      {
-        "name": "Morpeko",
-        "level": 33,
-        "types": [
-          "Electric",
-          "Dark"
-        ],
-        "moves": [
-          {
-            "name": "Aura Wheel",
-            "type": "Electric",
-            "power": 110,
-            "accuracy": 100,
-            "damageType": "Physical"
-          },
-          {
-            "name": "Seed Bomb",
-            "type": "Grass",
-            "power": 80,
-            "accuracy": 100,
-            "damageType": "Physical"
-          },
-          {
-            "name": "Torment",
-            "type": "Dark",
-            "power": 0,
-            "accuracy": 100,
-            "damageType": "Status"
-          },
-          {
-            "name": "Uproar",
-            "type": "Normal",
-            "power": 90,
-            "accuracy": 100,
-            "damageType": "Special"
-          }
-        ],
-        "stats": [
-          {
-            "name": "HP",
-            "value": 58,
-            "EV": 0
-          },
-          {
-            "name": "Attack",
-            "value": 95,
-            "EV": 0
-          },
-          {
-            "name": "Defense",
-            "value": 58,
-            "EV": 0
-          },
-          {
-            "name": "Special Attack",
-            "value": 70,
-            "EV": 0
-          },
-          {
-            "name": "Special Defense",
-            "value": 58,
-            "EV": 0
-          },
-          {
-            "name": "Speed",
-            "value": 97,
-            "EV": 0
-          }
-        ],
-        "statsSource": "PokeAPI",
-        "ability": "Hunger Switch"
-      },
-      {
-        "name": "Leavanny",
-        "level": 34,
-        "types": [
-          "Bug",
-          "Grass"
-        ],
-        "moves": [
-          {
-            "name": "X-Scissor",
-            "type": "Bug",
-            "power": 80,
-            "accuracy": 100,
-            "damageType": "Physical"
-          },
-          {
-            "name": "Slash",
-            "type": "Normal",
-            "power": 70,
-            "accuracy": 100,
-            "damageType": "Physical"
-          },
-          {
-            "name": "String Shot",
-            "type": "Bug",
-            "power": 0,
-            "accuracy": 95,
-            "damageType": "Status"
-          },
-          {
-            "name": "Trailblaze",
-            "type": "Grass",
-            "power": 50,
-            "accuracy": 100,
-            "damageType": "Physical"
-          }
-        ],
-        "stats": [
-          {
-            "name": "HP",
-            "value": 75,
-            "EV": 0
-          },
-          {
-            "name": "Attack",
-            "value": 103,
-            "EV": 0
-          },
-          {
-            "name": "Defense",
-            "value": 80,
-            "EV": 0
-          },
-          {
-            "name": "Special Attack",
-            "value": 70,
-            "EV": 0
-          },
-          {
-            "name": "Special Defense",
-            "value": 80,
-            "EV": 0
-          },
-          {
-            "name": "Speed",
-            "value": 92,
-            "EV": 0
-          }
-        ],
-        "statsSource": "Radical Red 4.1",
-        "ability": "Swarm"
-      },
-      {
-        "name": "Ninetales",
-        "level": 34,
-        "types": [
-          "Fire"
-        ],
-        "moves": [
-          {
-            "name": "Incinerate",
-            "type": "Fire",
-            "power": 60,
-            "accuracy": 100,
-            "damageType": "Special"
-          },
-          {
-            "name": "Spite",
-            "type": "Ghost",
-            "power": 0,
-            "accuracy": 100,
-            "damageType": "Status"
-          },
-          {
-            "name": "Extrasensory",
-            "type": "Psychic",
-            "power": 80,
-            "accuracy": 100,
-            "damageType": "Special"
-          },
-          {
-            "name": "Will-O-Wisp",
-            "type": "Fire",
-            "power": 0,
-            "accuracy": 85,
-            "damageType": "Status"
-          }
-        ],
-        "stats": [
-          {
-            "name": "HP",
-            "value": 73,
-            "EV": 0
-          },
-          {
-            "name": "Attack",
-            "value": 76,
-            "EV": 0
-          },
-          {
-            "name": "Defense",
-            "value": 75,
-            "EV": 0
-          },
-          {
-            "name": "Special Attack",
-            "value": 81,
-            "EV": 0
-          },
-          {
-            "name": "Special Defense",
-            "value": 100,
-            "EV": 0
-          },
-          {
-            "name": "Speed",
-            "value": 100,
-            "EV": 0
-          }
-        ],
-        "statsSource": "PokeAPI",
-        "ability": "Flash Fire"
-      },
-      {
-        "name": "Sinistcha-Unremarkable",
-        "level": 35,
-        "types": [
-          "Grass",
-          "Ghost"
-        ],
-        "moves": [
-          {
-            "name": "Matcha Gotcha",
-            "type": "Grass",
-            "power": 80,
-            "accuracy": 90,
-            "damageType": "Special"
-          },
-          {
-            "name": "Foul Play",
-            "type": "Dark",
-            "power": 95,
-            "accuracy": 100,
-            "damageType": "Physical"
-          },
-          {
-            "name": "Scald",
-            "type": "Water",
-            "power": 80,
-            "accuracy": 100,
-            "damageType": "Special"
-          },
-          {
-            "name": "Stun Spore",
-            "type": "Grass",
-            "power": 0,
-            "accuracy": 75,
-            "damageType": "Status"
-          }
-        ],
-        "stats": [
-          {
-            "name": "HP",
-            "value": 71,
-            "EV": 0
-          },
-          {
-            "name": "Attack",
-            "value": 60,
-            "EV": 0
-          },
-          {
-            "name": "Defense",
-            "value": 106,
-            "EV": 0
-          },
-          {
-            "name": "Special Attack",
-            "value": 121,
-            "EV": 0
-          },
-          {
-            "name": "Special Defense",
-            "value": 80,
-            "EV": 0
-          },
-          {
-            "name": "Speed",
-            "value": 70,
-            "EV": 0
-          }
-        ],
-        "statsSource": "Radical Red 4.1",
-        "ability": "Hospitality"
-      }
-    ],
-    "order": 147
-  },
-  {
-    "type": "fight",
-    "name": "Carmine (after The Way Home)",
     "location": "Loyalty Plaza",
     "team": [
       {
@@ -18141,7 +15162,7 @@
         "item": "Occa Berry"
       }
     ],
-    "order": 148
+    "order": 132
   },
   {
     "type": "fight",
@@ -18222,7 +15243,7 @@
         "teraType": "Poison"
       }
     ],
-    "order": 149
+    "order": 133
   },
   {
     "type": "fight",
@@ -18303,7 +15324,7 @@
         "teraType": "Poison"
       }
     ],
-    "order": 150
+    "order": 134
   },
   {
     "type": "fight",
@@ -18384,295 +15405,17 @@
         "teraType": "Poison"
       }
     ],
-    "order": 151
+    "order": 135
   },
   {
     "type": "location",
     "name": "Blueberry Academy",
-    "order": 152
-  },
-  {
-    "type": "location",
-    "name": "Terarium",
-    "order": 153
+    "order": 136
   },
   {
     "type": "location",
     "name": "Central Plaza",
-    "order": 154
-  },
-  {
-    "type": "location",
-    "name": "Savanna Biome",
-    "order": 155
-  },
-  {
-    "type": "location",
-    "name": "Savanna Plaza",
-    "order": 156
-  },
-  {
-    "type": "location",
-    "name": "Coastal Biome",
-    "order": 157
-  },
-  {
-    "type": "location",
-    "name": "Coastal Plaza",
-    "order": 158
-  },
-  {
-    "type": "location",
-    "name": "Canyon Biome",
-    "order": 159
-  },
-  {
-    "type": "location",
-    "name": "Canyon Plaza",
-    "order": 160
-  },
-  {
-    "type": "location",
-    "name": "Polar Biome",
-    "order": 161
-  },
-  {
-    "type": "location",
-    "name": "Polar Plaza",
-    "order": 162
-  },
-  {
-    "type": "location",
-    "name": "Chargestone Cavern",
-    "order": 163
-  },
-  {
-    "type": "location",
-    "name": "Torchlit Labyrinth",
-    "order": 164
-  },
-  {
-    "type": "location",
-    "name": "Area Zero Underdepths",
-    "order": 165
-  },
-  {
-    "type": "location",
-    "name": "Blueberry Academy Cafeteria",
-    "order": 166
-  },
-  {
-    "type": "location",
-    "name": "League Club Room",
-    "order": 167
-  },
-  {
-    "type": "fight",
-    "name": "Lacey (first battle)",
-    "location": "Blueberry Academy",
-    "team": [
-      {
-        "name": "Plusle",
-        "level": 70,
-        "types": [
-          "Electric"
-        ],
-        "moves": [
-          {
-            "name": "Discharge",
-            "type": "Electric",
-            "power": 80,
-            "accuracy": 100,
-            "damageType": "Special"
-          },
-          {
-            "name": "Alluring Voice",
-            "type": "Fairy",
-            "power": 80,
-            "accuracy": 100,
-            "damageType": "Special"
-          },
-          {
-            "name": "Grass Knot",
-            "type": "Grass",
-            "power": 0,
-            "accuracy": 100,
-            "damageType": "Special"
-          }
-        ],
-        "stats": [
-          {
-            "name": "HP",
-            "value": 60,
-            "EV": 0
-          },
-          {
-            "name": "Attack",
-            "value": 50,
-            "EV": 0
-          },
-          {
-            "name": "Defense",
-            "value": 40,
-            "EV": 0
-          },
-          {
-            "name": "Special Attack",
-            "value": 85,
-            "EV": 0
-          },
-          {
-            "name": "Special Defense",
-            "value": 75,
-            "EV": 0
-          },
-          {
-            "name": "Speed",
-            "value": 110,
-            "EV": 0
-          }
-        ],
-        "statsSource": "Radical Red 4.1",
-        "ability": "Lightning Rod"
-      },
-      {
-        "name": "Minun",
-        "level": 70,
-        "types": [
-          "Electric"
-        ],
-        "moves": [
-          {
-            "name": "Helping Hand",
-            "type": "Normal",
-            "power": 0,
-            "accuracy": 100,
-            "damageType": "Status"
-          },
-          {
-            "name": "Discharge",
-            "type": "Electric",
-            "power": 80,
-            "accuracy": 100,
-            "damageType": "Special"
-          },
-          {
-            "name": "Swift",
-            "type": "Normal",
-            "power": 60,
-            "accuracy": 100,
-            "damageType": "Special"
-          }
-        ],
-        "stats": [
-          {
-            "name": "HP",
-            "value": 60,
-            "EV": 0
-          },
-          {
-            "name": "Attack",
-            "value": 85,
-            "EV": 0
-          },
-          {
-            "name": "Defense",
-            "value": 75,
-            "EV": 0
-          },
-          {
-            "name": "Special Attack",
-            "value": 50,
-            "EV": 0
-          },
-          {
-            "name": "Special Defense",
-            "value": 40,
-            "EV": 0
-          },
-          {
-            "name": "Speed",
-            "value": 110,
-            "EV": 0
-          }
-        ],
-        "statsSource": "Radical Red 4.1",
-        "ability": "Volt Absorb"
-      },
-      {
-        "name": "Excadrill",
-        "level": 70,
-        "types": [
-          "Ground",
-          "Steel"
-        ],
-        "moves": [
-          {
-            "name": "High Horsepower",
-            "type": "Ground",
-            "power": 95,
-            "accuracy": 95,
-            "damageType": "Physical"
-          },
-          {
-            "name": "X-Scissor",
-            "type": "Bug",
-            "power": 80,
-            "accuracy": 100,
-            "damageType": "Physical"
-          },
-          {
-            "name": "Rock Slide",
-            "type": "Rock",
-            "power": 75,
-            "accuracy": 90,
-            "damageType": "Physical"
-          },
-          {
-            "name": "Iron Head",
-            "type": "Steel",
-            "power": 80,
-            "accuracy": 100,
-            "damageType": "Physical"
-          }
-        ],
-        "stats": [
-          {
-            "name": "HP",
-            "value": 110,
-            "EV": 0
-          },
-          {
-            "name": "Attack",
-            "value": 135,
-            "EV": 0
-          },
-          {
-            "name": "Defense",
-            "value": 60,
-            "EV": 0
-          },
-          {
-            "name": "Special Attack",
-            "value": 50,
-            "EV": 0
-          },
-          {
-            "name": "Special Defense",
-            "value": 65,
-            "EV": 0
-          },
-          {
-            "name": "Speed",
-            "value": 88,
-            "EV": 0
-          }
-        ],
-        "statsSource": "Radical Red 4.1",
-        "ability": "Mold Breaker"
-      }
-    ],
-    "order": 168
+    "order": 137
   },
   {
     "type": "fight",
@@ -18969,7 +15712,235 @@
         "teraType": "Grass"
       }
     ],
-    "order": 169
+    "order": 138
+  },
+  {
+    "type": "location",
+    "name": "Terarium",
+    "order": 139
+  },
+  {
+    "type": "fight",
+    "name": "Lacey (first battle)",
+    "location": "Blueberry Academy",
+    "team": [
+      {
+        "name": "Plusle",
+        "level": 70,
+        "types": [
+          "Electric"
+        ],
+        "moves": [
+          {
+            "name": "Discharge",
+            "type": "Electric",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Alluring Voice",
+            "type": "Fairy",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Grass Knot",
+            "type": "Grass",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Special"
+          }
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 50,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 40,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 85,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 75,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 110,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Radical Red 4.1",
+        "ability": "Lightning Rod"
+      },
+      {
+        "name": "Minun",
+        "level": 70,
+        "types": [
+          "Electric"
+        ],
+        "moves": [
+          {
+            "name": "Helping Hand",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Status"
+          },
+          {
+            "name": "Discharge",
+            "type": "Electric",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Swift",
+            "type": "Normal",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Special"
+          }
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 85,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 75,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 50,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 40,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 110,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Radical Red 4.1",
+        "ability": "Volt Absorb"
+      },
+      {
+        "name": "Excadrill",
+        "level": 70,
+        "types": [
+          "Ground",
+          "Steel"
+        ],
+        "moves": [
+          {
+            "name": "High Horsepower",
+            "type": "Ground",
+            "power": 95,
+            "accuracy": 95,
+            "damageType": "Physical"
+          },
+          {
+            "name": "X-Scissor",
+            "type": "Bug",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Rock Slide",
+            "type": "Rock",
+            "power": 75,
+            "accuracy": 90,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Iron Head",
+            "type": "Steel",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Physical"
+          }
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 110,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 135,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 50,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 88,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Radical Red 4.1",
+        "ability": "Mold Breaker"
+      }
+    ],
+    "order": 140
+  },
+  {
+    "type": "location",
+    "name": "Savanna Biome",
+    "order": 141
+  },
+  {
+    "type": "location",
+    "name": "Torchlit Labyrinth",
+    "order": 142
+  },
+  {
+    "type": "location",
+    "name": "Savanna Plaza",
+    "order": 143
   },
   {
     "type": "fight",
@@ -19415,7 +16386,22 @@
         "teraType": "Fire"
       }
     ],
-    "order": 170
+    "order": 144
+  },
+  {
+    "type": "location",
+    "name": "Canyon Biome",
+    "order": 145
+  },
+  {
+    "type": "location",
+    "name": "Chargestone Cavern",
+    "order": 146
+  },
+  {
+    "type": "location",
+    "name": "Canyon Plaza",
+    "order": 147
   },
   {
     "type": "fight",
@@ -19861,7 +16847,17 @@
         "teraType": "Steel"
       }
     ],
-    "order": 171
+    "order": 148
+  },
+  {
+    "type": "location",
+    "name": "Coastal Biome",
+    "order": 149
+  },
+  {
+    "type": "location",
+    "name": "Coastal Plaza",
+    "order": 150
   },
   {
     "type": "fight",
@@ -20292,7 +17288,17 @@
         "teraType": "Fairy"
       }
     ],
-    "order": 172
+    "order": 151
+  },
+  {
+    "type": "location",
+    "name": "Polar Biome",
+    "order": 152
+  },
+  {
+    "type": "location",
+    "name": "Polar Plaza",
+    "order": 153
   },
   {
     "type": "fight",
@@ -20737,7 +17743,17 @@
         "teraType": "Dragon"
       }
     ],
-    "order": 173
+    "order": 154
+  },
+  {
+    "type": "location",
+    "name": "Blueberry Academy Cafeteria",
+    "order": 155
+  },
+  {
+    "type": "location",
+    "name": "League Club Room",
+    "order": 156
   },
   {
     "type": "fight",
@@ -21182,7 +18198,12 @@
         "teraType": "Fighting"
       }
     ],
-    "order": 174
+    "order": 157
+  },
+  {
+    "type": "location",
+    "name": "Area Zero Underdepths",
+    "order": 158
   },
   {
     "type": "fight",
@@ -21254,7 +18275,7 @@
         "ability": "Tera Shell"
       }
     ],
-    "order": 175
+    "order": 159
   },
   {
     "type": "fight",
@@ -21334,7 +18355,7 @@
         "teraType": "Stellar"
       }
     ],
-    "order": 176
+    "order": 160
   },
   {
     "type": "fight",
@@ -21773,7 +18794,7 @@
       }
     ],
     "starter": "Fire",
-    "order": 177
+    "order": 161
   },
   {
     "type": "fight",
@@ -22213,7 +19234,7 @@
       }
     ],
     "starter": "Grass",
-    "order": 178
+    "order": 162
   },
   {
     "type": "fight",
@@ -22652,7 +19673,7 @@
       }
     ],
     "starter": "Water",
-    "order": 179
+    "order": 163
   },
   {
     "type": "fight",
@@ -22733,6 +19754,6 @@
         "teraType": "Poison"
       }
     ],
-    "order": 180
+    "order": 164
   }
 ]
