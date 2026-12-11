@@ -1575,6 +1575,27 @@
       renderSaveList();
     }
 
+    function renameSave(id) {
+      const saveToRename = saves.find(item => item.id === id);
+      if (!saveToRename) return;
+      const enteredName = prompt('Enter a new name for this save:', saveToRename.name);
+      if (enteredName === null) return;
+      const name = enteredName.trim();
+      if (!name) {
+        alert('Save name cannot be empty.');
+        return;
+      }
+      if (name.length > 40) {
+        alert('Save name must be 40 characters or fewer.');
+        return;
+      }
+      if (name === saveToRename.name) return;
+      saveToRename.name = name;
+      saveToRename.updatedAt = new Date().toISOString();
+      persistSaves();
+      renderSaveList();
+    }
+
     function renderSaveList() {
       const saveList = document.getElementById('saveList');
       saveList.replaceChildren();
@@ -1622,12 +1643,17 @@
         loadButton.type = 'button';
         loadButton.textContent = 'Load';
         loadButton.addEventListener('click', () => openSave(savedGame.id));
+        const renameButton = document.createElement('button');
+        renameButton.type = 'button';
+        renameButton.className = 'secondary';
+        renameButton.textContent = 'Rename';
+        renameButton.addEventListener('click', () => renameSave(savedGame.id));
         const deleteButton = document.createElement('button');
         deleteButton.type = 'button';
         deleteButton.className = 'secondary';
         deleteButton.textContent = 'Delete';
         deleteButton.addEventListener('click', () => deleteSave(savedGame.id));
-        actions.append(loadButton, deleteButton);
+        actions.append(loadButton, renameButton, deleteButton);
         entry.append(details, actions);
         saveList.appendChild(entry);
       });
