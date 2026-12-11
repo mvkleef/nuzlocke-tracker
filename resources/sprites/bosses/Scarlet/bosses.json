@@ -1,17 +1,22 @@
 {
   "Atticus": "sv-atticus.png",
+  "Arven": "sv-arven.png",
   "Bombirdier": "base-962.png",
+  "Open Sky Titan": "base-962.png",
   "Brassius": "sv-brassius.png",
   "Clavell": "sv-clavell.png",
+  "Clive": "sv-clavell.png",
   "Eri": "sv-eri.png",
   "Geeta": "sv-geeta.png",
   "Giacomo": "sv-giacomo.png",
   "Orthworm": "base-968.png",
+  "Lurking Steel Titan": "base-968.png",
   "Grusha": "sv-grusha.png",
   "Hassel": "sv-hassel.png",
   "Iono": "sv-iono.png",
   "Katy": "sv-katy.png",
   "Klawf": "base-950.png",
+  "Stony Cliff Titan": "base-950.png",
   "Kofu": "sv-kofu.png",
   "Larry": "sv-larry.png",
   "Mela": "sv-mela.png",
@@ -22,6 +27,8 @@
   "Rika": "sv-rika.png",
   "Ryme": "sv-ryme.png",
   "Tatsugiri": "base-978.png",
+  "False Dragon Titan": "base-978.png",
   "Tulip": "sv-tulip.png",
-  "Great Tusk": "base-984.png"
+  "Great Tusk": "base-984.png",
+  "Quaking Earth Titan": "base-984.png"
 }
