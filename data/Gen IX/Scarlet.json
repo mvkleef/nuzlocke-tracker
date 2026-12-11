@@ -1588,8 +1588,7 @@
       }
     ],
     "order": 29,
-    "starter": "Fire",
-    "displayOrder": 8.1
+    "starter": "Fire"
   },
   {
     "type": "fight",
@@ -1812,8 +1811,7 @@
       }
     ],
     "order": 30,
-    "starter": "Grass",
-    "displayOrder": 8.2
+    "starter": "Grass"
   },
   {
     "type": "fight",
@@ -2036,8 +2034,7 @@
       }
     ],
     "order": 31,
-    "starter": "Water",
-    "displayOrder": 8.3
+    "starter": "Water"
   },
   {
     "type": "fight",
@@ -3308,8 +3305,7 @@
       }
     ],
     "order": 47,
-    "starter": "Fire",
-    "displayOrder": 14.1
+    "starter": "Fire"
   },
   {
     "type": "fight",
@@ -3584,8 +3580,7 @@
       }
     ],
     "order": 48,
-    "starter": "Grass",
-    "displayOrder": 14.2
+    "starter": "Grass"
   },
   {
     "type": "fight",
@@ -3860,8 +3855,7 @@
       }
     ],
     "order": 49,
-    "starter": "Water",
-    "displayOrder": 14.3
+    "starter": "Water"
   },
   {
     "type": "location",
@@ -4720,8 +4714,7 @@
       }
     ],
     "order": 60,
-    "starter": "Fire",
-    "displayOrder": 18.1
+    "starter": "Fire"
   },
   {
     "type": "fight",
@@ -5003,8 +4996,7 @@
       }
     ],
     "order": 61,
-    "starter": "Grass",
-    "displayOrder": 18.2
+    "starter": "Grass"
   },
   {
     "type": "fight",
@@ -5286,8 +5278,7 @@
       }
     ],
     "order": 62,
-    "starter": "Water",
-    "displayOrder": 18.3
+    "starter": "Water"
   },
   {
     "type": "fight",
@@ -9416,8 +9407,7 @@
       }
     ],
     "order": 91,
-    "starter": "Fire",
-    "displayOrder": 30.1
+    "starter": "Fire"
   },
   {
     "type": "fight",
@@ -9858,8 +9848,7 @@
       }
     ],
     "order": 92,
-    "starter": "Grass",
-    "displayOrder": 30.2
+    "starter": "Grass"
   },
   {
     "type": "fight",
@@ -10300,8 +10289,7 @@
       }
     ],
     "order": 93,
-    "starter": "Water",
-    "displayOrder": 30.3
+    "starter": "Water"
   },
   {
     "type": "fight",
@@ -11173,8 +11161,7 @@
       }
     ],
     "order": 95,
-    "starter": "Fire",
-    "displayOrder": 32.1
+    "starter": "Fire"
   },
   {
     "type": "fight",
@@ -11612,8 +11599,7 @@
       }
     ],
     "order": 96,
-    "starter": "Grass",
-    "displayOrder": 32.2
+    "starter": "Grass"
   },
   {
     "type": "fight",
@@ -12051,8 +12037,7 @@
       }
     ],
     "order": 97,
-    "starter": "Water",
-    "displayOrder": 32.3
+    "starter": "Water"
   },
   {
     "type": "location",
