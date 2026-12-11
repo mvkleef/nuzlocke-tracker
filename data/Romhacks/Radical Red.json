@@ -7943,6 +7943,7 @@
     "type": "fight",
     "name": "Archer & Ariana",
     "location": "Silph Co.",
+    "levelCap": 57,
     "team": [
       {
         "name": "Incineroar",
@@ -25294,6 +25295,7 @@
     "type": "fight",
     "name": "Lass Anne",
     "location": "Viridian Forest",
+    "levelCap": 14,
     "team": [
       {
         "name": "Stufful",
@@ -25491,13 +25493,13 @@
       }
     ],
     "order": 129,
-    "displayOrder": 12.501054,
-    "levelCap": 15
+    "displayOrder": 12.501054
   },
   {
     "type": "fight",
     "name": "Ace Trainer Nelle",
     "location": "Viridian Forest",
+    "levelCap": 14,
     "team": [
       {
         "name": "Charcadet",
@@ -25649,8 +25651,7 @@
       }
     ],
     "order": 130,
-    "displayOrder": 12.502108999999999,
-    "levelCap": 15
+    "displayOrder": 12.502108999999999
   },
   {
     "type": "fight",
@@ -25959,7 +25960,7 @@
     ],
     "order": 131,
     "displayOrder": 17.499056,
-    "levelCap": 22
+    "levelCap": 21
   },
   {
     "type": "fight",
@@ -27133,6 +27134,7 @@
     "type": "fight",
     "name": "Ann & Brooks",
     "location": "S.S. Anne",
+    "levelCap": 34,
     "team": [
       {
         "name": "Dewott",
@@ -27508,13 +27510,13 @@
       }
     ],
     "order": 137,
-    "displayOrder": 27.5,
-    "levelCap": 27
+    "displayOrder": 27.5
   },
   {
     "type": "fight",
     "name": "Edmond & Trevor",
     "location": "S.S. Anne",
+    "levelCap": 34,
     "team": [
       {
         "name": "Lileep",
@@ -27890,13 +27892,13 @@
       }
     ],
     "order": 138,
-    "displayOrder": 27.6,
-    "levelCap": 27
+    "displayOrder": 27.6
   },
   {
     "type": "fight",
     "name": "Picnicker Caitlin",
     "location": "Route 9",
+    "levelCap": 44,
     "team": [
       {
         "name": "Smeargle",
@@ -28133,8 +28135,7 @@
       }
     ],
     "order": 139,
-    "displayOrder": 33.501064,
-    "levelCap": 34
+    "displayOrder": 33.501064
   },
   {
     "type": "fight",
