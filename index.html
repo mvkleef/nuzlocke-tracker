@@ -578,6 +578,42 @@
       line-height: 1;
     }
     .evolve-btn[hidden] { display: none; }
+    .comment-btn {
+      flex: 0 0 30px;
+      width: 30px;
+      min-width: 30px;
+      padding: 4px;
+      color: var(--muted);
+      background: transparent;
+      border: 1px solid var(--border);
+      line-height: 1;
+    }
+    .comment-btn.has-comment { color: #3fb950; }
+    .comment-btn svg { display: block; width: 16px; height: 16px; margin: auto; }
+    .pokemon-comment-dialog {
+      width: min(420px, calc(100vw - 32px));
+      padding: 18px;
+      color: var(--text);
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+    .pokemon-comment-dialog::backdrop { background: rgba(0, 0, 0, 0.72); }
+    .pokemon-comment-dialog h2 { margin-top: 0; }
+    .pokemon-comment-input {
+      display: block;
+      width: 100%;
+      min-height: 120px;
+      margin: 12px 0;
+      padding: 8px 10px;
+      color: var(--text);
+      background: #0d1117;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      font: inherit;
+      resize: vertical;
+    }
+    .pokemon-comment-actions { display: flex; justify-content: flex-end; gap: 8px; }
     .soullink-reset-dialog {
       width: min(600px, calc(100vw - 32px));
       max-height: 80vh;
@@ -733,6 +769,15 @@
     <div class="evolution-choice-options" id="evolutionChoiceOptions"></div>
     <div class="evolution-choice-actions">
       <button type="button" class="secondary" onclick="closeEvolutionChoiceDialog()">Cancel</button>
+    </div>
+  </dialog>
+  <dialog id="pokemonCommentDialog" class="pokemon-comment-dialog" aria-labelledby="pokemonCommentTitle">
+    <h2 id="pokemonCommentTitle">Pokémon comment</h2>
+    <label for="pokemonCommentInput">Comment</label>
+    <textarea id="pokemonCommentInput" class="pokemon-comment-input" maxlength="2000"></textarea>
+    <div class="pokemon-comment-actions">
+      <button type="button" class="secondary" onclick="closePokemonCommentDialog()">Cancel</button>
+      <button type="button" onclick="savePokemonCommentFromDialog()">Save comment</button>
     </div>
   </dialog>
 
@@ -1504,6 +1549,40 @@
       }
     }
 
+    function openPokemonCommentDialog(encounterId, displayName) {
+      const dialog = document.getElementById('pokemonCommentDialog');
+      const input = document.getElementById('pokemonCommentInput');
+      const encounter = state.encounters.find(item => item.id === encounterId);
+      if (!encounter) return;
+      dialog.dataset.encounterId = String(encounterId);
+      document.getElementById('pokemonCommentTitle').textContent = `Comment for ${displayName}`;
+      input.value = typeof encounter.comment === 'string' ? encounter.comment : '';
+      if (!dialog.open) dialog.showModal();
+      input.focus();
+    }
+
+    function closePokemonCommentDialog() {
+      const dialog = document.getElementById('pokemonCommentDialog');
+      if (dialog.open) dialog.close();
+    }
+
+    function savePokemonCommentFromDialog() {
+      const dialog = document.getElementById('pokemonCommentDialog');
+      if (!dialog.open || !dialog.dataset.encounterId) return;
+      const encounterId = dialog.dataset.encounterId;
+      const encounter = state.encounters.find(item => String(item.id) === encounterId);
+      if (!encounter) {
+        console.error(`Unable to save comment for missing encounter ${encounterId}.`);
+        return;
+      }
+
+      const comment = document.getElementById('pokemonCommentInput').value.trim();
+      if (comment) encounter.comment = comment;
+      else delete encounter.comment;
+      dialog.close();
+      savePreservingScroll();
+    }
+
     function selectRosterTab(tabName) {
       const showGraveyard = tabName === 'graveyard';
       const aliveTab = document.getElementById('aliveTab');
@@ -1618,6 +1697,19 @@
       getPokemonEvolutionOptions(encounter.species).then(evolutions => {
         if (evolutions.length) button.hidden = false;
       });
+      return button;
+    }
+
+    function createEncounterCommentButton(encounter, displayName) {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'comment-btn';
+      button.innerHTML = '<svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3.75A1.75 1.75 0 0 1 3.75 2h8.5A1.75 1.75 0 0 1 14 3.75v5.5A1.75 1.75 0 0 1 12.25 11H7l-3.5 3v-3.2A1.75 1.75 0 0 1 2 9.25z"/></svg>';
+      const hasComment = typeof encounter.comment === 'string' && encounter.comment.trim().length > 0;
+      if (hasComment) button.classList.add('has-comment');
+      button.title = hasComment ? encounter.comment.trim() : `Add comment for ${displayName}`;
+      button.setAttribute('aria-label', `${hasComment ? 'Edit' : 'Add'} comment for ${displayName}`);
+      button.addEventListener('click', () => openPokemonCommentDialog(encounter.id, displayName));
       return button;
     }
 
@@ -3539,7 +3631,9 @@
         const nicknameInput = card.querySelector('.nickname-input');
         const statusSelect = card.querySelector('.encounter-status');
         const evolutionButton = createEncounterEvolutionButton(mon, displayName);
+        const commentButton = createEncounterCommentButton(mon, displayName);
         card.querySelector('.actions').insertBefore(evolutionButton, statusSelect);
+        card.querySelector('.actions').insertBefore(commentButton, statusSelect);
         nicknameInput.value = typeof mon.nickname === 'string' ? mon.nickname : '';
         nicknameInput.setAttribute('aria-label', `Nickname for ${mon.species}`);
         nicknameInput.addEventListener('change', () => updateNickname(mon.id, nicknameInput.value));
