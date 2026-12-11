@@ -1124,13 +1124,13 @@
   },
   {
     "type": "location",
-    "name": "Weat Province (A1)",
+    "name": "West Province (A1)",
     "order": 23
   },
   {
     "type": "fight",
     "name": "Open Sky Titan",
-    "location": "Weat Province (A1)",
+    "location": "West Province (A1)",
     "team": [
       {
         "name": "Bombirdier",
