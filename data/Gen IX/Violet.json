@@ -12439,23 +12439,43 @@
   },
   {
     "type": "location",
-    "name": "Apple Hills",
+    "name": "Mossfell Confluence",
     "order": 102
   },
   {
     "type": "location",
-    "name": "Reveler's Road",
+    "name": "Apple Hills",
     "order": 103
   },
   {
     "type": "location",
-    "name": "Kitakami Hall",
+    "name": "Loyalty Plaza",
     "order": 104
   },
   {
     "type": "location",
-    "name": "Dreaded Den",
+    "name": "Reveler's Road",
     "order": 105
+  },
+  {
+    "type": "location",
+    "name": "Kitakami Hall",
+    "order": 106
+  },
+  {
+    "type": "location",
+    "name": "Oni Mountain",
+    "order": 107
+  },
+  {
+    "type": "location",
+    "name": "Oni Mountain Summit",
+    "order": 108
+  },
+  {
+    "type": "location",
+    "name": "Dreaded Den",
+    "order": 109
   },
   {
     "type": "fight",
@@ -12677,7 +12697,7 @@
         "ability": "Water Absorb"
       }
     ],
-    "order": 106
+    "order": 110
   },
   {
     "type": "fight",
@@ -12974,97 +12994,17 @@
         "item": "Occa Berry"
       }
     ],
-    "order": 107
+    "order": 111
   },
   {
     "type": "location",
-    "name": "Crystal Pool",
-    "order": 108
-  },
-  {
-    "type": "fight",
-    "name": "Milotic (Crystal Pool encounter)",
-    "location": "Crystal Pool",
-    "team": [
-      {
-        "name": "Milotic",
-        "level": 73,
-        "types": [
-          "Water"
-        ],
-        "moves": [
-          {
-            "name": "Dragon Pulse",
-            "type": "Dragon",
-            "power": 85,
-            "accuracy": 100,
-            "damageType": "Special"
-          },
-          {
-            "name": "Surf",
-            "type": "Water",
-            "power": 90,
-            "accuracy": 100,
-            "damageType": "Special"
-          },
-          {
-            "name": "Ice Beam",
-            "type": "Ice",
-            "power": 90,
-            "accuracy": 100,
-            "damageType": "Special"
-          },
-          {
-            "name": "Rain Dance",
-            "type": "Water",
-            "power": 0,
-            "accuracy": 100,
-            "damageType": "Status"
-          }
-        ],
-        "stats": [
-          {
-            "name": "HP",
-            "value": 95,
-            "EV": 0
-          },
-          {
-            "name": "Attack",
-            "value": 60,
-            "EV": 0
-          },
-          {
-            "name": "Defense",
-            "value": 84,
-            "EV": 0
-          },
-          {
-            "name": "Special Attack",
-            "value": 100,
-            "EV": 0
-          },
-          {
-            "name": "Special Defense",
-            "value": 125,
-            "EV": 0
-          },
-          {
-            "name": "Speed",
-            "value": 86,
-            "EV": 0
-          }
-        ],
-        "statsSource": "Radical Red 4.1",
-        "ability": "Marvel Scale",
-        "teraType": "Ghost"
-      }
-    ],
-    "order": 109
+    "name": "Wistful Fields",
+    "order": 112
   },
   {
     "type": "location",
     "name": "Paradise Barrens",
-    "order": 110
+    "order": 113
   },
   {
     "type": "fight",
@@ -13359,12 +13299,97 @@
         "ability": "Supersweet Syrup"
       }
     ],
-    "order": 111
+    "order": 114
   },
   {
     "type": "location",
-    "name": "Loyalty Plaza",
-    "order": 112
+    "name": "Infernal Pass",
+    "order": 115
+  },
+  {
+    "type": "location",
+    "name": "Crystal Pool",
+    "order": 116
+  },
+  {
+    "type": "fight",
+    "name": "Milotic (Crystal Pool encounter)",
+    "location": "Crystal Pool",
+    "team": [
+      {
+        "name": "Milotic",
+        "level": 73,
+        "types": [
+          "Water"
+        ],
+        "moves": [
+          {
+            "name": "Dragon Pulse",
+            "type": "Dragon",
+            "power": 85,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Surf",
+            "type": "Water",
+            "power": 90,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Ice Beam",
+            "type": "Ice",
+            "power": 90,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Rain Dance",
+            "type": "Water",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Status"
+          }
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 95,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 84,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 100,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 125,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 86,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Radical Red 4.1",
+        "ability": "Marvel Scale",
+        "teraType": "Ghost"
+      }
+    ],
+    "order": 117
   },
   {
     "type": "fight",
@@ -13732,92 +13757,7 @@
         "ability": "Water Absorb"
       }
     ],
-    "order": 113
-  },
-  {
-    "type": "location",
-    "name": "Wistful Fields",
-    "order": 114
-  },
-  {
-    "type": "fight",
-    "name": "Titanic Munkidori",
-    "location": "Wistful Fields",
-    "team": [
-      {
-        "name": "Munkidori",
-        "level": 85,
-        "types": [
-          "Poison",
-          "Psychic"
-        ],
-        "moves": [
-          {
-            "name": "Psychic",
-            "type": "Psychic",
-            "power": 90,
-            "accuracy": 100,
-            "damageType": "Special"
-          },
-          {
-            "name": "Sludge Wave",
-            "type": "Poison",
-            "power": 95,
-            "accuracy": 100,
-            "damageType": "Special"
-          },
-          {
-            "name": "Shadow Ball",
-            "type": "Ghost",
-            "power": 80,
-            "accuracy": 100,
-            "damageType": "Special"
-          },
-          {
-            "name": "Nasty Plot",
-            "type": "Dark",
-            "power": 0,
-            "accuracy": 100,
-            "damageType": "Status"
-          }
-        ],
-        "stats": [
-          {
-            "name": "HP",
-            "value": 88,
-            "EV": 0
-          },
-          {
-            "name": "Attack",
-            "value": 75,
-            "EV": 0
-          },
-          {
-            "name": "Defense",
-            "value": 66,
-            "EV": 0
-          },
-          {
-            "name": "Special Attack",
-            "value": 130,
-            "EV": 0
-          },
-          {
-            "name": "Special Defense",
-            "value": 90,
-            "EV": 0
-          },
-          {
-            "name": "Speed",
-            "value": 106,
-            "EV": 0
-          }
-        ],
-        "statsSource": "PokeAPI",
-        "ability": "Toxic Chain"
-      }
-    ],
-    "order": 115
+    "order": 118
   },
   {
     "type": "fight",
@@ -13897,17 +13837,97 @@
         "ability": "Toxic Chain"
       }
     ],
-    "order": 116
+    "order": 119
+  },
+  {
+    "type": "fight",
+    "name": "Titanic Munkidori",
+    "location": "Wistful Fields",
+    "team": [
+      {
+        "name": "Munkidori",
+        "level": 85,
+        "types": [
+          "Poison",
+          "Psychic"
+        ],
+        "moves": [
+          {
+            "name": "Psychic",
+            "type": "Psychic",
+            "power": 90,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Sludge Wave",
+            "type": "Poison",
+            "power": 95,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Shadow Ball",
+            "type": "Ghost",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Nasty Plot",
+            "type": "Dark",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Status"
+          }
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 88,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 75,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 66,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 130,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 90,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 106,
+            "EV": 0
+          }
+        ],
+        "statsSource": "PokeAPI",
+        "ability": "Toxic Chain"
+      }
+    ],
+    "order": 120
   },
   {
     "type": "location",
-    "name": "Oni Mountain",
-    "order": 117
+    "name": "Fellhorn Gorge",
+    "order": 121
   },
   {
     "type": "location",
-    "name": "Oni Mountain Summit",
-    "order": 118
+    "name": "Chilling Waterhead",
+    "order": 122
   },
   {
     "type": "fight",
@@ -13987,42 +14007,7 @@
         "ability": "Toxic Chain"
       }
     ],
-    "order": 119
-  },
-  {
-    "type": "location",
-    "name": "Chilling Waterhead",
-    "order": 120
-  },
-  {
-    "type": "location",
-    "name": "Infernal Pass",
-    "order": 121
-  },
-  {
-    "type": "location",
-    "name": "Fellhorn Gorge",
-    "order": 122
-  },
-  {
-    "type": "location",
-    "name": "Mossfell Confluence",
     "order": 123
-  },
-  {
-    "type": "location",
-    "name": "Kitakami Wilds",
-    "order": 124
-  },
-  {
-    "type": "location",
-    "name": "Timeless Woods",
-    "order": 125
-  },
-  {
-    "type": "location",
-    "name": "Oni's Maw",
-    "order": 126
   },
   {
     "type": "fight",
@@ -14468,7 +14453,7 @@
         "item": "Yache Berry"
       }
     ],
-    "order": 127
+    "order": 124
   },
   {
     "type": "fight",
@@ -14550,7 +14535,7 @@
         "teraType": "Fire"
       }
     ],
-    "order": 128
+    "order": 125
   },
   {
     "type": "fight",
@@ -14632,7 +14617,7 @@
         "teraType": "Water"
       }
     ],
-    "order": 129
+    "order": 126
   },
   {
     "type": "fight",
@@ -14714,7 +14699,7 @@
         "teraType": "Rock"
       }
     ],
-    "order": 130
+    "order": 127
   },
   {
     "type": "fight",
@@ -14794,7 +14779,7 @@
         "teraType": "Grass"
       }
     ],
-    "order": 131
+    "order": 128
   },
   {
     "type": "fight",
@@ -15162,6 +15147,21 @@
         "item": "Occa Berry"
       }
     ],
+    "order": 129
+  },
+  {
+    "type": "location",
+    "name": "Kitakami Wilds",
+    "order": 130
+  },
+  {
+    "type": "location",
+    "name": "Timeless Woods",
+    "order": 131
+  },
+  {
+    "type": "location",
+    "name": "Oni's Maw",
     "order": 132
   },
   {
@@ -15413,9 +15413,232 @@
     "order": 136
   },
   {
+    "type": "fight",
+    "name": "Lacey (first battle)",
+    "location": "Blueberry Academy",
+    "team": [
+      {
+        "name": "Plusle",
+        "level": 70,
+        "types": [
+          "Electric"
+        ],
+        "moves": [
+          {
+            "name": "Discharge",
+            "type": "Electric",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Alluring Voice",
+            "type": "Fairy",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Grass Knot",
+            "type": "Grass",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Special"
+          }
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 50,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 40,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 85,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 75,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 110,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Radical Red 4.1",
+        "ability": "Lightning Rod"
+      },
+      {
+        "name": "Minun",
+        "level": 70,
+        "types": [
+          "Electric"
+        ],
+        "moves": [
+          {
+            "name": "Helping Hand",
+            "type": "Normal",
+            "power": 0,
+            "accuracy": 100,
+            "damageType": "Status"
+          },
+          {
+            "name": "Discharge",
+            "type": "Electric",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Special"
+          },
+          {
+            "name": "Swift",
+            "type": "Normal",
+            "power": 60,
+            "accuracy": 100,
+            "damageType": "Special"
+          }
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 85,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 75,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 50,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 40,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 110,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Radical Red 4.1",
+        "ability": "Volt Absorb"
+      },
+      {
+        "name": "Excadrill",
+        "level": 70,
+        "types": [
+          "Ground",
+          "Steel"
+        ],
+        "moves": [
+          {
+            "name": "High Horsepower",
+            "type": "Ground",
+            "power": 95,
+            "accuracy": 95,
+            "damageType": "Physical"
+          },
+          {
+            "name": "X-Scissor",
+            "type": "Bug",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Rock Slide",
+            "type": "Rock",
+            "power": 75,
+            "accuracy": 90,
+            "damageType": "Physical"
+          },
+          {
+            "name": "Iron Head",
+            "type": "Steel",
+            "power": 80,
+            "accuracy": 100,
+            "damageType": "Physical"
+          }
+        ],
+        "stats": [
+          {
+            "name": "HP",
+            "value": 110,
+            "EV": 0
+          },
+          {
+            "name": "Attack",
+            "value": 135,
+            "EV": 0
+          },
+          {
+            "name": "Defense",
+            "value": 60,
+            "EV": 0
+          },
+          {
+            "name": "Special Attack",
+            "value": 50,
+            "EV": 0
+          },
+          {
+            "name": "Special Defense",
+            "value": 65,
+            "EV": 0
+          },
+          {
+            "name": "Speed",
+            "value": 88,
+            "EV": 0
+          }
+        ],
+        "statsSource": "Radical Red 4.1",
+        "ability": "Mold Breaker"
+      }
+    ],
+    "order": 137
+  },
+  {
+    "type": "location",
+    "name": "Terarium",
+    "order": 138
+  },
+  {
+    "type": "location",
+    "name": "Savanna Biome",
+    "order": 139
+  },
+  {
+    "type": "location",
+    "name": "Coastal Biome",
+    "order": 140
+  },
+  {
     "type": "location",
     "name": "Central Plaza",
-    "order": 137
+    "order": 141
   },
   {
     "type": "fight",
@@ -15712,235 +15935,22 @@
         "teraType": "Grass"
       }
     ],
-    "order": 138
-  },
-  {
-    "type": "location",
-    "name": "Terarium",
-    "order": 139
-  },
-  {
-    "type": "fight",
-    "name": "Lacey (first battle)",
-    "location": "Blueberry Academy",
-    "team": [
-      {
-        "name": "Plusle",
-        "level": 70,
-        "types": [
-          "Electric"
-        ],
-        "moves": [
-          {
-            "name": "Discharge",
-            "type": "Electric",
-            "power": 80,
-            "accuracy": 100,
-            "damageType": "Special"
-          },
-          {
-            "name": "Alluring Voice",
-            "type": "Fairy",
-            "power": 80,
-            "accuracy": 100,
-            "damageType": "Special"
-          },
-          {
-            "name": "Grass Knot",
-            "type": "Grass",
-            "power": 0,
-            "accuracy": 100,
-            "damageType": "Special"
-          }
-        ],
-        "stats": [
-          {
-            "name": "HP",
-            "value": 60,
-            "EV": 0
-          },
-          {
-            "name": "Attack",
-            "value": 50,
-            "EV": 0
-          },
-          {
-            "name": "Defense",
-            "value": 40,
-            "EV": 0
-          },
-          {
-            "name": "Special Attack",
-            "value": 85,
-            "EV": 0
-          },
-          {
-            "name": "Special Defense",
-            "value": 75,
-            "EV": 0
-          },
-          {
-            "name": "Speed",
-            "value": 110,
-            "EV": 0
-          }
-        ],
-        "statsSource": "Radical Red 4.1",
-        "ability": "Lightning Rod"
-      },
-      {
-        "name": "Minun",
-        "level": 70,
-        "types": [
-          "Electric"
-        ],
-        "moves": [
-          {
-            "name": "Helping Hand",
-            "type": "Normal",
-            "power": 0,
-            "accuracy": 100,
-            "damageType": "Status"
-          },
-          {
-            "name": "Discharge",
-            "type": "Electric",
-            "power": 80,
-            "accuracy": 100,
-            "damageType": "Special"
-          },
-          {
-            "name": "Swift",
-            "type": "Normal",
-            "power": 60,
-            "accuracy": 100,
-            "damageType": "Special"
-          }
-        ],
-        "stats": [
-          {
-            "name": "HP",
-            "value": 60,
-            "EV": 0
-          },
-          {
-            "name": "Attack",
-            "value": 85,
-            "EV": 0
-          },
-          {
-            "name": "Defense",
-            "value": 75,
-            "EV": 0
-          },
-          {
-            "name": "Special Attack",
-            "value": 50,
-            "EV": 0
-          },
-          {
-            "name": "Special Defense",
-            "value": 40,
-            "EV": 0
-          },
-          {
-            "name": "Speed",
-            "value": 110,
-            "EV": 0
-          }
-        ],
-        "statsSource": "Radical Red 4.1",
-        "ability": "Volt Absorb"
-      },
-      {
-        "name": "Excadrill",
-        "level": 70,
-        "types": [
-          "Ground",
-          "Steel"
-        ],
-        "moves": [
-          {
-            "name": "High Horsepower",
-            "type": "Ground",
-            "power": 95,
-            "accuracy": 95,
-            "damageType": "Physical"
-          },
-          {
-            "name": "X-Scissor",
-            "type": "Bug",
-            "power": 80,
-            "accuracy": 100,
-            "damageType": "Physical"
-          },
-          {
-            "name": "Rock Slide",
-            "type": "Rock",
-            "power": 75,
-            "accuracy": 90,
-            "damageType": "Physical"
-          },
-          {
-            "name": "Iron Head",
-            "type": "Steel",
-            "power": 80,
-            "accuracy": 100,
-            "damageType": "Physical"
-          }
-        ],
-        "stats": [
-          {
-            "name": "HP",
-            "value": 110,
-            "EV": 0
-          },
-          {
-            "name": "Attack",
-            "value": 135,
-            "EV": 0
-          },
-          {
-            "name": "Defense",
-            "value": 60,
-            "EV": 0
-          },
-          {
-            "name": "Special Attack",
-            "value": 50,
-            "EV": 0
-          },
-          {
-            "name": "Special Defense",
-            "value": 65,
-            "EV": 0
-          },
-          {
-            "name": "Speed",
-            "value": 88,
-            "EV": 0
-          }
-        ],
-        "statsSource": "Radical Red 4.1",
-        "ability": "Mold Breaker"
-      }
-    ],
-    "order": 140
-  },
-  {
-    "type": "location",
-    "name": "Savanna Biome",
-    "order": 141
-  },
-  {
-    "type": "location",
-    "name": "Torchlit Labyrinth",
     "order": 142
   },
   {
     "type": "location",
-    "name": "Savanna Plaza",
+    "name": "League Club Room",
     "order": 143
+  },
+  {
+    "type": "location",
+    "name": "Blueberry Academy Cafeteria",
+    "order": 144
+  },
+  {
+    "type": "location",
+    "name": "Savanna Plaza",
+    "order": 145
   },
   {
     "type": "fight",
@@ -16386,22 +16396,27 @@
         "teraType": "Fire"
       }
     ],
-    "order": 144
-  },
-  {
-    "type": "location",
-    "name": "Canyon Biome",
-    "order": 145
-  },
-  {
-    "type": "location",
-    "name": "Chargestone Cavern",
     "order": 146
   },
   {
     "type": "location",
-    "name": "Canyon Plaza",
+    "name": "Canyon Biome",
     "order": 147
+  },
+  {
+    "type": "location",
+    "name": "Chargestone Cavern",
+    "order": 148
+  },
+  {
+    "type": "location",
+    "name": "Torchlit Labyrinth",
+    "order": 149
+  },
+  {
+    "type": "location",
+    "name": "Canyon Plaza",
+    "order": 150
   },
   {
     "type": "fight",
@@ -16847,17 +16862,12 @@
         "teraType": "Steel"
       }
     ],
-    "order": 148
-  },
-  {
-    "type": "location",
-    "name": "Coastal Biome",
-    "order": 149
+    "order": 151
   },
   {
     "type": "location",
     "name": "Coastal Plaza",
-    "order": 150
+    "order": 152
   },
   {
     "type": "fight",
@@ -17288,17 +17298,17 @@
         "teraType": "Fairy"
       }
     ],
-    "order": 151
+    "order": 153
   },
   {
     "type": "location",
     "name": "Polar Biome",
-    "order": 152
+    "order": 154
   },
   {
     "type": "location",
     "name": "Polar Plaza",
-    "order": 153
+    "order": 155
   },
   {
     "type": "fight",
@@ -17743,16 +17753,6 @@
         "teraType": "Dragon"
       }
     ],
-    "order": 154
-  },
-  {
-    "type": "location",
-    "name": "Blueberry Academy Cafeteria",
-    "order": 155
-  },
-  {
-    "type": "location",
-    "name": "League Club Room",
     "order": 156
   },
   {
