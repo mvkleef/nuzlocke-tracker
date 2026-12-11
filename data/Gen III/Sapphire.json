@@ -4965,6 +4965,12 @@
         "statsSource": "Bulbapedia (Generation II-V base stats)"
       }
     ],
+    "battleEffects": [
+      {
+        "type": "double-battle",
+        "description": "Double battle"
+      }
+    ],
     "order": 79
   },
   {

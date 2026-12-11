@@ -6350,6 +6350,12 @@
         "ability": "Levitate"
       }
     ],
+    "battleEffects": [
+      {
+        "type": "double-battle",
+        "description": "Double battle"
+      }
+    ],
     "order": 76
   },
   {
@@ -6791,6 +6797,12 @@
         ],
         "statsSource": "PokeAPI",
         "ability": "Magma Armor"
+      }
+    ],
+    "battleEffects": [
+      {
+        "type": "double-battle",
+        "description": "Double battle"
       }
     ],
     "order": 78
