@@ -237,11 +237,6 @@
     "order": 6
   },
   {
-    "type": "location",
-    "name": "Mesagoza",
-    "order": 7
-  },
-  {
     "type": "fight",
     "name": "Nemona",
     "location": "Mesagoza",
@@ -653,11 +648,6 @@
     "order": 13
   },
   {
-    "type": "location",
-    "name": "Cortondo City",
-    "order": 14
-  },
-  {
     "type": "fight",
     "name": "Katy",
     "location": "Cortondo City",
@@ -932,11 +922,6 @@
     "order": 19
   },
   {
-    "type": "location",
-    "name": "Artazon City",
-    "order": 20
-  },
-  {
     "type": "fight",
     "name": "Brassius",
     "location": "Artazon City",
@@ -1208,11 +1193,6 @@
     "order": 24
   },
   {
-    "type": "location",
-    "name": "Team Star Dark",
-    "order": 25
-  },
-  {
     "type": "fight",
     "name": "Giacomo",
     "location": "Team Star Dark",
@@ -1361,11 +1341,6 @@
     "type": "location",
     "name": "East Province (A2)",
     "order": 27
-  },
-  {
-    "type": "location",
-    "name": "Levincia City",
-    "order": 28
   },
   {
     "type": "fight",
@@ -2290,11 +2265,6 @@
     "order": 32
   },
   {
-    "type": "location",
-    "name": "Team Star Fire",
-    "order": 33
-  },
-  {
     "type": "fight",
     "name": "Mela",
     "location": "Team Star Fire",
@@ -2521,11 +2491,6 @@
     "order": 37
   },
   {
-    "type": "location",
-    "name": "Cascarrafa City",
-    "order": 38
-  },
-  {
     "type": "fight",
     "name": "Kofu",
     "location": "Cascarrafa City",
@@ -2747,11 +2712,6 @@
     "type": "location",
     "name": "Tagree Thicket",
     "order": 43
-  },
-  {
-    "type": "location",
-    "name": "Team Star Poison",
-    "order": 44
   },
   {
     "type": "fight",
@@ -3026,11 +2986,6 @@
       }
     ],
     "order": 45
-  },
-  {
-    "type": "location",
-    "name": "Medali",
-    "order": 46
   },
   {
     "type": "fight",
@@ -3858,11 +3813,6 @@
     "starter": "Water"
   },
   {
-    "type": "location",
-    "name": "Medali City",
-    "order": 50
-  },
-  {
     "type": "fight",
     "name": "Larry",
     "location": "Medali City",
@@ -4061,11 +4011,6 @@
     "type": "location",
     "name": "Glaseado Mountain North",
     "order": 52
-  },
-  {
-    "type": "location",
-    "name": "Montenevera City",
-    "order": 53
   },
   {
     "type": "fight",
@@ -4428,11 +4373,6 @@
     "type": "location",
     "name": "Alfornada Cavern",
     "order": 58
-  },
-  {
-    "type": "location",
-    "name": "Alfornada City",
-    "order": 59
   },
   {
     "type": "fight",
@@ -5548,11 +5488,6 @@
     "order": 63
   },
   {
-    "type": "location",
-    "name": "Glaseado City",
-    "order": 64
-  },
-  {
     "type": "fight",
     "name": "Grusha",
     "location": "Glaseado City",
@@ -5830,11 +5765,6 @@
     "type": "location",
     "name": "North Province (A3)",
     "order": 66
-  },
-  {
-    "type": "location",
-    "name": "Team Star Fairy",
-    "order": 67
   },
   {
     "type": "fight",
@@ -6227,11 +6157,6 @@
     "order": 72
   },
   {
-    "type": "location",
-    "name": "Team Star Fighting",
-    "order": 73
-  },
-  {
     "type": "fight",
     "name": "Eri",
     "location": "Team Star Fighting",
@@ -6611,11 +6536,6 @@
     "type": "location",
     "name": "Pokémon League",
     "order": 81
-  },
-  {
-    "type": "location",
-    "name": "Elite Four",
-    "order": 82
   },
   {
     "type": "fight",
@@ -8083,11 +8003,6 @@
     "order": 86
   },
   {
-    "type": "location",
-    "name": "Top Champion",
-    "order": 87
-  },
-  {
     "type": "fight",
     "name": "Geeta",
     "location": "Top Champion",
@@ -8524,11 +8439,6 @@
       }
     ],
     "order": 88
-  },
-  {
-    "type": "location",
-    "name": "Poco Path Lighthouse",
-    "order": 89
   },
   {
     "type": "fight",
@@ -12045,11 +11955,6 @@
     "order": 98
   },
   {
-    "type": "location",
-    "name": "Mossui Town",
-    "order": 99
-  },
-  {
     "type": "fight",
     "name": "Carmine",
     "location": "Mossui Town",
@@ -12431,11 +12336,6 @@
     "type": "location",
     "name": "Apple Hills",
     "order": 103
-  },
-  {
-    "type": "location",
-    "name": "Loyalty Plaza",
-    "order": 104
   },
   {
     "type": "location",
