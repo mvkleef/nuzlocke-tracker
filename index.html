@@ -92,6 +92,7 @@
       text-align: left;
     }
     .pokemon-suggestion-sprite { width: 32px; height: 32px; object-fit: contain; flex: 0 0 auto; }
+    .pokemon-suggestion-sprite.is-greyed { filter: grayscale(1); opacity: 0.65; }
     .pokemon-suggestion:hover, .pokemon-suggestion.is-active { background: #30363d; }
     .game-card {
       display: grid;
@@ -848,6 +849,7 @@
     const pokemonRequests = new Map();
     const resolvedPokemonRequests = new Map();
     const evolutionChainRequests = new Map();
+    const pokemonEvolutionChainRequests = new Map();
     const bossSpriteManifestPromises = new Map();
     const pokemonEffectDataPromises = new Map();
     const gamePokemonEffectDataPromises = new Map();
@@ -2234,6 +2236,77 @@
       }
 
       return evolutionChainRequests.get(cacheKey);
+    }
+
+    function getPokemonEvolutionChain(species, game = getActiveGame()) {
+      const pokemonName = normalizePokemonName(species);
+      const cacheKey = `${getGameContextKey(game)}:${pokemonName}`;
+      if (!pokemonEvolutionChainRequests.has(cacheKey)) {
+        const speciesChain = getPokemonData(species, game)
+          .then(pokemon => {
+            const speciesUrl = pokemon && pokemon.species && pokemon.species.url;
+            if (typeof speciesUrl !== 'string') return [pokemonName];
+            return fetch(speciesUrl)
+              .then(response => {
+                if (!response.ok) throw new Error(`Pokemon species request failed: ${response.status}`);
+                return response.json();
+              })
+              .then(pokemonSpecies => {
+                const evolutionChainUrl = pokemonSpecies.evolution_chain && pokemonSpecies.evolution_chain.url;
+                if (typeof evolutionChainUrl !== 'string') {
+                  throw new Error(`Evolution chain is unavailable for ${species}.`);
+                }
+                return fetch(evolutionChainUrl)
+                  .then(response => {
+                    if (!response.ok) throw new Error(`Evolution chain request failed: ${response.status}`);
+                    return response.json();
+                  });
+              })
+              .then(evolutionChain => {
+                const chainSpecies = new Set();
+                const collectEvolutionSpecies = node => {
+                  if (!node || !node.species || typeof node.species.name !== 'string') return;
+                  chainSpecies.add(normalizePokemonName(node.species.name));
+                  (Array.isArray(node.evolves_to) ? node.evolves_to : []).forEach(collectEvolutionSpecies);
+                };
+                collectEvolutionSpecies(evolutionChain.chain);
+                return [...chainSpecies];
+              });
+          })
+          .then(speciesNames => {
+            const chainSpecies = new Set(speciesNames);
+            const patchedPokemon = game && game.patch && game.patch.pokemon;
+            if (patchedPokemon instanceof Map) {
+              let expanded;
+              do {
+                expanded = false;
+                patchedPokemon.forEach((speciesPatch, speciesId) => {
+                  const linkedSpecies = [
+                    speciesPatch.baseSpecies,
+                    ...(Array.isArray(speciesPatch.evolutions) ? speciesPatch.evolutions : [])
+                  ].filter(name => typeof name === 'string').map(normalizePokemonName);
+                  if (chainSpecies.has(speciesId) || linkedSpecies.some(name => chainSpecies.has(name))) {
+                    [speciesId, ...linkedSpecies].forEach(name => {
+                      if (!chainSpecies.has(name)) {
+                        chainSpecies.add(name);
+                        expanded = true;
+                      }
+                    });
+                  }
+                });
+              } while (expanded);
+            }
+            return [...chainSpecies];
+          })
+          .catch(error => {
+            pokemonEvolutionChainRequests.delete(cacheKey);
+            console.error(`Unable to load evolution chain for ${species}.`, error);
+            return [pokemonName];
+          });
+        pokemonEvolutionChainRequests.set(cacheKey, speciesChain);
+      }
+
+      return pokemonEvolutionChainRequests.get(cacheKey);
     }
 
     function getBossSpriteGameIndex() {
@@ -3723,6 +3796,16 @@
           return;
         }
 
+        const caughtEncounters = state.encounters.filter(encounter =>
+          ['Team', 'Boxed', 'Dead'].includes(encounter.status)
+        );
+        const caughtSpecies = new Set(caughtEncounters.map(encounter =>
+          normalizePokemonName(encounter.species)
+        ));
+        const caughtEvolutionChains = Promise.all(caughtEncounters.map(encounter =>
+          getPokemonEvolutionChain(encounter.species, game)
+        ));
+
         matches.forEach((pokemon, index) => {
           const option = document.createElement('button');
           option.type = 'button';
@@ -3743,6 +3826,16 @@
             if (spriteUrl) sprite.src = spriteUrl;
             else sprite.hidden = true;
           });
+          const pokemonName = normalizePokemonName(pokemon.name);
+          if (caughtSpecies.has(pokemonName)) {
+            sprite.classList.add('is-greyed');
+          } else if (caughtEncounters.length) {
+            caughtEvolutionChains.then(chains => {
+              if (suggestions.contains(option) && chains.some(chain => chain.includes(pokemonName))) {
+                sprite.classList.add('is-greyed');
+              }
+            });
+          }
           const label = document.createElement('span');
           label.textContent = formatPokemonName(pokemon.name);
           option.append(sprite, label);
