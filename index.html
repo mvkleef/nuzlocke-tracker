@@ -140,7 +140,16 @@
       grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
       align-items: center;
     }
-    .tracker-header .back-button { grid-column: 1; grid-row: 1; justify-self: start; }
+    .tracker-header .game-version { color: var(--muted); white-space: nowrap; }
+    .tracker-header .header-game-info {
+      grid-column: 1;
+      grid-row: 1;
+      justify-self: start;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
     .tracker-header > h1 { grid-column: 2; grid-row: 1; text-align: center; white-space: nowrap; }
     .tracker-header .save-toolbar {
       grid-column: 1 / -1;
@@ -705,7 +714,10 @@
 
     <main id="trackerScreen" hidden>
     <header class="tracker-header">
-      <button class="secondary back-button" onclick="returnToSaves()">← Back to saves</button>
+      <div class="header-game-info">
+        <button class="secondary back-button" onclick="returnToSaves()">← Back to saves</button>
+        <span class="game-version" id="activeGameVersion" hidden></span>
+      </div>
       <h1>🔴⚪ Pokémon Nuzlocke Tracker</h1>
       <div class="save-toolbar">
         <strong id="activeSaveTitle"></strong>
@@ -1556,6 +1568,9 @@
       if (!Array.isArray(state.soullinkNames)) state.soullinkNames = [];
       const modeLabel = savedGame && savedGame.modeCount > 1 ? ` (${savedGame.modeName})` : '';
       document.getElementById('activeSaveTitle').textContent = `${state.gameName}${modeLabel} — ${state.name}`;
+      const gameVersion = document.getElementById('activeGameVersion');
+      gameVersion.textContent = savedGame && savedGame.version ? `version: ${savedGame.version}` : '';
+      gameVersion.hidden = !gameVersion.textContent;
       document.getElementById('saveScreen').hidden = true;
       document.getElementById('trackerScreen').hidden = false;
       render();
