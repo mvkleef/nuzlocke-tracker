@@ -181,6 +181,9 @@
       accent-color: #3fb950;
     }
     .starter-option img { width: 54px; height: 20px; object-fit: contain; }
+    .starter-option-pokemon { flex-direction: column; gap: 2px; }
+    .starter-option-pokemon img { width: 54px; height: 54px; object-fit: contain; image-rendering: pixelated; }
+    .starter-option-name { font-size: 0.75rem; text-align: center; }
     .extra-location-options { display: flex; align-items: center; justify-content: flex-end; flex-wrap: wrap; gap: 12px; }
     .extra-location-option { display: flex; align-items: center; gap: 6px; cursor: pointer; white-space: nowrap; }
     .extra-location-option input { margin: 0; accent-color: #3fb950; }
@@ -727,20 +730,7 @@
         </div>
       </div>
       <div class="starter-controls">
-        <div class="starter-selection" role="group" aria-label="Starter type">
-          <label class="starter-option">
-            <input type="checkbox" name="starterType" value="Fire" aria-label="Fire starter" checked>
-            <img src="resources/sprites/types/fire.png" alt="">
-          </label>
-          <label class="starter-option">
-            <input type="checkbox" name="starterType" value="Water" aria-label="Water starter">
-            <img src="resources/sprites/types/water.png" alt="">
-          </label>
-          <label class="starter-option">
-            <input type="checkbox" name="starterType" value="Grass" aria-label="Grass starter">
-            <img src="resources/sprites/types/grass.png" alt="">
-          </label>
-        </div>
+        <div class="starter-selection" id="starterSelection" role="group" aria-label="Starter type"></div>
         <div class="extra-location-options" id="extraLocationOptions" role="group" aria-label="Extra locations"></div>
       </div>
     </header>
@@ -1123,6 +1113,15 @@
             const gameData = await gameResponse.json();
             if (!Array.isArray(gameData)) throw new Error(`Game data must be an array: ${game.fileName}`);
 
+            const metadata = gameData.find(definition => isPlainObject(definition) &&
+              Array.isArray(definition.starterOptions));
+            if (metadata) {
+              if (!metadata.starterOptions.every(option => typeof option === 'string' && option.trim()) ||
+                new Set(metadata.starterOptions).size !== metadata.starterOptions.length) {
+                throw new Error(`Game data ${game.fileName} has invalid starterOptions.`);
+              }
+              game.starterOptions = metadata.starterOptions.map(option => option.trim());
+            }
             const patch = mergeGamePatches(gamePatch, modePatch);
             const definitions = applyGamePatchToDefinitions(gameData, patch)
               .filter(definition => definition.type === 'location' || definition.type === 'fight')
@@ -1422,9 +1421,53 @@
         input.checked = true;
         return;
       }
-      if (!STARTER_TYPES.includes(input.value)) return;
+      if (!getStarterOptions(getActiveGame()).includes(input.value)) return;
       state.starter = input.value;
       save();
+    }
+
+    function getStarterOptions(game) {
+      return game && Array.isArray(game.starterOptions) && game.starterOptions.length
+        ? game.starterOptions
+        : STARTER_TYPES;
+    }
+
+    function renderStarterOptions(game) {
+      const container = document.getElementById('starterSelection');
+      if (!container || !state) return;
+      const options = getStarterOptions(game);
+      const customOptions = game && Array.isArray(game.starterOptions) && game.starterOptions.length > 0;
+      container.setAttribute('aria-label', customOptions ? 'Starter Pokémon' : 'Starter type');
+      container.replaceChildren();
+
+      options.forEach(option => {
+        const label = document.createElement('label');
+        label.className = `starter-option${customOptions ? ' starter-option-pokemon' : ''}`;
+        const input = document.createElement('input');
+        input.type = 'checkbox';
+        input.name = 'starterType';
+        input.value = option;
+        input.checked = option === state.starter;
+        input.setAttribute('aria-label', `${option} starter`);
+        input.addEventListener('change', () => setStarterType(input));
+
+        if (customOptions) {
+          const sprite = document.createElement('img');
+          sprite.alt = '';
+          sprite.title = option;
+          getSpriteUrl(option, game).then(spriteUrl => { sprite.src = spriteUrl; });
+          const name = document.createElement('span');
+          name.className = 'starter-option-name';
+          name.textContent = option;
+          label.append(input, sprite, name);
+        } else {
+          const image = document.createElement('img');
+          image.src = `resources/sprites/types/${option.toLowerCase()}.png`;
+          image.alt = '';
+          label.append(input, image);
+        }
+        container.appendChild(label);
+      });
     }
 
     function setExtraLocationVisibility(extra, visible) {
@@ -1560,8 +1603,9 @@
       if (!Array.isArray(state.defeatedFights)) state.defeatedFights = [];
       if (!Array.isArray(state.expandedFights)) state.expandedFights = [];
       if (!isPlainObject(state.showExtraLocations)) state.showExtraLocations = {};
-      if (!STARTER_TYPES.includes(state.starter)) {
-        state.starter = 'Fire';
+      const starterOptions = getStarterOptions(savedGame);
+      if (!starterOptions.includes(state.starter)) {
+        state.starter = starterOptions[0];
         persistSaves();
       }
       if (typeof state.soullink !== 'boolean') state.soullink = false;
@@ -3919,9 +3963,7 @@
         }
         return activePartyTypesPromise;
       };
-      document.querySelectorAll('.starter-selection input').forEach(input => {
-        input.checked = input.value === state.starter;
-      });
+      renderStarterOptions(game);
       renderExtraLocationOptions(game);
       const drafts = new Map(
         [...encounterList.querySelectorAll('.add-form')].map(row => {
@@ -4398,10 +4440,6 @@
         nextTab.focus();
         selectRosterTab(nextTab.dataset.rosterTab);
       });
-    });
-
-    document.querySelectorAll('.starter-selection input').forEach(input => {
-      input.addEventListener('change', () => setStarterType(input));
     });
 
     initialize();

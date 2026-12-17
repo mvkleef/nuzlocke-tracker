@@ -1,5 +1,12 @@
 [
   {
+    "starterOptions": [
+      "Beldum",
+      "Gible",
+      "Larvitar"
+    ]
+  },
+  {
     "type": "location",
     "name": "Frozen Heights (Rival's House) Post-game",
     "order": 0,
