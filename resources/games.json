@@ -635,12 +635,25 @@
     "id": "Romhacks/Unbound",
     "generation": "Romhacks",
     "name": "Unbound",
+    "version": "2.1.1.1",
     "modes": [
       {
-        "id": "standard",
-        "name": "Standard",
+        "id": "difficult",
+        "name": "Difficult",
         "fileName": "Unbound.json",
-        "default": true
+        "default": false
+      },
+      {
+        "id": "expert",
+        "name": "Expert",
+        "fileName": "Unbound - Expert.json",
+        "default": false
+      },
+      {
+        "id": "insane",
+        "name": "Insane",
+        "fileName": "Unbound - Insane.json",
+        "default": false
       }
     ]
   },

@@ -1,0 +1,782 @@
+{
+  "schemaVersion": 1,
+  "version": "3",
+  "pokemon": {
+    "golem-alola": {
+      "name": "Alolan Golem",
+      "types": [
+        "Rock",
+        "Electric"
+      ],
+      "baseStats": {
+        "HP": 80,
+        "Attack": 120,
+        "Defense": 130,
+        "Special Attack": 55,
+        "Special Defense": 65,
+        "Speed": 45
+      }
+    },
+    "grimer-alola": {
+      "name": "Alolan Grimer",
+      "types": [
+        "Poison",
+        "Dark"
+      ],
+      "baseStats": {
+        "HP": 80,
+        "Attack": 80,
+        "Defense": 50,
+        "Special Attack": 40,
+        "Special Defense": 50,
+        "Speed": 25
+      }
+    },
+    "marowak-alola": {
+      "name": "Alolan Marowak",
+      "types": [
+        "Fire",
+        "Ghost"
+      ],
+      "baseStats": {
+        "HP": 60,
+        "Attack": 80,
+        "Defense": 110,
+        "Special Attack": 50,
+        "Special Defense": 80,
+        "Speed": 45
+      }
+    },
+    "muk-alola": {
+      "name": "Alolan Muk",
+      "types": [
+        "Poison",
+        "Dark"
+      ],
+      "baseStats": {
+        "HP": 105,
+        "Attack": 105,
+        "Defense": 75,
+        "Special Attack": 65,
+        "Special Defense": 100,
+        "Speed": 50
+      }
+    },
+    "ninetales-alola": {
+      "name": "Alolan Ninetales",
+      "types": [
+        "Ice",
+        "Fairy"
+      ],
+      "baseStats": {
+        "HP": 73,
+        "Attack": 67,
+        "Defense": 75,
+        "Special Attack": 81,
+        "Special Defense": 100,
+        "Speed": 109
+      }
+    },
+    "raichu-alola": {
+      "name": "Alolan Raichu",
+      "types": [
+        "Electric",
+        "Psychic"
+      ],
+      "baseStats": {
+        "HP": 60,
+        "Attack": 85,
+        "Defense": 50,
+        "Special Attack": 95,
+        "Special Defense": 85,
+        "Speed": 110
+      }
+    },
+    "raticate-alola": {
+      "name": "Alolan Raticate",
+      "types": [
+        "Dark",
+        "Normal"
+      ],
+      "baseStats": {
+        "HP": 75,
+        "Attack": 71,
+        "Defense": 70,
+        "Special Attack": 40,
+        "Special Defense": 80,
+        "Speed": 77
+      }
+    },
+    "abomasnow-mega": {
+      "name": "Mega Abomasnow",
+      "types": [
+        "Grass",
+        "Ice"
+      ],
+      "baseStats": {
+        "HP": 90,
+        "Attack": 132,
+        "Defense": 105,
+        "Special Attack": 132,
+        "Special Defense": 105,
+        "Speed": 30
+      }
+    },
+    "absol-mega": {
+      "name": "Mega Absol",
+      "types": [
+        "Dark",
+        "Fairy"
+      ],
+      "baseStats": {
+        "HP": 65,
+        "Attack": 150,
+        "Defense": 60,
+        "Special Attack": 115,
+        "Special Defense": 60,
+        "Speed": 115
+      }
+    },
+    "aerodactyl-mega": {
+      "name": "Mega Aerodactyl",
+      "types": [
+        "Rock",
+        "Flying"
+      ],
+      "baseStats": {
+        "HP": 80,
+        "Attack": 135,
+        "Defense": 85,
+        "Special Attack": 70,
+        "Special Defense": 95,
+        "Speed": 150
+      }
+    },
+    "aggron-mega": {
+      "name": "Mega Aggron",
+      "types": [
+        "Steel"
+      ],
+      "baseStats": {
+        "HP": 70,
+        "Attack": 140,
+        "Defense": 230,
+        "Special Attack": 60,
+        "Special Defense": 80,
+        "Speed": 50
+      }
+    },
+    "alakazam-mega": {
+      "name": "Mega Alakazam",
+      "types": [
+        "Psychic"
+      ],
+      "baseStats": {
+        "HP": 55,
+        "Attack": 50,
+        "Defense": 65,
+        "Special Attack": 175,
+        "Special Defense": 105,
+        "Speed": 150
+      }
+    },
+    "altaria-mega": {
+      "name": "Mega Altaria",
+      "types": [
+        "Dragon",
+        "Fairy"
+      ],
+      "baseStats": {
+        "HP": 85,
+        "Attack": 110,
+        "Defense": 110,
+        "Special Attack": 110,
+        "Special Defense": 105,
+        "Speed": 80
+      }
+    },
+    "ampharos-mega": {
+      "name": "Mega Ampharos",
+      "types": [
+        "Electric",
+        "Dragon"
+      ],
+      "baseStats": {
+        "HP": 90,
+        "Attack": 95,
+        "Defense": 105,
+        "Special Attack": 165,
+        "Special Defense": 110,
+        "Speed": 45
+      }
+    },
+    "audino-mega": {
+      "name": "Mega Audino",
+      "types": [
+        "Normal",
+        "Fairy"
+      ],
+      "baseStats": {
+        "HP": 103,
+        "Attack": 60,
+        "Defense": 126,
+        "Special Attack": 80,
+        "Special Defense": 126,
+        "Speed": 50
+      }
+    },
+    "banette-mega": {
+      "name": "Mega Banette",
+      "types": [
+        "Ghost",
+        "Normal"
+      ],
+      "baseStats": {
+        "HP": 64,
+        "Attack": 165,
+        "Defense": 75,
+        "Special Attack": 93,
+        "Special Defense": 83,
+        "Speed": 75
+      }
+    },
+    "beedrill-mega": {
+      "name": "Mega Beedrill",
+      "types": [
+        "Bug",
+        "Poison"
+      ],
+      "baseStats": {
+        "HP": 65,
+        "Attack": 150,
+        "Defense": 40,
+        "Special Attack": 15,
+        "Special Defense": 80,
+        "Speed": 145
+      }
+    },
+    "blaziken-mega": {
+      "name": "Mega Blaziken",
+      "types": [
+        "Fire",
+        "Fighting"
+      ],
+      "baseStats": {
+        "HP": 80,
+        "Attack": 160,
+        "Defense": 80,
+        "Special Attack": 130,
+        "Special Defense": 80,
+        "Speed": 100
+      }
+    },
+    "camerupt-mega": {
+      "name": "Mega Camerupt",
+      "types": [
+        "Fire",
+        "Ground"
+      ],
+      "baseStats": {
+        "HP": 70,
+        "Attack": 120,
+        "Defense": 100,
+        "Special Attack": 145,
+        "Special Defense": 105,
+        "Speed": 20
+      }
+    },
+    "diancie-mega": {
+      "name": "Mega Diancie",
+      "types": [
+        "Rock",
+        "Fairy"
+      ],
+      "baseStats": {
+        "HP": 50,
+        "Attack": 160,
+        "Defense": 110,
+        "Special Attack": 160,
+        "Special Defense": 110,
+        "Speed": 110
+      }
+    },
+    "gallade-mega": {
+      "name": "Mega Gallade",
+      "types": [
+        "Psychic",
+        "Fighting"
+      ],
+      "baseStats": {
+        "HP": 68,
+        "Attack": 165,
+        "Defense": 95,
+        "Special Attack": 65,
+        "Special Defense": 115,
+        "Speed": 110
+      }
+    },
+    "garchomp-mega": {
+      "name": "Mega Garchomp",
+      "types": [
+        "Dragon",
+        "Ground"
+      ],
+      "baseStats": {
+        "HP": 108,
+        "Attack": 170,
+        "Defense": 115,
+        "Special Attack": 120,
+        "Special Defense": 95,
+        "Speed": 92
+      }
+    },
+    "gardevoir-mega": {
+      "name": "Mega Gardevoir",
+      "types": [
+        "Psychic",
+        "Fairy"
+      ],
+      "baseStats": {
+        "HP": 68,
+        "Attack": 85,
+        "Defense": 65,
+        "Special Attack": 165,
+        "Special Defense": 135,
+        "Speed": 100
+      }
+    },
+    "gengar-mega": {
+      "name": "Mega Gengar",
+      "types": [
+        "Ghost",
+        "Poison"
+      ],
+      "baseStats": {
+        "HP": 60,
+        "Attack": 65,
+        "Defense": 80,
+        "Special Attack": 170,
+        "Special Defense": 95,
+        "Speed": 130
+      }
+    },
+    "glalie-mega": {
+      "name": "Mega Glalie",
+      "types": [
+        "Ice"
+      ],
+      "baseStats": {
+        "HP": 80,
+        "Attack": 120,
+        "Defense": 80,
+        "Special Attack": 120,
+        "Special Defense": 80,
+        "Speed": 100
+      }
+    },
+    "gyarados-mega": {
+      "name": "Mega Gyarados",
+      "types": [
+        "Water",
+        "Dark"
+      ],
+      "baseStats": {
+        "HP": 95,
+        "Attack": 155,
+        "Defense": 109,
+        "Special Attack": 70,
+        "Special Defense": 130,
+        "Speed": 81
+      }
+    },
+    "heracross-mega": {
+      "name": "Mega Heracross",
+      "types": [
+        "Bug",
+        "Fighting"
+      ],
+      "baseStats": {
+        "HP": 80,
+        "Attack": 185,
+        "Defense": 115,
+        "Special Attack": 40,
+        "Special Defense": 105,
+        "Speed": 75
+      }
+    },
+    "houndoom-mega": {
+      "name": "Mega Houndoom",
+      "types": [
+        "Dark",
+        "Fire"
+      ],
+      "baseStats": {
+        "HP": 75,
+        "Attack": 90,
+        "Defense": 90,
+        "Special Attack": 140,
+        "Special Defense": 90,
+        "Speed": 115
+      }
+    },
+    "kangaskhan-mega": {
+      "name": "Mega Kangaskhan",
+      "types": [
+        "Normal"
+      ],
+      "baseStats": {
+        "HP": 105,
+        "Attack": 125,
+        "Defense": 100,
+        "Special Attack": 60,
+        "Special Defense": 100,
+        "Speed": 100
+      }
+    },
+    "latias-mega": {
+      "name": "Mega Latias",
+      "types": [
+        "Dragon",
+        "Psychic"
+      ],
+      "baseStats": {
+        "HP": 80,
+        "Attack": 100,
+        "Defense": 120,
+        "Special Attack": 140,
+        "Special Defense": 150,
+        "Speed": 110
+      }
+    },
+    "lopunny-mega": {
+      "name": "Mega Lopunny",
+      "types": [
+        "Normal",
+        "Fighting"
+      ],
+      "baseStats": {
+        "HP": 65,
+        "Attack": 136,
+        "Defense": 94,
+        "Special Attack": 54,
+        "Special Defense": 96,
+        "Speed": 135
+      }
+    },
+    "lucario-mega": {
+      "name": "Mega Lucario",
+      "types": [
+        "Fighting",
+        "Steel"
+      ],
+      "baseStats": {
+        "HP": 70,
+        "Attack": 145,
+        "Defense": 88,
+        "Special Attack": 140,
+        "Special Defense": 70,
+        "Speed": 112
+      }
+    },
+    "manectric-mega": {
+      "name": "Mega Manectric",
+      "types": [
+        "Electric"
+      ],
+      "baseStats": {
+        "HP": 70,
+        "Attack": 75,
+        "Defense": 80,
+        "Special Attack": 135,
+        "Special Defense": 80,
+        "Speed": 135
+      }
+    },
+    "mawile-mega": {
+      "name": "Mega Mawile",
+      "types": [
+        "Steel",
+        "Fairy"
+      ],
+      "baseStats": {
+        "HP": 50,
+        "Attack": 105,
+        "Defense": 125,
+        "Special Attack": 55,
+        "Special Defense": 95,
+        "Speed": 50
+      }
+    },
+    "medicham-mega": {
+      "name": "Mega Medicham",
+      "types": [
+        "Fighting",
+        "Psychic"
+      ],
+      "baseStats": {
+        "HP": 60,
+        "Attack": 100,
+        "Defense": 85,
+        "Special Attack": 80,
+        "Special Defense": 85,
+        "Speed": 100
+      }
+    },
+    "metagross-mega": {
+      "name": "Mega Metagross",
+      "types": [
+        "Steel",
+        "Psychic"
+      ],
+      "baseStats": {
+        "HP": 80,
+        "Attack": 145,
+        "Defense": 150,
+        "Special Attack": 105,
+        "Special Defense": 110,
+        "Speed": 110
+      }
+    },
+    "pidgeot-mega": {
+      "name": "Mega Pidgeot",
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "baseStats": {
+        "HP": 83,
+        "Attack": 80,
+        "Defense": 80,
+        "Special Attack": 135,
+        "Special Defense": 80,
+        "Speed": 121
+      }
+    },
+    "pinsir-mega": {
+      "name": "Mega Pinsir",
+      "types": [
+        "Bug",
+        "Flying"
+      ],
+      "baseStats": {
+        "HP": 65,
+        "Attack": 155,
+        "Defense": 120,
+        "Special Attack": 65,
+        "Special Defense": 90,
+        "Speed": 105
+      }
+    },
+    "rayquaza-mega": {
+      "name": "Mega Rayquaza",
+      "types": [
+        "Dragon",
+        "Flying"
+      ],
+      "baseStats": {
+        "HP": 105,
+        "Attack": 180,
+        "Defense": 100,
+        "Special Attack": 180,
+        "Special Defense": 100,
+        "Speed": 115
+      }
+    },
+    "sableye-mega": {
+      "name": "Mega Sableye",
+      "types": [
+        "Dark",
+        "Ghost"
+      ],
+      "baseStats": {
+        "HP": 50,
+        "Attack": 85,
+        "Defense": 125,
+        "Special Attack": 85,
+        "Special Defense": 115,
+        "Speed": 20
+      }
+    },
+    "salamence-mega": {
+      "name": "Mega Salamence",
+      "types": [
+        "Dragon",
+        "Flying"
+      ],
+      "baseStats": {
+        "HP": 95,
+        "Attack": 145,
+        "Defense": 130,
+        "Special Attack": 120,
+        "Special Defense": 90,
+        "Speed": 120
+      }
+    },
+    "sceptile-mega": {
+      "name": "Mega Sceptile",
+      "types": [
+        "Grass",
+        "Dragon"
+      ],
+      "baseStats": {
+        "HP": 70,
+        "Attack": 110,
+        "Defense": 75,
+        "Special Attack": 145,
+        "Special Defense": 85,
+        "Speed": 145
+      }
+    },
+    "scizor-mega": {
+      "name": "Mega Scizor",
+      "types": [
+        "Bug",
+        "Steel"
+      ],
+      "baseStats": {
+        "HP": 70,
+        "Attack": 150,
+        "Defense": 140,
+        "Special Attack": 65,
+        "Special Defense": 100,
+        "Speed": 75
+      }
+    },
+    "sharpedo-mega": {
+      "name": "Mega Sharpedo",
+      "types": [
+        "Water",
+        "Dark"
+      ],
+      "baseStats": {
+        "HP": 70,
+        "Attack": 140,
+        "Defense": 70,
+        "Special Attack": 110,
+        "Special Defense": 65,
+        "Speed": 105
+      }
+    },
+    "slowbro-mega": {
+      "name": "Mega Slowbro",
+      "types": [
+        "Poison",
+        "Psychic"
+      ],
+      "baseStats": {
+        "HP": 95,
+        "Attack": 75,
+        "Defense": 180,
+        "Special Attack": 130,
+        "Special Defense": 80,
+        "Speed": 30
+      }
+    },
+    "swampert-mega": {
+      "name": "Mega Swampert",
+      "types": [
+        "Water",
+        "Ground"
+      ],
+      "baseStats": {
+        "HP": 100,
+        "Attack": 150,
+        "Defense": 110,
+        "Special Attack": 95,
+        "Special Defense": 110,
+        "Speed": 70
+      }
+    },
+    "tyranitar-mega": {
+      "name": "Mega Tyranitar",
+      "types": [
+        "Rock",
+        "Dark"
+      ],
+      "baseStats": {
+        "HP": 100,
+        "Attack": 164,
+        "Defense": 150,
+        "Special Attack": 95,
+        "Special Defense": 120,
+        "Speed": 71
+      }
+    },
+    "venusaur-mega": {
+      "name": "Mega Venusaur",
+      "types": [
+        "Grass",
+        "Poison"
+      ],
+      "baseStats": {
+        "HP": 80,
+        "Attack": 100,
+        "Defense": 123,
+        "Special Attack": 122,
+        "Special Defense": 120,
+        "Speed": 80
+      }
+    },
+    "groudon-primal": {
+      "name": "Primal Groudon",
+      "types": [
+        "Ground",
+        "Fire"
+      ],
+      "baseStats": {
+        "HP": 100,
+        "Attack": 180,
+        "Defense": 160,
+        "Special Attack": 150,
+        "Special Defense": 90,
+        "Speed": 90
+      }
+    },
+    "kyogre-primal": {
+      "name": "Primal Kyogre",
+      "types": [
+        "Water"
+      ],
+      "baseStats": {
+        "HP": 100,
+        "Attack": 150,
+        "Defense": 90,
+        "Special Attack": 180,
+        "Special Defense": 160,
+        "Speed": 90
+      }
+    },
+    "shadow-warrior": {
+      "name": "Shadow Warrior",
+      "types": [
+        "Unknown"
+      ],
+      "baseStats": {
+        "HP": 0,
+        "Attack": 0,
+        "Defense": 0,
+        "Special Attack": 0,
+        "Special Defense": 0,
+        "Speed": 0
+      }
+    }
+  },
+  "moves": {
+    "Leech Fang": {
+      "type": "poison",
+      "power": 70,
+      "accuracy": 100,
+      "damageType": "physical",
+      "descriptions": {
+        "en": "The user gains half the HP the target lost from this attack."
+      }
+    },
+    "Metal Bash": {
+      "type": "steel",
+      "power": 60,
+      "accuracy": 100,
+      "damageType": "physical"
+    }
+  },
+  "abilities": {}
+}
