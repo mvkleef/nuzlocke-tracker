@@ -13714,7 +13714,8 @@
           }
         ],
         "statsSource": "PokeAPI",
-        "ability": "Toxic Chain"
+        "ability": "Toxic Chain",
+        "item": "Liechi Berry"
       }
     ],
     "order": 119
@@ -15288,11 +15289,6 @@
     "order": 135
   },
   {
-    "type": "location",
-    "name": "Blueberry Academy",
-    "order": 136
-  },
-  {
     "type": "fight",
     "name": "Lacey (first battle)",
     "location": "Blueberry Academy",
@@ -15498,12 +15494,13 @@
         "ability": "Mold Breaker"
       }
     ],
+    "battleEffects": [
+      {
+        "type": "double-battle",
+        "description": "Double battle"
+      }
+    ],
     "order": 137
-  },
-  {
-    "type": "location",
-    "name": "Terarium",
-    "order": 138
   },
   {
     "type": "location",
@@ -15821,16 +15818,6 @@
     "type": "location",
     "name": "League Club Room",
     "order": 143
-  },
-  {
-    "type": "location",
-    "name": "Blueberry Academy Cafeteria",
-    "order": 144
-  },
-  {
-    "type": "location",
-    "name": "Savanna Plaza",
-    "order": 145
   },
   {
     "type": "fight",
@@ -16294,11 +16281,6 @@
     "order": 149
   },
   {
-    "type": "location",
-    "name": "Canyon Plaza",
-    "order": 150
-  },
-  {
     "type": "fight",
     "name": "Amarys",
     "location": "Canyon Plaza",
@@ -16745,11 +16727,6 @@
     "order": 151
   },
   {
-    "type": "location",
-    "name": "Coastal Plaza",
-    "order": 152
-  },
-  {
     "type": "fight",
     "name": "Lacey",
     "location": "Coastal Plaza",
@@ -17184,11 +17161,6 @@
     "type": "location",
     "name": "Polar Biome",
     "order": 154
-  },
-  {
-    "type": "location",
-    "name": "Polar Plaza",
-    "order": 155
   },
   {
     "type": "fight",
