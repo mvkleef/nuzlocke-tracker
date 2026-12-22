@@ -15817,6 +15817,12 @@
         "teraType": "Grass"
       }
     ],
+    "battleEffects": [
+      {
+        "type": "double-battle",
+        "description": "Double battle"
+      }
+    ],
     "order": 142
   },
   {
@@ -16266,6 +16272,12 @@
         "ability": "Speed Boost",
         "item": "Assault Vest",
         "teraType": "Fire"
+      }
+    ],
+    "battleEffects": [
+      {
+        "type": "double-battle",
+        "description": "Double battle"
       }
     ],
     "order": 146
@@ -16729,6 +16741,12 @@
         "teraType": "Steel"
       }
     ],
+    "battleEffects": [
+      {
+        "type": "double-battle",
+        "description": "Double battle"
+      }
+    ],
     "order": 151
   },
   {
@@ -17158,6 +17176,12 @@
         "ability": "Mold Breaker",
         "item": "Assault Vest",
         "teraType": "Fairy"
+      }
+    ],
+    "battleEffects": [
+      {
+        "type": "double-battle",
+        "description": "Double battle"
       }
     ],
     "order": 153
@@ -17610,6 +17634,12 @@
         "teraType": "Dragon"
       }
     ],
+    "battleEffects": [
+      {
+        "type": "double-battle",
+        "description": "Double battle"
+      }
+    ],
     "order": 156
   },
   {
@@ -18053,6 +18083,12 @@
         "ability": "Supersweet Syrup",
         "item": "Assault Vest",
         "teraType": "Fighting"
+      }
+    ],
+    "battleEffects": [
+      {
+        "type": "double-battle",
+        "description": "Double battle"
       }
     ],
     "order": 157
@@ -18650,6 +18686,12 @@
         "teraType": "Dark"
       }
     ],
+    "battleEffects": [
+      {
+        "type": "double-battle",
+        "description": "Double battle"
+      }
+    ],
     "starter": "Fire",
     "order": 161
   },
@@ -19090,6 +19132,12 @@
         "teraType": "Fighting"
       }
     ],
+    "battleEffects": [
+      {
+        "type": "double-battle",
+        "description": "Double battle"
+      }
+    ],
     "starter": "Grass",
     "order": 162
   },
@@ -19527,6 +19575,12 @@
         "statsSource": "Radical Red 4.1",
         "ability": "Blaze",
         "teraType": "Ghost"
+      }
+    ],
+    "battleEffects": [
+      {
+        "type": "double-battle",
+        "description": "Double battle"
       }
     ],
     "starter": "Water",
