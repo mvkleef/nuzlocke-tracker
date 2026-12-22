@@ -516,6 +516,8 @@
     .boss-pokemon-stat-value-increased { color: #3fb950; }
     .boss-pokemon-stat-value-reduced { color: #f85149; }
     .boss-pokemon-ev-value { text-align: right; }
+    .boss-pokemon-actual-speed-row { margin-top: 2px; color: var(--muted); font-size: 0.68rem; }
+    .boss-pokemon-actual-speed-row strong { color: #ff9a37; }
     .boss-pokemon-stats-weaknesses { display: grid; grid-template-columns: max-content minmax(0, 1fr); align-items: start; gap: 8px; }
     .boss-pokemon-weaknesses { display: grid; align-content: start; gap: 5px; min-width: 0; }
     .boss-pokemon-weakness-label { color: var(--muted); font-size: 0.6rem; white-space: nowrap; }
@@ -3459,6 +3461,42 @@
       };
     }
 
+    function calculateActualSpeed(pokemon, natureByName) {
+      const level = Number(pokemon.level);
+      const speedStat = (Array.isArray(pokemon.stats) ? pokemon.stats : [])
+        .find(stat => normalizeLookupName(stat && stat.name) === 'speed');
+      const baseSpeed = Number(speedStat && speedStat.value);
+      const evSpeed = Number(speedStat && speedStat.EV);
+
+      if (!Number.isFinite(level) || level <= 0 || !Number.isFinite(baseSpeed)) return null;
+      const ev = Number.isFinite(evSpeed) ? Math.max(0, evSpeed) : 0;
+      let value = Math.floor((Math.floor((2 * baseSpeed + 31 + Math.floor(ev / 4)) * level / 100) + 5));
+
+      const natureName = typeof pokemon.nature === 'object'
+        ? pokemon.nature && pokemon.nature.name
+        : pokemon.nature;
+      const nature = natureByName && natureByName.get(normalizeLookupName(natureName));
+      if (nature && nature.increased === 'speed') value = Math.floor(value * 1.1);
+      if (nature && nature.decreased === 'speed') value = Math.floor(value * 0.9);
+
+      const itemName = getMoveItemName(pokemon.item);
+      const pokemonName = normalizeLookupName(pokemon.name);
+      let itemMultiplier = 1;
+      if (itemName === 'choice-scarf') itemMultiplier = 1.5;
+      if (itemName === 'quick-powder' && pokemonName === 'ditto') itemMultiplier = 2;
+      if ([
+        'iron-ball',
+        'macho-brace',
+        'power-anklet',
+        'power-band',
+        'power-bracer',
+        'power-lens',
+        'power-weight'
+      ].includes(itemName)) itemMultiplier = 0.5;
+
+      return Math.floor(value * itemMultiplier);
+    }
+
     function createBossPokemonCard(pokemon, getActivePartyTypes, game) {
       const generation = game.generation;
       const card = document.createElement('article');
@@ -3709,6 +3747,23 @@
         row.append(statName, value, evValue);
         stats.appendChild(row);
       });
+      if (getGameGenerationNumber(generation) >= 3 &&
+          pokemonStats.some(stat => normalizeLookupName(stat.name) === 'speed')) {
+        const actualSpeedRow = document.createElement('div');
+        actualSpeedRow.className = 'boss-pokemon-actual-speed-row';
+        actualSpeedRow.append(document.createTextNode('actual speed: '));
+        const actualSpeedValue = document.createElement('strong');
+        actualSpeedValue.textContent = '…';
+        actualSpeedRow.appendChild(actualSpeedValue);
+        stats.appendChild(actualSpeedRow);
+
+        loadNatureEffects().then(natureByName => {
+          const actualSpeed = calculateActualSpeed(pokemon, natureByName);
+          actualSpeedValue.textContent = actualSpeed === null ? '—' : String(actualSpeed);
+        }).catch(() => {
+          actualSpeedValue.textContent = '—';
+        });
+      }
       if (!stats.children.length) {
         const noStats = document.createElement('span');
         noStats.className = 'boss-move-detail';
