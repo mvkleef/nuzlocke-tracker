@@ -1664,7 +1664,7 @@
         "item": "Dark Gem"
       },
       {
-        "name": "Mega Absol",
+        "name": "Absol",
         "level": 47,
         "types": [
           "Dark",
@@ -1888,7 +1888,7 @@
     "location": "Cinder Volcano",
     "team": [
       {
-        "name": "Primal Groudon",
+        "name": "Groudon",
         "level": 46,
         "types": [
           "Ground",
@@ -2489,7 +2489,7 @@
     "location": "Crater Town",
     "team": [
       {
-        "name": "Mega Houndoom",
+        "name": "Houndoom",
         "level": 33,
         "types": [
           "Dark",
@@ -5777,7 +5777,7 @@
         "nature": "Hardy"
       },
       {
-        "name": "Mega Altaria",
+        "name": "Altaria",
         "level": 41,
         "types": [
           "Dragon",
@@ -6821,7 +6821,7 @@
         "nature": "Hardy"
       },
       {
-        "name": "Mega Metagross",
+        "name": "Metagross",
         "level": 47,
         "types": [
           "Steel",
@@ -7305,7 +7305,7 @@
         "item": "Electric Gem"
       },
       {
-        "name": "Mega Manectric",
+        "name": "Manectric",
         "level": 46,
         "types": [
           "Electric"
@@ -8207,7 +8207,7 @@
         "nature": "Jolly"
       },
       {
-        "name": "Mega Gengar",
+        "name": "Gengar",
         "level": 45,
         "types": [
           "Ghost",
@@ -9789,7 +9789,7 @@
         "nature": "Impish"
       },
       {
-        "name": "Mega Lucario",
+        "name": "Lucario",
         "level": 53,
         "types": [
           "Fighting",
@@ -10561,7 +10561,7 @@
         "item": "Water Gem"
       },
       {
-        "name": "Mega Gyarados",
+        "name": "Gyarados",
         "level": 58,
         "types": [
           "Water",
@@ -10991,7 +10991,7 @@
         "nature": "Hardy"
       },
       {
-        "name": "Mega Tyranitar",
+        "name": "Tyranitar",
         "level": 65,
         "types": [
           "Rock",
@@ -11373,7 +11373,7 @@
         "nature": "Hardy"
       },
       {
-        "name": "Mega Garchomp",
+        "name": "Garchomp",
         "level": 65,
         "types": [
           "Dragon",
@@ -11680,7 +11680,7 @@
         "nature": "Hardy"
       },
       {
-        "name": "Mega Metagross",
+        "name": "Metagross",
         "level": 65,
         "types": [
           "Steel",
@@ -12210,7 +12210,7 @@
         "nature": "Hardy"
       },
       {
-        "name": "Mega Sharpedo",
+        "name": "Sharpedo",
         "level": 62,
         "types": [
           "Water",
@@ -12524,7 +12524,7 @@
         "item": "Assault Vest"
       },
       {
-        "name": "Mega Alakazam",
+        "name": "Alakazam",
         "level": 62,
         "types": [
           "Psychic"
@@ -12911,7 +12911,7 @@
         "nature": "Hardy"
       },
       {
-        "name": "Mega Gardevoir",
+        "name": "Gardevoir",
         "level": 62,
         "types": [
           "Psychic",
@@ -13307,7 +13307,7 @@
     "location": "Crystal Peak",
     "team": [
       {
-        "name": "Mega Rayquaza",
+        "name": "Rayquaza",
         "level": 62,
         "types": [
           "Dragon",
@@ -13832,7 +13832,7 @@
         "nature": "Timid"
       },
       {
-        "name": "Mega Scizor",
+        "name": "Scizor",
         "level": 62,
         "types": [
           "Bug",
@@ -14161,7 +14161,7 @@
   },
   {
     "type": "fight",
-    "name": "Mega Trainer Lily",
+    "name": "Trainer Lily",
     "location": "Icicle Cave",
     "team": [
       {
@@ -14315,7 +14315,7 @@
         "item": "Focus Sash"
       },
       {
-        "name": "Mega Glalie",
+        "name": "Glalie",
         "level": 60,
         "types": [
           "Ice"
@@ -14394,7 +14394,7 @@
   },
   {
     "type": "fight",
-    "name": "Mega Trainer Vivian & Mathis [Double Battle]",
+    "name": "Trainer Vivian & Mathis [Double Battle]",
     "location": "Route 2",
     "team": [
       {
@@ -14472,7 +14472,7 @@
         "item": "Black Belt"
       },
       {
-        "name": "Mega Lopunny",
+        "name": "Lopunny",
         "level": null,
         "types": [
           "Normal",
@@ -14622,7 +14622,7 @@
         "item": "Black Belt"
       },
       {
-        "name": "Mega Lopunny",
+        "name": "Lopunny",
         "level": null,
         "types": [
           "Normal",
@@ -15156,7 +15156,7 @@
   },
   {
     "type": "fight",
-    "name": "Mega Trainer Yale",
+    "name": "Trainer Yale",
     "location": "Cinder Volcano",
     "team": [
       {
@@ -15459,7 +15459,7 @@
         "item": "Shuca Berry"
       },
       {
-        "name": "Mega Camerupt",
+        "name": "Camerupt",
         "level": null,
         "types": [
           "Fire",
@@ -16988,7 +16988,7 @@
   },
   {
     "type": "fight",
-    "name": "Mega Trainer Timothy",
+    "name": "Trainer Timothy",
     "location": "Route 11",
     "team": [
       {
@@ -17291,7 +17291,7 @@
         "item": "Rindo Berry"
       },
       {
-        "name": "Mega Alakazam",
+        "name": "Alakazam",
         "level": 60,
         "types": [
           "Psychic"
@@ -17371,7 +17371,7 @@
   },
   {
     "type": "fight",
-    "name": "Mega Trainer Ernesto",
+    "name": "Trainer Ernesto",
     "location": "Route 10",
     "team": [
       {
@@ -17675,7 +17675,7 @@
         "item": "Occa Berry"
       },
       {
-        "name": "Mega Medicham",
+        "name": "Medicham",
         "level": 59,
         "types": [
           "Fighting",
@@ -18061,7 +18061,7 @@
   },
   {
     "type": "fight",
-    "name": "Mega Trainer Aloysius",
+    "name": "Trainer Aloysius",
     "location": "Thundercap Mt.",
     "team": [
       {
@@ -18362,7 +18362,7 @@
         "item": "Colbur Berry"
       },
       {
-        "name": "Mega Ampharos",
+        "name": "Ampharos",
         "level": 59,
         "types": [
           "Electric",
@@ -18443,7 +18443,7 @@
   },
   {
     "type": "fight",
-    "name": "Mega Trainer Osean",
+    "name": "Trainer Osean",
     "location": "Route 13",
     "team": [
       {
@@ -18747,7 +18747,7 @@
         "item": "Focus Sash"
       },
       {
-        "name": "Mega Gyarados",
+        "name": "Gyarados",
         "level": null,
         "types": [
           "Water",
@@ -18828,7 +18828,7 @@
   },
   {
     "type": "fight",
-    "name": "Mega Trainer Travon",
+    "name": "Trainer Travon",
     "location": "Great Desert",
     "team": [
       {
@@ -19131,7 +19131,7 @@
         "item": "Light Clay"
       },
       {
-        "name": "Mega Scizor",
+        "name": "Scizor",
         "level": 59,
         "types": [
           "Bug",
@@ -19593,7 +19593,7 @@
         "nature": "Impish"
       },
       {
-        "name": "Mega Heracross",
+        "name": "Heracross",
         "level": 59,
         "types": [
           "Bug",
@@ -19823,7 +19823,7 @@
   },
   {
     "type": "fight",
-    "name": "Mega Trainer Almuth [Sky Battle]",
+    "name": "Trainer Almuth [Sky Battle]",
     "location": "Route 17",
     "team": [
       {
@@ -19977,7 +19977,7 @@
         "item": "Mago Berry"
       },
       {
-        "name": "Mega Pidgeot",
+        "name": "Pidgeot",
         "level": null,
         "types": [
           "Normal",
@@ -20207,7 +20207,7 @@
   },
   {
     "type": "fight",
-    "name": "Mega Trainer Krystal",
+    "name": "Trainer Krystal",
     "location": "Crystal Peak",
     "team": [
       {
@@ -20509,7 +20509,7 @@
         "item": "Life Orb"
       },
       {
-        "name": "Mega Absol",
+        "name": "Absol",
         "level": 75,
         "types": [
           "Dark",
@@ -20590,7 +20590,7 @@
   },
   {
     "type": "fight",
-    "name": "Mega Trainer Ravonna [Double Battle]",
+    "name": "Trainer Ravonna [Double Battle]",
     "location": "Redwood Forest",
     "team": [
       {
@@ -20742,7 +20742,7 @@
         "item": "Aguav Berry"
       },
       {
-        "name": "Mega Kangaskhan",
+        "name": "Kangaskhan",
         "level": 75,
         "types": [
           "Normal"
@@ -20896,7 +20896,7 @@
   },
   {
     "type": "fight",
-    "name": "Mega Trainer Reena",
+    "name": "Trainer Reena",
     "location": "Route 18",
     "team": [
       {
@@ -21197,7 +21197,7 @@
         "item": "Blunder Policy"
       },
       {
-        "name": "Mega Sableye",
+        "name": "Sableye",
         "level": null,
         "types": [
           "Dark",
@@ -21278,7 +21278,7 @@
   },
   {
     "type": "fight",
-    "name": "Mega Trainer Sterling & Portia",
+    "name": "Trainer Sterling & Portia",
     "location": "Victory Road",
     "team": [
       {
@@ -21357,7 +21357,7 @@
         "item": "Occa Berry"
       },
       {
-        "name": "Mega Venusaur",
+        "name": "Venusaur",
         "level": null,
         "types": [
           "Grass",
@@ -21581,7 +21581,7 @@
         "item": "Charti Berry"
       },
       {
-        "name": "Mega Charizard Y",
+        "name": "Charizard Y",
         "level": null,
         "types": [
           "Fire",
@@ -22216,7 +22216,7 @@
     "location": null,
     "team": [
       {
-        "name": "Mega Blaziken",
+        "name": "Blaziken",
         "level": 58,
         "types": [
           "Fire",
@@ -23282,7 +23282,7 @@
         "nature": "Hardy"
       },
       {
-        "name": "Mega Banette",
+        "name": "Banette",
         "level": 76,
         "types": [
           "Ghost",
@@ -23669,7 +23669,7 @@
         "nature": "Careful"
       },
       {
-        "name": "Mega Mawile",
+        "name": "Mawile",
         "level": 76,
         "types": [
           "Steel",
@@ -24056,7 +24056,7 @@
         "item": "Roseli Berry"
       },
       {
-        "name": "Mega Sceptile",
+        "name": "Sceptile",
         "level": 76,
         "types": [
           "Grass",
@@ -24147,7 +24147,7 @@
     "location": "Pokémon League",
     "team": [
       {
-        "name": "Mega Salamence",
+        "name": "Salamence",
         "level": 76,
         "types": [
           "Dragon",
@@ -24626,7 +24626,7 @@
     "location": "Blizzard City",
     "team": [
       {
-        "name": "Mega Abomasnow",
+        "name": "Abomasnow",
         "level": 71,
         "types": [
           "Grass",
@@ -25475,7 +25475,7 @@
         "item": "Air Balloon"
       },
       {
-        "name": "Mega Gardevoir",
+        "name": "Gardevoir",
         "level": 74,
         "types": [
           "Psychic",
@@ -26009,7 +26009,7 @@
         "item": "Decidium Z"
       },
       {
-        "name": "Mega Houndoom",
+        "name": "Houndoom",
         "level": 81,
         "types": [
           "Dark",
@@ -26317,7 +26317,7 @@
         "item": "Life Orb"
       },
       {
-        "name": "Mega Beedrill",
+        "name": "Beedrill",
         "level": 79,
         "types": [
           "Bug",
@@ -26926,7 +26926,7 @@
         "item": "Weakmess Policy"
       },
       {
-        "name": "Mega Scizor",
+        "name": "Scizor",
         "level": 80,
         "types": [
           "Bug",
@@ -27385,7 +27385,7 @@
         "item": "Focus Sash"
       },
       {
-        "name": "Mega Audino",
+        "name": "Audino",
         "level": 79,
         "types": [
           "Normal",
@@ -27775,7 +27775,7 @@
         "item": "Aguav Berry"
       },
       {
-        "name": "Mega Salamence",
+        "name": "Salamence",
         "level": 80,
         "types": [
           "Dragon",
@@ -28239,7 +28239,7 @@
         "item": "Focus Sash"
       },
       {
-        "name": "Mega Tyranitar",
+        "name": "Tyranitar",
         "level": 80,
         "types": [
           "Rock",
@@ -28698,7 +28698,7 @@
         "item": "Shuca Berry"
       },
       {
-        "name": "Mega Garchomp",
+        "name": "Garchomp",
         "level": 80,
         "types": [
           "Dragon",
@@ -29156,7 +29156,7 @@
         "item": "Focus Sash"
       },
       {
-        "name": "Mega Metagross",
+        "name": "Metagross",
         "level": 80,
         "types": [
           "Steel",
@@ -29614,7 +29614,7 @@
         "item": "Big Root"
       },
       {
-        "name": "Mega Venusaur",
+        "name": "Venusaur",
         "level": 84,
         "types": [
           "Grass",
@@ -30005,7 +30005,7 @@
         "item": "Darkinium Z"
       },
       {
-        "name": "Mega Absol",
+        "name": "Absol",
         "level": 84,
         "types": [
           "Dark",
@@ -30396,7 +30396,7 @@
         "item": "Flynium Z"
       },
       {
-        "name": "Mega Pidgeot",
+        "name": "Pidgeot",
         "level": 84,
         "types": [
           "Normal",
@@ -30711,7 +30711,7 @@
         "item": "Choice Scarf"
       },
       {
-        "name": "Mega Lopunny",
+        "name": "Lopunny",
         "level": 84,
         "types": [
           "Normal",
@@ -31176,7 +31176,7 @@
         "item": "White Herb"
       },
       {
-        "name": "Mega Manectric",
+        "name": "Manectric",
         "level": 84,
         "types": [
           "Electric"
@@ -31563,7 +31563,7 @@
         "item": "Flame Orb"
       },
       {
-        "name": "Mega Lucario",
+        "name": "Lucario",
         "level": 84,
         "types": [
           "Fighting",
@@ -31995,7 +31995,7 @@
         "item": "Leftovers"
       },
       {
-        "name": "Mega Swampert",
+        "name": "Swampert",
         "level": 84,
         "types": [
           "Water",
@@ -32386,7 +32386,7 @@
         "item": "Life Orb"
       },
       {
-        "name": "Mega Scizor",
+        "name": "Scizor",
         "level": 84,
         "types": [
           "Bug",
