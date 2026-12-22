@@ -101,7 +101,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Guts",
         "abilityOverride": true,
         "nature": "Timid"
@@ -185,7 +185,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Sand Veil",
         "abilityOverride": true,
         "nature": "Careful"
@@ -328,7 +328,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Oblivious",
         "abilityOverride": true,
         "nature": "Hardy"
@@ -402,7 +402,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Guts",
         "abilityOverride": true,
         "nature": "Timid"
@@ -457,7 +457,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Oblivious",
         "abilityOverride": true,
         "nature": "Hardy"
@@ -531,7 +531,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Sand Veil",
         "abilityOverride": true,
         "nature": "Careful"
@@ -615,7 +615,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Clear Body",
         "abilityOverride": true,
         "nature": "Brave"
@@ -813,7 +813,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Flower Veil",
         "abilityOverride": true,
         "nature": "Hardy",
@@ -888,7 +888,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Chlorophyll",
         "abilityOverride": true,
         "nature": "Hardy"
@@ -934,12 +934,12 @@
           {
             "name": "HP",
             "value": 40,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
             "value": 35,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Defense",
@@ -959,10 +959,10 @@
           {
             "name": "Speed",
             "value": 50,
-            "EV": 252
+            "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Shield Dust",
         "abilityOverride": true,
         "nature": "Adamant"
@@ -1273,7 +1273,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Levitate",
         "abilityOverride": true,
         "nature": "Hardy"
@@ -1346,7 +1346,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Sand Veil",
         "abilityOverride": true,
         "nature": "Hardy"
@@ -1555,21 +1555,21 @@
           {
             "name": "HP",
             "value": 64,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Attack",
-            "value": 98,
+            "value": 88,
             "EV": 0
           },
           {
             "name": "Defense",
             "value": 50,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Attack",
-            "value": 78,
+            "value": 88,
             "EV": 0
           },
           {
@@ -1580,10 +1580,10 @@
           {
             "name": "Speed",
             "value": 106,
-            "EV": 252
+            "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Limber",
         "abilityOverride": true,
         "nature": "Timid"
@@ -1629,7 +1629,7 @@
           {
             "name": "HP",
             "value": 100,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -1639,7 +1639,7 @@
           {
             "name": "Defense",
             "value": 52,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -1654,7 +1654,7 @@
           {
             "name": "Speed",
             "value": 71,
-            "EV": 252
+            "EV": 0
           }
         ],
         "statsSource": "PokeAPI",
@@ -1732,7 +1732,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "Pokemon Unbound patch",
         "ability": "Pressure → Magic Bounce",
         "abilityOverride": true,
         "nature": "Hardy",
@@ -1777,7 +1777,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Flower Veil",
         "abilityOverride": true,
         "nature": "Hardy"
@@ -1927,7 +1927,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "Pokemon Unbound patch",
         "ability": "Desolate Land",
         "abilityOverride": true,
         "nature": "Hardy",
@@ -2065,7 +2065,7 @@
           },
           {
             "name": "Attack",
-            "value": 98,
+            "value": 88,
             "EV": 0
           },
           {
@@ -2075,7 +2075,7 @@
           },
           {
             "name": "Special Attack",
-            "value": 78,
+            "value": 88,
             "EV": 0
           },
           {
@@ -2089,7 +2089,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Limber",
         "abilityOverride": true,
         "nature": "Hardy"
@@ -2326,7 +2326,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Levitate",
         "abilityOverride": true,
         "nature": "Hardy"
@@ -2473,7 +2473,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Overcoat",
         "abilityOverride": true,
         "nature": "Hardy"
@@ -2557,7 +2557,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Bulbapedia Generation VIII",
+        "statsSource": "Pokemon Unbound patch",
         "ability": "Flash Fire → Solar Power",
         "abilityOverride": true,
         "nature": "Hardy",
@@ -2991,7 +2991,7 @@
           {
             "name": "HP",
             "value": 50,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -3006,7 +3006,7 @@
           {
             "name": "Special Attack",
             "value": 30,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Defense",
@@ -3016,10 +3016,10 @@
           {
             "name": "Speed",
             "value": 50,
-            "EV": 252
+            "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Oblivious",
         "abilityOverride": true,
         "nature": "Timid"
@@ -3223,7 +3223,7 @@
           {
             "name": "HP",
             "value": 50,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -3238,7 +3238,7 @@
           {
             "name": "Special Attack",
             "value": 30,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Defense",
@@ -3248,10 +3248,10 @@
           {
             "name": "Speed",
             "value": 50,
-            "EV": 252
+            "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Oblivious",
         "abilityOverride": true,
         "nature": "Timid"
@@ -3381,7 +3381,7 @@
           {
             "name": "HP",
             "value": 50,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -3396,7 +3396,7 @@
           {
             "name": "Special Attack",
             "value": 30,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Defense",
@@ -3406,10 +3406,10 @@
           {
             "name": "Speed",
             "value": 50,
-            "EV": 252
+            "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Oblivious",
         "abilityOverride": true,
         "nature": "Timid"
@@ -3483,7 +3483,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Clear Body",
         "abilityOverride": true,
         "nature": "Hardy"
@@ -3651,7 +3651,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Early Bird",
         "abilityOverride": true,
         "nature": "Hardy"
@@ -3725,7 +3725,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Hyper Cutter",
         "abilityOverride": true,
         "nature": "Hardy",
@@ -3786,7 +3786,7 @@
           },
           {
             "name": "Special Attack",
-            "value": 90,
+            "value": 70,
             "EV": 0
           },
           {
@@ -3845,7 +3845,7 @@
           {
             "name": "HP",
             "value": 65,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -3855,7 +3855,7 @@
           {
             "name": "Defense",
             "value": 100,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -3870,7 +3870,7 @@
           {
             "name": "Speed",
             "value": 85,
-            "EV": 252
+            "EV": 0
           }
         ],
         "statsSource": "PokeAPI",
@@ -4115,7 +4115,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Dry Skin",
         "abilityOverride": true,
         "nature": "Hardy"
@@ -4160,17 +4160,17 @@
           {
             "name": "HP",
             "value": 95,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
-            "value": 85,
+            "value": 80,
             "EV": 0
           },
           {
             "name": "Defense",
             "value": 105,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -4180,7 +4180,7 @@
           {
             "name": "Special Defense",
             "value": 70,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -4188,7 +4188,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Scrappy",
         "abilityOverride": true,
         "nature": "Impish",
@@ -4234,12 +4234,12 @@
           {
             "name": "HP",
             "value": 65,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
             "value": 76,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Defense",
@@ -4259,7 +4259,7 @@
           {
             "name": "Speed",
             "value": 105,
-            "EV": 252
+            "EV": 0
           }
         ],
         "statsSource": "PokeAPI",
@@ -4522,7 +4522,7 @@
           {
             "name": "HP",
             "value": 95,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -4532,7 +4532,7 @@
           {
             "name": "Defense",
             "value": 90,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -4542,7 +4542,7 @@
           {
             "name": "Special Defense",
             "value": 90,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -4595,8 +4595,8 @@
         "stats": [
           {
             "name": "HP",
-            "value": 70,
-            "EV": 252
+            "value": 60,
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -4605,8 +4605,8 @@
           },
           {
             "name": "Defense",
-            "value": 70,
-            "EV": 252
+            "value": 60,
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -4616,7 +4616,7 @@
           {
             "name": "Special Defense",
             "value": 105,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -4718,7 +4718,7 @@
           },
           {
             "name": "Attack",
-            "value": 58,
+            "value": 90,
             "EV": 0
           },
           {
@@ -4728,7 +4728,7 @@
           },
           {
             "name": "Special Attack",
-            "value": 90,
+            "value": 58,
             "EV": 0
           },
           {
@@ -4742,7 +4742,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Pickup",
         "abilityOverride": true,
         "nature": "Hardy"
@@ -4787,7 +4787,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Bulbapedia Generation VIII",
+        "statsSource": "Pokemon Unbound patch",
         "ability": "Gluttony",
         "abilityOverride": true,
         "nature": "Hardy"
@@ -4875,7 +4875,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Missing: species/form metadata unavailable",
+        "statsSource": "Pokemon Unbound patch",
         "ability": "Tough Claws",
         "abilityOverride": true,
         "nature": "Hardy"
@@ -4948,7 +4948,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Missing: species/form metadata unavailable",
+        "statsSource": "Pokemon Unbound patch",
         "ability": "Tough Claws",
         "abilityOverride": true,
         "nature": "Hardy"
@@ -5121,7 +5121,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Pressure",
         "abilityOverride": true,
         "nature": "Hardy"
@@ -5166,7 +5166,7 @@
           {
             "name": "HP",
             "value": 40,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -5176,7 +5176,7 @@
           {
             "name": "Defense",
             "value": 130,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -5186,7 +5186,7 @@
           {
             "name": "Special Defense",
             "value": 130,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -5194,7 +5194,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Pressure",
         "abilityOverride": true,
         "nature": "Impish",
@@ -5245,7 +5245,7 @@
           },
           {
             "name": "Attack",
-            "value": 120,
+            "value": 115,
             "EV": 0
           },
           {
@@ -5255,7 +5255,7 @@
           },
           {
             "name": "Special Attack",
-            "value": 120,
+            "value": 115,
             "EV": 0
           },
           {
@@ -5269,7 +5269,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Water Absorb",
         "abilityOverride": true,
         "nature": "Hardy"
@@ -5315,7 +5315,7 @@
           {
             "name": "HP",
             "value": 67,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -5330,7 +5330,7 @@
           {
             "name": "Special Attack",
             "value": 77,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Defense",
@@ -5340,7 +5340,7 @@
           {
             "name": "Speed",
             "value": 114,
-            "EV": 252
+            "EV": 0
           }
         ],
         "statsSource": "PokeAPI",
@@ -5417,7 +5417,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Intimidate",
         "abilityOverride": true,
         "nature": "Hardy",
@@ -5549,7 +5549,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Huge Power",
         "abilityOverride": true,
         "nature": "Hardy"
@@ -5623,7 +5623,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Blaze",
         "abilityOverride": true,
         "nature": "Hardy"
@@ -5669,12 +5669,12 @@
           {
             "name": "HP",
             "value": 84,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
             "value": 86,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Defense",
@@ -5694,7 +5694,7 @@
           {
             "name": "Speed",
             "value": 60,
-            "EV": 252
+            "EV": 0
           }
         ],
         "statsSource": "PokeAPI",
@@ -5771,7 +5771,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "Pokemon Unbound patch",
         "ability": "Snow Cloak",
         "abilityOverride": true,
         "nature": "Hardy"
@@ -5845,7 +5845,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "Pokemon Unbound patch",
         "ability": "Natural Cure → Pixilate",
         "abilityOverride": true,
         "nature": "Hardy",
@@ -5953,17 +5953,17 @@
           {
             "name": "HP",
             "value": 80,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
             "value": 120,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Defense",
             "value": 75,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -6027,12 +6027,12 @@
           {
             "name": "HP",
             "value": 110,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
             "value": 130,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Defense",
@@ -6047,7 +6047,7 @@
           {
             "name": "Special Defense",
             "value": 60,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -6055,7 +6055,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Oblivious",
         "abilityOverride": true,
         "nature": "Adamant"
@@ -6276,7 +6276,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Mold Breaker",
         "abilityOverride": true,
         "nature": "Hardy"
@@ -6333,17 +6333,17 @@
           {
             "name": "HP",
             "value": 80,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
             "value": 120,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Defense",
             "value": 75,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -6407,12 +6407,12 @@
           {
             "name": "HP",
             "value": 110,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
             "value": 130,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Defense",
@@ -6427,7 +6427,7 @@
           {
             "name": "Special Defense",
             "value": 60,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -6435,7 +6435,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Oblivious",
         "abilityOverride": true,
         "nature": "Adamant"
@@ -6714,12 +6714,12 @@
           {
             "name": "HP",
             "value": 110,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
             "value": 130,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Defense",
@@ -6734,7 +6734,7 @@
           {
             "name": "Special Defense",
             "value": 60,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -6742,7 +6742,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Oblivious",
         "abilityOverride": true,
         "nature": "Adamant"
@@ -6889,7 +6889,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "Pokemon Unbound patch",
         "ability": "Clear Body",
         "abilityOverride": true,
         "nature": "Hardy",
@@ -6963,7 +6963,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Mold Breaker",
         "abilityOverride": true,
         "nature": "Hardy"
@@ -7150,7 +7150,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "Pokemon Unbound patch",
         "ability": "Sturdy",
         "abilityOverride": true,
         "nature": "Hardy"
@@ -7196,7 +7196,7 @@
           {
             "name": "HP",
             "value": 50,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -7206,7 +7206,7 @@
           {
             "name": "Defense",
             "value": 95,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -7216,7 +7216,7 @@
           {
             "name": "Special Defense",
             "value": 70,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -7274,7 +7274,7 @@
           },
           {
             "name": "Attack",
-            "value": 105,
+            "value": 115,
             "EV": 0
           },
           {
@@ -7284,7 +7284,7 @@
           },
           {
             "name": "Special Attack",
-            "value": 115,
+            "value": 105,
             "EV": 0
           },
           {
@@ -7298,7 +7298,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Levitate",
         "abilityOverride": true,
         "nature": "Hardy",
@@ -7372,7 +7372,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "Pokemon Unbound patch",
         "ability": "Lightning Rod → Intimidate",
         "abilityOverride": true,
         "nature": "Hardy",
@@ -7419,7 +7419,7 @@
           {
             "name": "HP",
             "value": 125,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -7429,7 +7429,7 @@
           {
             "name": "Defense",
             "value": 58,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -7439,7 +7439,7 @@
           {
             "name": "Special Defense",
             "value": 76,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -7771,7 +7771,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Pressure / Inner Focus",
         "abilityOverride": true,
         "nature": "Hardy",
@@ -7854,7 +7854,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Pressure / Inner Focus",
         "abilityOverride": true,
         "nature": "Hardy",
@@ -7937,7 +7937,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Pressure / Inner Focus",
         "abilityOverride": true,
         "nature": "Hardy",
@@ -8021,7 +8021,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Pressure",
         "abilityOverride": true,
         "nature": "Hardy",
@@ -8105,7 +8105,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Multiscale",
         "abilityOverride": true,
         "nature": "Hardy"
@@ -8173,12 +8173,12 @@
           {
             "name": "HP",
             "value": 70,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
             "value": 90,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Defense",
@@ -8198,7 +8198,7 @@
           {
             "name": "Speed",
             "value": 70,
-            "EV": 252
+            "EV": 0
           }
         ],
         "statsSource": "PokeAPI",
@@ -8275,7 +8275,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "Pokemon Unbound patch",
         "ability": "Levitate → Shadow Tag",
         "abilityOverride": true,
         "nature": "Hardy",
@@ -8321,7 +8321,7 @@
           {
             "name": "HP",
             "value": 95,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -8331,7 +8331,7 @@
           {
             "name": "Defense",
             "value": 110,
-            "EV": 128
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -8341,7 +8341,7 @@
           {
             "name": "Special Defense",
             "value": 130,
-            "EV": 128
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -8349,7 +8349,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Synchronize",
         "abilityOverride": true,
         "nature": "Calm"
@@ -8398,7 +8398,7 @@
           },
           {
             "name": "Attack",
-            "value": 81,
+            "value": 91,
             "EV": 0
           },
           {
@@ -8418,11 +8418,11 @@
           },
           {
             "name": "Speed",
-            "value": 73,
+            "value": 68,
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Soundproof",
         "abilityOverride": true,
         "nature": "Hardy"
@@ -8482,17 +8482,17 @@
           },
           {
             "name": "Special Attack",
-            "value": 95,
+            "value": 100,
             "EV": 0
           },
           {
             "name": "Special Defense",
-            "value": 85,
+            "value": 100,
             "EV": 0
           },
           {
             "name": "Speed",
-            "value": 100,
+            "value": 70,
             "EV": 0
           }
         ],
@@ -8930,7 +8930,7 @@
           {
             "name": "HP",
             "value": 57,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -8940,7 +8940,7 @@
           {
             "name": "Defense",
             "value": 91,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -8950,7 +8950,7 @@
           {
             "name": "Special Defense",
             "value": 87,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -9005,7 +9005,7 @@
           {
             "name": "HP",
             "value": 60,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -9015,7 +9015,7 @@
           {
             "name": "Defense",
             "value": 65,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -9025,7 +9025,7 @@
           {
             "name": "Special Defense",
             "value": 105,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -9155,7 +9155,7 @@
           {
             "name": "HP",
             "value": 85,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -9165,7 +9165,7 @@
           {
             "name": "Defense",
             "value": 95,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -9175,7 +9175,7 @@
           {
             "name": "Special Defense",
             "value": 115,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -9183,7 +9183,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Serene Grace",
         "abilityOverride": true,
         "nature": "Bold"
@@ -9257,7 +9257,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Magician",
         "abilityOverride": true,
         "nature": "Hardy"
@@ -9340,7 +9340,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Missing: species/form metadata unavailable",
+        "statsSource": "Pokemon Unbound patch",
         "ability": "Wonder Guard",
         "abilityOverride": true,
         "nature": "Hardy"
@@ -9437,7 +9437,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Pressure",
         "abilityOverride": true,
         "nature": "Hardy"
@@ -9561,7 +9561,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Guts",
         "abilityOverride": true,
         "nature": "Hardy",
@@ -9608,7 +9608,7 @@
           {
             "name": "HP",
             "value": 95,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -9618,7 +9618,7 @@
           {
             "name": "Defense",
             "value": 78,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -9628,7 +9628,7 @@
           {
             "name": "Special Defense",
             "value": 71,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -9636,7 +9636,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Iron Fist",
         "abilityOverride": true,
         "nature": "Impish",
@@ -9755,7 +9755,7 @@
           {
             "name": "HP",
             "value": 144,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -9765,7 +9765,7 @@
           {
             "name": "Defense",
             "value": 60,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -9775,7 +9775,7 @@
           {
             "name": "Special Defense",
             "value": 60,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -9783,7 +9783,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Guts",
         "abilityOverride": true,
         "nature": "Impish"
@@ -9857,7 +9857,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "Pokemon Unbound patch",
         "ability": "Steadfast → Adaptability",
         "abilityOverride": true,
         "nature": "Hardy",
@@ -9903,7 +9903,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "item": "Weak Policy"
       }
     ],
@@ -10303,7 +10303,7 @@
           {
             "name": "HP",
             "value": 50,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -10313,7 +10313,7 @@
           {
             "name": "Defense",
             "value": 152,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -10323,7 +10323,7 @@
           {
             "name": "Special Defense",
             "value": 142,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -10331,7 +10331,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Merciless",
         "abilityOverride": true,
         "nature": "Bold"
@@ -10377,7 +10377,7 @@
           {
             "name": "HP",
             "value": 75,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -10387,7 +10387,7 @@
           {
             "name": "Defense",
             "value": 100,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -10397,7 +10397,7 @@
           {
             "name": "Special Defense",
             "value": 80,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -10479,7 +10479,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Swift Swim",
         "abilityOverride": true,
         "nature": "Hardy",
@@ -10554,7 +10554,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Swift Swim",
         "abilityOverride": true,
         "nature": "Hardy",
@@ -10629,7 +10629,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "Pokemon Unbound patch",
         "ability": "Intimidate → Mold Breaker",
         "abilityOverride": true,
         "nature": "Hardy",
@@ -10736,12 +10736,12 @@
           {
             "name": "HP",
             "value": 80,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
             "value": 120,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Defense",
@@ -10761,7 +10761,7 @@
           {
             "name": "Speed",
             "value": 60,
-            "EV": 252
+            "EV": 0
           }
         ],
         "statsSource": "PokeAPI",
@@ -10838,7 +10838,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Oblivious",
         "abilityOverride": true,
         "nature": "Hardy"
@@ -10883,7 +10883,7 @@
           {
             "name": "HP",
             "value": 130,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -10893,7 +10893,7 @@
           {
             "name": "Defense",
             "value": 60,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -10903,7 +10903,7 @@
           {
             "name": "Special Defense",
             "value": 95,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -10985,7 +10985,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Mold Breaker",
         "abilityOverride": true,
         "nature": "Hardy"
@@ -11059,7 +11059,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "Pokemon Unbound patch",
         "ability": "Sand Stream",
         "abilityOverride": true,
         "nature": "Hardy",
@@ -11117,12 +11117,12 @@
           {
             "name": "HP",
             "value": 80,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
             "value": 120,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Defense",
@@ -11142,7 +11142,7 @@
           {
             "name": "Speed",
             "value": 60,
-            "EV": 252
+            "EV": 0
           }
         ],
         "statsSource": "PokeAPI",
@@ -11219,7 +11219,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Oblivious",
         "abilityOverride": true,
         "nature": "Hardy"
@@ -11264,7 +11264,7 @@
           {
             "name": "HP",
             "value": 130,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -11274,7 +11274,7 @@
           {
             "name": "Defense",
             "value": 60,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -11284,7 +11284,7 @@
           {
             "name": "Special Defense",
             "value": 95,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -11441,7 +11441,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Bulbapedia Generation VIII",
+        "statsSource": "Pokemon Unbound patch",
         "ability": "Sand Veil → Sand Force",
         "abilityOverride": true,
         "nature": "Hardy",
@@ -11527,7 +11527,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Oblivious",
         "abilityOverride": true,
         "nature": "Hardy"
@@ -11572,7 +11572,7 @@
           {
             "name": "HP",
             "value": 130,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -11582,7 +11582,7 @@
           {
             "name": "Defense",
             "value": 60,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -11592,7 +11592,7 @@
           {
             "name": "Special Defense",
             "value": 95,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -11674,7 +11674,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Mold Breaker",
         "abilityOverride": true,
         "nature": "Hardy"
@@ -11748,7 +11748,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "Pokemon Unbound patch",
         "ability": "Clear Body → Tough Claws",
         "abilityOverride": true,
         "nature": "Hardy",
@@ -11954,12 +11954,12 @@
           {
             "name": "HP",
             "value": 95,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
             "value": 117,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Defense",
@@ -11979,10 +11979,10 @@
           {
             "name": "Speed",
             "value": 92,
-            "EV": 6
+            "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Intimidate",
         "abilityOverride": true,
         "nature": "Adamant",
@@ -12103,12 +12103,12 @@
           {
             "name": "HP",
             "value": 90,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
             "value": 130,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Defense",
@@ -12128,10 +12128,10 @@
           {
             "name": "Speed",
             "value": 55,
-            "EV": 6
+            "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "No Guard",
         "abilityOverride": true,
         "nature": "Adamant"
@@ -12204,7 +12204,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Iron Fist",
         "abilityOverride": true,
         "nature": "Hardy"
@@ -12278,7 +12278,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "Pokemon Unbound patch",
         "ability": "Speed Boost → Strong Jaw",
         "abilityOverride": true,
         "nature": "Hardy",
@@ -12414,7 +12414,7 @@
         "stats": [
           {
             "name": "HP",
-            "value": 70,
+            "value": 60,
             "EV": 0
           },
           {
@@ -12424,7 +12424,7 @@
           },
           {
             "name": "Defense",
-            "value": 70,
+            "value": 60,
             "EV": 0
           },
           {
@@ -12489,17 +12489,17 @@
           {
             "name": "HP",
             "value": 95,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
             "value": 115,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Defense",
             "value": 90,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -12591,7 +12591,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "Pokemon Unbound patch",
         "ability": "Magic Guard → Trace",
         "abilityOverride": true,
         "nature": "Hardy",
@@ -12638,7 +12638,7 @@
           {
             "name": "HP",
             "value": 110,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -12648,7 +12648,7 @@
           {
             "name": "Defense",
             "value": 105,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -12658,7 +12658,7 @@
           {
             "name": "Special Defense",
             "value": 95,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -12728,7 +12728,7 @@
           {
             "name": "HP",
             "value": 57,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -12738,7 +12738,7 @@
           {
             "name": "Defense",
             "value": 91,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -12748,7 +12748,7 @@
           {
             "name": "Special Defense",
             "value": 87,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -12951,7 +12951,7 @@
           {
             "name": "HP",
             "value": 68,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -12966,7 +12966,7 @@
           {
             "name": "Special Attack",
             "value": 165,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Special Defense",
@@ -12976,10 +12976,10 @@
           {
             "name": "Speed",
             "value": 100,
-            "EV": 252
+            "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "Pokemon Unbound patch",
         "ability": "Trace → Pixilate",
         "abilityOverride": true,
         "nature": "Timid",
@@ -13025,12 +13025,12 @@
           {
             "name": "HP",
             "value": 60,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
             "value": 90,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Defense",
@@ -13050,7 +13050,7 @@
           {
             "name": "Speed",
             "value": 110,
-            "EV": 252
+            "EV": 0
           }
         ],
         "statsSource": "PokeAPI",
@@ -13264,12 +13264,12 @@
           {
             "name": "HP",
             "value": 80,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
             "value": 120,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Defense",
@@ -13289,7 +13289,7 @@
           {
             "name": "Speed",
             "value": 60,
-            "EV": 252
+            "EV": 0
           }
         ],
         "statsSource": "PokeAPI",
@@ -13375,7 +13375,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "Pokemon Unbound patch",
         "ability": "Delta Stream",
         "abilityOverride": true,
         "nature": "Hardy"
@@ -13449,7 +13449,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Portal Power",
         "abilityOverride": true,
         "nature": "Hardy"
@@ -13574,7 +13574,7 @@
           {
             "name": "HP",
             "value": 68,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -13584,7 +13584,7 @@
           {
             "name": "Defense",
             "value": 92,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -13594,7 +13594,7 @@
           {
             "name": "Special Defense",
             "value": 132,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -13676,7 +13676,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Sturdy",
         "abilityOverride": true,
         "nature": "Hardy",
@@ -13723,7 +13723,7 @@
           {
             "name": "HP",
             "value": 70,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -13733,7 +13733,7 @@
           {
             "name": "Defense",
             "value": 110,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -13743,7 +13743,7 @@
           {
             "name": "Special Defense",
             "value": 75,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -13798,35 +13798,35 @@
           {
             "name": "HP",
             "value": 60,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Attack",
-            "value": 60,
+            "value": 45,
             "EV": 0
           },
           {
             "name": "Defense",
-            "value": 45,
-            "EV": 252
-          },
-          {
-            "name": "Special Attack",
             "value": 50,
             "EV": 0
           },
           {
+            "name": "Special Attack",
+            "value": 90,
+            "EV": 0
+          },
+          {
             "name": "Special Defense",
-            "value": 95,
+            "value": 80,
             "EV": 0
           },
           {
             "name": "Speed",
-            "value": 80,
-            "EV": 252
+            "value": 70,
+            "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Compound Eyes",
         "abilityOverride": true,
         "nature": "Timid"
@@ -13900,7 +13900,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "Pokemon Unbound patch",
         "ability": "Technician",
         "abilityOverride": true,
         "nature": "Hardy",
@@ -14205,7 +14205,7 @@
           {
             "name": "HP",
             "value": 90,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -14220,7 +14220,7 @@
           {
             "name": "Special Attack",
             "value": 92,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Defense",
@@ -14230,7 +14230,7 @@
           {
             "name": "Speed",
             "value": 60,
-            "EV": 6
+            "EV": 0
           }
         ],
         "statsSource": "PokeAPI",
@@ -14280,7 +14280,7 @@
           {
             "name": "HP",
             "value": 73,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -14295,7 +14295,7 @@
           {
             "name": "Special Attack",
             "value": 81,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Defense",
@@ -14305,10 +14305,10 @@
           {
             "name": "Speed",
             "value": 109,
-            "EV": 252
+            "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "Pokemon Unbound patch",
         "ability": "Flash Fire",
         "abilityOverride": true,
         "nature": "Timid",
@@ -14354,7 +14354,7 @@
           {
             "name": "HP",
             "value": 80,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -14369,7 +14369,7 @@
           {
             "name": "Special Attack",
             "value": 120,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Defense",
@@ -14379,10 +14379,10 @@
           {
             "name": "Speed",
             "value": 100,
-            "EV": 252
+            "EV": 0
           }
         ],
-        "statsSource": "Bulbapedia Generation VIII",
+        "statsSource": "Pokemon Unbound patch",
         "ability": "Ice Body → Refrigerate",
         "abilityOverride": true,
         "nature": "Timid",
@@ -14437,12 +14437,12 @@
           {
             "name": "HP",
             "value": 50,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
             "value": 120,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Defense",
@@ -14462,10 +14462,10 @@
           {
             "name": "Speed",
             "value": 87,
-            "EV": 252
+            "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Limber",
         "abilityOverride": true,
         "nature": "Jolly",
@@ -14540,7 +14540,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "Pokemon Unbound patch",
         "ability": "Cute Charm → Scrappy",
         "abilityOverride": true,
         "nature": "Hardy",
@@ -14587,12 +14587,12 @@
           {
             "name": "HP",
             "value": 78,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
             "value": 92,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Defense",
@@ -14612,7 +14612,7 @@
           {
             "name": "Speed",
             "value": 118,
-            "EV": 252
+            "EV": 0
           }
         ],
         "statsSource": "PokeAPI",
@@ -14690,7 +14690,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "Pokemon Unbound patch",
         "ability": "Klutz → Scrappy",
         "abilityOverride": true,
         "nature": "Hardy",
@@ -14745,7 +14745,7 @@
           {
             "name": "HP",
             "value": 73,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -14760,7 +14760,7 @@
           {
             "name": "Special Attack",
             "value": 81,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Defense",
@@ -14770,7 +14770,7 @@
           {
             "name": "Speed",
             "value": 100,
-            "EV": 252
+            "EV": 0
           }
         ],
         "statsSource": "PokeAPI",
@@ -14819,11 +14819,11 @@
           {
             "name": "HP",
             "value": 70,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
-            "value": 100,
+            "value": 60,
             "EV": 0
           },
           {
@@ -14833,8 +14833,8 @@
           },
           {
             "name": "Special Attack",
-            "value": 60,
-            "EV": 252
+            "value": 87,
+            "EV": 0
           },
           {
             "name": "Special Defense",
@@ -14844,10 +14844,10 @@
           {
             "name": "Speed",
             "value": 85,
-            "EV": 252
+            "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Flower Gift",
         "abilityOverride": true,
         "nature": "Timid",
@@ -14893,7 +14893,7 @@
           {
             "name": "HP",
             "value": 95,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -14908,7 +14908,7 @@
           {
             "name": "Special Attack",
             "value": 95,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Defense",
@@ -14918,7 +14918,7 @@
           {
             "name": "Speed",
             "value": 60,
-            "EV": 6
+            "EV": 0
           }
         ],
         "statsSource": "PokeAPI",
@@ -14968,7 +14968,7 @@
           {
             "name": "HP",
             "value": 68,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -14978,7 +14978,7 @@
           {
             "name": "Defense",
             "value": 65,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -14988,7 +14988,7 @@
           {
             "name": "Special Defense",
             "value": 115,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -14996,7 +14996,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Synchronize / Trace",
         "abilityOverride": true,
         "nature": "Bold",
@@ -15042,7 +15042,7 @@
           {
             "name": "HP",
             "value": 78,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -15057,12 +15057,12 @@
           {
             "name": "Special Attack",
             "value": 112,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Defense",
             "value": 154,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -15070,7 +15070,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Flower Veil / Aroma Veil",
         "abilityOverride": true,
         "nature": "Modest",
@@ -15116,11 +15116,11 @@
           {
             "name": "HP",
             "value": 64,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
-            "value": 98,
+            "value": 88,
             "EV": 0
           },
           {
@@ -15130,8 +15130,8 @@
           },
           {
             "name": "Special Attack",
-            "value": 78,
-            "EV": 252
+            "value": 88,
+            "EV": 0
           },
           {
             "name": "Special Defense",
@@ -15141,10 +15141,10 @@
           {
             "name": "Speed",
             "value": 106,
-            "EV": 252
+            "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Limber / Unburden",
         "abilityOverride": true,
         "nature": "Modest",
@@ -15200,7 +15200,7 @@
           {
             "name": "HP",
             "value": 95,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -15210,12 +15210,12 @@
           {
             "name": "Defense",
             "value": 85,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Attack",
             "value": 125,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Defense",
@@ -15228,7 +15228,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Chlorophyll",
         "abilityOverride": true,
         "nature": "Modest",
@@ -15274,12 +15274,12 @@
           {
             "name": "HP",
             "value": 85,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
             "value": 135,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Defense",
@@ -15294,7 +15294,7 @@
           {
             "name": "Special Defense",
             "value": 80,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -15424,12 +15424,12 @@
           {
             "name": "HP",
             "value": 80,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
             "value": 120,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Defense",
@@ -15444,7 +15444,7 @@
           {
             "name": "Special Defense",
             "value": 65,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -15452,7 +15452,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "Pokemon Unbound patch",
         "ability": "Sturdy",
         "abilityOverride": true,
         "nature": "Adamant",
@@ -15527,7 +15527,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Bulbapedia Generation VIII",
+        "statsSource": "Pokemon Unbound patch",
         "ability": "Solid Rock → Sheer Force",
         "abilityOverride": true,
         "nature": "Hardy",
@@ -15584,12 +15584,12 @@
           {
             "name": "HP",
             "value": 60,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
             "value": 130,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Defense",
@@ -15609,10 +15609,10 @@
           {
             "name": "Speed",
             "value": 70,
-            "EV": 252
+            "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Effect Spore",
         "abilityOverride": true,
         "nature": "Jolly"
@@ -15657,12 +15657,12 @@
           {
             "name": "HP",
             "value": 65,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
             "value": 95,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Defense",
@@ -15682,10 +15682,10 @@
           {
             "name": "Speed",
             "value": 93,
-            "EV": 252
+            "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Flame Body",
         "abilityOverride": true,
         "nature": "Jolly",
@@ -15760,7 +15760,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Thick Fat",
         "abilityOverride": true,
         "nature": "Hardy",
@@ -15834,7 +15834,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Flower Veil",
         "abilityOverride": true,
         "nature": "Hardy"
@@ -15908,7 +15908,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Synchronize",
         "abilityOverride": true,
         "nature": "Hardy"
@@ -16064,7 +16064,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "Pokemon Unbound patch",
         "ability": "Poison Touch",
         "abilityOverride": true,
         "nature": "Hardy"
@@ -16212,7 +16212,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Blaze",
         "abilityOverride": true,
         "nature": "Hardy"
@@ -16267,17 +16267,17 @@
           {
             "name": "HP",
             "value": 55,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
             "value": 90,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Defense",
             "value": 80,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -16342,17 +16342,17 @@
           {
             "name": "HP",
             "value": 55,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
             "value": 90,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Defense",
             "value": 80,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -16417,12 +16417,12 @@
           {
             "name": "HP",
             "value": 55,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
             "value": 90,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Defense",
@@ -16442,7 +16442,7 @@
           {
             "name": "Speed",
             "value": 96,
-            "EV": 252
+            "EV": 0
           }
         ],
         "statsSource": "PokeAPI",
@@ -16492,12 +16492,12 @@
           {
             "name": "HP",
             "value": 55,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
             "value": 90,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Defense",
@@ -16512,7 +16512,7 @@
           {
             "name": "Special Defense",
             "value": 105,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -16567,12 +16567,12 @@
           {
             "name": "HP",
             "value": 55,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
             "value": 90,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Defense",
@@ -16592,7 +16592,7 @@
           {
             "name": "Speed",
             "value": 96,
-            "EV": 252
+            "EV": 0
           }
         ],
         "statsSource": "PokeAPI",
@@ -16642,12 +16642,12 @@
           {
             "name": "HP",
             "value": 55,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
             "value": 90,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Defense",
@@ -16667,7 +16667,7 @@
           {
             "name": "Speed",
             "value": 96,
-            "EV": 6
+            "EV": 0
           }
         ],
         "statsSource": "PokeAPI",
@@ -16800,12 +16800,12 @@
           {
             "name": "HP",
             "value": 100,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
             "value": 100,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Defense",
@@ -16825,10 +16825,10 @@
           {
             "name": "Speed",
             "value": 50,
-            "EV": 252
+            "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Snow Cloak",
         "abilityOverride": true,
         "nature": "Jolly",
@@ -16873,17 +16873,17 @@
         "stats": [
           {
             "name": "HP",
-            "value": 80,
+            "value": 65,
             "EV": 0
           },
           {
             "name": "Attack",
-            "value": 45,
+            "value": 60,
             "EV": 0
           },
           {
             "name": "Defense",
-            "value": 100,
+            "value": 110,
             "EV": 0
           },
           {
@@ -16898,7 +16898,7 @@
           },
           {
             "name": "Speed",
-            "value": 75,
+            "value": 65,
             "EV": 0
           }
         ],
@@ -16952,7 +16952,7 @@
           },
           {
             "name": "Attack",
-            "value": 95,
+            "value": 80,
             "EV": 0
           },
           {
@@ -16962,7 +16962,7 @@
           },
           {
             "name": "Special Attack",
-            "value": 95,
+            "value": 80,
             "EV": 0
           },
           {
@@ -17031,7 +17031,7 @@
           {
             "name": "HP",
             "value": 116,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -17041,7 +17041,7 @@
           {
             "name": "Defense",
             "value": 85,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -17051,7 +17051,7 @@
           {
             "name": "Special Defense",
             "value": 95,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -17059,7 +17059,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Synchronize",
         "abilityOverride": true,
         "nature": "Bold",
@@ -17181,7 +17181,7 @@
           {
             "name": "HP",
             "value": 75,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -17191,12 +17191,12 @@
           {
             "name": "Defense",
             "value": 95,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Attack",
             "value": 90,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Defense",
@@ -17209,7 +17209,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Chlorophyll",
         "abilityOverride": true,
         "nature": "Modest",
@@ -17256,7 +17256,7 @@
           {
             "name": "HP",
             "value": 100,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -17266,7 +17266,7 @@
           {
             "name": "Defense",
             "value": 90,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -17276,7 +17276,7 @@
           {
             "name": "Special Defense",
             "value": 90,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -17284,7 +17284,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Torrent",
         "abilityOverride": true,
         "nature": "Impish",
@@ -17358,7 +17358,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "Pokemon Unbound patch",
         "ability": "Synchronize → Trace",
         "abilityOverride": true,
         "nature": "Hardy",
@@ -17415,12 +17415,12 @@
           {
             "name": "HP",
             "value": 75,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
             "value": 140,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Defense",
@@ -17440,10 +17440,10 @@
           {
             "name": "Speed",
             "value": 110,
-            "EV": 252
+            "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Defeatist",
         "abilityOverride": true,
         "nature": "Jolly",
@@ -17489,7 +17489,7 @@
         "stats": [
           {
             "name": "HP",
-            "value": 90,
+            "value": 110,
             "EV": 0
           },
           {
@@ -17518,7 +17518,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Regenerator",
         "abilityOverride": true,
         "nature": "Hardy",
@@ -17565,7 +17565,7 @@
           {
             "name": "HP",
             "value": 75,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -17575,7 +17575,7 @@
           {
             "name": "Defense",
             "value": 85,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -17585,7 +17585,7 @@
           {
             "name": "Special Defense",
             "value": 90,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -17593,7 +17593,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Chlorophyll",
         "abilityOverride": true,
         "nature": "Bold",
@@ -17640,12 +17640,12 @@
           {
             "name": "HP",
             "value": 75,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
             "value": 103,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Defense",
@@ -17665,10 +17665,10 @@
           {
             "name": "Speed",
             "value": 92,
-            "EV": 252
+            "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Swarm",
         "abilityOverride": true,
         "nature": "Jolly",
@@ -17743,7 +17743,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "Pokemon Unbound patch",
         "ability": "Pure Power",
         "abilityOverride": true,
         "nature": "Hardy",
@@ -17799,12 +17799,12 @@
           {
             "name": "HP",
             "value": 70,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
-            "value": 95,
-            "EV": 252
+            "value": 90,
+            "EV": 0
           },
           {
             "name": "Defense",
@@ -17823,11 +17823,11 @@
           },
           {
             "name": "Speed",
-            "value": 70,
-            "EV": 252
+            "value": 40,
+            "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Insomnia",
         "abilityOverride": true,
         "nature": "Jolly",
@@ -17873,12 +17873,12 @@
           {
             "name": "HP",
             "value": 90,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
             "value": 120,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Defense",
@@ -17898,7 +17898,7 @@
           {
             "name": "Speed",
             "value": 45,
-            "EV": 252
+            "EV": 0
           }
         ],
         "statsSource": "PokeAPI",
@@ -17947,12 +17947,12 @@
         "stats": [
           {
             "name": "HP",
-            "value": 65,
+            "value": 60,
             "EV": 0
           },
           {
             "name": "Attack",
-            "value": 45,
+            "value": 55,
             "EV": 0
           },
           {
@@ -17962,7 +17962,7 @@
           },
           {
             "name": "Special Attack",
-            "value": 80,
+            "value": 75,
             "EV": 0
           },
           {
@@ -18050,7 +18050,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Hyper Cutter",
         "abilityOverride": true,
         "nature": "Hardy"
@@ -18104,7 +18104,7 @@
           {
             "name": "HP",
             "value": 90,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -18114,7 +18114,7 @@
           {
             "name": "Defense",
             "value": 75,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -18124,7 +18124,7 @@
           {
             "name": "Special Defense",
             "value": 100,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -18132,7 +18132,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Drizzle",
         "abilityOverride": true,
         "nature": "Bold",
@@ -18178,7 +18178,7 @@
           {
             "name": "HP",
             "value": 255,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -18188,7 +18188,7 @@
           {
             "name": "Defense",
             "value": 10,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -18198,7 +18198,7 @@
           {
             "name": "Special Defense",
             "value": 135,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -18253,12 +18253,12 @@
           {
             "name": "HP",
             "value": 100,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
             "value": 123,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Defense",
@@ -18278,7 +18278,7 @@
           {
             "name": "Speed",
             "value": 80,
-            "EV": 252
+            "EV": 0
           }
         ],
         "statsSource": "PokeAPI",
@@ -18355,7 +18355,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Regenerator",
         "abilityOverride": true,
         "nature": "Hardy",
@@ -18430,7 +18430,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "Pokemon Unbound patch",
         "ability": "Tangling Wool → Mold Breaker",
         "abilityOverride": true,
         "nature": "Hardy",
@@ -18487,7 +18487,7 @@
           {
             "name": "HP",
             "value": 60,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -18497,12 +18497,12 @@
           {
             "name": "Defense",
             "value": 100,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Attack",
             "value": 95,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Defense",
@@ -18590,7 +18590,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Swift Swim",
         "abilityOverride": true,
         "nature": "Hardy",
@@ -18637,7 +18637,7 @@
           {
             "name": "HP",
             "value": 80,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -18651,8 +18651,8 @@
           },
           {
             "name": "Special Attack",
-            "value": 100,
-            "EV": 252
+            "value": 90,
+            "EV": 0
           },
           {
             "name": "Special Defense",
@@ -18662,10 +18662,10 @@
           {
             "name": "Speed",
             "value": 70,
-            "EV": 252
+            "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Swift Swim",
         "abilityOverride": true,
         "nature": "Modest",
@@ -18712,12 +18712,12 @@
           {
             "name": "HP",
             "value": 95,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
-            "value": 108,
-            "EV": 252
+            "value": 100,
+            "EV": 0
           },
           {
             "name": "Defense",
@@ -18726,7 +18726,7 @@
           },
           {
             "name": "Special Attack",
-            "value": 95,
+            "value": 108,
             "EV": 0
           },
           {
@@ -18736,11 +18736,11 @@
           },
           {
             "name": "Speed",
-            "value": 90,
-            "EV": 6
+            "value": 70,
+            "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Torrent",
         "abilityOverride": true,
         "nature": "Adamant",
@@ -18815,7 +18815,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "Pokemon Unbound patch",
         "ability": "Intimidate → Mold Breaker",
         "abilityOverride": true,
         "nature": "Hardy",
@@ -18871,12 +18871,12 @@
           {
             "name": "HP",
             "value": 108,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
             "value": 112,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Defense",
@@ -18891,7 +18891,7 @@
           {
             "name": "Special Defense",
             "value": 72,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -18974,7 +18974,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Sand Rush",
         "abilityOverride": true,
         "nature": "Hardy",
@@ -19021,7 +19021,7 @@
           {
             "name": "HP",
             "value": 86,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -19031,7 +19031,7 @@
           {
             "name": "Defense",
             "value": 97,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -19041,7 +19041,7 @@
           {
             "name": "Special Defense",
             "value": 107,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -19096,7 +19096,7 @@
           {
             "name": "HP",
             "value": 60,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -19106,7 +19106,7 @@
           {
             "name": "Defense",
             "value": 105,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -19116,7 +19116,7 @@
           {
             "name": "Special Defense",
             "value": 120,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -19199,7 +19199,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "Pokemon Unbound patch",
         "ability": "Technician",
         "abilityOverride": true,
         "nature": "Hardy",
@@ -19430,7 +19430,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Intimidate",
         "abilityOverride": true,
         "nature": "Hardy"
@@ -19504,7 +19504,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Iron Barbs",
         "abilityOverride": true,
         "nature": "Hardy"
@@ -19559,7 +19559,7 @@
           {
             "name": "HP",
             "value": 100,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -19569,7 +19569,7 @@
           {
             "name": "Defense",
             "value": 52,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -19579,7 +19579,7 @@
           {
             "name": "Special Defense",
             "value": 52,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -19661,7 +19661,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "Pokemon Unbound patch",
         "ability": "Guts → Skill Link",
         "abilityOverride": true,
         "nature": "Hardy",
@@ -19708,7 +19708,7 @@
           {
             "name": "HP",
             "value": 105,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -19718,7 +19718,7 @@
           {
             "name": "Defense",
             "value": 75,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -19728,7 +19728,7 @@
           {
             "name": "Special Defense",
             "value": 100,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -19736,7 +19736,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "Pokemon Unbound patch",
         "ability": "Poison Touch",
         "abilityOverride": true,
         "nature": "Impish"
@@ -19782,7 +19782,7 @@
           {
             "name": "HP",
             "value": 74,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -19792,7 +19792,7 @@
           {
             "name": "Defense",
             "value": 131,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -19802,7 +19802,7 @@
           {
             "name": "Special Defense",
             "value": 116,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -19810,7 +19810,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Iron Barbs",
         "abilityOverride": true,
         "nature": "Careful",
@@ -19866,8 +19866,8 @@
         "stats": [
           {
             "name": "HP",
-            "value": 110,
-            "EV": 252
+            "value": 100,
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -19877,7 +19877,7 @@
           {
             "name": "Defense",
             "value": 50,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -19887,7 +19887,7 @@
           {
             "name": "Special Defense",
             "value": 96,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -19895,7 +19895,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Insomnia",
         "abilityOverride": true,
         "nature": "Calm",
@@ -19942,7 +19942,7 @@
           {
             "name": "HP",
             "value": 99,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -19952,25 +19952,25 @@
           {
             "name": "Defense",
             "value": 83,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Attack",
-            "value": 92,
+            "value": 72,
             "EV": 0
           },
           {
             "name": "Special Defense",
             "value": 87,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Speed",
-            "value": 81,
+            "value": 51,
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Harvest",
         "abilityOverride": true,
         "nature": "Bold",
@@ -20045,7 +20045,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "Pokemon Unbound patch",
         "ability": "Tangled Feet → No Guard",
         "abilityOverride": true,
         "nature": "Hardy",
@@ -20092,7 +20092,7 @@
           {
             "name": "HP",
             "value": 50,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -20107,7 +20107,7 @@
           {
             "name": "Special Attack",
             "value": 105,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Defense",
@@ -20117,10 +20117,10 @@
           {
             "name": "Speed",
             "value": 86,
-            "EV": 6
+            "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Levitate",
         "abilityOverride": true,
         "nature": "Modest",
@@ -20251,7 +20251,7 @@
           {
             "name": "HP",
             "value": 90,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -20260,8 +20260,8 @@
           },
           {
             "name": "Defense",
-            "value": 110,
-            "EV": 252
+            "value": 80,
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -20270,8 +20270,8 @@
           },
           {
             "name": "Special Defense",
-            "value": 80,
-            "EV": 4
+            "value": 110,
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -20279,7 +20279,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Inner Focus",
         "abilityOverride": true,
         "nature": "Bold",
@@ -20326,7 +20326,7 @@
           {
             "name": "HP",
             "value": 100,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -20336,7 +20336,7 @@
           {
             "name": "Defense",
             "value": 70,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -20346,7 +20346,7 @@
           {
             "name": "Special Defense",
             "value": 105,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -20400,17 +20400,17 @@
           {
             "name": "HP",
             "value": 160,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
             "value": 110,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Defense",
             "value": 65,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -20474,12 +20474,12 @@
           {
             "name": "HP",
             "value": 77,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
             "value": 120,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Defense",
@@ -20494,7 +20494,7 @@
           {
             "name": "Special Defense",
             "value": 90,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -20549,12 +20549,12 @@
           {
             "name": "HP",
             "value": 65,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
             "value": 150,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Defense",
@@ -20574,10 +20574,10 @@
           {
             "name": "Speed",
             "value": 115,
-            "EV": 252
+            "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "Pokemon Unbound patch",
         "ability": "Justified → Magic Bounce",
         "abilityOverride": true,
         "nature": "Jolly",
@@ -20661,7 +20661,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Inner Focus",
         "abilityOverride": true,
         "nature": "Adamant",
@@ -20735,7 +20735,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Inner Focus",
         "abilityOverride": true,
         "nature": "Adamant",
@@ -20809,7 +20809,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "Pokemon Unbound patch",
         "ability": "Early Bird → Parental Bond",
         "abilityOverride": true,
         "nature": "Jolly",
@@ -20883,7 +20883,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Inner Focus",
         "abilityOverride": true,
         "nature": "Impish",
@@ -20939,12 +20939,12 @@
           {
             "name": "HP",
             "value": 72,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
             "value": 120,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Defense",
@@ -20964,7 +20964,7 @@
           {
             "name": "Speed",
             "value": 72,
-            "EV": 252
+            "EV": 0
           }
         ],
         "statsSource": "PokeAPI",
@@ -21042,7 +21042,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Multiscale",
         "abilityOverride": true,
         "nature": "Hardy",
@@ -21088,12 +21088,12 @@
           {
             "name": "HP",
             "value": 65,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
             "value": 100,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Defense",
@@ -21113,7 +21113,7 @@
           {
             "name": "Speed",
             "value": 105,
-            "EV": 252
+            "EV": 0
           }
         ],
         "statsSource": "PokeAPI",
@@ -21162,7 +21162,7 @@
           {
             "name": "HP",
             "value": 95,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -21171,13 +21171,13 @@
           },
           {
             "name": "Defense",
-            "value": 84,
+            "value": 79,
             "EV": 0
           },
           {
             "name": "Special Attack",
             "value": 100,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Defense",
@@ -21186,8 +21186,8 @@
           },
           {
             "name": "Speed",
-            "value": 86,
-            "EV": 6
+            "value": 81,
+            "EV": 0
           }
         ],
         "statsSource": "PokeAPI",
@@ -21265,7 +21265,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "Pokemon Unbound patch",
         "ability": "Prankster → Magic Bounce",
         "abilityOverride": true,
         "nature": "Hardy",
@@ -21350,7 +21350,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Grassy Surge",
         "abilityOverride": true,
         "nature": "Calm",
@@ -21425,7 +21425,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "Pokemon Unbound patch",
         "ability": "Overgrow → Thick Fat",
         "abilityOverride": true,
         "nature": "Modest",
@@ -21476,7 +21476,7 @@
           },
           {
             "name": "Attack",
-            "value": 120,
+            "value": 100,
             "EV": 0
           },
           {
@@ -21486,7 +21486,7 @@
           },
           {
             "name": "Special Attack",
-            "value": 110,
+            "value": 90,
             "EV": 0
           },
           {
@@ -21500,7 +21500,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Chlorophyll",
         "abilityOverride": true,
         "nature": "Mild",
@@ -21574,7 +21574,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Drought",
         "abilityOverride": true,
         "nature": "Modest",
@@ -21649,7 +21649,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Blaze → Drought",
         "abilityOverride": true,
         "nature": "Timid",
@@ -21699,7 +21699,7 @@
           },
           {
             "name": "Attack",
-            "value": 75,
+            "value": 85,
             "EV": 0
           },
           {
@@ -21709,7 +21709,7 @@
           },
           {
             "name": "Special Attack",
-            "value": 95,
+            "value": 85,
             "EV": 0
           },
           {
@@ -21723,7 +21723,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Drought",
         "abilityOverride": true,
         "nature": "Relaxed",
@@ -21758,12 +21758,12 @@
           {
             "name": "HP",
             "value": 60,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
-            "value": 55,
-            "EV": 252
+            "value": 50,
+            "EV": 0
           },
           {
             "name": "Defense",
@@ -21772,7 +21772,7 @@
           },
           {
             "name": "Special Attack",
-            "value": 100,
+            "value": 80,
             "EV": 0
           },
           {
@@ -21783,10 +21783,10 @@
           {
             "name": "Speed",
             "value": 150,
-            "EV": 252
+            "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Aftermath",
         "abilityOverride": true,
         "nature": "Adamant",
@@ -21811,12 +21811,12 @@
           {
             "name": "HP",
             "value": 60,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
-            "value": 55,
-            "EV": 252
+            "value": 50,
+            "EV": 0
           },
           {
             "name": "Defense",
@@ -21825,7 +21825,7 @@
           },
           {
             "name": "Special Attack",
-            "value": 100,
+            "value": 80,
             "EV": 0
           },
           {
@@ -21836,10 +21836,10 @@
           {
             "name": "Speed",
             "value": 150,
-            "EV": 252
+            "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Aftermath",
         "abilityOverride": true,
         "nature": "Adamant",
@@ -21864,12 +21864,12 @@
           {
             "name": "HP",
             "value": 60,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
-            "value": 55,
-            "EV": 252
+            "value": 50,
+            "EV": 0
           },
           {
             "name": "Defense",
@@ -21878,7 +21878,7 @@
           },
           {
             "name": "Special Attack",
-            "value": 100,
+            "value": 80,
             "EV": 0
           },
           {
@@ -21889,10 +21889,10 @@
           {
             "name": "Speed",
             "value": 150,
-            "EV": 252
+            "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Aftermath",
         "abilityOverride": true,
         "nature": "Adamant",
@@ -21977,7 +21977,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Levitate",
         "abilityOverride": true,
         "nature": "Hardy"
@@ -22050,7 +22050,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Flare Boost",
         "abilityOverride": true,
         "nature": "Hardy",
@@ -22097,7 +22097,7 @@
           {
             "name": "HP",
             "value": 70,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -22112,7 +22112,7 @@
           {
             "name": "Special Attack",
             "value": 130,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Defense",
@@ -22122,7 +22122,7 @@
           {
             "name": "Speed",
             "value": 60,
-            "EV": 6
+            "EV": 0
           }
         ],
         "statsSource": "PokeAPI",
@@ -22284,7 +22284,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "Pokemon Unbound patch",
         "ability": "Speed Boost",
         "abilityOverride": true,
         "nature": "Hardy",
@@ -22666,7 +22666,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Sand Rush",
         "abilityOverride": true,
         "nature": "Hardy"
@@ -22711,8 +22711,8 @@
         "stats": [
           {
             "name": "HP",
-            "value": 100,
-            "EV": 6
+            "value": 80,
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -22726,8 +22726,8 @@
           },
           {
             "name": "Special Attack",
-            "value": 100,
-            "EV": 252
+            "value": 80,
+            "EV": 0
           },
           {
             "name": "Special Defense",
@@ -22737,7 +22737,7 @@
           {
             "name": "Speed",
             "value": 100,
-            "EV": 252
+            "EV": 0
           }
         ],
         "statsSource": "PokeAPI",
@@ -22786,27 +22786,27 @@
           {
             "name": "HP",
             "value": 75,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
-            "value": 110,
+            "value": 100,
             "EV": 0
           },
           {
             "name": "Defense",
-            "value": 120,
-            "EV": 4
+            "value": 110,
+            "EV": 0
           },
           {
             "name": "Special Attack",
-            "value": 25,
+            "value": 45,
             "EV": 0
           },
           {
             "name": "Special Defense",
-            "value": 65,
-            "EV": 252
+            "value": 55,
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -22814,7 +22814,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Sand Rush",
         "abilityOverride": true,
         "nature": "Careful"
@@ -22860,7 +22860,7 @@
           {
             "name": "HP",
             "value": 95,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -22870,7 +22870,7 @@
           {
             "name": "Defense",
             "value": 85,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -22880,7 +22880,7 @@
           {
             "name": "Special Defense",
             "value": 65,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -22963,7 +22963,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Sand Veil",
         "abilityOverride": true,
         "nature": "Hardy"
@@ -23099,7 +23099,7 @@
           {
             "name": "HP",
             "value": 60,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -23109,7 +23109,7 @@
           {
             "name": "Defense",
             "value": 140,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -23119,7 +23119,7 @@
           {
             "name": "Special Defense",
             "value": 140,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -23173,7 +23173,7 @@
           {
             "name": "HP",
             "value": 85,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -23183,7 +23183,7 @@
           {
             "name": "Defense",
             "value": 76,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -23193,7 +23193,7 @@
           {
             "name": "Special Defense",
             "value": 82,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -23276,7 +23276,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Flash Fire",
         "abilityOverride": true,
         "nature": "Hardy"
@@ -23322,7 +23322,7 @@
           {
             "name": "HP",
             "value": 64,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -23332,7 +23332,7 @@
           {
             "name": "Defense",
             "value": 75,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -23342,7 +23342,7 @@
           {
             "name": "Special Defense",
             "value": 83,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -23350,7 +23350,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "Pokemon Unbound patch",
         "ability": "Insomnia / Frisk → Prankster",
         "abilityOverride": true,
         "nature": "Impish",
@@ -23413,7 +23413,7 @@
           {
             "name": "HP",
             "value": 60,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -23428,7 +23428,7 @@
           {
             "name": "Special Attack",
             "value": 95,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Defense",
@@ -23438,7 +23438,7 @@
           {
             "name": "Speed",
             "value": 124,
-            "EV": 252
+            "EV": 0
           }
         ],
         "statsSource": "PokeAPI",
@@ -23487,7 +23487,7 @@
           {
             "name": "HP",
             "value": 95,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -23497,7 +23497,7 @@
           {
             "name": "Defense",
             "value": 65,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -23507,7 +23507,7 @@
           {
             "name": "Special Defense",
             "value": 130,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -23589,7 +23589,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Serene Grace",
         "abilityOverride": true,
         "nature": "Hardy"
@@ -23635,7 +23635,7 @@
           {
             "name": "HP",
             "value": 100,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -23645,7 +23645,7 @@
           {
             "name": "Defense",
             "value": 80,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -23655,7 +23655,7 @@
           {
             "name": "Special Defense",
             "value": 80,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -23663,7 +23663,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Huge Power",
         "abilityOverride": true,
         "nature": "Careful"
@@ -23737,7 +23737,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "Pokemon Unbound patch",
         "ability": "Intimidate → Huge Power",
         "abilityOverride": true,
         "nature": "Hardy",
@@ -23799,7 +23799,7 @@
           {
             "name": "HP",
             "value": 90,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -23809,7 +23809,7 @@
           {
             "name": "Defense",
             "value": 70,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -23819,7 +23819,7 @@
           {
             "name": "Special Defense",
             "value": 150,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -23827,7 +23827,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Sap Sipper",
         "abilityOverride": true,
         "nature": "Bold"
@@ -23873,7 +23873,7 @@
           {
             "name": "HP",
             "value": 82,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -23883,7 +23883,7 @@
           {
             "name": "Defense",
             "value": 119,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -23893,7 +23893,7 @@
           {
             "name": "Special Defense",
             "value": 59,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -23901,7 +23901,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Rock Head",
         "abilityOverride": true,
         "nature": "Careful"
@@ -23947,7 +23947,7 @@
           {
             "name": "HP",
             "value": 75,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -23962,12 +23962,12 @@
           {
             "name": "Special Attack",
             "value": 100,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Defense",
             "value": 105,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -24124,7 +24124,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Bulbapedia Generation VIII",
+        "statsSource": "Pokemon Unbound patch",
         "ability": "Overgrow → Technician",
         "abilityOverride": true,
         "nature": "Hardy",
@@ -24215,7 +24215,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "Pokemon Unbound patch",
         "ability": "Intimidate → Aerilate",
         "abilityOverride": true,
         "nature": "Hardy",
@@ -24261,7 +24261,7 @@
           {
             "name": "HP",
             "value": 50,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -24271,7 +24271,7 @@
           {
             "name": "Defense",
             "value": 95,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -24281,7 +24281,7 @@
           {
             "name": "Special Defense",
             "value": 110,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -24289,7 +24289,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Intimidate",
         "abilityOverride": true,
         "nature": "Impish",
@@ -24411,7 +24411,7 @@
           {
             "name": "HP",
             "value": 111,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -24421,7 +24421,7 @@
           {
             "name": "Defense",
             "value": 68,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -24431,7 +24431,7 @@
           {
             "name": "Special Defense",
             "value": 82,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -24486,7 +24486,7 @@
           {
             "name": "HP",
             "value": 86,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -24501,7 +24501,7 @@
           {
             "name": "Special Attack",
             "value": 109,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Defense",
@@ -24511,7 +24511,7 @@
           {
             "name": "Speed",
             "value": 106,
-            "EV": 252
+            "EV": 0
           }
         ],
         "statsSource": "PokeAPI",
@@ -24666,7 +24666,7 @@
           {
             "name": "HP",
             "value": 90,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -24681,7 +24681,7 @@
           {
             "name": "Special Attack",
             "value": 132,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Defense",
@@ -24691,10 +24691,10 @@
           {
             "name": "Speed",
             "value": 30,
-            "EV": 6
+            "EV": 0
           }
         ],
-        "statsSource": "Bulbapedia Generation VIII",
+        "statsSource": "Pokemon Unbound patch",
         "ability": "Snow Warning",
         "abilityOverride": true,
         "nature": "Modest",
@@ -24741,11 +24741,11 @@
           {
             "name": "HP",
             "value": 70,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
-            "value": 95,
+            "value": 80,
             "EV": 0
           },
           {
@@ -24755,8 +24755,8 @@
           },
           {
             "name": "Special Attack",
-            "value": 95,
-            "EV": 252
+            "value": 80,
+            "EV": 0
           },
           {
             "name": "Special Defense",
@@ -24766,7 +24766,7 @@
           {
             "name": "Speed",
             "value": 110,
-            "EV": 252
+            "EV": 0
           }
         ],
         "statsSource": "PokeAPI",
@@ -24816,12 +24816,12 @@
           {
             "name": "HP",
             "value": 70,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
             "value": 120,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Defense",
@@ -24841,7 +24841,7 @@
           {
             "name": "Speed",
             "value": 125,
-            "EV": 252
+            "EV": 0
           }
         ],
         "statsSource": "PokeAPI",
@@ -24889,32 +24889,32 @@
         "stats": [
           {
             "name": "HP",
-            "value": 80,
-            "EV": 6
+            "value": 65,
+            "EV": 0
           },
           {
             "name": "Attack",
-            "value": 45,
+            "value": 60,
             "EV": 0
           },
           {
             "name": "Defense",
-            "value": 100,
+            "value": 110,
             "EV": 0
           },
           {
             "name": "Special Attack",
             "value": 130,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Defense",
             "value": 95,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Speed",
-            "value": 75,
+            "value": 65,
             "EV": 0
           }
         ],
@@ -24965,17 +24965,17 @@
           {
             "name": "HP",
             "value": 110,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
             "value": 130,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Defense",
             "value": 80,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -24993,7 +24993,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Snow Cloak",
         "abilityOverride": true,
         "nature": "Adamant",
@@ -25040,7 +25040,7 @@
           {
             "name": "HP",
             "value": 65,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -25049,13 +25049,13 @@
           },
           {
             "name": "Defense",
-            "value": 50,
+            "value": 35,
             "EV": 0
           },
           {
             "name": "Special Attack",
             "value": 115,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Defense",
@@ -25064,11 +25064,11 @@
           },
           {
             "name": "Speed",
-            "value": 100,
-            "EV": 252
+            "value": 95,
+            "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Icy Skin",
         "abilityOverride": true,
         "nature": "Timid",
@@ -25141,7 +25141,7 @@
           {
             "name": "HP",
             "value": 57,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -25151,7 +25151,7 @@
           {
             "name": "Defense",
             "value": 91,
-            "EV": 128
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -25161,7 +25161,7 @@
           {
             "name": "Special Defense",
             "value": 87,
-            "EV": 128
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -25216,7 +25216,7 @@
           {
             "name": "HP",
             "value": 80,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -25231,7 +25231,7 @@
           {
             "name": "Special Attack",
             "value": 126,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Defense",
@@ -25241,7 +25241,7 @@
           {
             "name": "Speed",
             "value": 60,
-            "EV": 6
+            "EV": 0
           }
         ],
         "statsSource": "PokeAPI",
@@ -25291,7 +25291,7 @@
           {
             "name": "HP",
             "value": 60,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -25306,7 +25306,7 @@
           {
             "name": "Special Attack",
             "value": 125,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Defense",
@@ -25316,7 +25316,7 @@
           {
             "name": "Speed",
             "value": 90,
-            "EV": 252
+            "EV": 0
           }
         ],
         "statsSource": "PokeAPI",
@@ -25366,7 +25366,7 @@
           {
             "name": "HP",
             "value": 85,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -25381,7 +25381,7 @@
           {
             "name": "Special Attack",
             "value": 120,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Defense",
@@ -25391,10 +25391,10 @@
           {
             "name": "Speed",
             "value": 80,
-            "EV": 252
+            "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Serene Grace",
         "abilityOverride": true,
         "nature": "Timid",
@@ -25440,12 +25440,12 @@
           {
             "name": "HP",
             "value": 60,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
             "value": 90,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Defense",
@@ -25465,7 +25465,7 @@
           {
             "name": "Speed",
             "value": 110,
-            "EV": 252
+            "EV": 0
           }
         ],
         "statsSource": "PokeAPI",
@@ -25515,7 +25515,7 @@
           {
             "name": "HP",
             "value": 68,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -25530,7 +25530,7 @@
           {
             "name": "Special Attack",
             "value": 165,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Defense",
@@ -25540,10 +25540,10 @@
           {
             "name": "Speed",
             "value": 100,
-            "EV": 6
+            "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "Pokemon Unbound patch",
         "ability": "Trace → Pixilate",
         "abilityOverride": true,
         "nature": "Modest",
@@ -25676,12 +25676,12 @@
           {
             "name": "HP",
             "value": 70,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
             "value": 90,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Defense",
@@ -25701,7 +25701,7 @@
           {
             "name": "Speed",
             "value": 70,
-            "EV": 252
+            "EV": 0
           }
         ],
         "statsSource": "PokeAPI",
@@ -25751,7 +25751,7 @@
           {
             "name": "HP",
             "value": 60,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -25766,7 +25766,7 @@
           {
             "name": "Special Attack",
             "value": 130,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Defense",
@@ -25776,7 +25776,7 @@
           {
             "name": "Speed",
             "value": 110,
-            "EV": 252
+            "EV": 0
           }
         ],
         "statsSource": "PokeAPI",
@@ -25825,7 +25825,7 @@
           {
             "name": "HP",
             "value": 95,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -25835,7 +25835,7 @@
           {
             "name": "Defense",
             "value": 110,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -25845,7 +25845,7 @@
           {
             "name": "Special Defense",
             "value": 130,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -25853,7 +25853,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Synchronize",
         "abilityOverride": true,
         "nature": "Bold",
@@ -25899,11 +25899,11 @@
           {
             "name": "HP",
             "value": 104,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
-            "value": 81,
+            "value": 91,
             "EV": 0
           },
           {
@@ -25914,20 +25914,20 @@
           {
             "name": "Special Attack",
             "value": 91,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Defense",
             "value": 73,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Speed",
-            "value": 73,
+            "value": 68,
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Scrappy",
         "abilityOverride": true,
         "nature": "Modest",
@@ -25974,12 +25974,12 @@
           {
             "name": "HP",
             "value": 78,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
             "value": 107,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Defense",
@@ -25988,18 +25988,18 @@
           },
           {
             "name": "Special Attack",
-            "value": 95,
+            "value": 100,
             "EV": 0
           },
           {
             "name": "Special Defense",
-            "value": 85,
+            "value": 100,
             "EV": 0
           },
           {
             "name": "Speed",
-            "value": 100,
-            "EV": 252
+            "value": 70,
+            "EV": 0
           }
         ],
         "statsSource": "PokeAPI",
@@ -26049,7 +26049,7 @@
           {
             "name": "HP",
             "value": 75,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -26064,7 +26064,7 @@
           {
             "name": "Special Attack",
             "value": 140,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Defense",
@@ -26074,10 +26074,10 @@
           {
             "name": "Speed",
             "value": 115,
-            "EV": 252
+            "EV": 0
           }
         ],
-        "statsSource": "Bulbapedia Generation VIII",
+        "statsSource": "Pokemon Unbound patch",
         "ability": "Flash Fire → Solar Power",
         "abilityOverride": true,
         "nature": "Timid",
@@ -26133,12 +26133,12 @@
           {
             "name": "HP",
             "value": 45,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
             "value": 100,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Defense",
@@ -26158,10 +26158,10 @@
           {
             "name": "Speed",
             "value": 45,
-            "EV": 6
+            "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Iron Fist",
         "abilityOverride": true,
         "nature": "Adamant",
@@ -26207,12 +26207,12 @@
           {
             "name": "HP",
             "value": 90,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
             "value": 130,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Defense",
@@ -26232,10 +26232,10 @@
           {
             "name": "Speed",
             "value": 55,
-            "EV": 6
+            "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Guts",
         "abilityOverride": true,
         "nature": "Adamant",
@@ -26282,12 +26282,12 @@
           {
             "name": "HP",
             "value": 95,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
             "value": 117,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Defense",
@@ -26307,10 +26307,10 @@
           {
             "name": "Speed",
             "value": 92,
-            "EV": 252
+            "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Intimidate",
         "abilityOverride": true,
         "nature": "Jolly",
@@ -26385,7 +26385,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "Pokemon Unbound patch",
         "ability": "Swarm / Sniper → Adaptability",
         "abilityOverride": true,
         "nature": "Jolly",
@@ -26460,7 +26460,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Beast Boost",
         "abilityOverride": true,
         "nature": "Timid",
@@ -26535,7 +26535,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Pressure",
         "abilityOverride": true,
         "nature": "Timid",
@@ -26592,7 +26592,7 @@
           {
             "name": "HP",
             "value": 60,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -26602,7 +26602,7 @@
           {
             "name": "Defense",
             "value": 105,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -26612,7 +26612,7 @@
           {
             "name": "Special Defense",
             "value": 120,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -26741,7 +26741,7 @@
           {
             "name": "HP",
             "value": 75,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -26756,7 +26756,7 @@
           {
             "name": "Special Attack",
             "value": 75,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Defense",
@@ -26766,10 +26766,10 @@
           {
             "name": "Speed",
             "value": 113,
-            "EV": 252
+            "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Contrary",
         "abilityOverride": true,
         "nature": "Timid",
@@ -26816,7 +26816,7 @@
           {
             "name": "HP",
             "value": 80,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -26826,7 +26826,7 @@
           {
             "name": "Defense",
             "value": 74,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -26836,7 +26836,7 @@
           {
             "name": "Special Defense",
             "value": 116,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -26919,7 +26919,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Multiscale",
         "abilityOverride": true,
         "nature": "Careful",
@@ -26994,7 +26994,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "Pokemon Unbound patch",
         "ability": "Light Metal → Technician",
         "abilityOverride": true,
         "nature": "Careful",
@@ -27050,8 +27050,8 @@
         "stats": [
           {
             "name": "HP",
-            "value": 50,
-            "EV": 252
+            "value": 40,
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -27066,7 +27066,7 @@
           {
             "name": "Special Attack",
             "value": 100,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Special Defense",
@@ -27076,10 +27076,10 @@
           {
             "name": "Speed",
             "value": 90,
-            "EV": 252
+            "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Soundproof",
         "abilityOverride": true,
         "nature": "Timid",
@@ -27126,7 +27126,7 @@
           {
             "name": "HP",
             "value": 55,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -27141,7 +27141,7 @@
           {
             "name": "Special Attack",
             "value": 75,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Defense",
@@ -27151,7 +27151,7 @@
           {
             "name": "Speed",
             "value": 103,
-            "EV": 252
+            "EV": 0
           }
         ],
         "statsSource": "PokeAPI",
@@ -27229,7 +27229,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Justified",
         "abilityOverride": true,
         "nature": "Jolly",
@@ -27350,7 +27350,7 @@
           {
             "name": "HP",
             "value": 60,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -27360,7 +27360,7 @@
           {
             "name": "Defense",
             "value": 50,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -27370,7 +27370,7 @@
           {
             "name": "Special Defense",
             "value": 85,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -27378,7 +27378,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "Pokemon Unbound patch",
         "ability": "Surge Surfer",
         "abilityOverride": true,
         "nature": "Bold",
@@ -27453,7 +27453,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "Pokemon Unbound patch",
         "ability": "Regenerator",
         "abilityOverride": true,
         "nature": "Bold",
@@ -27544,7 +27544,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Beast Boost",
         "abilityOverride": true,
         "nature": "Timid",
@@ -27590,7 +27590,7 @@
           {
             "name": "HP",
             "value": 50,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -27600,7 +27600,7 @@
           {
             "name": "Defense",
             "value": 95,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -27610,7 +27610,7 @@
           {
             "name": "Special Defense",
             "value": 110,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -27618,7 +27618,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Intimidate",
         "abilityOverride": true,
         "nature": "Impish",
@@ -27665,7 +27665,7 @@
           {
             "name": "HP",
             "value": 70,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -27680,7 +27680,7 @@
           {
             "name": "Special Attack",
             "value": 130,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Defense",
@@ -27690,7 +27690,7 @@
           {
             "name": "Speed",
             "value": 60,
-            "EV": 6
+            "EV": 0
           }
         ],
         "statsSource": "PokeAPI",
@@ -27740,7 +27740,7 @@
           {
             "name": "HP",
             "value": 111,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -27750,7 +27750,7 @@
           {
             "name": "Defense",
             "value": 68,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -27760,7 +27760,7 @@
           {
             "name": "Special Defense",
             "value": 82,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -27843,7 +27843,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "Pokemon Unbound patch",
         "ability": "Intimidate → Aerilate",
         "abilityOverride": true,
         "nature": "Jolly",
@@ -27918,7 +27918,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Berserk",
         "abilityOverride": true,
         "nature": "Timid",
@@ -28009,7 +28009,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Thick Fat",
         "abilityOverride": true,
         "nature": "Hardy",
@@ -28056,7 +28056,7 @@
           {
             "name": "HP",
             "value": 50,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -28071,7 +28071,7 @@
           {
             "name": "Special Attack",
             "value": 105,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Defense",
@@ -28081,10 +28081,10 @@
           {
             "name": "Speed",
             "value": 86,
-            "EV": 252
+            "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Motor Drive",
         "abilityOverride": true,
         "nature": "Timid",
@@ -28130,7 +28130,7 @@
           {
             "name": "HP",
             "value": 130,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -28140,7 +28140,7 @@
           {
             "name": "Defense",
             "value": 60,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -28150,7 +28150,7 @@
           {
             "name": "Special Defense",
             "value": 95,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -28232,7 +28232,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Mold Breaker",
         "abilityOverride": true,
         "nature": "Hardy",
@@ -28307,7 +28307,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "Pokemon Unbound patch",
         "ability": "Sand Stream",
         "abilityOverride": true,
         "nature": "Hardy",
@@ -28354,7 +28354,7 @@
           {
             "name": "HP",
             "value": 80,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -28364,7 +28364,7 @@
           {
             "name": "Defense",
             "value": 120,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -28374,7 +28374,7 @@
           {
             "name": "Special Defense",
             "value": 90,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -28382,7 +28382,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Steam Engine",
         "abilityOverride": true,
         "nature": "Calm",
@@ -28467,7 +28467,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Thick Fat",
         "abilityOverride": true,
         "nature": "Hardy",
@@ -28514,7 +28514,7 @@
           {
             "name": "HP",
             "value": 50,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -28529,7 +28529,7 @@
           {
             "name": "Special Attack",
             "value": 105,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Defense",
@@ -28539,10 +28539,10 @@
           {
             "name": "Speed",
             "value": 86,
-            "EV": 252
+            "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Motor Drive",
         "abilityOverride": true,
         "nature": "Timid",
@@ -28588,7 +28588,7 @@
           {
             "name": "HP",
             "value": 130,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -28598,7 +28598,7 @@
           {
             "name": "Defense",
             "value": 60,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -28608,7 +28608,7 @@
           {
             "name": "Special Defense",
             "value": 95,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -28766,7 +28766,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Bulbapedia Generation VIII",
+        "statsSource": "Pokemon Unbound patch",
         "ability": "Rough Skin → Sand Force",
         "abilityOverride": true,
         "nature": "Hardy",
@@ -28813,7 +28813,7 @@
           {
             "name": "HP",
             "value": 80,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -28823,7 +28823,7 @@
           {
             "name": "Defense",
             "value": 120,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -28833,7 +28833,7 @@
           {
             "name": "Special Defense",
             "value": 90,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -28841,7 +28841,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Steam Engine",
         "abilityOverride": true,
         "nature": "Calm",
@@ -28926,7 +28926,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Thick Fat",
         "abilityOverride": true,
         "nature": "Hardy",
@@ -28973,7 +28973,7 @@
           {
             "name": "HP",
             "value": 50,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -28988,7 +28988,7 @@
           {
             "name": "Special Attack",
             "value": 105,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Defense",
@@ -28998,10 +28998,10 @@
           {
             "name": "Speed",
             "value": 86,
-            "EV": 252
+            "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Levitate",
         "abilityOverride": true,
         "nature": "Modest",
@@ -29047,7 +29047,7 @@
           {
             "name": "HP",
             "value": 130,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -29057,7 +29057,7 @@
           {
             "name": "Defense",
             "value": 60,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -29067,7 +29067,7 @@
           {
             "name": "Special Defense",
             "value": 95,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -29149,7 +29149,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Mold Breaker",
         "abilityOverride": true,
         "nature": "Hardy",
@@ -29224,7 +29224,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "Pokemon Unbound patch",
         "ability": "Clear Body → Tough Claws",
         "abilityOverride": true,
         "nature": "Hardy",
@@ -29271,7 +29271,7 @@
           {
             "name": "HP",
             "value": 80,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -29281,7 +29281,7 @@
           {
             "name": "Defense",
             "value": 120,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -29291,7 +29291,7 @@
           {
             "name": "Special Defense",
             "value": 90,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -29299,7 +29299,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Steam Engine",
         "abilityOverride": true,
         "nature": "Calm",
@@ -29356,7 +29356,7 @@
           {
             "name": "HP",
             "value": 60,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -29371,7 +29371,7 @@
           {
             "name": "Special Attack",
             "value": 125,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Defense",
@@ -29381,7 +29381,7 @@
           {
             "name": "Speed",
             "value": 90,
-            "EV": 252
+            "EV": 0
           }
         ],
         "statsSource": "PokeAPI",
@@ -29430,7 +29430,7 @@
           {
             "name": "HP",
             "value": 78,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -29440,7 +29440,7 @@
           {
             "name": "Defense",
             "value": 68,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -29450,7 +29450,7 @@
           {
             "name": "Special Defense",
             "value": 154,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -29458,7 +29458,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Flower Veil",
         "abilityOverride": true,
         "nature": "Bold",
@@ -29505,7 +29505,7 @@
           {
             "name": "HP",
             "value": 75,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -29520,7 +29520,7 @@
           {
             "name": "Special Attack",
             "value": 110,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Defense",
@@ -29530,10 +29530,10 @@
           {
             "name": "Speed",
             "value": 50,
-            "EV": 6
+            "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Effect Spore",
         "abilityOverride": true,
         "nature": "Modest",
@@ -29682,7 +29682,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "Pokemon Unbound patch",
         "ability": "Overgrow → Thick Fat",
         "abilityOverride": true,
         "nature": "Modest",
@@ -29745,12 +29745,12 @@
           {
             "name": "HP",
             "value": 70,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
             "value": 120,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Defense",
@@ -29770,7 +29770,7 @@
           {
             "name": "Speed",
             "value": 125,
-            "EV": 252
+            "EV": 0
           }
         ],
         "statsSource": "PokeAPI",
@@ -29820,7 +29820,7 @@
           {
             "name": "HP",
             "value": 92,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -29835,7 +29835,7 @@
           {
             "name": "Special Attack",
             "value": 125,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Defense",
@@ -29845,7 +29845,7 @@
           {
             "name": "Speed",
             "value": 98,
-            "EV": 252
+            "EV": 0
           }
         ],
         "statsSource": "PokeAPI",
@@ -29895,7 +29895,7 @@
           {
             "name": "HP",
             "value": 50,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -29905,7 +29905,7 @@
           {
             "name": "Defense",
             "value": 108,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -29915,7 +29915,7 @@
           {
             "name": "Special Defense",
             "value": 108,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -29998,7 +29998,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Battle Bond",
         "abilityOverride": true,
         "nature": "Timid",
@@ -30073,7 +30073,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "Pokemon Unbound patch",
         "ability": "Pressure → Magic Bounce",
         "abilityOverride": true,
         "nature": "Jolly",
@@ -30211,7 +30211,7 @@
           {
             "name": "HP",
             "value": 75,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -30221,7 +30221,7 @@
           {
             "name": "Defense",
             "value": 125,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -30231,7 +30231,7 @@
           {
             "name": "Special Defense",
             "value": 75,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -30239,7 +30239,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Poison Heal",
         "abilityOverride": true,
         "nature": "Careful",
@@ -30286,7 +30286,7 @@
           {
             "name": "HP",
             "value": 65,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -30296,7 +30296,7 @@
           {
             "name": "Defense",
             "value": 140,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -30306,7 +30306,7 @@
           {
             "name": "Special Defense",
             "value": 70,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -30361,12 +30361,12 @@
           {
             "name": "HP",
             "value": 75,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
             "value": 140,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Defense",
@@ -30386,10 +30386,10 @@
           {
             "name": "Speed",
             "value": 110,
-            "EV": 252
+            "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Klutz",
         "abilityOverride": true,
         "nature": "Adamant",
@@ -30464,7 +30464,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "Pokemon Unbound patch",
         "ability": "Keen Eye → No Guard",
         "abilityOverride": true,
         "nature": "Modest",
@@ -30527,12 +30527,12 @@
           {
             "name": "HP",
             "value": 85,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
             "value": 56,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Defense",
@@ -30552,10 +30552,10 @@
           {
             "name": "Speed",
             "value": 78,
-            "EV": 252
+            "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Huge Power",
         "abilityOverride": true,
         "nature": "Adamant",
@@ -30601,7 +30601,7 @@
           {
             "name": "HP",
             "value": 255,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -30611,7 +30611,7 @@
           {
             "name": "Defense",
             "value": 10,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -30621,7 +30621,7 @@
           {
             "name": "Special Defense",
             "value": 135,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -30676,7 +30676,7 @@
           {
             "name": "HP",
             "value": 76,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -30691,7 +30691,7 @@
           {
             "name": "Special Attack",
             "value": 92,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Defense",
@@ -30700,11 +30700,11 @@
           },
           {
             "name": "Speed",
-            "value": 101,
-            "EV": 252
+            "value": 91,
+            "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Punk Rock",
         "abilityOverride": true,
         "nature": "Modest",
@@ -30779,7 +30779,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "Pokemon Unbound patch",
         "ability": "Limber → Scrappy",
         "abilityOverride": true,
         "nature": "Jolly",
@@ -30853,7 +30853,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Adaptability",
         "abilityOverride": true,
         "nature": "Timid",
@@ -30916,12 +30916,12 @@
           {
             "name": "HP",
             "value": 84,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
             "value": 86,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Defense",
@@ -30941,7 +30941,7 @@
           {
             "name": "Speed",
             "value": 60,
-            "EV": 252
+            "EV": 0
           }
         ],
         "statsSource": "PokeAPI",
@@ -30991,7 +30991,7 @@
           {
             "name": "HP",
             "value": 65,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -31006,7 +31006,7 @@
           {
             "name": "Special Attack",
             "value": 40,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Special Defense",
@@ -31016,7 +31016,7 @@
           {
             "name": "Speed",
             "value": 96,
-            "EV": 252
+            "EV": 0
           }
         ],
         "statsSource": "PokeAPI",
@@ -31066,7 +31066,7 @@
           {
             "name": "HP",
             "value": 60,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -31081,7 +31081,7 @@
           {
             "name": "Special Attack",
             "value": 95,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Defense",
@@ -31091,10 +31091,10 @@
           {
             "name": "Speed",
             "value": 110,
-            "EV": 252
+            "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "Pokemon Unbound patch",
         "ability": "Surge Surfer",
         "abilityOverride": true,
         "nature": "Modest",
@@ -31169,7 +31169,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Motor Drive",
         "abilityOverride": true,
         "nature": "Modest",
@@ -31243,7 +31243,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "Pokemon Unbound patch",
         "ability": "Lightning Rod → Intimidate",
         "abilityOverride": true,
         "nature": "Timid",
@@ -31305,7 +31305,7 @@
           {
             "name": "HP",
             "value": 65,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -31320,7 +31320,7 @@
           {
             "name": "Special Attack",
             "value": 95,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Defense",
@@ -31330,7 +31330,7 @@
           {
             "name": "Speed",
             "value": 105,
-            "EV": 252
+            "EV": 0
           }
         ],
         "statsSource": "PokeAPI",
@@ -31380,12 +31380,12 @@
           {
             "name": "HP",
             "value": 95,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
             "value": 124,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Defense",
@@ -31405,10 +31405,10 @@
           {
             "name": "Speed",
             "value": 58,
-            "EV": 6
+            "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Scrappy",
         "abilityOverride": true,
         "nature": "Adamant",
@@ -31454,12 +31454,12 @@
           {
             "name": "HP",
             "value": 105,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
             "value": 140,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Defense",
@@ -31479,10 +31479,10 @@
           {
             "name": "Speed",
             "value": 45,
-            "EV": 6
+            "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Iron Fist",
         "abilityOverride": true,
         "nature": "Adamant",
@@ -31528,12 +31528,12 @@
           {
             "name": "HP",
             "value": 144,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
             "value": 120,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Defense",
@@ -31553,10 +31553,10 @@
           {
             "name": "Speed",
             "value": 50,
-            "EV": 6
+            "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Guts",
         "abilityOverride": true,
         "nature": "Adamant",
@@ -31603,7 +31603,7 @@
           {
             "name": "HP",
             "value": 70,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -31618,7 +31618,7 @@
           {
             "name": "Special Attack",
             "value": 140,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Defense",
@@ -31628,10 +31628,10 @@
           {
             "name": "Speed",
             "value": 112,
-            "EV": 252
+            "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "Pokemon Unbound patch",
         "ability": "Steadfast → Adaptability",
         "abilityOverride": true,
         "nature": "Timid",
@@ -31677,7 +31677,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "item": "Weak Policy"
       }
     ],
@@ -31765,7 +31765,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Swift Swim",
         "abilityOverride": true,
         "nature": "Modest",
@@ -31812,7 +31812,7 @@
           {
             "name": "HP",
             "value": 50,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Attack",
@@ -31822,7 +31822,7 @@
           {
             "name": "Defense",
             "value": 152,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -31832,7 +31832,7 @@
           {
             "name": "Special Defense",
             "value": 142,
-            "EV": 4
+            "EV": 0
           },
           {
             "name": "Speed",
@@ -31840,7 +31840,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Regenerator",
         "abilityOverride": true,
         "nature": "Impish",
@@ -31886,12 +31886,12 @@
           {
             "name": "HP",
             "value": 80,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
             "value": 92,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Defense",
@@ -31911,10 +31911,10 @@
           {
             "name": "Speed",
             "value": 68,
-            "EV": 252
+            "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Swift Swim",
         "abilityOverride": true,
         "nature": "Adamant",
@@ -31960,17 +31960,17 @@
           {
             "name": "HP",
             "value": 90,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
             "value": 100,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Defense",
             "value": 70,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Special Attack",
@@ -31988,7 +31988,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Hydration",
         "abilityOverride": true,
         "nature": "Adamant",
@@ -32063,7 +32063,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "Pokemon Unbound patch",
         "ability": "Torrent → Swift Swim",
         "abilityOverride": true,
         "nature": "Adamant",
@@ -32126,12 +32126,12 @@
           {
             "name": "HP",
             "value": 60,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
             "value": 100,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Defense",
@@ -32151,10 +32151,10 @@
           {
             "name": "Speed",
             "value": 112,
-            "EV": 252
+            "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Speed Boost",
         "abilityOverride": true,
         "nature": "Adamant",
@@ -32201,12 +32201,12 @@
           {
             "name": "HP",
             "value": 70,
-            "EV": 6
+            "EV": 0
           },
           {
             "name": "Attack",
             "value": 90,
-            "EV": 252
+            "EV": 0
           },
           {
             "name": "Defense",
@@ -32226,7 +32226,7 @@
           {
             "name": "Speed",
             "value": 95,
-            "EV": 252
+            "EV": 0
           }
         ],
         "statsSource": "PokeAPI",
@@ -32281,7 +32281,7 @@
           {
             "name": "Attack",
             "value": 60,
-            "EV": 128
+            "EV": 0
           },
           {
             "name": "Defense",
@@ -32291,7 +32291,7 @@
           {
             "name": "Special Attack",
             "value": 135,
-            "EV": 128
+            "EV": 0
           },
           {
             "name": "Special Defense",
@@ -32301,10 +32301,10 @@
           {
             "name": "Speed",
             "value": 100,
-            "EV": 252
+            "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "PokeAPI",
         "ability": "Flame Body",
         "abilityOverride": true,
         "nature": "Hasty",
@@ -32350,7 +32350,7 @@
         "stats": [
           {
             "name": "HP",
-            "value": 100,
+            "value": 80,
             "EV": 0
           },
           {
@@ -32365,7 +32365,7 @@
           },
           {
             "name": "Special Attack",
-            "value": 100,
+            "value": 80,
             "EV": 0
           },
           {
@@ -32454,7 +32454,7 @@
             "EV": 0
           }
         ],
-        "statsSource": "Radical Red fallback (Unbound verification needed)",
+        "statsSource": "Pokemon Unbound patch",
         "ability": "Light Metal → Technician",
         "abilityOverride": true,
         "nature": "Adamant",
