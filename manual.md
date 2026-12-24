@@ -92,3 +92,118 @@ Place a game's boss sprites in `resources/sprites/bosses/<game name>/`, add the 
 ## Retrieving game data prompt
 
 The attached file is a JSON file containing location and boss fight data for Pokemon Platinum. Please generate a similar JSON file for Pokemon {GAME TITLE} but filled with the data from the following github repository: https://github.com/domtronn/nuzlocke.data/tree/main. The routes folder in this repository contains txt files for every game with the location data and the leagues folder in the repository contains txt files for every game with the boss fight data. The files you should look at in particular are the {FILE NAMES} files. Additionally keep in mind there are boss fights that differ depending on the starter choice of the player, please add all three variations and add a "starter" field to the fight object with as value the type of the selected starter (fire, grass or water), so for example when the rival (this is the most common fight to change) starts with Chimchar the user selected the Grass starter, so add the field "starter" to the fight with the value "Grass". If there is info missing that you need it will most likely be available on this website: https://bulbapedia.bulbagarden.net/wiki/Main_Page. If additional info is needed about for example moves, items or abilities you can also consider the JSON files located here https://github.com/mvkleef/nuzlocke-tracker/tree/main/resources.
+
+## Game JSON structure example and possible fields.
+
+Every game JSON file will contain an array of all the different locations and fights in the game. The "type" field can therefore have the "location" or "fight" value to differentiate between the two. In some rare cases it will also contain an entry for the situation in which a romhack has different starter pokemon as options when compared to regular games. Below is an example JSON containing one entry of each type.
+
+```json
+[
+    {
+        "starterOptions": [
+            "Beldum",
+            "Gible",
+            "Larvitar"
+        ]
+    },
+    {
+        "type": "location",
+        "name": "Pallet Town",
+        "order": 1,
+        "displayOrder": 1.0
+    },
+    {
+        "type": "fight",
+        "name": "Gary",
+        "location": "Route 22",
+        "team": [
+            {
+                "name": "Starly",
+                "level": 9,
+                "types": [
+                    "Normal",
+                    "Flying"
+                ],
+                "moves": [
+                    {
+                        "name": "Tackle",
+                        "type": "Normal",
+                        "power": 40,
+                        "accuracy": 100,
+                        "damageType": "Physical"
+                    },
+                    {
+                        "name": "Growl",
+                        "type": "Normal",
+                        "power": 0,
+                        "accuracy": 100,
+                        "damageType": "Status"
+                    },
+                    {
+                        "name": "Quick Attack",
+                        "type": "Normal",
+                        "power": 40,
+                        "accuracy": 100,
+                        "damageType": "Physical",
+                        "priority": 1
+                    },
+                    {
+                        "name": "Wing Attack",
+                        "type": "Flying",
+                        "power": 60,
+                        "accuracy": 100,
+                        "damageType": "Physical"
+                    }
+                ],
+                "stats": [
+                    {
+                        "name": "HP",
+                        "value": 40,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Attack",
+                        "value": 55,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Defense",
+                        "value": 30,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Special Attack",
+                        "value": 30,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Special Defense",
+                        "value": 30,
+                        "EV": 0
+                    },
+                    {
+                        "name": "Speed",
+                        "value": 60,
+                        "EV": 0
+                    }
+                ],
+                "statsSource": "Radical Red 4.1",
+                "ability": "Frisk",
+                "abilityOverride": true,
+                "item": "None",
+                "nature": "Mild"
+            }
+        ],
+        "starter": "Fire",
+        "levelCap": 9,
+        "battleEffects": [
+            {
+                "type": "weather",
+                "description": "Permanent Snow"
+            }
+        ],
+        "order": 3,
+        "displayOrder": 7.1
+    }
+]
+```
